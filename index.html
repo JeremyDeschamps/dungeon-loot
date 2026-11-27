@@ -1,8 +1,1426 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dungeon Loot Terminal</title><style> *{box-sizing:border-box}body{margin:0;background:#11151c;color:#e9edf5;font:16px system-ui}main{max-width:850px;margin:auto;padding:32px 20px}h1{font-size:34px;margin:8px 0}small,.muted{color:#a4afc0}header{border-bottom:1px solid #303947;padding-bottom:24px;margin-bottom:24px}.eyebrow{letter-spacing:3px;color:#d6b46b;font-size:11px;font-weight:700}.choices{display:flex;flex-wrap:wrap;gap:8px}button{font:inherit;cursor:pointer;border:1px solid #445064;background:#202938;color:#e9edf5;border-radius:8px;padding:12px 16px}button:hover{filter:brightness(1.25)}button.active{border:2px solid var(--accent);background:#2a303b}button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}.panel{background:#1a212c;border:1px solid #303947;border-radius:14px;padding:24px;margin:20px 0}.hero{text-align:center}.chest{font-size:68px;color:var(--accent);line-height:1.2}.open{background:var(--accent);color:#10141b;font-weight:800;width:100%;border:0;margin-top:16px}.reward{padding:16px;border:1px solid #394555;border-left:4px solid var(--tier);border-radius:8px;margin:10px 0;background:#151b24}.reward strong{font-size:19px}a{color:#a9caff}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}details{margin:14px 0}summary{cursor:pointer}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:9px 5px;border-bottom:1px solid #303947}footer{font-size:12px;color:#a4afc0}#history p{border-bottom:1px solid #303947;padding-bottom:10px;line-height:1.6} </style><main><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted">GM console / Weapon, Armor & Adventurer’s Boxes v1.2.1 PREVIEW</div></header><label>Box type</label><p><button id="weaponType" class="active" style="--accent:#d6b46b">⚔ Weapon Box</button> <button id="armorType" style="--accent:#d6b46b">Armor Box</button> <button id="adventurerType" style="--accent:#d6b46b">Adventurer’s Box</button></p><label>Box rarity</label><div id="choices" class="choices" style="margin-top:10px"></div><section class="panel hero" id="hero"><div class="chest">⬡</div><h2 id="boxname"></h2><p id="odds" class="muted"></p><button class="open" id="open">OPEN WEAPON BOX</button></section><section id="results" class="panel" hidden aria-live="polite"><h2 id="resulttitle"></h2><div id="rewards"></div><div class="actions"><button id="copy">Copy rewards</button><span id="status" role="status"></span></div></section><section class="panel"><details><summary>Loot rules & probabilities</summary><p>No level scaling. No exact duplicates inside one box. Duplicates across boxes allowed. Primary and secondary weapons share each tier pool. Armor uses its own tier pools; shields remain secondary weapons. Celestial excluded.</p><p id="adventurerRules" hidden>Adventurer’s Box: 120 reusable items and 120 consumables, including Hope &amp; Fear. Each table’s rows 1–15, 16–30, 31–45 and 46–60 form our custom Common, Uncommon, Rare and Legendary pools. Each reward independently rolls a tier (d1000, allowing half-percent odds) and a category; no exact duplicates within one box. <span id="mixRules"></span></p><table><thead><tr><th>Box</th><th>Qty</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody id="rules"></tbody></table><div id="mixTable" hidden></div></details><details><summary id="pooltitle">Browse weapon pools</summary><div id="pool"></div></details><details open><summary>Session history</summary><div id="history"></div><button id="clear">Clear history</button></details></section><footer>Unofficial homebrew tool. Weapon names from the <a href="https://daggerheartsrd.com/rules/primary-weapon-tables/" target="_blank" rel="noopener">primary</a> and <a href="https://daggerheartsrd.com/rules/secondary-weapon-tables/" target="_blank" rel="noopener">secondary</a> Daggerheart SRD tables. Armor data from the <a href="https://daggerheartsrd.com/rules/armor-tables/" target="_blank" rel="noopener">SRD armor table</a>. Adventurer loot names and table positions from the <a href="https://daggerheartsrd.com/rules/loot/" target="_blank" rel="noopener">items</a> and <a href="https://daggerheartsrd.com/rules/consumables/" target="_blank" rel="noopener">consumables</a> tables. Rolls work offline; stat references require internet. History is stored locally when browser permissions allow.</footer></main><script>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dungeon Loot Terminal</title><style> *{box-sizing:border-box}body{margin:0;background:#11151c;color:#e9edf5;font:16px system-ui}main{max-width:850px;margin:auto;padding:32px 20px}h1{font-size:34px;margin:8px 0}small,.muted{color:#a4afc0}header{border-bottom:1px solid #303947;padding-bottom:24px;margin-bottom:24px}.eyebrow{letter-spacing:3px;color:#d6b46b;font-size:11px;font-weight:700}.choices{display:flex;flex-wrap:wrap;gap:8px}button{font:inherit;cursor:pointer;border:1px solid #445064;background:#202938;color:#e9edf5;border-radius:8px;padding:12px 16px}button:hover{filter:brightness(1.25)}button.active{border:2px solid var(--accent);background:#2a303b}button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}.panel{background:#1a212c;border:1px solid #303947;border-radius:14px;padding:24px;margin:20px 0}.hero{text-align:center}.chest{font-size:68px;color:var(--accent);line-height:1.2}.open{background:var(--accent);color:#10141b;font-weight:800;width:100%;border:0;margin-top:16px}.reward{padding:16px;border:1px solid #394555;border-left:4px solid var(--tier);border-radius:8px;margin:10px 0;background:#151b24}.reward strong{font-size:19px}a{color:#a9caff}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}details{margin:14px 0}summary{cursor:pointer}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:9px 5px;border-bottom:1px solid #303947}footer{font-size:12px;color:#a4afc0}#history p{border-bottom:1px solid #303947;padding-bottom:10px;line-height:1.6} .spellnav{margin-bottom:22px;display:flex;gap:8px}.spellnav button{--accent:#d6b46b;flex:1}.spellhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.spellhead h2{margin:8px 0}.spellfields,.learnform{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;align-items:end;margin:14px 0}#spellView label{display:block;color:#a4afc0;font-size:14px}#spellView input:not([type=file]),#spellView select{display:block;width:100%;background:#11151c;color:#e9edf5;border:1px solid #445064;border-radius:8px;font:inherit;font-size:16px;padding:11px;margin-top:5px;min-width:0}#spellView button{min-height:44px}#spellView button:disabled{opacity:.45;cursor:not-allowed}.manaValue{font-size:34px;color:#91baff}.manaTrack,.xpTrack{height:12px;border-radius:999px;background:#303947;overflow:hidden;margin:10px 0}.manaTrack div,.xpTrack div{height:100%;background:#79aaff}.xpTrack{height:7px}.xpTrack div{background:#c49aff}.spellcard{--tier:#c49aff}.spellcard .actions{align-items:end}.spellcard .actions button{padding:10px 12px}.spellcard .actions input{width:100px!important}.spellcard .dangerbutton,.dangerbutton{color:#f3a6a6}.spellcard .cost{color:#9dbfff;font-weight:bold}.spellcard .rank{color:#c49aff}.spellcard p{margin:7px 0}.spellcard details{margin-bottom:0}#spellStatus,#backupStatus{color:#d6b46b;min-height:1em}#spellHistory p{border-bottom:1px solid #303947;padding-bottom:8px}#spellView input[type=file]{display:block;max-width:100%;margin-top:5px}@media(max-width:500px){main{padding:20px 12px}.panel{padding:16px}.learnform{grid-template-columns:1fr 1fr}.learnform label:first-child{grid-column:1/-1}.spellhead{align-items:flex-start}}
+
+/* Arcane theme: only active in Spell Management. */
+body.spell-theme{color-scheme:dark;color:#f1eafc;background-color:#100b1d;background-image:radial-gradient(ellipse at 50% 0%,#3a2056 0%,transparent 58%),radial-gradient(ellipse at 0% 62%,#25183d 0%,transparent 60%),radial-gradient(circle at 1px 1px,#d6b6ff20 1px,transparent 1.5px);background-size:auto,auto,37px 37px;min-height:100vh}
+body.spell-theme header{border-color:#54396d;position:relative}
+body.spell-theme header h1{color:#f3e8ff}
+body.spell-theme .eyebrow{color:#c9a1f7}
+body.spell-theme .muted,body.spell-theme small{color:#c0b1d5}
+body.spell-theme .spellnav button{--accent:#b88af4;background:#21172f;border-color:#563e72;color:#d6c5ed}
+body.spell-theme .spellnav button.active{background:#3b2557;border-color:#c19bf5;color:#f5eaff;box-shadow:0 0 18px #a16de52b}
+#spellView .panel{position:relative;background:linear-gradient(145deg,#2b1c40,#1b142b 72%);border-color:#5a3d77;box-shadow:0 12px 32px #08041055,inset 0 1px 0 #dabaff0e;overflow:hidden}
+#spellView .panel::before{content:'';position:absolute;top:0;left:24px;right:24px;height:1px;background:linear-gradient(90deg,transparent,#c8a1ff8c,transparent);pointer-events:none}
+#spellView .arcane-banner{display:flex;align-items:center;gap:20px;padding:10px 5px 23px;border-bottom:1px solid #573b70;margin-bottom:20px}
+#spellView .arcane-banner h2{font-family:Georgia,serif;font-size:clamp(29px,5vw,42px);font-weight:normal;margin:5px 0;color:#f1e4ff;letter-spacing:.3px}
+#spellView .arcane-banner p{margin:4px 0;color:#c0add9;font-size:14px;line-height:1.5}
+#spellView .sigil{width:88px;height:88px;flex:none;color:#d2a6ff;filter:drop-shadow(0 0 8px #ad75ec70)}
+#spellView label{color:#cbb7e2}
+#spellView input:not([type=file]),#spellView select{background:#160f25;border-color:#67488a;color:#f3eaff}
+#spellView input::placeholder{color:#a593bd}
+#spellView button{background:#322247;border-color:#76549a;color:#f3eaff}
+#spellView button:focus-visible,#spellView input:focus-visible,#spellView select:focus-visible{outline:2px solid #d5afff;outline-offset:3px}
+#spellView #newCrawler,#spellView #saveCrawler,#spellView #restMana,#spellView form button[type=submit]{background:linear-gradient(135deg,#b991f1,#8d62ca);color:#170c27;border-color:#c4a1f5;font-weight:750}
+#spellView .spellcard .actions button:first-child{background:#61408a;border-color:#a77bd6;color:#fff}
+#spellView .dangerbutton{color:#ffb3c6}
+#spellView .manaValue{color:#d1b1ff;text-shadow:0 0 22px #a87bf358}
+#spellView .manaTrack,#spellView .xpTrack{background:#120d20;border:1px solid #56376f;height:13px}
+#spellView .manaTrack div{background:linear-gradient(90deg,#7045c1,#b990ff,#e1c5ff);box-shadow:0 0 13px #c598ff90}
+#spellView .xpTrack{height:8px}
+#spellView .xpTrack div{background:linear-gradient(90deg,#8355c7,#dfb9ff)}
+#spellView .spellcard{background:linear-gradient(115deg,#241734,#1b1429);border-color:#503668;border-left-color:#be91f5}
+#spellView .spellcard strong{color:#f1e6ff}
+#spellView .spellcard .rank{color:#cba1ff}
+#spellView .spellcard .cost{color:#e0c6ff}
+#spellView #spellStatus,#spellView #backupStatus{color:#dbc0ff}
+#spellView td,#spellView th,#spellView #spellHistory p{border-color:#513669}
+#spellView summary{color:#e1caff}
+#spellView a{color:#d9b9ff}
+@media(max-width:500px){#spellView .arcane-banner{gap:12px}#spellView .sigil{width:62px;height:62px}#spellView .arcane-banner p{font-size:13px}}
+
+ .catalogform{grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}.catalogwide{grid-column:1/-1}.catalogform [hidden]{display:none!important}.catalogform #catalogInfo{margin:0;line-height:1.5}.catalogform #learnSubmit{font-weight:700}.catalogform select{max-width:100%}@media(max-width:600px){.catalogform{grid-template-columns:repeat(2,minmax(0,1fr))}.catalogform label:first-child{grid-column:1/-1}} </style><main><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted">GM console / Loot & Spell Management v1.3.4 PREVIEW</div></header><nav class="spellnav" aria-label="Console sections"><button id="lootTab" class="active" aria-selected="true">Loot Boxes</button><button id="spellTab" aria-selected="false">Spell Management</button></nav><div id="lootView"><label>Box type</label><p><button id="weaponType" class="active" style="--accent:#d6b46b">⚔ Weapon Box</button> <button id="armorType" style="--accent:#d6b46b">Armor Box</button> <button id="adventurerType" style="--accent:#d6b46b">Adventurer’s Box</button></p><label>Box rarity</label><div id="choices" class="choices" style="margin-top:10px"></div><section class="panel hero" id="hero"><div class="chest">⬡</div><h2 id="boxname"></h2><p id="odds" class="muted"></p><button class="open" id="open">OPEN WEAPON BOX</button></section><section id="results" class="panel" hidden aria-live="polite"><h2 id="resulttitle"></h2><div id="rewards"></div><div class="actions"><button id="copy">Copy rewards</button><span id="status" role="status"></span></div></section><section class="panel"><details><summary>Loot rules & probabilities</summary><p>No level scaling. No exact duplicates inside one box. Duplicates across boxes allowed. Primary and secondary weapons share each tier pool. Armor uses its own tier pools; shields remain secondary weapons. Celestial excluded.</p><p id="adventurerRules" hidden>Adventurer’s Box: 120 reusable items and 120 consumables, including Hope &amp; Fear. Each table’s rows 1–15, 16–30, 31–45 and 46–60 form our custom Common, Uncommon, Rare and Legendary pools. Each reward independently rolls a tier (d1000, allowing half-percent odds) and a category; no exact duplicates within one box. <span id="mixRules"></span></p><table><thead><tr><th>Box</th><th>Qty</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody id="rules"></tbody></table><div id="mixTable" hidden></div></details><details><summary id="pooltitle">Browse weapon pools</summary><div id="pool"></div></details><details open><summary>Session history</summary><div id="history"></div><button id="clear">Clear history</button></details></section><footer>Unofficial homebrew tool. Weapon names from the <a href="https://daggerheartsrd.com/rules/primary-weapon-tables/" target="_blank" rel="noopener">primary</a> and <a href="https://daggerheartsrd.com/rules/secondary-weapon-tables/" target="_blank" rel="noopener">secondary</a> Daggerheart SRD tables. Armor data from the <a href="https://daggerheartsrd.com/rules/armor-tables/" target="_blank" rel="noopener">SRD armor table</a>. Adventurer loot names and table positions from the <a href="https://daggerheartsrd.com/rules/loot/" target="_blank" rel="noopener">items</a> and <a href="https://daggerheartsrd.com/rules/consumables/" target="_blank" rel="noopener">consumables</a> tables. Rolls work offline; stat references require internet. History is stored locally when browser permissions allow.</footer></div><section id="spellView" hidden>
+<div class="arcane-banner"><svg class="sigil" viewBox="0 0 100 100" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="50" cy="50" r="45" stroke-width=".8" opacity=".55"/><circle cx="50" cy="50" r="38" stroke-width="1.4"/><circle cx="50" cy="50" r="32" stroke-width=".7" stroke-dasharray="2 5"/><path d="M50 15 80 67 20 67Z M50 85 20 33 80 33Z" stroke-width="1.1" opacity=".8"/><path d="M50 29 56 44 71 50 56 56 50 71 44 56 29 50 44 44Z" stroke-width="1.5" fill="#b98aff" fill-opacity=".18"/><circle cx="50" cy="50" r="5" fill="currentColor" stroke="none"/><path d="M50 1v8m0 82v8M1 50h8m82 0h8" stroke-width="1.5"/></svg><div><div class="eyebrow">ZERGIT • ARCANE ARCHIVE</div><h2>Arcane Codex</h2><p>Manage your crawlers’ Mana reserves, learned spells and mastery.</p></div></div>
+  <section class="panel">
+    <div class="spellhead"><div><div class="eyebrow">CRAWLER REGISTRY</div><h2>Spell Management</h2></div><button id="newCrawler" type="button" aria-expanded="false" aria-controls="newCrawlerForm">+ Add crawler</button></div>
+    <form id="newCrawlerForm" hidden><div class="spellfields"><label for="newCrawlerName">Crawler name<input id="newCrawlerName" maxlength="80" required autocomplete="off" placeholder="Enter crawler name"></label></div><div class="actions"><button type="submit">Create crawler</button><button id="cancelNewCrawler" type="button">Cancel</button></div><p id="newCrawlerStatus" role="status" class="muted"></p></form>
+    <label for="crawlerSelect">Active crawler</label><select id="crawlerSelect"></select>
+    <p id="emptyCrawler" class="muted">Add a crawler to start tracking their Mana and spells.</p>
+    <div id="crawlerSetup" hidden>
+      <div class="spellfields"><label>Crawler name<input id="crawlerName" maxlength="80"></label><label>Character level<input id="crawlerLevel" type="number" min="1" max="10" step="1"></label><label>Permanent Knowledge<input id="crawlerKnowledge" type="number" min="-6" max="100" step="1"></label></div>
+      <details><summary>Equipment modifiers</summary><div class="spellfields"><label>Flat Mana bonus<input id="manaFlat" type="number" step="1" min="0" max="1000000"></label><label>Maximum Mana bonus (%)<input id="manaMult" type="number" step="any" min="-100" max="9900" placeholder="0" aria-describedby="manaMultHelp"><small id="manaMultHelp" class="muted">0% = normal · 50% = +50% Mana · 100% = double</small></label><label>Global spell cost reduction (%)<input id="manaDiscount" type="number" step="1" min="0" max="99"></label></div><p class="muted">Equipment cost reductions multiply with mastery reductions. Maximum Mana bonuses apply after Knowledge.</p></details>
+      <div class="actions"><button id="saveCrawler">Save crawler stats</button><button id="deleteCrawler" class="dangerbutton">Delete crawler</button></div>
+    </div>
+  </section>
+  <div id="spellWorkspace" hidden>
+    <section class="panel">
+      <div class="eyebrow">MANA RESERVE</div><div class="spellhead"><div><h2 id="manaValue" class="manaValue"></h2><p class="muted" id="manaBreakdown"></p></div><button id="restMana">Full rest / restore Mana</button></div>
+      <div class="manaTrack"><div id="manaFill"></div></div>
+      <div class="actions"><label>Manual Mana adjustment <input id="manaAmount" type="number" min="1" max="1000000" step="1" value="15"></label><button id="manaGain">+ Restore</button><button id="manaSpend">− Spend</button></div>
+      <p class="muted">No automatic regeneration. This tool tracks Mana only; Hope, Stress and other rest effects remain on the character sheet.</p>
+    </section>
+    <section class="panel">
+      <div class="spellhead"><div><div class="eyebrow">UNLIMITED SPELLBOOK</div><h2 id="spellCount">Known spells</h2></div></div>
+      <form id="learnSpell" class="learnform catalogform"><label>Search spell catalog<input id="catalogSearch" type="search" placeholder="Name, domain, grimoire…" autocomplete="off"></label><label>Domain<select id="catalogDomain"><option value="">All domains</option></select></label><label>Spell level<select id="catalogLevel"><option value="">All levels</option></select></label><label class="catalogwide">Choose a spell<select id="catalogSelect" required></select></label><p id="catalogInfo" class="muted catalogwide" aria-live="polite"></p><label id="customNameLabel" hidden>Custom spell name<input id="spellName" maxlength="100" placeholder="Enter custom spell name"></label><label id="customLevelLabel" hidden>Original spell level<select id="spellLevel"></select></label><button type="submit" id="learnSubmit" class="catalogwide">Learn / duplicate</button></form>
+      <p class="muted">A duplicate grants +10 XP. New spells begin at mastery level 1. Spells do not occupy hotbar slots.</p>
+      <label>Find a spell<input id="spellSearch" placeholder="Search spellbook"></label><div id="spellList"></div>
+      <p id="spellStatus" role="status" aria-live="polite"></p>
+    </section>
+    <section class="panel"><details><summary>Magic rules &amp; mastery milestones</summary><p>Base Mana = 20 + 5 × character level². Knowledge grants ±15% per permanent trait point. Base spell costs: 8 / 15 / 30 / 60 / 100 / 150 / 220 / 300 / 400 / 500. Any learned spell may be cast with enough Mana; no class or level gate. Original rolls and any remaining Hope or Stress requirements are resolved at the table.</p><p>Meaningful casting attempts (successful or failed) grant +1 XP. Duplicate spells grant +10 XP. XP to advance from mastery level M = ceil(1.045^(M−1)). Mastery 100 unlocks a GM-defined enhancement.</p><table><thead><tr><th>Mastery</th><th>Starting XP</th><th>Discount</th></tr></thead><tbody id="masteryTable"></tbody></table></details><details><summary>Recent spell activity</summary><div id="spellHistory"></div></details></section>
+  </div>
+  <section class="panel"><details><summary>Backup crawler data</summary><p class="muted">Spellbooks are stored in this browser on this device, not on GitHub. Export a backup before switching devices or clearing browser data. Import replaces the local crawler registry.</p><div class="actions"><button id="exportSpells">Export JSON</button><label>Import backup<input id="importSpells" type="file" accept="application/json,.json"></label></div><p id="backupStatus" role="status"></p></details></section>
+</section>
+</main><script>
 const base=['Broadsword|Katana|Longsword|Battleaxe|Brass Knuckles|Greatsword|Mace|Warhammer|Dagger|Quarterstaff|Cutlass|Rapier|Scimitar|Twisted Dagger|Halberd|Spear|Whipsword|Rope Dart|Shortbow|Crossbow|Longbow','Arcane Gauntlets|Brightsword|Hallowed Axe|Shadowblade|Glowing Rings|Hand Runes|Enchanted Chakram|Returning Blade|Casting Dagger|Shortstaff|Dualstaff|Scepter|Runelock Pistol|Wand|Arcane Rifle|Greatstaff','Hatchet|Shortsword|Offhand Brass Knuckles|Round Shield|Tower Shield|Small Dagger|Throwing Knives|Fighting Cloak|Rune Shield|Focus Runes|Whip|Grappler|Hand Crossbow'];
 const extras=[['','',''],['Gilded Falchion|Knuckle Blades|War Pick|Cane Sword|Urok Broadsword|Bladed Fan|Cyrurgien’s Scalpel|Bladed Whip|Javelins|Steelforged Halberd|War Scythe|Lance|Blunderbuss|Greatbow|Finehair Bow','Ego Blade|Casting Sword|Enchanted Shillelagh|Devouring Dagger|Displacement Razor|Hammer of Exota|Spellbound Bangles|Fury Gem|Enchanted Lute|Splintershaft Bow|Yutari Bloodbow|Elder Bow|Scepter of Elias|Wand of Enthrallment|Keeper’s Staff','Collapsible Baton|Spiked Shield|Parrying Dagger|Eldritch Vambrace|Segmented Staff|Razor Wire|Returning Axe'],['Flickerfly Blade|Blitz Hammer|Bravesword|Hammer of Wrath|Labrys Axe|Platinum Estoc|Meridian Cutlass|Retractable Saber|Double Flail|Soldier’s Pike|Chained Scythe|Singing Sword|Talon Blades|Bladed Star|Black Powder Revolver|Spiked Bow','Rocket Maul|Crystal Spear|Arc Wand|Rime Scepter|Gunblade|Staff of Augma','Buckler|Tinker’s Hammer|Vorpal Shard|Soul Chain|Powered Gauntlet|War Dart|Hand Sling'],['Dual-Ended Sword|Impact Gauntlet|Sledge Axe|Curved Dagger|Severed Dragon Claw|Infinite Staff|Bec De Corbin|Extended Polearm|Swinging Ropeblade|Black Powder Serpentine|Ricochet Axes|Aantari Bow|Clockwork Crossbow|Arquebus|Hand Cannon','Starmetal Blade|Sword of Light & Flame|Adder’s Fang|Demon’s Edge|Siphoning Gauntlets|Midas Scythe|Storm God’s Greataxe|Ethereal Zweihänder|Floating Bladeshards|Bloodstaff|Thistlebow|Gravity Arbalest|Wand of Essek|Magus Revolver|Fusion Gloves','Braveshield|Knuckle Claws|Void Needle|Echo Blade|Möbius Orb|Primer Shard|Blackblood Tendril']];
 const pools=['','Improved ','Advanced ','Legendary '].map((prefix,t)=>base.flatMap((s,c)=>[...s.split('|').map(n=>prefix+n),...extras[t][c].split('|').filter(Boolean)].map(name=>({name,tier:t+1,c}))));
 const armorPools=[[{"name": "Mage Robes", "tier": 1, "c": 3, "thresholds": "4 / 10", "score": 2}, {"name": "Gambeson Armor", "tier": 1, "c": 3, "thresholds": "5 / 11", "score": 3}, {"name": "Brigandine Armor", "tier": 1, "c": 3, "thresholds": "6 / 12", "score": 3}, {"name": "Leather Armor", "tier": 1, "c": 3, "thresholds": "6 / 13", "score": 3}, {"name": "Scale Mail Armor", "tier": 1, "c": 3, "thresholds": "7 / 14", "score": 3}, {"name": "Chainmail Armor", "tier": 1, "c": 3, "thresholds": "7 / 15", "score": 4}, {"name": "Banded Armor", "tier": 1, "c": 3, "thresholds": "8 / 16", "score": 4}, {"name": "Full Plate Armor", "tier": 1, "c": 3, "thresholds": "8 / 17", "score": 4}], [{"name": "Improved Mage Robes", "tier": 2, "c": 3, "thresholds": "6 / 15", "score": 3}, {"name": "Improved Gambeson Armor", "tier": 2, "c": 3, "thresholds": "7 / 16", "score": 4}, {"name": "Improved Brigandine Armor", "tier": 2, "c": 3, "thresholds": "9 / 19", "score": 4}, {"name": "Improved Leather Armor", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Improved Scale Mail Armor", "tier": 2, "c": 3, "thresholds": "11 / 23", "score": 4}, {"name": "Improved Chainmail Armor", "tier": 2, "c": 3, "thresholds": "11 / 24", "score": 5}, {"name": "Improved Banded Armor", "tier": 2, "c": 3, "thresholds": "13 / 27", "score": 5}, {"name": "Improved Full Plate Armor", "tier": 2, "c": 3, "thresholds": "13 / 28", "score": 5}, {"name": "Enchanter's Robes", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Hawkguard's Mantle", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Spidersilk Tunic", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Stormthread Habit", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Elundrian Chain Armor", "tier": 2, "c": 3, "thresholds": "9 / 21", "score": 4}, {"name": "Harrowbone Armor", "tier": 2, "c": 3, "thresholds": "9 / 21", "score": 4}, {"name": "Irontree Breastplate Armor", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Runetan Floating Armor", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4}, {"name": "Tyris Soft Armor", "tier": 2, "c": 3, "thresholds": "8 / 18", "score": 5}, {"name": "Wyrdwood Splint Armor", "tier": 2, "c": 3, "thresholds": "10 / 21", "score": 5}, {"name": "Rosewild Armor", "tier": 2, "c": 3, "thresholds": "11 / 23", "score": 5}, {"name": "Trollhide Cuirass", "tier": 2, "c": 3, "thresholds": "11 / 23", "score": 5}, {"name": "Gilded Sunplate", "tier": 2, "c": 3, "thresholds": "12 / 26", "score": 5}], [{"name": "Advanced Mage Robes", "tier": 3, "c": 3, "thresholds": "8 / 22", "score": 4}, {"name": "Advanced Gambeson Armor", "tier": 3, "c": 3, "thresholds": "9 / 23", "score": 5}, {"name": "Advanced Brigandine Armor", "tier": 3, "c": 3, "thresholds": "11 / 26", "score": 5}, {"name": "Advanced Leather Armor", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5}, {"name": "Advanced Scale Mail Armor", "tier": 3, "c": 3, "thresholds": "13 / 30", "score": 5}, {"name": "Advanced Chainmail Armor", "tier": 3, "c": 3, "thresholds": "13 / 31", "score": 6}, {"name": "Advanced Banded Armor", "tier": 3, "c": 3, "thresholds": "15 / 34", "score": 6}, {"name": "Advanced Full Plate Armor", "tier": 3, "c": 3, "thresholds": "15 / 35", "score": 6}, {"name": "Granminster's Finery", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 2}, {"name": "Spiked Plate Armor", "tier": 3, "c": 3, "thresholds": "10 / 25", "score": 5}, {"name": "Astral Raiment", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5}, {"name": "Bellamoi Fine Armor", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5}, {"name": "Cloverweave Cloak", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5}, {"name": "Dragonscale Armor", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5}, {"name": "Skywarden's Lamellar", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5}, {"name": "Bloodstone Plate Armor", "tier": 3, "c": 3, "thresholds": "13 / 35", "score": 6}, {"name": "Deep-Forged Coral Armor", "tier": 3, "c": 3, "thresholds": "13 / 35", "score": 6}, {"name": "Bladefare Armor", "tier": 3, "c": 3, "thresholds": "16 / 39", "score": 6}, {"name": "Monett's Cloak", "tier": 3, "c": 3, "thresholds": "16 / 39", "score": 6}, {"name": "Runes of Fortification", "tier": 3, "c": 3, "thresholds": "17 / 43", "score": 6}], [{"name": "Legendary Mage Robes", "tier": 4, "c": 3, "thresholds": "10 / 31", "score": 5}, {"name": "Legendary Gambeson Armor", "tier": 4, "c": 3, "thresholds": "11 / 32", "score": 6}, {"name": "Legendary Brigandine Armor", "tier": 4, "c": 3, "thresholds": "13 / 35", "score": 6}, {"name": "Legendary Leather Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6}, {"name": "Legendary Scale Mail Armor", "tier": 4, "c": 3, "thresholds": "15 / 39", "score": 6}, {"name": "Legendary Chainmail Armor", "tier": 4, "c": 3, "thresholds": "15 / 40", "score": 7}, {"name": "Legendary Banded Armor", "tier": 4, "c": 3, "thresholds": "17 / 43", "score": 7}, {"name": "Legendary Full Plate Armor", "tier": 4, "c": 3, "thresholds": "17 / 44", "score": 7}, {"name": "Full Fortified Armor", "tier": 4, "c": 3, "thresholds": "15 / 40", "score": 4}, {"name": "Channeling Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 5}, {"name": "Darkweave Shroud", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 5}, {"name": "Emberwoven Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6}, {"name": "Godbound Laminar", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6}, {"name": "Veritas Opal Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6}, {"name": "Circle-Forged Dreadplate", "tier": 4, "c": 3, "thresholds": "14 / 38", "score": 6}, {"name": "Rune-Forged Exosuit", "tier": 4, "c": 3, "thresholds": "12 / 39", "score": 7}, {"name": "Dunamis Silkchain", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 7}, {"name": "Hallowed Heroplate", "tier": 4, "c": 3, "thresholds": "13 / 35", "score": 7}, {"name": "Resonant Harness", "tier": 4, "c": 3, "thresholds": "15 / 40", "score": 7}, {"name": "Savior Chainmail", "tier": 4, "c": 3, "thresholds": "18 / 48", "score": 8}]];const adventurerItems=[{"name":"Premium Bedroll","tier":1,"c":4,"source":"Core Set","row":1},{"name":"Piper Whistle","tier":1,"c":4,"source":"Core Set","row":2},{"name":"Charging Quiver","tier":1,"c":4,"source":"Core Set","row":3},{"name":"Alistair's Torch","tier":1,"c":4,"source":"Core Set","row":4},{"name":"Speaking Orbs","tier":1,"c":4,"source":"Core Set","row":5},{"name":"Manacles","tier":1,"c":4,"source":"Core Set","row":6},{"name":"Arcane Cloak","tier":1,"c":4,"source":"Core Set","row":7},{"name":"Woven Net","tier":1,"c":4,"source":"Core Set","row":8},{"name":"Fire Jar","tier":1,"c":4,"source":"Core Set","row":9},{"name":"Suspended Rod","tier":1,"c":4,"source":"Core Set","row":10},{"name":"Glamour Stone","tier":1,"c":4,"source":"Core Set","row":11},{"name":"Empty Chest","tier":1,"c":4,"source":"Core Set","row":12},{"name":"Companion Case","tier":1,"c":4,"source":"Core Set","row":13},{"name":"Piercing Arrows","tier":1,"c":4,"source":"Core Set","row":14},{"name":"Valorstone","tier":1,"c":4,"source":"Core Set","row":15},{"name":"Skeleton Key","tier":2,"c":4,"source":"Core Set","row":16},{"name":"Arcane Prism","tier":2,"c":4,"source":"Core Set","row":17},{"name":"Minor Stamina Potion Recipe","tier":2,"c":4,"source":"Core Set","row":18},{"name":"Minor Health Potion Recipe","tier":2,"c":4,"source":"Core Set","row":19},{"name":"Homing Compasses","tier":2,"c":4,"source":"Core Set","row":20},{"name":"Corrector Sprite","tier":2,"c":4,"source":"Core Set","row":21},{"name":"Gecko Gloves","tier":2,"c":4,"source":"Core Set","row":22},{"name":"Lorekeeper","tier":2,"c":4,"source":"Core Set","row":23},{"name":"Vial of Darksmoke Recipe","tier":2,"c":4,"source":"Core Set","row":24},{"name":"Bloodstone","tier":2,"c":4,"source":"Core Set","row":25},{"name":"Greatstone","tier":2,"c":4,"source":"Core Set","row":26},{"name":"Glider","tier":2,"c":4,"source":"Core Set","row":27},{"name":"Ring of Silence","tier":2,"c":4,"source":"Core Set","row":28},{"name":"Calming Pendant","tier":2,"c":4,"source":"Core Set","row":29},{"name":"Dual Flask","tier":2,"c":4,"source":"Core Set","row":30},{"name":"Bag of Ficklesand","tier":3,"c":4,"source":"Core Set","row":31},{"name":"Ring of Resistance","tier":3,"c":4,"source":"Core Set","row":32},{"name":"Phoenix Feather","tier":3,"c":4,"source":"Core Set","row":33},{"name":"Box of Many Goods","tier":3,"c":4,"source":"Core Set","row":34},{"name":"Airblade Charm","tier":3,"c":4,"source":"Core Set","row":35},{"name":"Portal Seed","tier":3,"c":4,"source":"Core Set","row":36},{"name":"Paragon's Chain","tier":3,"c":4,"source":"Core Set","row":37},{"name":"Elusive Amulet","tier":3,"c":4,"source":"Core Set","row":38},{"name":"Hopekeeper Locket","tier":3,"c":4,"source":"Core Set","row":39},{"name":"Infinite Bag","tier":3,"c":4,"source":"Core Set","row":40},{"name":"Stride Relic","tier":3,"c":4,"source":"Core Set","row":41},{"name":"Bolster Relic","tier":3,"c":4,"source":"Core Set","row":42},{"name":"Control Relic","tier":3,"c":4,"source":"Core Set","row":43},{"name":"Attune Relic","tier":3,"c":4,"source":"Core Set","row":44},{"name":"Charm Relic","tier":3,"c":4,"source":"Core Set","row":45},{"name":"Enlighten Relic","tier":4,"c":4,"source":"Core Set","row":46},{"name":"Honing Relic","tier":4,"c":4,"source":"Core Set","row":47},{"name":"Flickerfly Pendant","tier":4,"c":4,"source":"Core Set","row":48},{"name":"Lakestrider Boots","tier":4,"c":4,"source":"Core Set","row":49},{"name":"Clay Companion","tier":4,"c":4,"source":"Core Set","row":50},{"name":"Mythic Dust Recipe","tier":4,"c":4,"source":"Core Set","row":51},{"name":"Shard of Memory","tier":4,"c":4,"source":"Core Set","row":52},{"name":"Gem of Alacrity","tier":4,"c":4,"source":"Core Set","row":53},{"name":"Gem of Might","tier":4,"c":4,"source":"Core Set","row":54},{"name":"Gem of Precision","tier":4,"c":4,"source":"Core Set","row":55},{"name":"Gem of Insight","tier":4,"c":4,"source":"Core Set","row":56},{"name":"Gem of Audacity","tier":4,"c":4,"source":"Core Set","row":57},{"name":"Gem of Sagacity","tier":4,"c":4,"source":"Core Set","row":58},{"name":"Ring of Unbreakable Resolve","tier":4,"c":4,"source":"Core Set","row":59},{"name":"Belt of Unity","tier":4,"c":4,"source":"Core Set","row":60},{"name":"Caltrops","tier":1,"c":4,"source":"Hope & Fear","row":1},{"name":"Grapnel","tier":1,"c":4,"source":"Hope & Fear","row":2},{"name":"Ball Bearings","tier":1,"c":4,"source":"Hope & Fear","row":3},{"name":"Box of Dragon Dust","tier":1,"c":4,"source":"Hope & Fear","row":4},{"name":"Nighthawker's Ring","tier":1,"c":4,"source":"Hope & Fear","row":5},{"name":"Elven Spyglass","tier":1,"c":4,"source":"Hope & Fear","row":6},{"name":"Gourmet Granules","tier":1,"c":4,"source":"Hope & Fear","row":7},{"name":"Collapsible Pole","tier":1,"c":4,"source":"Hope & Fear","row":8},{"name":"Blackwing Quill","tier":1,"c":4,"source":"Hope & Fear","row":9},{"name":"Silee's Folding Knife","tier":1,"c":4,"source":"Hope & Fear","row":10},{"name":"Windup Toy","tier":1,"c":4,"source":"Hope & Fear","row":11},{"name":"Loaded Dice","tier":1,"c":4,"source":"Hope & Fear","row":12},{"name":"Hollowbark Horn","tier":1,"c":4,"source":"Hope & Fear","row":13},{"name":"Self-Tying Rope","tier":1,"c":4,"source":"Hope & Fear","row":14},{"name":"Thief's Compass","tier":1,"c":4,"source":"Hope & Fear","row":15},{"name":"Traveler's Bell","tier":2,"c":4,"source":"Hope & Fear","row":16},{"name":"Mandragorian Torch","tier":2,"c":4,"source":"Hope & Fear","row":17},{"name":"Boots of Supple Mystique","tier":2,"c":4,"source":"Hope & Fear","row":18},{"name":"Zephyr's Jar","tier":2,"c":4,"source":"Hope & Fear","row":19},{"name":"Returning Ring","tier":2,"c":4,"source":"Hope & Fear","row":20},{"name":"Kingfisher's Net","tier":2,"c":4,"source":"Hope & Fear","row":21},{"name":"Titan's Girdle","tier":2,"c":4,"source":"Hope & Fear","row":22},{"name":"Iron Veil","tier":2,"c":4,"source":"Hope & Fear","row":23},{"name":"Furball Bag","tier":2,"c":4,"source":"Hope & Fear","row":24},{"name":"Whisperstep Anklet","tier":2,"c":4,"source":"Hope & Fear","row":25},{"name":"Enchanter's Loupe","tier":2,"c":4,"source":"Hope & Fear","row":26},{"name":"Escher's Mirrorball","tier":2,"c":4,"source":"Hope & Fear","row":27},{"name":"Cheater's Coin","tier":2,"c":4,"source":"Hope & Fear","row":28},{"name":"Gravewarden's Bell","tier":2,"c":4,"source":"Hope & Fear","row":29},{"name":"Reliquary of the Sightless Saint","tier":2,"c":4,"source":"Hope & Fear","row":30},{"name":"Map of Revelation","tier":3,"c":4,"source":"Hope & Fear","row":31},{"name":"Dagginae's Obsidian Slate","tier":3,"c":4,"source":"Hope & Fear","row":32},{"name":"Gadiman's Backpack","tier":3,"c":4,"source":"Hope & Fear","row":33},{"name":"Eclipse Coin","tier":3,"c":4,"source":"Hope & Fear","row":34},{"name":"Sorcerer's Hat","tier":3,"c":4,"source":"Hope & Fear","row":35},{"name":"Ghoulskin Gloves","tier":3,"c":4,"source":"Hope & Fear","row":36},{"name":"Gloves of Alacrity","tier":3,"c":4,"source":"Hope & Fear","row":37},{"name":"Insomniac's Periapt","tier":3,"c":4,"source":"Hope & Fear","row":38},{"name":"Wildrider's Saddle","tier":3,"c":4,"source":"Hope & Fear","row":39},{"name":"Soul-Twin Circlets","tier":3,"c":4,"source":"Hope & Fear","row":40},{"name":"Namer's Oracle","tier":3,"c":4,"source":"Hope & Fear","row":41},{"name":"Crucible Frames","tier":3,"c":4,"source":"Hope & Fear","row":42},{"name":"Two-Faced Aegis Brooch","tier":3,"c":4,"source":"Hope & Fear","row":43},{"name":"Knockback Bracelets","tier":3,"c":4,"source":"Hope & Fear","row":44},{"name":"Force Disc","tier":3,"c":4,"source":"Hope & Fear","row":45},{"name":"Molepaw Mittens","tier":4,"c":4,"source":"Hope & Fear","row":46},{"name":"Timekeeper's Pendant","tier":4,"c":4,"source":"Hope & Fear","row":47},{"name":"Iron Dagger Pendant","tier":4,"c":4,"source":"Hope & Fear","row":48},{"name":"Collar of Ascendancy","tier":4,"c":4,"source":"Hope & Fear","row":49},{"name":"Temporal Sanctuary","tier":4,"c":4,"source":"Hope & Fear","row":50},{"name":"Hero's Helm","tier":4,"c":4,"source":"Hope & Fear","row":51},{"name":"Rings of Friendship","tier":4,"c":4,"source":"Hope & Fear","row":52},{"name":"Rings of Camaraderie","tier":4,"c":4,"source":"Hope & Fear","row":53},{"name":"Rings of Alliance","tier":4,"c":4,"source":"Hope & Fear","row":54},{"name":"Phobophage's Circlet","tier":4,"c":4,"source":"Hope & Fear","row":55},{"name":"Quillshawl","tier":4,"c":4,"source":"Hope & Fear","row":56},{"name":"Warp Pendant","tier":4,"c":4,"source":"Hope & Fear","row":57},{"name":"Portal Frames","tier":4,"c":4,"source":"Hope & Fear","row":58},{"name":"Communion Relic","tier":4,"c":4,"source":"Hope & Fear","row":59},{"name":"Augur's Relic","tier":4,"c":4,"source":"Hope & Fear","row":60},{"name":"Stride Potion","tier":1,"c":5,"source":"Core Set","row":1},{"name":"Bolster Potion","tier":1,"c":5,"source":"Core Set","row":2},{"name":"Control Potion","tier":1,"c":5,"source":"Core Set","row":3},{"name":"Attune Potion","tier":1,"c":5,"source":"Core Set","row":4},{"name":"Charm Potion","tier":1,"c":5,"source":"Core Set","row":5},{"name":"Enlighten Potion","tier":1,"c":5,"source":"Core Set","row":6},{"name":"Minor Health Potion","tier":1,"c":5,"source":"Core Set","row":7},{"name":"Minor Stamina Potion","tier":1,"c":5,"source":"Core Set","row":8},{"name":"Grindletooth Venom","tier":1,"c":5,"source":"Core Set","row":9},{"name":"Varik Leaves","tier":1,"c":5,"source":"Core Set","row":10},{"name":"Vial of Moondrip","tier":1,"c":5,"source":"Core Set","row":11},{"name":"Unstable Arcane Shard","tier":1,"c":5,"source":"Core Set","row":12},{"name":"Potion of Stability","tier":1,"c":5,"source":"Core Set","row":13},{"name":"Improved Grindletooth Venom","tier":1,"c":5,"source":"Core Set","row":14},{"name":"Morphing Clay","tier":1,"c":5,"source":"Core Set","row":15},{"name":"Vial of Darksmoke","tier":2,"c":5,"source":"Core Set","row":16},{"name":"Jumping Root","tier":2,"c":5,"source":"Core Set","row":17},{"name":"Snap Powder","tier":2,"c":5,"source":"Core Set","row":18},{"name":"Health Potion","tier":2,"c":5,"source":"Core Set","row":19},{"name":"Stamina Potion","tier":2,"c":5,"source":"Core Set","row":20},{"name":"Armor Stitcher","tier":2,"c":5,"source":"Core Set","row":21},{"name":"Gill Salve","tier":2,"c":5,"source":"Core Set","row":22},{"name":"Replication Parchment","tier":2,"c":5,"source":"Core Set","row":23},{"name":"Improved Arcane Shard","tier":2,"c":5,"source":"Core Set","row":24},{"name":"Major Stride Potion","tier":2,"c":5,"source":"Core Set","row":25},{"name":"Major Bolster Potion","tier":2,"c":5,"source":"Core Set","row":26},{"name":"Major Control Potion","tier":2,"c":5,"source":"Core Set","row":27},{"name":"Major Attune Potion","tier":2,"c":5,"source":"Core Set","row":28},{"name":"Major Charm Potion","tier":2,"c":5,"source":"Core Set","row":29},{"name":"Major Enlighten Potion","tier":2,"c":5,"source":"Core Set","row":30},{"name":"Blood of the Yorgi","tier":3,"c":5,"source":"Core Set","row":31},{"name":"Homet's Secret Potion","tier":3,"c":5,"source":"Core Set","row":32},{"name":"Redthorn Saliva","tier":3,"c":5,"source":"Core Set","row":33},{"name":"Channelstone","tier":3,"c":5,"source":"Core Set","row":34},{"name":"Mythic Dust","tier":3,"c":5,"source":"Core Set","row":35},{"name":"Acidpaste","tier":3,"c":5,"source":"Core Set","row":36},{"name":"Hopehold Flare","tier":3,"c":5,"source":"Core Set","row":37},{"name":"Major Arcane Shard","tier":3,"c":5,"source":"Core Set","row":38},{"name":"Featherbone","tier":3,"c":5,"source":"Core Set","row":39},{"name":"Circle of the Void","tier":3,"c":5,"source":"Core Set","row":40},{"name":"Sun Tree Sap","tier":3,"c":5,"source":"Core Set","row":41},{"name":"Dripfang Poison","tier":3,"c":5,"source":"Core Set","row":42},{"name":"Major Health Potion","tier":3,"c":5,"source":"Core Set","row":43},{"name":"Major Stamina Potion","tier":3,"c":5,"source":"Core Set","row":44},{"name":"Ogre Musk","tier":3,"c":5,"source":"Core Set","row":45},{"name":"Wingsprout","tier":4,"c":5,"source":"Core Set","row":46},{"name":"Jar of Lost Voices","tier":4,"c":5,"source":"Core Set","row":47},{"name":"Dragonbloom Tea","tier":4,"c":5,"source":"Core Set","row":48},{"name":"Bridge Seed","tier":4,"c":5,"source":"Core Set","row":49},{"name":"Sleeping Sap","tier":4,"c":5,"source":"Core Set","row":50},{"name":"Feast of Xuria","tier":4,"c":5,"source":"Core Set","row":51},{"name":"Bonding Honey","tier":4,"c":5,"source":"Core Set","row":52},{"name":"Shrinking Potion","tier":4,"c":5,"source":"Core Set","row":53},{"name":"Growing Potion","tier":4,"c":5,"source":"Core Set","row":54},{"name":"Knowledge Stone","tier":4,"c":5,"source":"Core Set","row":55},{"name":"Sweet Moss","tier":4,"c":5,"source":"Core Set","row":56},{"name":"Blinding Orb","tier":4,"c":5,"source":"Core Set","row":57},{"name":"Death Tea","tier":4,"c":5,"source":"Core Set","row":58},{"name":"Mirror of Marigold","tier":4,"c":5,"source":"Core Set","row":59},{"name":"Stardrop","tier":4,"c":5,"source":"Core Set","row":60},{"name":"Warding Candle","tier":1,"c":5,"source":"Hope & Fear","row":1},{"name":"Iridian Dust","tier":1,"c":5,"source":"Hope & Fear","row":2},{"name":"Verglasian Seed","tier":1,"c":5,"source":"Hope & Fear","row":3},{"name":"Cupbearer's Bezoar","tier":1,"c":5,"source":"Hope & Fear","row":4},{"name":"Mossmantle Potion","tier":1,"c":5,"source":"Hope & Fear","row":5},{"name":"Lyrebird Lozenge","tier":1,"c":5,"source":"Hope & Fear","row":6},{"name":"Vial of Featherfall","tier":1,"c":5,"source":"Hope & Fear","row":7},{"name":"Chimeric Saliva","tier":1,"c":5,"source":"Hope & Fear","row":8},{"name":"Packet of Space Dust","tier":1,"c":5,"source":"Hope & Fear","row":9},{"name":"Pipeweed","tier":1,"c":5,"source":"Hope & Fear","row":10},{"name":"Deathseer's Powder","tier":1,"c":5,"source":"Hope & Fear","row":11},{"name":"Slayer's Salt","tier":1,"c":5,"source":"Hope & Fear","row":12},{"name":"Yakamel Milk","tier":1,"c":5,"source":"Hope & Fear","row":13},{"name":"Glowmoss Mushroom","tier":1,"c":5,"source":"Hope & Fear","row":14},{"name":"Red Ooze Oil","tier":1,"c":5,"source":"Hope & Fear","row":15},{"name":"Instant Camp","tier":2,"c":5,"source":"Hope & Fear","row":16},{"name":"Bundle of Spiderlegs","tier":2,"c":5,"source":"Hope & Fear","row":17},{"name":"Ciscan Fog Bottle","tier":2,"c":5,"source":"Hope & Fear","row":18},{"name":"Snapthorn Seed","tier":2,"c":5,"source":"Hope & Fear","row":19},{"name":"Sprite Bottle","tier":2,"c":5,"source":"Hope & Fear","row":20},{"name":"Gravity Bomb","tier":2,"c":5,"source":"Hope & Fear","row":21},{"name":"Gossip Flower","tier":2,"c":5,"source":"Hope & Fear","row":22},{"name":"Displacement Token","tier":2,"c":5,"source":"Hope & Fear","row":23},{"name":"Night Hag's Dust","tier":2,"c":5,"source":"Hope & Fear","row":24},{"name":"Self-Sewing Thread","tier":2,"c":5,"source":"Hope & Fear","row":25},{"name":"Stonemason's Fortune","tier":2,"c":5,"source":"Hope & Fear","row":26},{"name":"Mnemonic Potion","tier":2,"c":5,"source":"Hope & Fear","row":27},{"name":"Salamander Salve","tier":2,"c":5,"source":"Hope & Fear","row":28},{"name":"Green Ooze Oil","tier":2,"c":5,"source":"Hope & Fear","row":29},{"name":"Sunlight Orb","tier":2,"c":5,"source":"Hope & Fear","row":30},{"name":"Moonlight Orb","tier":3,"c":5,"source":"Hope & Fear","row":31},{"name":"Midas Flask","tier":3,"c":5,"source":"Hope & Fear","row":32},{"name":"Staff of Reversal","tier":3,"c":5,"source":"Hope & Fear","row":33},{"name":"Berserker's Brew","tier":3,"c":5,"source":"Hope & Fear","row":34},{"name":"Emberite Shard","tier":3,"c":5,"source":"Hope & Fear","row":35},{"name":"Arcticite Shard","tier":3,"c":5,"source":"Hope & Fear","row":36},{"name":"Fulgurite Shard","tier":3,"c":5,"source":"Hope & Fear","row":37},{"name":"Demiurge's Draught","tier":3,"c":5,"source":"Hope & Fear","row":38},{"name":"Cockerel Claw Tea","tier":3,"c":5,"source":"Hope & Fear","row":39},{"name":"Potion of Vigilance","tier":3,"c":5,"source":"Hope & Fear","row":40},{"name":"Cacophonous Concoction","tier":3,"c":5,"source":"Hope & Fear","row":41},{"name":"Nightmare Mead","tier":3,"c":5,"source":"Hope & Fear","row":42},{"name":"Stake of Abjuration","tier":3,"c":5,"source":"Hope & Fear","row":43},{"name":"Psychopomp's Shroud","tier":3,"c":5,"source":"Hope & Fear","row":44},{"name":"Phial of Deep Ink","tier":3,"c":5,"source":"Hope & Fear","row":45},{"name":"Mesmer's Tonic","tier":4,"c":5,"source":"Hope & Fear","row":46},{"name":"Invisibility Potion","tier":4,"c":5,"source":"Hope & Fear","row":47},{"name":"Formoid Serum","tier":4,"c":5,"source":"Hope & Fear","row":48},{"name":"Steelskin Salve","tier":4,"c":5,"source":"Hope & Fear","row":49},{"name":"Godling's Pomelo","tier":4,"c":5,"source":"Hope & Fear","row":50},{"name":"Snakeskin Spirit","tier":4,"c":5,"source":"Hope & Fear","row":51},{"name":"Magic-User's Malison","tier":4,"c":5,"source":"Hope & Fear","row":52},{"name":"Quintessential Severant","tier":4,"c":5,"source":"Hope & Fear","row":53},{"name":"Mask of the Echoed Self","tier":4,"c":5,"source":"Hope & Fear","row":54},{"name":"Necroprancer's Bell","tier":4,"c":5,"source":"Hope & Fear","row":55},{"name":"Drakemantle","tier":4,"c":5,"source":"Hope & Fear","row":56},{"name":"Gambler's Fallacy","tier":4,"c":5,"source":"Hope & Fear","row":57},{"name":"Lionheart Tonic","tier":4,"c":5,"source":"Hope & Fear","row":58},{"name":"Tears of the Undying Hero","tier":4,"c":5,"source":"Hope & Fear","row":59},{"name":"Featherstep Potion","tier":4,"c":5,"source":"Hope & Fear","row":60}];
 const adventurerPools=[1,2,3,4].map(t=>adventurerItems.filter(w=>w.tier===t));
 let kind="Weapon";const activePools=()=>kind==="Adventurer"?adventurerPools:kind==="Armor"?armorPools:pools;
-const boxes=[['Bronze','#c58e60',1,1,[95,5,0,0]],['Silver','#b8c4d3',1,2,[65,30,5,0]],['Gold','#e4be55',1,3,[20,65,14,1]],['Platinum','#77c4ed',2,3,[0,30,60,10]],['Legendary','#c49aff',2,4,[0,0,25,75]]];const adventurerQty=[[1,2],[2,3],[2,4],[3,5],[4,6]],adventurerOdds=[[98,2,0,0],[85,14,1,0],[60,34,5.5,0.5],[35,45,18,2],[10,30,45,15]],reusableOdds=[30,40,50,65,80],lootRanks=['Common','Uncommon','Rare','Legendary'];const activeBox=(i)=>kind==='Adventurer'?[boxes[i][0],boxes[i][1],...adventurerQty[i],adventurerOdds[i]]:boxes[i];const tierLabel=w=>w.c>=4?lootRanks[w.tier-1]:'Tier '+w.tier;const boxKind=()=>kind==='Adventurer'?'Adventurer’s':kind;const types=['Physical primary','Magical primary','Secondary','Armor','Reusable item','Consumable'],colors=['#aab5c2','#71c998','#79aaff','#c49aff'];const $=id=>document.getElementById(id);let selected=2,last='',history=[];try{history=JSON.parse(localStorage.getItem('zergit-loot-v1')||'[]');if(!Array.isArray(history))history=[]}catch{}function save(){try{localStorage.setItem('zergit-loot-v1',JSON.stringify(history))}catch{}}function showHistory(){ $('history').replaceChildren();if(!history.length)$('history').textContent='No boxes opened yet.';history.forEach(h=>{let p=document.createElement('p');p.textContent=h; $('history').append(p)})}function choose(i){selected=i;let [n,col,min,max,p]=activeBox(i);$('hero').style.setProperty('--accent',col);$('boxname').textContent=n+' '+boxKind()+' Box';$('odds').textContent=(min===max?min:min+'–'+max)+' reward(s) • '+p.map((v,j)=>v?'T'+(j+1)+': '+v+'%':'').filter(Boolean).join(' / ')+(kind==='Adventurer'?' • '+reusableOdds[i]+'% reusable / '+(100-reusableOdds[i])+'% consumable':'');[...$('choices').children].forEach((b,j)=>{b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',j===i)});$('open').textContent='OPEN '+boxKind().toUpperCase()+' BOX';$('results').hidden=true;}boxes.forEach(([n,col,min,max,p],i)=>{let b=document.createElement('button');b.textContent=n;b.style.setProperty('--accent',col);b.style.color=col;b.onclick=()=>choose(i);$('choices').append(b);});function renderRules(){$('rules').replaceChildren();boxes.forEach((_,i)=>{let [n,col,min,max,p]=activeBox(i);let tr=document.createElement('tr');[n,min===max?min:min+'–'+max,...p.map(v=>v+'%')].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.append(td)});$('rules').append(tr)});let show=kind==='Adventurer';$('adventurerRules').hidden=!show;$('mixTable').hidden=!show;$('mixTable').replaceChildren();if(show){let table=document.createElement('table');[['Box','Reusable','Consumable'],...boxes.map((b,i)=>[b[0],reusableOdds[i]+'%',(100-reusableOdds[i])+'%'])].forEach((row,i)=>{let tr=document.createElement('tr');row.forEach(v=>{let cell=document.createElement(i?'td':'th');cell.textContent=v;tr.append(cell)});table.append(tr)});$('mixTable').append(table)}}function roll(n){return Math.floor(Math.random()*n)+1}function url(w){if(w.c>=4)return 'https://daggerheartsrd.com/rules/'+(w.c===4?'loot':'consumables')+'/';if(w.c===3)return 'https://daggerheartsrd.com/rules/armor-tables/';return 'https://daggerheartsrd.com/rules/'+(w.c===2?'secondary':'primary')+'-weapon-tables/'}$('open').onclick=()=>{let [n,col,min,max,p]=activeBox(selected),count=min+roll(max-min+1)-1,won=[];for(let i=0;i<count;i++){let scale=kind==='Adventurer'?10:1,r=roll(100*scale),sum=0,t=p.findIndex(v=>(sum+=v*scale)>=r),category=kind==='Adventurer'?(roll(100)<=reusableOdds[selected]?4:5):null,avail=activePools()[t].filter(w=>(category===null||w.c===category)&&!won.some(x=>x.name===w.name));won.push({...avail[roll(avail.length)-1],r})}$('results').hidden=false;$('resulttitle').textContent='Congratulations, Crawler! '+count+' reward'+(count===1?'':'s');$('rewards').replaceChildren();won.forEach(w=>{let d=document.createElement('div');d.className='reward';d.style.setProperty('--tier',colors[w.tier-1]);let title=document.createElement('strong');title.textContent=w.name;let meta=document.createElement('p');meta.className='muted';meta.textContent=tierLabel(w)+' • '+types[w.c]+' • d'+(w.c>=4?1000:100)+': '+w.r+(w.c>=4?' • '+w.source+' #'+w.row:'');let a=document.createElement('a');a.href=url(w);a.target='_blank';a.rel='noopener';a.textContent='View '+(w.c>=4?'item':w.c===3?'armor':'weapon')+' '+(w.c>=4?'effect':'statistics')+' ↗';d.append(title,meta);if(w.c===3){let stats=document.createElement('p');stats.textContent='Base thresholds: '+w.thresholds+' • Base Armor Score: '+w.score;d.append(stats)}d.append(a);$('rewards').append(d)});last=n+' '+boxKind()+' Box: '+won.map(w=>w.name+' ('+tierLabel(w)+(w.c>=4?', '+types[w.c]:'')+')').join(', ');history.unshift(new Date().toLocaleString()+' — '+last);history=history.slice(0,100);save();showHistory();$('status').textContent='';};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(last);$('status').textContent='Copied!'}catch{let t=document.createElement('textarea');t.value=last;$('status').replaceChildren(t);t.select();$('status').append(' Select and copy the text.')}};$('clear').onclick=()=>{if(confirm('Clear all saved box history?')){history=[];save();showHistory()}};function renderPools(){$('pool').replaceChildren();activePools().forEach((pool,t)=>{let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=(kind==='Adventurer'?lootRanks[t]:'Tier '+(t+1))+' — '+pool.length+' entries';p.textContent=pool.map(w=>w.name+(w.c>=4?' ('+types[w.c]+')':'')).join(' • ');d.append(s,p);$('pool').append(d)});$('pooltitle').textContent='Browse '+activePools().flat().length+' '+kind.toLowerCase()+' entries';}function chooseType(k){kind=k;for(const v of ['Weapon','Armor','Adventurer']){let b=$(v.toLowerCase()+'Type');b.classList.toggle('active',v===k);b.setAttribute('aria-pressed',v===k)}renderPools();renderRules();choose(selected)}$('weaponType').onclick=()=>chooseType('Weapon');$('armorType').onclick=()=>chooseType('Armor');$('adventurerType').onclick=()=>chooseType('Adventurer');chooseType('Weapon');showHistory();</script></html>
+const boxes=[['Bronze','#c58e60',1,1,[95,5,0,0]],['Silver','#b8c4d3',1,2,[65,30,5,0]],['Gold','#e4be55',1,3,[20,65,14,1]],['Platinum','#77c4ed',2,3,[0,30,60,10]],['Legendary','#c49aff',2,4,[0,0,25,75]]];const adventurerQty=[[1,2],[2,3],[2,4],[3,5],[4,6]],adventurerOdds=[[98,2,0,0],[85,14,1,0],[60,34,5.5,0.5],[35,45,18,2],[10,30,45,15]],reusableOdds=[30,40,50,65,80],lootRanks=['Common','Uncommon','Rare','Legendary'];const activeBox=(i)=>kind==='Adventurer'?[boxes[i][0],boxes[i][1],...adventurerQty[i],adventurerOdds[i]]:boxes[i];const tierLabel=w=>w.c>=4?lootRanks[w.tier-1]:'Tier '+w.tier;const boxKind=()=>kind==='Adventurer'?'Adventurer’s':kind;const types=['Physical primary','Magical primary','Secondary','Armor','Reusable item','Consumable'],colors=['#aab5c2','#71c998','#79aaff','#c49aff'];const $=id=>document.getElementById(id);let selected=2,last='',history=[];try{history=JSON.parse(localStorage.getItem('zergit-loot-v1')||'[]');if(!Array.isArray(history))history=[]}catch{}function save(){try{localStorage.setItem('zergit-loot-v1',JSON.stringify(history))}catch{}}function showHistory(){ $('history').replaceChildren();if(!history.length)$('history').textContent='No boxes opened yet.';history.forEach(h=>{let p=document.createElement('p');p.textContent=h; $('history').append(p)})}function choose(i){selected=i;let [n,col,min,max,p]=activeBox(i);$('hero').style.setProperty('--accent',col);$('boxname').textContent=n+' '+boxKind()+' Box';$('odds').textContent=(min===max?min:min+'–'+max)+' reward(s) • '+p.map((v,j)=>v?'T'+(j+1)+': '+v+'%':'').filter(Boolean).join(' / ')+(kind==='Adventurer'?' • '+reusableOdds[i]+'% reusable / '+(100-reusableOdds[i])+'% consumable':'');[...$('choices').children].forEach((b,j)=>{b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',j===i)});$('open').textContent='OPEN '+boxKind().toUpperCase()+' BOX';$('results').hidden=true;}boxes.forEach(([n,col,min,max,p],i)=>{let b=document.createElement('button');b.textContent=n;b.style.setProperty('--accent',col);b.style.color=col;b.onclick=()=>choose(i);$('choices').append(b);});function renderRules(){$('rules').replaceChildren();boxes.forEach((_,i)=>{let [n,col,min,max,p]=activeBox(i);let tr=document.createElement('tr');[n,min===max?min:min+'–'+max,...p.map(v=>v+'%')].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.append(td)});$('rules').append(tr)});let show=kind==='Adventurer';$('adventurerRules').hidden=!show;$('mixTable').hidden=!show;$('mixTable').replaceChildren();if(show){let table=document.createElement('table');[['Box','Reusable','Consumable'],...boxes.map((b,i)=>[b[0],reusableOdds[i]+'%',(100-reusableOdds[i])+'%'])].forEach((row,i)=>{let tr=document.createElement('tr');row.forEach(v=>{let cell=document.createElement(i?'td':'th');cell.textContent=v;tr.append(cell)});table.append(tr)});$('mixTable').append(table)}}function roll(n){return Math.floor(Math.random()*n)+1}function url(w){if(w.c>=4)return 'https://daggerheartsrd.com/rules/'+(w.c===4?'loot':'consumables')+'/';if(w.c===3)return 'https://daggerheartsrd.com/rules/armor-tables/';return 'https://daggerheartsrd.com/rules/'+(w.c===2?'secondary':'primary')+'-weapon-tables/'}$('open').onclick=()=>{let [n,col,min,max,p]=activeBox(selected),count=min+roll(max-min+1)-1,won=[];for(let i=0;i<count;i++){let scale=kind==='Adventurer'?10:1,r=roll(100*scale),sum=0,t=p.findIndex(v=>(sum+=v*scale)>=r),category=kind==='Adventurer'?(roll(100)<=reusableOdds[selected]?4:5):null,avail=activePools()[t].filter(w=>(category===null||w.c===category)&&!won.some(x=>x.name===w.name));won.push({...avail[roll(avail.length)-1],r})}$('results').hidden=false;$('resulttitle').textContent='Congratulations, Crawler! '+count+' reward'+(count===1?'':'s');$('rewards').replaceChildren();won.forEach(w=>{let d=document.createElement('div');d.className='reward';d.style.setProperty('--tier',colors[w.tier-1]);let title=document.createElement('strong');title.textContent=w.name;let meta=document.createElement('p');meta.className='muted';meta.textContent=tierLabel(w)+' • '+types[w.c]+' • d'+(w.c>=4?1000:100)+': '+w.r+(w.c>=4?' • '+w.source+' #'+w.row:'');let a=document.createElement('a');a.href=url(w);a.target='_blank';a.rel='noopener';a.textContent='View '+(w.c>=4?'item':w.c===3?'armor':'weapon')+' '+(w.c>=4?'effect':'statistics')+' ↗';d.append(title,meta);if(w.c===3){let stats=document.createElement('p');stats.textContent='Base thresholds: '+w.thresholds+' • Base Armor Score: '+w.score;d.append(stats)}d.append(a);$('rewards').append(d)});last=n+' '+boxKind()+' Box: '+won.map(w=>w.name+' ('+tierLabel(w)+(w.c>=4?', '+types[w.c]:'')+')').join(', ');history.unshift(new Date().toLocaleString()+' — '+last);history=history.slice(0,100);save();showHistory();$('status').textContent='';};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(last);$('status').textContent='Copied!'}catch{let t=document.createElement('textarea');t.value=last;$('status').replaceChildren(t);t.select();$('status').append(' Select and copy the text.')}};$('clear').onclick=()=>{if(confirm('Clear all saved box history?')){history=[];save();showHistory()}};function renderPools(){$('pool').replaceChildren();activePools().forEach((pool,t)=>{let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=(kind==='Adventurer'?lootRanks[t]:'Tier '+(t+1))+' — '+pool.length+' entries';p.textContent=pool.map(w=>w.name+(w.c>=4?' ('+types[w.c]+')':'')).join(' • ');d.append(s,p);$('pool').append(d)});$('pooltitle').textContent='Browse '+activePools().flat().length+' '+kind.toLowerCase()+' entries';}function chooseType(k){kind=k;for(const v of ['Weapon','Armor','Adventurer']){let b=$(v.toLowerCase()+'Type');b.classList.toggle('active',v===k);b.setAttribute('aria-pressed',v===k)}renderPools();renderRules();choose(selected)}$('weaponType').onclick=()=>chooseType('Weapon');$('armorType').onclick=()=>chooseType('Armor');$('adventurerType').onclick=()=>chooseType('Adventurer');chooseType('Weapon');showHistory();</script><script type="application/json" id="spellCatalogData">
+{
+  "schemaVersion": 1,
+  "source": "Daggerheart SRD 2.0",
+  "manaCosts": [
+    8,
+    15,
+    30,
+    60,
+    100,
+    150,
+    220,
+    300,
+    400,
+    500
+  ],
+  "spells": [
+    {
+      "id": "arcana-rune-ward",
+      "name": "Rune Ward",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-unleash-chaos",
+      "name": "Unleash Chaos",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-wall-walk",
+      "name": "Wall Walk",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-cinder-grasp",
+      "name": "Cinder Grasp",
+      "domain": "Arcana",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-floating-eye",
+      "name": "Floating Eye",
+      "domain": "Arcana",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-counterspell",
+      "name": "Counterspell",
+      "domain": "Arcana",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-flight",
+      "name": "Flight",
+      "domain": "Arcana",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-blink-out",
+      "name": "Blink Out",
+      "domain": "Arcana",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-preservation-blast",
+      "name": "Preservation Blast",
+      "domain": "Arcana",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-chain-lightning",
+      "name": "Chain Lightning",
+      "domain": "Arcana",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-premonition",
+      "name": "Premonition",
+      "domain": "Arcana",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-rift-walker",
+      "name": "Rift Walker",
+      "domain": "Arcana",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-telekinesis",
+      "name": "Telekinesis",
+      "domain": "Arcana",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-cloaking-blast",
+      "name": "Cloaking Blast",
+      "domain": "Arcana",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-arcane-reflection",
+      "name": "Arcane Reflection",
+      "domain": "Arcana",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-confusing-aura",
+      "name": "Confusing Aura",
+      "domain": "Arcana",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-earthquake",
+      "name": "Earthquake",
+      "domain": "Arcana",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-sensory-projection",
+      "name": "Sensory Projection",
+      "domain": "Arcana",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-adjust-reality",
+      "name": "Adjust Reality",
+      "domain": "Arcana",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-falling-sky",
+      "name": "Falling Sky",
+      "domain": "Arcana",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "codex-arcane-barrage",
+      "name": "Arcane Barrage",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "id": "codex-ice-spike",
+      "name": "Ice Spike",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "id": "codex-magic-hand",
+      "name": "Magic Hand",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "id": "codex-mysterious-mist",
+      "name": "Mysterious Mist",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "id": "codex-power-push",
+      "name": "Power Push",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "id": "codex-slumber",
+      "name": "Slumber",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "id": "codex-tava-s-armor",
+      "name": "Tava’s Armor",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "id": "codex-telepathy",
+      "name": "Telepathy",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "id": "codex-wild-flame",
+      "name": "Wild Flame",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "id": "codex-adjust-appearance",
+      "name": "Adjust Appearance",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "id": "codex-arcane-door",
+      "name": "Arcane Door",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "id": "codex-illusion",
+      "name": "Illusion",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "id": "codex-parallela",
+      "name": "Parallela",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "id": "codex-reveal",
+      "name": "Reveal",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "id": "codex-runic-lock",
+      "name": "Runic Lock",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "id": "codex-fireball",
+      "name": "Fireball",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Norai"
+    },
+    {
+      "id": "codex-levitation",
+      "name": "Levitation",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "id": "codex-mystic-tether",
+      "name": "Mystic Tether",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Norai"
+    },
+    {
+      "id": "codex-recant",
+      "name": "Recant",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "id": "codex-rune-circle",
+      "name": "Rune Circle",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "id": "codex-arcane-deflection",
+      "name": "Arcane Deflection",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "id": "codex-create-construct",
+      "name": "Create Construct",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Exota"
+    },
+    {
+      "id": "codex-repudiate",
+      "name": "Repudiate",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Exota"
+    },
+    {
+      "id": "codex-time-lock",
+      "name": "Time Lock",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "id": "codex-wall-of-flame",
+      "name": "Wall of Flame",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "id": "codex-manifest-wall",
+      "name": "Manifest Wall",
+      "domain": "Codex",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-teleport",
+      "name": "Teleport",
+      "domain": "Codex",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-banish",
+      "name": "Banish",
+      "domain": "Codex",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-sigil-of-retribution",
+      "name": "Sigil of Retribution",
+      "domain": "Codex",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-pass-through",
+      "name": "Pass Through",
+      "domain": "Codex",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Homet"
+    },
+    {
+      "id": "codex-plane-gate",
+      "name": "Plane Gate",
+      "domain": "Codex",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Homet"
+    },
+    {
+      "id": "codex-memory-delve",
+      "name": "Memory Delve",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vyola"
+    },
+    {
+      "id": "codex-safe-haven",
+      "name": "Safe Haven",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-shared-clarity",
+      "name": "Shared Clarity",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vyola"
+    },
+    {
+      "id": "codex-disintegration-wave",
+      "name": "Disintegration Wave",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-eternal-enervation",
+      "name": "Eternal Enervation",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ronin"
+    },
+    {
+      "id": "codex-transform",
+      "name": "Transform",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ronin"
+    },
+    {
+      "id": "codex-magic-immunity",
+      "name": "Magic Immunity",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Yarrow"
+    },
+    {
+      "id": "codex-timejammer",
+      "name": "Timejammer",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Yarrow"
+    },
+    {
+      "id": "codex-transcendent-union",
+      "name": "Transcendent Union",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "dread-blighting-strike",
+      "name": "Blighting Strike",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-umbral-veil",
+      "name": "Umbral Veil",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-voice-of-dread",
+      "name": "Voice of Dread",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-hideous-retribution",
+      "name": "Hideous Retribution",
+      "domain": "Dread",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-siphon-essence",
+      "name": "Siphon Essence",
+      "domain": "Dread",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-shared-trauma",
+      "name": "Shared Trauma",
+      "domain": "Dread",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-terrify",
+      "name": "Terrify",
+      "domain": "Dread",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-chains-of-affliction",
+      "name": "Chains of Affliction",
+      "domain": "Dread",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-horror",
+      "name": "Horror",
+      "domain": "Dread",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-dire-strike",
+      "name": "Dire Strike",
+      "domain": "Dread",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-spectral-mist",
+      "name": "Spectral Mist",
+      "domain": "Dread",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-darkfire",
+      "name": "Darkfire",
+      "domain": "Dread",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-jump-scare",
+      "name": "Jump Scare",
+      "domain": "Dread",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-wall-of-hunger",
+      "name": "Wall of Hunger",
+      "domain": "Dread",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-dark-army",
+      "name": "Dark Army",
+      "domain": "Dread",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-eldritch-flesh",
+      "name": "Eldritch Flesh",
+      "domain": "Dread",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-damnation",
+      "name": "Damnation",
+      "domain": "Dread",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-avatar-of-terror",
+      "name": "Avatar of Terror",
+      "domain": "Dread",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "grace-enrapture",
+      "name": "Enrapture",
+      "domain": "Grace",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-tell-no-lies",
+      "name": "Tell No Lies",
+      "domain": "Grace",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-hypnotic-shimmer",
+      "name": "Hypnotic Shimmer",
+      "domain": "Grace",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-invisibility",
+      "name": "Invisibility",
+      "domain": "Grace",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-through-your-eyes",
+      "name": "Through Your Eyes",
+      "domain": "Grace",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-thought-delver",
+      "name": "Thought Delver",
+      "domain": "Grace",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-words-of-discord",
+      "name": "Words of Discord",
+      "domain": "Grace",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-share-the-burden",
+      "name": "Share the Burden",
+      "domain": "Grace",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-astral-projection",
+      "name": "Astral Projection",
+      "domain": "Grace",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-mass-enrapture",
+      "name": "Mass Enrapture",
+      "domain": "Grace",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-copycat",
+      "name": "Copycat",
+      "domain": "Grace",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-encore",
+      "name": "Encore",
+      "domain": "Grace",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "midnight-rain-of-blades",
+      "name": "Rain of Blades",
+      "domain": "Midnight",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-uncanny-disguise",
+      "name": "Uncanny Disguise",
+      "domain": "Midnight",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-midnight-spirit",
+      "name": "Midnight Spirit",
+      "domain": "Midnight",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-shadowbind",
+      "name": "Shadowbind",
+      "domain": "Midnight",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-veil-of-night",
+      "name": "Veil of Night",
+      "domain": "Midnight",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-glyph-of-nightfall",
+      "name": "Glyph of Nightfall",
+      "domain": "Midnight",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-hush",
+      "name": "Hush",
+      "domain": "Midnight",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-phantom-retreat",
+      "name": "Phantom Retreat",
+      "domain": "Midnight",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-dark-whispers",
+      "name": "Dark Whispers",
+      "domain": "Midnight",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-mass-disguise",
+      "name": "Mass Disguise",
+      "domain": "Midnight",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-vanishing-dodge",
+      "name": "Vanishing Dodge",
+      "domain": "Midnight",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-spellcharge",
+      "name": "Spellcharge",
+      "domain": "Midnight",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-night-terror",
+      "name": "Night Terror",
+      "domain": "Midnight",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-eclipse",
+      "name": "Eclipse",
+      "domain": "Midnight",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-specter-of-the-dark",
+      "name": "Specter of the Dark",
+      "domain": "Midnight",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "sage-vicious-entangle",
+      "name": "Vicious Entangle",
+      "domain": "Sage",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-conjure-swarm",
+      "name": "Conjure Swarm",
+      "domain": "Sage",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-natural-familiar",
+      "name": "Natural Familiar",
+      "domain": "Sage",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-corrosive-projectile",
+      "name": "Corrosive Projectile",
+      "domain": "Sage",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-towering-stalk",
+      "name": "Towering Stalk",
+      "domain": "Sage",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-death-grip",
+      "name": "Death Grip",
+      "domain": "Sage",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-healing-field",
+      "name": "Healing Field",
+      "domain": "Sage",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-thorn-skin",
+      "name": "Thorn Skin",
+      "domain": "Sage",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-wild-fortress",
+      "name": "Wild Fortress",
+      "domain": "Sage",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-conjured-steeds",
+      "name": "Conjured Steeds",
+      "domain": "Sage",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-wild-surge",
+      "name": "Wild Surge",
+      "domain": "Sage",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-forest-sprites",
+      "name": "Forest Sprites",
+      "domain": "Sage",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-rejuvenation-barrier",
+      "name": "Rejuvenation Barrier",
+      "domain": "Sage",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-plant-dominion",
+      "name": "Plant Dominion",
+      "domain": "Sage",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-force-of-nature",
+      "name": "Force of Nature",
+      "domain": "Sage",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-tempest",
+      "name": "Tempest",
+      "domain": "Sage",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "splendor-bolt-beacon",
+      "name": "Bolt Beacon",
+      "domain": "Splendor",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-mending-touch",
+      "name": "Mending Touch",
+      "domain": "Splendor",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-final-words",
+      "name": "Final Words",
+      "domain": "Splendor",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-healing-hands",
+      "name": "Healing Hands",
+      "domain": "Splendor",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-divination",
+      "name": "Divination",
+      "domain": "Splendor",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-life-ward",
+      "name": "Life Ward",
+      "domain": "Splendor",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-shape-material",
+      "name": "Shape Material",
+      "domain": "Splendor",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-smite",
+      "name": "Smite",
+      "domain": "Splendor",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-restoration",
+      "name": "Restoration",
+      "domain": "Splendor",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-zone-of-protection",
+      "name": "Zone of Protection",
+      "domain": "Splendor",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-healing-strike",
+      "name": "Healing Strike",
+      "domain": "Splendor",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-shield-aura",
+      "name": "Shield Aura",
+      "domain": "Splendor",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-stunning-sunlight",
+      "name": "Stunning Sunlight",
+      "domain": "Splendor",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-overwhelming-aura",
+      "name": "Overwhelming Aura",
+      "domain": "Splendor",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-salvation-beam",
+      "name": "Salvation Beam",
+      "domain": "Splendor",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-invigoration",
+      "name": "Invigoration",
+      "domain": "Splendor",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-resurrection",
+      "name": "Resurrection",
+      "domain": "Splendor",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    }
+  ]
+}
+</script><script>(()=>{
+'use strict';
+const by=id=>document.getElementById(id), make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+const catalog=JSON.parse(by('spellCatalogData').textContent), spellCatalog=catalog.spells, costs=catalog.manaCosts, thresholds=[0], names=['Novice','Apprentice','Adept','Expert','Master'];
+for(let i=1;i<100;i++)thresholds.push(thresholds[i-1]+Math.ceil(1.045**(i-1)));
+const MAX_XP=thresholds[99], key='zergit-spellbooks-v1';
+const int=(v,min,max,defaultValue=min)=>Number.isFinite(Number(v))&&String(v).trim()!==''?Math.max(min,Math.min(max,Math.trunc(Number(v)))):defaultValue;
+const num=(v,min,max,defaultValue=min)=>Number.isFinite(Number(v))&&String(v).trim()!==''?Math.max(min,Math.min(max,Number(v))):defaultValue;
+const norm=v=>v.trim().replace(/\s+/g,' ').toLocaleLowerCase();
+const catalogById=new Map(spellCatalog.map(s=>[s.id,s]));const catalogByName=new Map(spellCatalog.map(s=>[norm(s.name),s]));const catalogFor=s=>catalogById.get(s.catalogId)||catalogByName.get(norm(s.name));
+const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+const natural=c=>Math.max(0,Math.floor((20+5*c.level*c.level)*(100+15*c.knowledge)/100));
+const maximum=c=>Math.max(0,Math.floor(natural(c)*c.mult+c.flat));
+const mastery=s=>thresholds.filter(t=>s.xp>=t).length;
+const bracket=s=>Math.min(4,Math.floor(mastery(s)/20));
+const price=(c,s)=>Math.max(1,Math.ceil((catalogFor(s)?.level===s.level?catalogFor(s).baseMana:costs[s.level-1])*(100-10*bracket(s))*(100-c.discount)/10000));
+let state={version:1,active:null,crawlers:[]};
+function parse(raw){const d=JSON.parse(raw);if(d?.version!==1||!Array.isArray(d.crawlers))throw Error('Invalid spellbook backup');const used=new Set();const crawlers=d.crawlers.map(x=>{if(typeof x.name!=='string'||!x.name.trim()||!Array.isArray(x.spells))throw Error('Invalid crawler');let id=typeof x.id==='string'&&x.id&&!used.has(x.id)?x.id:uid();used.add(id);const c={id,name:x.name.trim().slice(0,80),level:int(x.level,1,10),knowledge:int(x.knowledge,-6,100,0),flat:int(x.flat,0,1000000,0),mult:num(x.mult,0,100,1),discount:int(x.discount,0,99,0),spells:[],log:Array.isArray(x.log)?x.log.filter(v=>typeof v==='string').slice(0,100):[]};const spellNames=new Set();x.spells.forEach(s=>{if(typeof s.name!=='string'||!s.name.trim())throw Error('Invalid spell name');const name=s.name.trim().slice(0,100);if(spellNames.has(norm(name)))throw Error('Duplicate spell in backup');spellNames.add(norm(name));c.spells.push({id:uid(),name,level:int(s.level,1,10),xp:int(s.xp,0,MAX_XP,0),...(catalogById.has(s.catalogId)?{catalogId:s.catalogId}:{})})});c.mana=int(x.mana,0,maximum(c),maximum(c));return c});return {version:1,crawlers,active:crawlers.some(c=>c.id===d.active)?d.active:crawlers[0]?.id||null}}
+try{const raw=localStorage.getItem(key);if(raw)state=parse(raw)}catch(e){by('backupStatus').textContent='Could not read saved crawler data. Import a backup if available.'}
+const active=()=>state.crawlers.find(c=>c.id===state.active);
+function persist(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){by('backupStatus').textContent='Browser storage unavailable. Export your crawler data before closing.'}}
+function log(c,text){c.log.unshift(new Date().toLocaleString()+' — '+text);c.log=c.log.slice(0,100)}
+function status(text){by('spellStatus').textContent=text}
+function changeTab(spells){document.body.classList.toggle('spell-theme',spells);by('lootView').hidden=spells;by('spellView').hidden=!spells;for(const [id,on] of [['lootTab',!spells],['spellTab',spells]]){by(id).classList.toggle('active',on);by(id).setAttribute('aria-selected',String(on))}if(spells)render()}
+by('lootTab').onclick=()=>changeTab(false);by('spellTab').onclick=()=>changeTab(true);
+for(let i=1;i<=10;i++){const o=make('option',`Level ${i} · ${costs[i-1]} Mana`);o.value=i;by('spellLevel').append(o)}
+const catalogSelect=by('catalogSelect');
+for(const domain of [...new Set(spellCatalog.map(s=>s.domain))]){const o=make('option',domain);o.value=domain;by('catalogDomain').append(o)}
+for(let i=1;i<=10;i++){const o=make('option','Level '+i);o.value=i;by('catalogLevel').append(o)}
+function catalogDetails(){const id=catalogSelect.value,custom=id==='custom',s=catalogById.get(id);by('customNameLabel').hidden=!custom;by('customLevelLabel').hidden=!custom;by('spellName').required=custom;by('learnSubmit').disabled=!custom&&!s;const info=by('catalogInfo');info.replaceChildren();if(custom){info.textContent='Enter a custom spell and its level. Default Mana cost comes from our campaign cost table.';return}if(!s){info.textContent='Select a spell to see its cost.';return}info.append(document.createTextNode(`${s.domain} · Spell level ${s.level} · ${s.baseMana} base Mana${s.grimoire?' · '+s.grimoire:''} · `));const a=make('a','Original spell rules ↗');a.href=s.source;a.target='_blank';a.rel='noopener';info.append(a)}
+function filterCatalog(){const previous=catalogSelect.value,q=norm(by('catalogSearch').value),domain=by('catalogDomain').value,level=by('catalogLevel').value;const matching=spellCatalog.filter(s=>(!domain||s.domain===domain)&&(!level||String(s.level)===level)&&norm([s.name,s.domain,s.grimoire||''].join(' ')).includes(q));catalogSelect.replaceChildren();let placeholder=make('option',`Select a spell (${matching.length} matches)`);placeholder.value='';catalogSelect.append(placeholder);for(const domain of [...new Set(matching.map(s=>s.domain))]){const group=make('optgroup');group.label=domain;for(const s of matching.filter(s=>s.domain===domain)){const o=make('option',`${s.name} — Lv ${s.level} · ${s.baseMana} Mana${s.grimoire?' · '+s.grimoire:''}`);o.value=s.id;group.append(o)}catalogSelect.append(group)}const custom=make('option','+ Custom spell');custom.value='custom';catalogSelect.append(custom);catalogSelect.value=previous&&[...catalogSelect.options].some(o=>o.value===previous)?previous:matching.length===1?matching[0].id:'';catalogDetails()}
+by('catalogSearch').oninput=filterCatalog;by('catalogDomain').onchange=filterCatalog;by('catalogLevel').onchange=filterCatalog;catalogSelect.onchange=catalogDetails;filterCatalog();
+for(const [a,b,discount] of [[1,19,0],[20,39,10],[40,59,20],[60,79,30],[80,100,40]]){const tr=make('tr');[`${a}–${b}`,thresholds[a-1],discount+'%'].forEach(v=>tr.append(make('td',v)));by('masteryTable').append(tr)}
+function roster(){const c=active();by('crawlerSelect').replaceChildren();state.crawlers.forEach(x=>{const o=make('option',x.name);o.value=x.id;by('crawlerSelect').append(o)});by('crawlerSelect').disabled=!c;if(c)by('crawlerSelect').value=c.id;by('emptyCrawler').hidden=!!c;by('crawlerSetup').hidden=!c;by('spellWorkspace').hidden=!c;if(!c)return;for(const [id,k] of [['crawlerName','name'],['crawlerLevel','level'],['crawlerKnowledge','knowledge'],['manaFlat','flat'],['manaDiscount','discount']])by(id).value=c[k];by('manaMult').value=Number(((c.mult-1)*100).toFixed(8))}
+function renderMana(){const c=active();if(!c)return;const max=maximum(c);by('manaValue').textContent=`${c.mana} / ${max} Mana`;by('manaBreakdown').textContent=`Base ${20+5*c.level*c.level} · with Knowledge ${natural(c)} · equipment ${c.mult>=1?'+':''}${Number(((c.mult-1)*100).toFixed(8))}% Mana +${c.flat}`;by('manaFill').style.width=(max?100*c.mana/max:0)+'%'}
+function rewardXP(c,s,amount,why){const before=mastery(s);s.xp=int(s.xp+amount,0,MAX_XP);const after=mastery(s);const msg=`${s.name}: ${why}${after!==before?' · Mastery '+before+' → '+after:''}${after===100&&before<100?' · GM enhancement unlocked!':''}`;log(c,msg);return msg}
+function renderSpells(){const c=active();if(!c)return;by('spellCount').textContent=`Known spells (${c.spells.length})`;const list=by('spellList');list.replaceChildren();const q=norm(by('spellSearch').value);const visible=c.spells.filter(s=>norm(s.name).includes(q));if(!visible.length)list.append(make('p',q?'No matching spells.':'No spells learned yet.','muted'));visible.forEach(s=>{const m=mastery(s),b=bracket(s),cost=price(c,s),d=make('article',undefined,'reward spellcard');const head=make('div',undefined,'spellhead');head.append(make('strong',s.name),make('span',cost+' Mana','cost'));const definition=catalogFor(s);if(definition){const source=make('a','Original spell rules ↗');source.href=definition.source;source.target='_blank';source.rel='noopener';head.append(source)}d.append(head,make('p',`${definition?definition.domain+' · ':''}Spell level ${s.level} · Mastery ${m}/100 — ${names[b]} · ${b*10}% mastery discount`,'rank'));const progress=make('div',undefined,'xpTrack'),fill=make('div');fill.style.width=(m===100?100:100*(s.xp-thresholds[m-1])/(thresholds[m]-thresholds[m-1]))+'%';progress.append(fill);d.append(progress,make('p',m===100?'Maximum mastery · GM enhancement unlocked':`${s.xp} total XP · ${thresholds[m]-s.xp} XP to level ${m+1}`,'muted'));const actions=make('div',undefined,'actions'),cast=make('button',`Cast (−${cost} Mana, +1 XP)`),duplicate=make('button','Duplicate (+10 XP)');cast.disabled=c.mana<cost;cast.onclick=()=>{if(c.mana<price(c,s))return;c.mana-=price(c,s);const message=rewardXP(c,s,1,'cast attempt');persist();render();status(message)};duplicate.disabled=s.xp>=MAX_XP;duplicate.onclick=()=>{const message=rewardXP(c,s,10,'duplicate acquired');persist();render();status(message)};actions.append(cast,duplicate);d.append(actions);if(c.mana<cost)d.append(make('p','Not enough current Mana.','muted'));const more=make('details'),summary=make('summary','GM adjustments'),adjust=make('div',undefined,'actions'),xp=make('input');xp.type='number';xp.min=0;xp.max=MAX_XP;xp.value=s.xp;xp.setAttribute('aria-label','Total XP for '+s.name);const set=make('button','Set total XP');set.onclick=()=>{s.xp=int(xp.value,0,MAX_XP,s.xp);log(c,`${s.name}: GM set XP to ${s.xp}`);persist();render();status('XP updated')};const remove=make('button','Forget spell','dangerbutton');remove.onclick=()=>{if(!confirm('Remove '+s.name+' and its mastery progress?'))return;c.spells=c.spells.filter(x=>x.id!==s.id);persist();render();status('Spell removed')};adjust.append(xp,set,remove);more.append(summary,adjust);d.append(more);list.append(d)})}
+function renderHistory(){const c=active();const el=by('spellHistory');el.replaceChildren();if(c)c.log.forEach(t=>el.append(make('p',t)));if(!c?.log.length)el.append(make('p','No activity yet.','muted'))}
+function render(){roster();renderMana();renderSpells();renderHistory()}
+function toggleNewCrawler(open){by('newCrawlerForm').hidden=!open;by('newCrawler').setAttribute('aria-expanded',String(open));by('newCrawlerStatus').textContent='';if(open){by('newCrawlerName').focus()}else{by('newCrawlerForm').reset()}}
+by('newCrawler').onclick=()=>toggleNewCrawler(by('newCrawlerForm').hidden);
+by('cancelNewCrawler').onclick=()=>{toggleNewCrawler(false);by('newCrawler').focus()};
+by('newCrawlerForm').onsubmit=e=>{e.preventDefault();const name=by('newCrawlerName').value.trim();if(!name){by('newCrawlerStatus').textContent='Enter a crawler name.';by('newCrawlerName').focus();return}const c={id:uid(),name:name.slice(0,80),level:1,knowledge:0,flat:0,mult:1,discount:0,mana:25,spells:[],log:[]};state.crawlers.push(c);state.active=c.id;by('spellSearch').value='';toggleNewCrawler(false);persist();render();status('Crawler added.');};
+by('crawlerSelect').onchange=()=>{state.active=by('crawlerSelect').value;by('spellSearch').value='';status('');persist();render()};
+by('saveCrawler').onclick=()=>{const c=active();if(!c)return;const old=maximum(c);const name=by('crawlerName').value.trim();if(!name){status('Crawler name cannot be empty.');return}c.name=name;c.level=int(by('crawlerLevel').value,1,10,c.level);c.knowledge=int(by('crawlerKnowledge').value,-6,100,c.knowledge);c.flat=int(by('manaFlat').value,0,1000000,c.flat);c.mult=(100+num(by('manaMult').value,-100,9900,(c.mult-1)*100))/100;c.discount=int(by('manaDiscount').value,0,99,c.discount);c.mana=Math.min(c.mana,maximum(c));log(c,`Stats updated: maximum Mana ${old} → ${maximum(c)}`);persist();render();status('Crawler updated. Increasing maximum Mana does not refill it.')};
+by('deleteCrawler').onclick=()=>{const c=active();if(!c||!confirm('Delete '+c.name+' and all their spells?'))return;state.crawlers=state.crawlers.filter(x=>x.id!==c.id);state.active=state.crawlers[0]?.id||null;persist();render();status('')};
+by('restMana').onclick=()=>{const c=active();if(!c)return;c.mana=maximum(c);log(c,'Full Mana restored');persist();render();status('Mana restored')};
+for(const [id,sign] of [['manaGain',1],['manaSpend',-1]])by(id).onclick=()=>{const c=active();if(!c)return;const before=c.mana;c.mana=int(c.mana+sign*int(by('manaAmount').value,1,1000000,1),0,maximum(c));log(c,`Manual Mana adjustment: ${c.mana-before>=0?'+':''}${c.mana-before}`);persist();render()};
+by('learnSpell').onsubmit=e=>{e.preventDefault();const c=active(),definition=catalogById.get(catalogSelect.value),custom=catalogSelect.value==='custom',name=definition?.name||(custom?by('spellName').value.trim():'');if(!c||!name)return;const existing=c.spells.find(s=>norm(s.name)===norm(name)||(definition&&s.catalogId===definition.id));let message;if(existing){if(definition&&!existing.catalogId)existing.catalogId=definition.id;message=rewardXP(c,existing,10,'duplicate acquired (original spell level retained)')}else{c.spells.push({id:uid(),name,level:definition?.level||int(by('spellLevel').value,1,10),xp:0,...(definition?{catalogId:definition.id}:{})});message=`Learned ${name}`;log(c,message)}by('spellName').value='';catalogSelect.value='';catalogDetails();by('spellSearch').value='';persist();render();status(message)};
+by('spellSearch').oninput=renderSpells;
+by('exportSpells').onclick=()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=make('a');a.href=url;a.download='zergit-spellbooks.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);by('backupStatus').textContent='Backup exported.'};
+by('importSpells').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;try{const imported=parse(await file.text());if(confirm('Replace all local crawler spellbooks with this backup?')){state=imported;persist();render();by('backupStatus').textContent='Backup imported.'}}catch(err){by('backupStatus').textContent='Import failed: '+err.message}finally{e.target.value=''}};
+render();
+})();
+</script></html>
