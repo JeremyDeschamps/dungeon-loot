@@ -737,6 +737,20 @@ body.ability-theme #terminal>.spellnav button:hover:not(.active) { background:#2
 #abilityView .ability-status { color:#f0cda1; }
 #abilityView details { border-color:#6d4d36; background:#19120e; }
 #abilityView summary { color:#e6ceb1; }
+/* Domain Affinity: compact wood-and-brass domain ledger. */
+#abilityView .affinity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:16px 0; }
+#abilityView .affinity-domain { --domain-color:#d2a471; min-width:0; border:1px solid #6d4d36; border-left:3px solid var(--domain-color); border-radius:6px; background:#211710; padding:12px; }
+#abilityView .affinity-domain.ready { border-color:var(--domain-color); background:linear-gradient(130deg,#3d2b1d,#221810); box-shadow:inset 0 0 14px color-mix(in srgb,var(--domain-color) 10%,transparent); }
+#abilityView .affinity-head { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+#abilityView .affinity-head strong { color:var(--domain-color); font-size:15px; }
+#abilityView .affinity-points { color:var(--domain-color); font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; }
+#abilityView .affinity-track { display:flex; gap:4px; margin:9px 0; }
+#abilityView .affinity-track span { flex:1; height:6px; border-radius:2px; background:#503a2b; }
+#abilityView .affinity-track span.filled { background:var(--domain-color); }
+#abilityView .affinity-breakdown { display:block; font-size:12px; }
+#abilityView .affinity-state { padding:9px 10px; border-left:2px solid #be8e59; background:#8f64311f; color:#efd0a5; }
+#abilityView .affinity-state.active { border-left-color:#a8ca91; background:#729b4420; color:#cce4b8; }
+@media(max-width:460px) { #abilityView .affinity-grid { grid-template-columns:1fr; } }
 @media(max-width:600px) {
   #abilityView .ability-banner { gap:13px; padding:18px 15px; }
   .ability-crest { width:58px; height:58px; }
@@ -1250,7 +1264,7 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) {
 .ability-warning { color:#e5bf88; }
 @media(max-width:600px) { .ability-fields { grid-template-columns:repeat(2,minmax(0,1fr)); } .ability-fields label:first-child { grid-column:1/-1; } .ability-stat { padding:9px; } .ability-stat strong { font-size:20px; } }
 
-</style><main id="terminal" data-mode="player"><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted"><span id="modeSubtitle">Crawler console</span> / Loot &amp; Crawler Management v3.0.2</div><div class="modebar"><span class="mode-label" id="modeLabel">Terminal mode</span><div class="modebuttons" role="group" aria-labelledby="modeLabel"><button id="playerMode" type="button" aria-pressed="true">Player Mode</button><button id="dmMode" type="button" aria-pressed="false">DM Mode</button></div><p class="modehint" id="modeHint" aria-live="polite">Loot odds and full reward pools are hidden to avoid spoilers.</p></div></header><nav class="spellnav" aria-label="Console sections"><div class="nav-caption">TERMINAL / SECTIONS</div>
+</style><main id="terminal" data-mode="player"><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted"><span id="modeSubtitle">Crawler console</span> / Loot &amp; Crawler Management v3.0.3</div><div class="modebar"><span class="mode-label" id="modeLabel">Terminal mode</span><div class="modebuttons" role="group" aria-labelledby="modeLabel"><button id="playerMode" type="button" aria-pressed="true">Player Mode</button><button id="dmMode" type="button" aria-pressed="false">DM Mode</button></div><p class="modehint" id="modeHint" aria-live="polite">Loot odds and full reward pools are hidden to avoid spoilers.</p></div></header><nav class="spellnav" aria-label="Console sections"><div class="nav-caption">TERMINAL / SECTIONS</div>
     <button id="lootTab" class="active" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M6 8V5h12v3M10 12v3h4v-3"/></svg><span><strong>Loot Boxes</strong><small>Open rewards</small></span></button>
     <button id="crawlerTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span><strong>Crawler Profiles</strong><small>Character progression</small></span></button>
     <button id="spellTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-2-1-6-1-9 2Z"/><path d="M6 9h3m6 0h3m-12 4h3m6 0h3"/></svg><span><strong>Arcane Codex</strong><small>Spells &amp; Mana</small></span></button>
@@ -1313,11 +1327,17 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) {
       <p class="muted">Stress is tracked on your character sheet. Apply original card requirements at the table.</p>
       <p id="abilityStatus" class="ability-status" role="status" aria-live="polite"></p><div id="abilityEquipped"></div>
     </section>
+    <section class="panel" aria-labelledby="affinityHeading">
+      <div class="eyebrow">DOMAIN RESONANCE</div><h2 id="affinityHeading">Domain Affinity</h2>
+      <p class="muted">Equipped abilities grant 1 point each. Known spells grant 0–4 points based on Spell Mastery. Domain-Touched effects require 4 points in their own domain and must be equipped.</p>
+      <div id="affinityGrid" class="affinity-grid"></div>
+      <details><summary>How affinity is calculated</summary><p>Each equipped ability counts once, regardless of slot cost, including Domain-Touched itself. Vaulted and permanently claimed abilities do not contribute. Known catalog spells contribute at mastery 1–19: 0, 20–39: 1, 40–59: 2, 60–79: 3, 80–100: 4. Custom spells without a matching catalog domain contribute no points.</p><p>Domain-Touched can be equipped before meeting the requirement, but its effects remain inactive. Affinity updates automatically when you change your loadout or spell mastery. Apply original card effects manually at the table.</p></details>
+    </section>
     <section class="panel"><div class="eyebrow">LEARNED ABILITIES</div><h2>Vault <span id="abilityVaultCount"></span></h2><p class="muted">Unlimited storage. Only equipped abilities can be used, apart from already claimed permanent benefits.</p><label>Search vault<input type="search" id="abilityVaultSearch" placeholder="Name or domain"></label><div id="abilityVault"></div></section>
     <section class="panel"><div class="eyebrow">ABILITY CATALOG</div><h2>Learn an ability</h2><p class="muted">92 original Ability cards. Learning does not require available slots. No automatic loot acquisition.</p>
       <div class="ability-fields"><label>Search<input type="search" id="abilitySearch" placeholder="Name or domain"></label><label>Domain<select id="abilityDomain"><option value="">All domains</option></select></label><label>Card level<select id="abilityLevel"><option value="">All levels</option></select></label></div><p id="abilityCatalogCount" class="muted"></p><div id="abilityCatalog"></div>
     </section>
-    <section class="panel"><details><summary>Loadout rules</summary><p>Slot cost = 1 + max(0, ability card level − internal Daggerheart level). Internal level = ceil(crawler level / 10). Abilities above your internal level cost extra slots, even within the same tier. Base capacity = min(5, internal Daggerheart level + 1). Duplicate learning is blocked; duplicate reward handling is not yet defined. Domain-Touched requirements are not automated in this preview.</p><p>Vitality and Master of the Craft must be equipped before claiming their permanent benefits once. After claiming, they are permanently vaulted. Apply the original benefits manually. If a level correction reduces capacity, the newest equipped cards return to the vault until the loadout fits.</p></details><details><summary>Ability history</summary><div id="abilityHistory"></div></details></section>
+    <section class="panel"><details><summary>Loadout rules</summary><p>Slot cost = 1 + max(0, ability card level − internal Daggerheart level). Internal level = ceil(crawler level / 10). Abilities above your internal level cost extra slots, even within the same tier. Base capacity = min(5, internal Daggerheart level + 1). Duplicate learning is blocked; duplicate reward handling is not yet defined. Domain-Touched effects are active only while equipped with at least 4 affinity in their domain. Equipping an inactive Domain-Touched card is permitted if its slot cost fits.</p><p>Vitality and Master of the Craft must be equipped before claiming their permanent benefits once. After claiming, they are permanently vaulted. Apply the original benefits manually. If a level correction reduces capacity, the newest equipped cards return to the vault until the loadout fits.</p></details><details><summary>Ability history</summary><div id="abilityHistory"></div></details></section>
   </div>
 </section>
 <section id="compendiumView" hidden>
@@ -4322,6 +4342,33 @@ showHistory();
     const price = (c, s) => Math.max(1, Math.ceil((catalogFor(s)?.level === s.level ? catalogFor(s).baseMana : costs[s.level - 1]) * (100 - 10 * bracket(s)) * (100 - c.discount) / 10000));
     const abilityCatalog = JSON.parse(by('abilityCatalogData').textContent);
     const abilityById = new Map(abilityCatalog.map(a => [a.id, a]));
+    const affinityDomains = [...new Set(abilityCatalog.map(a => a.domain))].sort();
+    const affinityColors = {
+        "Arcana": "#c39aff",
+        "Blade": "#f08b84",
+        "Bone": "#bfc7d3",
+        "Codex": "#83bafa",
+        "Dread": "#d193b9",
+        "Grace": "#f3bd78",
+        "Midnight": "#929cf4",
+        "Sage": "#91d29a",
+        "Splendor": "#f5dc7b",
+        "Valor": "#64c9ca"
+    };
+    // Affinity is derived, never saved separately; every mutation uses the shared crawler state.
+    function domainAffinity(c) {
+        const result = Object.fromEntries(affinityDomains.map(domain => [domain, { abilities: 0, spells: 0 }]));
+        for (const record of c.abilities) {
+            const def = abilityById.get(record.id);
+            if (record.equipped && !record.claimed && result[def?.domain]) result[def.domain].abilities += 1;
+        }
+        for (const spell of c.spells) {
+            const domain = catalogFor(spell)?.domain;
+            if (result[domain]) result[domain].spells += bracket(spell);
+        }
+        return result;
+    }
+    const affinityTotal = points => points.abilities + points.spells;
     const permanentAbility = a => a.specialRule === 'permanent-vault-after-benefit';
     const abilityCapacity = c => Math.min(5, c.level + 1);
     const abilityCost = (c, a) => 1 + Math.max(0, a.level - c.level);
@@ -4932,7 +4979,17 @@ showHistory();
         const slots = abilityCost(c,def), available = abilityCapacity(c)-abilityUsed(c);
         card.append(make('h3',def.name),make('p',`${def.domain} · Level ${def.level} · Tier ${def.tier} · ${slots} slot${slots===1?'':'s'} · Recall ${def.recallCost} Stress`,'muted'));
         const link = make('a','Original ability rules ↗'); link.href=def.source; link.target='_blank'; link.rel='noopener'; card.append(link);
-        if (def.domainAffinityRequirement) card.append(make('p','Domain-Touched: requires 4 Domain Affinity. Check manually; automatic affinity is planned for V3.0.3.','ability-warning'));
+        if (def.domainAffinityRequirement) {
+            const required = def.domainAffinityRequirement;
+            const total = affinityTotal(domainAffinity(c)[def.domain]);
+            const equipped = !!record?.equipped && !record?.claimed;
+            const enabled = equipped && total >= required;
+            const prospective = total + (equipped ? 0 : 1);
+            const label = enabled ? 'ACTIVE — Domain-Touched effect available.'
+                : equipped ? `INACTIVE — ${required-total} more affinity needed. Do not apply this effect.`
+                : `Not equipped — would have ${prospective} / ${required} affinity if equipped.`;
+            card.append(make('p', `${def.domain} Affinity: ${total} / ${required} · ${label}`, 'affinity-state'+(enabled?' active':'')));
+        }
         if (permanentAbility(def)) card.append(make('p',record?.claimed?'Permanent benefit claimed — cannot equip again.':'One-time permanent benefit. Equip first, apply original benefits manually, then claim to permanently vault.','ability-warning'));
         if (def.specialRule === 'may-return-to-vault-on-use') card.append(make('p','May return to the vault when used; use Vault when the original rules require it.','ability-warning'));
         const buttons = make('div',undefined,'actions');
@@ -4953,6 +5010,23 @@ showHistory();
         }
         card.append(buttons); return card;
     }
+    function renderAffinity(c) {
+        const grid = by('affinityGrid'), affinity = domainAffinity(c);
+        grid.replaceChildren();
+        for (const domain of affinityDomains) {
+            const points = affinity[domain], total = affinityTotal(points);
+            const item = make('article', undefined, 'affinity-domain'+(total >= 4 ? ' ready' : ''));
+            item.style.setProperty('--domain-color', affinityColors[domain] || '#d2a471');
+            item.dataset.domain = domain;
+            const head = make('div', undefined, 'affinity-head');
+            head.append(make('strong',domain),make('span',`${total} / 4`,'affinity-points'));
+            const track = make('div',undefined,'affinity-track');
+            track.setAttribute('aria-hidden','true');
+            for(let i=0;i<4;i++) track.append(make('span',undefined,i<total?'filled':''));
+            item.append(head,track,make('small',`${points.abilities} ability + ${points.spells} spell points`,'affinity-breakdown'));
+            grid.append(item);
+        }
+    }
     function renderAbilities() {
         const c = active(), select=by('abilityCrawler');
         select.replaceChildren();
@@ -4966,6 +5040,7 @@ showHistory();
         by('abilityCapacity').textContent=`${used} / ${cap}`;
         by('abilityTier').textContent=characterTier(c.level);
         by('abilityCount').textContent=c.abilities.length;
+        renderAffinity(c);
         const slots=by('abilitySlots'); slots.replaceChildren();
         for(let i=0;i<cap;i++) slots.append(make('span',undefined,'ability-slot'+(i<used?' used':'')));
         const equipped=by('abilityEquipped'); equipped.replaceChildren();

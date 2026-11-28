@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.0.2  
+**Current stable version:** v3.0.3  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Live Domain Affinity ledger across ten domains, with individual domain colors and automatic Domain-Touched eligibility indicators.
 
 - Ability Management: 92 searchable abilities, unlimited vault, level-weighted loadout slots, Recall Cost guidance, permanent-benefit claims, shared crawler backups and a warm wood/brass theme.
 
@@ -42,13 +44,23 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
-| [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, level-weighted slot rules, planned Domain Affinity and permanent-benefit claim rules |
+| [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, level-weighted slot rules, automatic Domain Affinity and permanent-benefit claim rules |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.0.3 — Domain Affinity (stable)
+
+- Added a live Domain Affinity ledger to Ability Management, showing all ten domains and separate equipped ability and spell contributions.
+- Each equipped ability grants one point, independent of weighted slot cost. Vaulted and permanently claimed abilities grant zero.
+- Known catalog spells contribute 0–4 points according to Mastery brackets 1–19, 20–39, 40–59, 60–79 and 80–100. Unmatched custom spells contribute zero.
+- Domain-Touched cards require four affinity in their own domain and must be equipped to activate. They may be equipped below the threshold and contribute their own point, but their effect remains inactive.
+- Affinity is derived from the current crawler state, with no separate storage or XP system. Original effects remain manual at the table.
+- Added distinct thematic domain colors to names, point totals, progress segments and ready-state borders while retaining the wood-and-brass interface.
+- Arcane Codex per-spell affinity display remains planned for v3.0.4.
 
 ### v3.0.2 — Ability Management (stable)
 
@@ -278,8 +290,8 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Crawler Profiles and character XP | Complete (v3.0) |
 | Complete Ability JSON database | Complete (v3.0.1) |
 | Ability loadout and vault | Complete (v3.0.2) |
-| Domain Affinity | Next (v3.0.3) |
-| Ability / Arcane Codex integration | Planned (v3.0.4) |
+| Domain Affinity | Complete (v3.0.3) |
+| Ability / Arcane Codex integration | Next (v3.0.4) |
 | Ability Box | Planned (v3.1) |
 | Archetype-specific loot boxes | Planned (v3.2) |
 | Monster Compendium (DM mode) | Planned (v3.3) |
@@ -299,7 +311,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 4. Commit the approved version to GitHub in one consolidated update, including its patch notes.
 5. GitHub Pages deploys the updated application.
 
-If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0.2`).
+If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0.3`).
 
 ## References
 

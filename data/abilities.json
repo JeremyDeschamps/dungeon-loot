@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "source": "Daggerheart SRD 2.0",
   "sourceIndex": "https://daggerheartsrd.com/rules/domains/",
-  "status": "v3.0.2 — integrated ability catalog; Domain Affinity automation pending",
+  "status": "v3.0.3 — integrated ability catalog with automatic Domain Affinity",
   "notes": [
     "Includes only cards classified as Ability in the ten SRD 2.0 domains. Spells and grimoires remain in their existing catalogs.",
     "Level and recallCost reproduce the original card metadata. Tier is derived from the original Daggerheart level.",
     "Use source links for full original effects, Hope/Stress requirements, cooldowns and triggers. This catalog does not classify every effect as active/passive/reactive.",
-    "No Mana or individual mastery XP for abilities. The loadout rules below are implemented; Domain Affinity calculation and enforcement remain pending.",
+    "No Mana or individual mastery XP for abilities. The loadout rules below are implemented; Domain Affinity is calculated automatically; card effects are applied manually at the table.",
     "Permanent-vault and forced-vault effects retain their special handling; the approved permanent-benefit claim procedure is documented below."
   ],
   "homebrewRules": {
@@ -51,7 +51,13 @@
       ],
       "requiredPoints": 4,
       "domainTouchedCountsItself": true,
-      "requiresDomainTouchedEquipped": true
+      "requiresDomainTouchedEquipped": true,
+      "allowEquipBelowRequirement": true,
+      "effectActiveOnlyWhenRequirementMet": true,
+      "claimedAbilitiesContribute": false,
+      "vaultedAbilitiesContribute": false,
+      "customSpellsWithoutCatalogDomainContribute": false,
+      "derivedFromCurrentState": true
     },
     "permanentBenefitClaims": {
       "requiresEquippingWithAvailableWeightedSlots": true,
