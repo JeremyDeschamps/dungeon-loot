@@ -49,12 +49,20 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
 | [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, level-weighted slot rules, automatic Domain Affinity and permanent-benefit claim rules |
+| [ability-discovery-tags.json](data/ability-discovery-tags.json) | Canonical behaviour and archetype tags, definitions and search aliases |
+| [ability-discovery.json](data/ability-discovery.json) | Discovery classifications and triggers for all 92 abilities |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.1.1 — Ability Discovery metadata (data-only)
+
+- Classified all 92 Ability cards with natural, specialized or reward-only acquisition, discovery triggers and difficulty, behaviour tags and archetype tags.
+- Added a centralized registry of 96 canonical behaviour tags and 22 archetype tags, including search aliases. Reuse stable IDs; aliases are not separate tags.
+- Metadata only: no runtime UI changes, no automatic learning, and no modifications to existing ability or spell mechanics. The standalone terminal remains v3.1 until the discovery interface is released.
 
 ### v3.1 — Ability Box (stable)
 

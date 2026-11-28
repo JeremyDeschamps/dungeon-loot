@@ -1,0 +1,1293 @@
+{
+  "schemaVersion": 1,
+  "status": "v3.1.1 — approved canonical discovery tag registry",
+  "baseCommit": "72357d3ff9a560b863303ad4ff219a1c7586a505",
+  "notes": [
+    "Stable lowercase kebab-case IDs are the only values stored in ability classifications. Labels and aliases are for search and display.",
+    "Reuse an existing ID whenever its definition fits. Add a new ID only for a distinct observable concept. Aliases are not tags. Categories are UI groupings, not exclusive classifications.",
+    "Related but distinct tags can coexist (e.g. knockback is a specific form of forced movement; protect-ally is a goal, intercept is a method).",
+    "Behaviour tags describe discovery actions; archetype tags describe likely playstyles, not classes or restrictions. Counts include reward-only cards."
+  ],
+  "behaviourTags": [
+    {
+      "id": "heavy-strike",
+      "label": "Heavy strike",
+      "category": "Offense",
+      "description": "Deliver an exceptionally powerful blow.",
+      "aliases": [
+        "hard hit",
+        "powerful attack",
+        "crushing blow",
+        "forceful blow",
+        "heavy attack"
+      ],
+      "abilityCount": 16
+    },
+    {
+      "id": "melee",
+      "label": "Melee",
+      "category": "Offense",
+      "description": "Fight at close quarters.",
+      "aliases": [
+        "close combat",
+        "hand-to-hand",
+        "close range"
+      ],
+      "abilityCount": 21
+    },
+    {
+      "id": "weapon-mastery",
+      "label": "Weapon mastery",
+      "category": "Offense",
+      "description": "Demonstrate practiced control of a weapon or fighting technique.",
+      "aliases": [
+        "weapon skill",
+        "swordsmanship",
+        "martial mastery"
+      ],
+      "abilityCount": 16
+    },
+    {
+      "id": "precision",
+      "label": "Precision",
+      "category": "Offense",
+      "description": "Aim or time an action with exceptional accuracy.",
+      "aliases": [
+        "accurate strike",
+        "precise attack",
+        "accuracy"
+      ],
+      "abilityCount": 13
+    },
+    {
+      "id": "critical-hit",
+      "label": "Critical hit",
+      "category": "Offense",
+      "description": "Land a remarkable critical success on an attack.",
+      "aliases": [
+        "crit",
+        "critical strike",
+        "critical success"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "multi-target",
+      "label": "Multi target",
+      "category": "Offense",
+      "description": "Threaten or affect several creatures with one coordinated action.",
+      "aliases": [
+        "area attack",
+        "aoe",
+        "sweeping attack",
+        "multiple targets"
+      ],
+      "abilityCount": 6
+    },
+    {
+      "id": "single-target",
+      "label": "Single target",
+      "category": "Offense",
+      "description": "Concentrate effort on one particular opponent.",
+      "aliases": [
+        "focused attack",
+        "focus fire"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "finisher",
+      "label": "Finisher",
+      "category": "Offense",
+      "description": "Deliver a decisive final attack or defeat a threatening foe.",
+      "aliases": [
+        "finishing blow",
+        "final strike",
+        "execution"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "aggression",
+      "label": "Aggression",
+      "category": "Offense",
+      "description": "Apply sustained offensive pressure.",
+      "aliases": [
+        "aggressive attack",
+        "relentless offense"
+      ],
+      "abilityCount": 6
+    },
+    {
+      "id": "counterattack",
+      "label": "Counterattack",
+      "category": "Offense",
+      "description": "Exploit an opening immediately after an enemy action.",
+      "aliases": [
+        "riposte",
+        "retaliation",
+        "counterstrike"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "momentum",
+      "label": "Momentum",
+      "category": "Offense",
+      "description": "Carry the advantage of a successful action into the next.",
+      "aliases": [
+        "combat flow",
+        "follow through"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "signature-technique",
+      "label": "Signature technique",
+      "category": "Offense",
+      "description": "Develop a distinctive recurring personal maneuver.",
+      "aliases": [
+        "signature move",
+        "special move"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "protect-ally",
+      "label": "Protect ally",
+      "category": "Defense",
+      "description": "Keep a companion safe from danger.",
+      "aliases": [
+        "defend ally",
+        "save teammate",
+        "guard ally",
+        "bodyguard"
+      ],
+      "abilityCount": 7
+    },
+    {
+      "id": "intercept",
+      "label": "Intercept",
+      "category": "Defense",
+      "description": "Personally step into an incoming threat meant for another.",
+      "aliases": [
+        "take the hit",
+        "body block",
+        "shield ally"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "block",
+      "label": "Block",
+      "category": "Defense",
+      "description": "Stop or reduce a blow with a defensive maneuver.",
+      "aliases": [
+        "parry",
+        "guard",
+        "brace"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "armor",
+      "label": "Armor",
+      "category": "Defense",
+      "description": "Use worn armor deliberately to withstand attacks.",
+      "aliases": [
+        "armour",
+        "armor use",
+        "armored defense"
+      ],
+      "abilityCount": 6
+    },
+    {
+      "id": "unarmored",
+      "label": "Unarmored",
+      "category": "Defense",
+      "description": "Fight without equipped armor.",
+      "aliases": [
+        "bare bones",
+        "no armor",
+        "unarmoured"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "endure-damage",
+      "label": "Endure damage",
+      "category": "Defense",
+      "description": "Withstand a substantial incoming injury or attack.",
+      "aliases": [
+        "tank damage",
+        "absorb hit",
+        "take damage"
+      ],
+      "abilityCount": 14
+    },
+    {
+      "id": "dodge",
+      "label": "Dodge",
+      "category": "Defense",
+      "description": "Avoid an incoming attack through evasive action.",
+      "aliases": [
+        "evade",
+        "sidestep",
+        "avoid hit"
+      ],
+      "abilityCount": 9
+    },
+    {
+      "id": "ranged-defense",
+      "label": "Ranged defense",
+      "category": "Defense",
+      "description": "Avoid or counter a threat coming from a distance.",
+      "aliases": [
+        "projectile defense",
+        "arrow dodge"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "condition-resistance",
+      "label": "Condition resistance",
+      "category": "Defense",
+      "description": "Resist or overcome an imposed impairment.",
+      "aliases": [
+        "resist condition",
+        "shake off",
+        "break condition"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "redirect",
+      "label": "Redirect",
+      "category": "Defense",
+      "description": "Turn an incoming threat toward another target.",
+      "aliases": [
+        "deflect",
+        "turn attack back"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "mobility",
+      "label": "Mobility",
+      "category": "Mobility",
+      "description": "Use movement creatively to accomplish an objective.",
+      "aliases": [
+        "movement",
+        "maneuverability"
+      ],
+      "abilityCount": 6
+    },
+    {
+      "id": "sprint",
+      "label": "Sprint",
+      "category": "Mobility",
+      "description": "Cover ground quickly in a consequential situation.",
+      "aliases": [
+        "dash",
+        "run",
+        "rapid movement"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "charge",
+      "label": "Charge",
+      "category": "Mobility",
+      "description": "Advance rapidly into an offensive engagement.",
+      "aliases": [
+        "rush enemy",
+        "charging attack"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "agility",
+      "label": "Agility",
+      "category": "Mobility",
+      "description": "Demonstrate bodily dexterity or nimble movement.",
+      "aliases": [
+        "nimble",
+        "quick feet",
+        "physical dexterity"
+      ],
+      "abilityCount": 7
+    },
+    {
+      "id": "acrobatic",
+      "label": "Acrobatic",
+      "category": "Mobility",
+      "description": "Use leaps, flips or unusual athletic movement.",
+      "aliases": [
+        "acrobatics",
+        "jump",
+        "vault",
+        "leap"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "escape",
+      "label": "Escape",
+      "category": "Mobility",
+      "description": "Get out of a dangerous position or confinement.",
+      "aliases": [
+        "retreat",
+        "disengage",
+        "break away"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "positioning",
+      "label": "Positioning",
+      "category": "Mobility",
+      "description": "Choose a location that creates a meaningful advantage.",
+      "aliases": [
+        "footwork",
+        "flanking",
+        "reposition"
+      ],
+      "abilityCount": 15
+    },
+    {
+      "id": "knockback",
+      "label": "Knockback",
+      "category": "Control",
+      "description": "Push or launch a creature away with physical force.",
+      "aliases": [
+        "push",
+        "shove",
+        "knock back",
+        "launch enemy"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "forced-movement",
+      "label": "Forced movement",
+      "category": "Control",
+      "description": "Move an unwilling creature to a different location.",
+      "aliases": [
+        "pull enemy",
+        "drag enemy",
+        "displace",
+        "forced reposition"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "grapple",
+      "label": "Grapple",
+      "category": "Control",
+      "description": "Seize or physically hold an opponent.",
+      "aliases": [
+        "grab",
+        "wrestle",
+        "grappling"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "restrain",
+      "label": "Restrain",
+      "category": "Control",
+      "description": "Prevent a creature from moving freely.",
+      "aliases": [
+        "pin",
+        "immobilize",
+        "hold in place"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "disable",
+      "label": "Disable",
+      "category": "Control",
+      "description": "Interrupt or prevent a creature from acting effectively.",
+      "aliases": [
+        "incapacitate",
+        "neutralize",
+        "interrupt"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "battlefield-control",
+      "label": "Battlefield control",
+      "category": "Control",
+      "description": "Shape enemy movement, access, or engagement across a battlefield.",
+      "aliases": [
+        "zone control",
+        "area denial",
+        "crowd control"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "taunt",
+      "label": "Taunt",
+      "category": "Control",
+      "description": "Use a challenge or insult to direct hostility toward the crawler.",
+      "aliases": [
+        "goad",
+        "draw aggro",
+        "challenge enemy"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "provoke",
+      "label": "Provoke",
+      "category": "Control",
+      "description": "Elicit a reaction that creates a useful opening.",
+      "aliases": [
+        "bait",
+        "incite",
+        "antagonize"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "planning",
+      "label": "Planning",
+      "category": "Tactics",
+      "description": "Prepare a purposeful course of action before committing.",
+      "aliases": [
+        "strategy",
+        "prepare",
+        "plan"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "anticipation",
+      "label": "Anticipation",
+      "category": "Tactics",
+      "description": "Predict an impending action or danger.",
+      "aliases": [
+        "read attack",
+        "foresight",
+        "predict"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "exploit-weakness",
+      "label": "Exploit weakness",
+      "category": "Tactics",
+      "description": "Identify and capitalize on a vulnerability.",
+      "aliases": [
+        "weak point",
+        "exploit opening",
+        "weakness"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "observe",
+      "label": "Observe",
+      "category": "Tactics",
+      "description": "Deliberately study a creature or situation.",
+      "aliases": [
+        "study enemy",
+        "watch",
+        "analyze"
+      ],
+      "abilityCount": 6
+    },
+    {
+      "id": "awareness",
+      "label": "Awareness",
+      "category": "Tactics",
+      "description": "Notice relevant signs of danger or opportunity.",
+      "aliases": [
+        "perception",
+        "alertness",
+        "spot threat"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "investigate",
+      "label": "Investigate",
+      "category": "Tactics",
+      "description": "Gather evidence to answer a consequential question.",
+      "aliases": [
+        "investigation",
+        "clues",
+        "search evidence"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "improvise",
+      "label": "Improvise",
+      "category": "Tactics",
+      "description": "Invent an effective unexpected solution with available means.",
+      "aliases": [
+        "creative action",
+        "ingenuity",
+        "improvisation"
+      ],
+      "abilityCount": 11
+    },
+    {
+      "id": "adaptation",
+      "label": "Adaptation",
+      "category": "Tactics",
+      "description": "Change approach in response to setbacks or circumstances.",
+      "aliases": [
+        "adapt",
+        "adjust",
+        "change tactics"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "teamwork",
+      "label": "Teamwork",
+      "category": "Tactics",
+      "description": "Cooperate with companions to accomplish a shared objective.",
+      "aliases": [
+        "cooperation",
+        "collaboration",
+        "team play"
+      ],
+      "abilityCount": 14
+    },
+    {
+      "id": "coordination",
+      "label": "Coordination",
+      "category": "Tactics",
+      "description": "Synchronize actions with others for a tactical result.",
+      "aliases": [
+        "combo",
+        "tag team",
+        "coordinated attack"
+      ],
+      "abilityCount": 6
+    },
+    {
+      "id": "assist-ally",
+      "label": "Assist ally",
+      "category": "Tactics",
+      "description": "Directly help another crawler succeed at a task.",
+      "aliases": [
+        "help ally",
+        "aid teammate",
+        "assist companion"
+      ],
+      "abilityCount": 11
+    },
+    {
+      "id": "near-death",
+      "label": "Near death",
+      "category": "Survival",
+      "description": "Survive a genuine life-threatening ordeal.",
+      "aliases": [
+        "almost died",
+        "critical injury",
+        "death's door"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "endurance",
+      "label": "Endurance",
+      "category": "Survival",
+      "description": "Persist through sustained physical hardship.",
+      "aliases": [
+        "stamina",
+        "conditioning",
+        "physical resilience"
+      ],
+      "abilityCount": 13
+    },
+    {
+      "id": "determination",
+      "label": "Determination",
+      "category": "Survival",
+      "description": "Continue pursuing an objective despite adversity.",
+      "aliases": [
+        "willpower",
+        "perseverance",
+        "resolve"
+      ],
+      "abilityCount": 19
+    },
+    {
+      "id": "comeback",
+      "label": "Comeback",
+      "category": "Survival",
+      "description": "Recover from a meaningful setback and reverse the situation.",
+      "aliases": [
+        "bounce back",
+        "turnaround",
+        "second chance"
+      ],
+      "abilityCount": 13
+    },
+    {
+      "id": "recovery",
+      "label": "Recovery",
+      "category": "Survival",
+      "description": "Regain physical or mental functioning after hardship.",
+      "aliases": [
+        "recover",
+        "recuperate",
+        "restore stamina"
+      ],
+      "abilityCount": 12
+    },
+    {
+      "id": "rest",
+      "label": "Rest",
+      "category": "Survival",
+      "description": "Use downtime or a rest deliberately to recover or prepare.",
+      "aliases": [
+        "downtime",
+        "camp",
+        "short rest",
+        "long rest"
+      ],
+      "abilityCount": 4
+    },
+    {
+      "id": "risk-taking",
+      "label": "Risk taking",
+      "category": "Survival",
+      "description": "Accept meaningful personal risk to achieve a goal.",
+      "aliases": [
+        "reckless action",
+        "sacrifice",
+        "daring"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "resource-management",
+      "label": "Resource management",
+      "category": "Survival",
+      "description": "Handle limited supplies or mechanical resources intelligently.",
+      "aliases": [
+        "manage resources",
+        "conserve",
+        "resource tradeoff"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "stress",
+      "label": "Stress",
+      "category": "Survival",
+      "description": "Manage or leverage mental or physical strain.",
+      "aliases": [
+        "strain",
+        "stress management",
+        "pressure"
+      ],
+      "abilityCount": 13
+    },
+    {
+      "id": "strength",
+      "label": "Strength",
+      "category": "Survival",
+      "description": "Apply exceptional physical strength.",
+      "aliases": [
+        "muscle",
+        "brute strength",
+        "raw power"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "social",
+      "label": "Social",
+      "category": "Social",
+      "description": "Navigate consequential interpersonal interactions.",
+      "aliases": [
+        "interaction",
+        "conversation",
+        "social encounter"
+      ],
+      "abilityCount": 7
+    },
+    {
+      "id": "persuade",
+      "label": "Persuade",
+      "category": "Social",
+      "description": "Convince a creature through argument or appeal.",
+      "aliases": [
+        "persuasion",
+        "convince",
+        "sway"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "deceive",
+      "label": "Deceive",
+      "category": "Social",
+      "description": "Mislead a creature through false information or trickery.",
+      "aliases": [
+        "lie",
+        "bluff",
+        "deception",
+        "trick"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "intimidate",
+      "label": "Intimidate",
+      "category": "Social",
+      "description": "Influence a creature through an imposing threat or presence.",
+      "aliases": [
+        "intimidation",
+        "menace",
+        "scare"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "negotiate",
+      "label": "Negotiate",
+      "category": "Social",
+      "description": "Reach an agreement or bargain with another party.",
+      "aliases": [
+        "bargain",
+        "diplomacy",
+        "deal"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "deescalate",
+      "label": "Deescalate",
+      "category": "Social",
+      "description": "Reduce hostility and prevent conflict from escalating.",
+      "aliases": [
+        "de-escalate",
+        "calm conflict",
+        "peaceful resolution"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "encourage-ally",
+      "label": "Encourage ally",
+      "category": "Social",
+      "description": "Build a companion's confidence or resolve.",
+      "aliases": [
+        "inspire",
+        "rally",
+        "encourage",
+        "pep talk"
+      ],
+      "abilityCount": 10
+    },
+    {
+      "id": "comfort-ally",
+      "label": "Comfort ally",
+      "category": "Social",
+      "description": "Offer emotional care during hardship or failure.",
+      "aliases": [
+        "console",
+        "comfort",
+        "soothe",
+        "reassure"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "morale",
+      "label": "Morale",
+      "category": "Social",
+      "description": "Improve the fighting spirit of a group.",
+      "aliases": [
+        "boost morale",
+        "team spirit"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "leadership",
+      "label": "Leadership",
+      "category": "Social",
+      "description": "Guide a group toward a shared goal by example or direction.",
+      "aliases": [
+        "lead",
+        "command",
+        "lead by example"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "bonding",
+      "label": "Bonding",
+      "category": "Social",
+      "description": "Build a lasting connection through trust and shared experience.",
+      "aliases": [
+        "bond",
+        "friendship",
+        "trust"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "performance",
+      "label": "Performance",
+      "category": "Social",
+      "description": "Use a memorable display or public performance.",
+      "aliases": [
+        "perform",
+        "showmanship",
+        "entertain"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "reputation",
+      "label": "Reputation",
+      "category": "Social",
+      "description": "Build or exploit recognition for past deeds.",
+      "aliases": [
+        "fame",
+        "notoriety",
+        "renown"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "communication",
+      "label": "Communication",
+      "category": "Social",
+      "description": "Exchange meaningful information with another being.",
+      "aliases": [
+        "communicate",
+        "dialogue"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "empathy",
+      "label": "Empathy",
+      "category": "Social",
+      "description": "Understand and respond to another being's feelings or needs.",
+      "aliases": [
+        "compassion",
+        "emotional insight"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "heal-ally",
+      "label": "Heal ally",
+      "category": "Support",
+      "description": "Help an injured companion regain health.",
+      "aliases": [
+        "heal",
+        "tend wounds",
+        "first aid",
+        "medical care"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "stealth",
+      "label": "Stealth",
+      "category": "Exploration",
+      "description": "Act without attracting notice.",
+      "aliases": [
+        "sneak",
+        "hide",
+        "move unseen"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "infiltration",
+      "label": "Infiltration",
+      "category": "Exploration",
+      "description": "Enter or navigate a guarded area without detection or permission.",
+      "aliases": [
+        "sneak in",
+        "penetrate defenses"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "ambush",
+      "label": "Ambush",
+      "category": "Exploration",
+      "description": "Exploit surprise to gain the initiative against a threat.",
+      "aliases": [
+        "surprise attack",
+        "catch off guard"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "darkness",
+      "label": "Darkness",
+      "category": "Exploration",
+      "description": "Use low light or darkness as a tactical resource.",
+      "aliases": [
+        "shadow",
+        "low light",
+        "night"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "disguise",
+      "label": "Disguise",
+      "category": "Exploration",
+      "description": "Adopt a false appearance or identity.",
+      "aliases": [
+        "impersonate",
+        "masquerade"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "lockpick",
+      "label": "Lockpick",
+      "category": "Exploration",
+      "description": "Bypass a mundane lock through skill.",
+      "aliases": [
+        "pick lock",
+        "lockpicking"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "trap-disarm",
+      "label": "Trap disarm",
+      "category": "Exploration",
+      "description": "Disable or safely bypass a mundane trap.",
+      "aliases": [
+        "disarm trap",
+        "trap handling"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "steal",
+      "label": "Steal",
+      "category": "Exploration",
+      "description": "Retrieve an item without its owner's consent.",
+      "aliases": [
+        "pickpocket",
+        "theft",
+        "sleight of hand"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "tracking",
+      "label": "Tracking",
+      "category": "Exploration",
+      "description": "Follow signs of a creature's passage.",
+      "aliases": [
+        "track",
+        "trail",
+        "footprints"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "exploration",
+      "label": "Exploration",
+      "category": "Exploration",
+      "description": "Investigate or navigate unfamiliar terrain.",
+      "aliases": [
+        "explore",
+        "discover area"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "nature",
+      "label": "Nature",
+      "category": "Nature",
+      "description": "Interact meaningfully with natural environments or living systems.",
+      "aliases": [
+        "wilderness",
+        "plants",
+        "natural world"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "animal-handling",
+      "label": "Animal handling",
+      "category": "Nature",
+      "description": "Interact with or care for creatures through patient rapport.",
+      "aliases": [
+        "animal care",
+        "tame",
+        "animal empathy"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "forage",
+      "label": "Forage",
+      "category": "Nature",
+      "description": "Find useful supplies in the natural environment.",
+      "aliases": [
+        "gather herbs",
+        "scavenge",
+        "foraging"
+      ],
+      "abilityCount": 1
+    },
+    {
+      "id": "training",
+      "label": "Training",
+      "category": "Specialized",
+      "description": "Practice a technique with purposeful instruction or a structured trial.",
+      "aliases": [
+        "practice",
+        "mentor",
+        "drill"
+      ],
+      "abilityCount": 20
+    },
+    {
+      "id": "study",
+      "label": "Study",
+      "category": "Specialized",
+      "description": "Learn from deliberate research, texts or structured observation.",
+      "aliases": [
+        "research",
+        "read",
+        "learning"
+      ],
+      "abilityCount": 2
+    },
+    {
+      "id": "knowledge",
+      "label": "Knowledge",
+      "category": "Specialized",
+      "description": "Apply acquired factual or technical expertise.",
+      "aliases": [
+        "expertise",
+        "lore",
+        "know-how"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "craft",
+      "label": "Craft",
+      "category": "Specialized",
+      "description": "Create or modify useful equipment or items.",
+      "aliases": [
+        "crafting",
+        "build",
+        "make item"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "repair",
+      "label": "Repair",
+      "category": "Specialized",
+      "description": "Restore damaged equipment to working condition.",
+      "aliases": [
+        "fix",
+        "maintain",
+        "mend equipment"
+      ],
+      "abilityCount": 3
+    },
+    {
+      "id": "spellcasting",
+      "label": "Spellcasting",
+      "category": "Specialized",
+      "description": "Use magical techniques to resolve a consequential challenge.",
+      "aliases": [
+        "cast spell",
+        "magic use",
+        "spell cast"
+      ],
+      "abilityCount": 8
+    },
+    {
+      "id": "magical-exposure",
+      "label": "Magical exposure",
+      "category": "Specialized",
+      "description": "Experience or interact with a significant supernatural phenomenon.",
+      "aliases": [
+        "magic exposure",
+        "arcane event",
+        "supernatural trial"
+      ],
+      "abilityCount": 5
+    },
+    {
+      "id": "domain-affinity",
+      "label": "Domain affinity",
+      "category": "Specialized",
+      "description": "Demonstrate sustained mastery of a coherent domain of techniques.",
+      "aliases": [
+        "domain mastery",
+        "domain resonance"
+      ],
+      "abilityCount": 11
+    },
+    {
+      "id": "fear",
+      "label": "Fear",
+      "category": "Specialized",
+      "description": "Confront or channel supernatural fear or dread.",
+      "aliases": [
+        "dread",
+        "terror",
+        "fear magic"
+      ],
+      "abilityCount": 4
+    }
+  ],
+  "archetypeTags": [
+    {
+      "id": "fighter",
+      "label": "Fighter",
+      "description": "Weapon combat and martial versatility.",
+      "abilityCount": 37
+    },
+    {
+      "id": "bruiser",
+      "label": "Bruiser",
+      "description": "Heavy damage and physical pressure.",
+      "abilityCount": 29
+    },
+    {
+      "id": "tank",
+      "label": "Tank",
+      "description": "Personal durability and damage mitigation.",
+      "abilityCount": 21
+    },
+    {
+      "id": "guardian",
+      "label": "Guardian",
+      "description": "Protect allies and hold defensive positions.",
+      "abilityCount": 13
+    },
+    {
+      "id": "skirmisher",
+      "label": "Skirmisher",
+      "description": "Mobile combat and quick repositioning.",
+      "abilityCount": 16
+    },
+    {
+      "id": "scout",
+      "label": "Scout",
+      "description": "Reconnaissance and awareness.",
+      "abilityCount": 12
+    },
+    {
+      "id": "hunter",
+      "label": "Hunter",
+      "description": "Track, study and exploit specific prey.",
+      "abilityCount": 6
+    },
+    {
+      "id": "assassin",
+      "label": "Assassin",
+      "description": "Precision, surprise and decisive strikes.",
+      "abilityCount": 10
+    },
+    {
+      "id": "infiltrator",
+      "label": "Infiltrator",
+      "description": "Stealth, access and covert objectives.",
+      "abilityCount": 6
+    },
+    {
+      "id": "trickster",
+      "label": "Trickster",
+      "description": "Misdirection and disruptive creativity.",
+      "abilityCount": 7
+    },
+    {
+      "id": "controller",
+      "label": "Controller",
+      "description": "Manipulate enemy actions or battlefield positions.",
+      "abilityCount": 11
+    },
+    {
+      "id": "tactician",
+      "label": "Tactician",
+      "description": "Planning and coordinated combat.",
+      "abilityCount": 13
+    },
+    {
+      "id": "leader",
+      "label": "Leader",
+      "description": "Inspire and direct a group.",
+      "abilityCount": 13
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "description": "Help companions succeed and recover.",
+      "abilityCount": 18
+    },
+    {
+      "id": "medic",
+      "label": "Medic",
+      "description": "Care for injuries and restore health.",
+      "abilityCount": 9
+    },
+    {
+      "id": "diplomat",
+      "label": "Diplomat",
+      "description": "Resolve or influence social encounters.",
+      "abilityCount": 9
+    },
+    {
+      "id": "survivor",
+      "label": "Survivor",
+      "description": "Endurance and resourcefulness under pressure.",
+      "abilityCount": 10
+    },
+    {
+      "id": "naturalist",
+      "label": "Naturalist",
+      "description": "Wilderness, animals and primal techniques.",
+      "abilityCount": 4
+    },
+    {
+      "id": "mage",
+      "label": "Mage",
+      "description": "Spellcasting and magical abilities.",
+      "abilityCount": 11
+    },
+    {
+      "id": "occultist",
+      "label": "Occultist",
+      "description": "Fear, shadow and supernatural bargains.",
+      "abilityCount": 4
+    },
+    {
+      "id": "scholar",
+      "label": "Scholar",
+      "description": "Research, knowledge and magical theory.",
+      "abilityCount": 5
+    },
+    {
+      "id": "specialist",
+      "label": "Specialist",
+      "description": "Master specific practical skills or crafts.",
+      "abilityCount": 3
+    }
+  ]
+}

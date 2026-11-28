@@ -1,0 +1,2098 @@
+{
+  "schemaVersion": 1,
+  "status": "v3.1.1 — approved ability discovery metadata; interface not yet implemented",
+  "baseCommit": "72357d3ff9a560b863303ad4ff219a1c7586a505",
+  "tagRegistry": "ability-discovery-tags.json",
+  "catalogCount": 92,
+  "classifiedCount": 92,
+  "notes": [
+    "Homebrew discovery suggestions inspired by original SRD effects, not official prerequisites.",
+    "All abilities remain eligible for Ability Boxes. No automatic unlocks, farming or progress counters.",
+    "Natural and specialized suggestions exclude already-known abilities; reward-only excluded from ordinary behaviour results. DM always chooses.",
+    "Learning and equipping remain independent; high-level discoveries may be vaulted. Existing slot, affinity, recall and permanent-benefit rules unchanged.",
+    "Archetype tags are provisional filters, not classes."
+  ],
+  "entries": [
+    {
+      "abilityId": "arcana-arcana-touched",
+      "name": "Arcana-Touched",
+      "domain": "Arcana",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "spellcasting",
+        "magical-exposure",
+        "training",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "mage",
+        "scholar"
+      ],
+      "discoveryTrigger": "Demonstrate sustained Arcana practice and overcome a consequential magical challenge by controlling unstable magic under pressure.",
+      "source": "https://daggerheartsrd.com/domains/arcana/"
+    },
+    {
+      "abilityId": "blade-get-back-up",
+      "name": "Get Back Up",
+      "domain": "Blade",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "endure-damage",
+        "determination",
+        "comeback",
+        "endurance",
+        "stress"
+      ],
+      "archetypeTags": [
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "After a genuinely severe enemy hit, the crawler stays in the fight and takes a meaningful action despite the injury. Do not award for deliberately farming damage.",
+      "source": "https://daggerheartsrd.com/abilities/get-back-up/"
+    },
+    {
+      "abilityId": "blade-not-good-enough",
+      "name": "Not Good Enough",
+      "domain": "Blade",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "weapon-mastery",
+        "improvise",
+        "determination",
+        "adaptation",
+        "precision",
+        "melee"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "After several meaningful encounters, the crawler experiments with timing or technique to turn ineffective weapon strikes into reliable ones.",
+      "source": "https://daggerheartsrd.com/abilities/not-good-enough/"
+    },
+    {
+      "abilityId": "blade-whirlwind",
+      "name": "Whirlwind",
+      "domain": "Blade",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "multi-target",
+        "melee",
+        "improvise",
+        "positioning",
+        "weapon-mastery"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "A creative sweeping attack threatens multiple nearby enemies at once during a real encounter.",
+      "source": "https://daggerheartsrd.com/abilities/whirlwind/"
+    },
+    {
+      "abilityId": "blade-a-soldiers-bond",
+      "name": "A Soldier’s Bond",
+      "domain": "Blade",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "encourage-ally",
+        "teamwork",
+        "bonding",
+        "assist-ally",
+        "morale",
+        "coordination"
+      ],
+      "archetypeTags": [
+        "support",
+        "leader"
+      ],
+      "discoveryTrigger": "The crawler consistently acknowledges companions’ strengths and builds genuine trust through shared hardship.",
+      "source": "https://daggerheartsrd.com/abilities/a-soldiers-bond/"
+    },
+    {
+      "abilityId": "blade-reckless",
+      "name": "Reckless",
+      "domain": "Blade",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "risk-taking",
+        "aggression",
+        "weapon-mastery",
+        "melee",
+        "heavy-strike",
+        "charge"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "The crawler repeatedly commits to dangerous offensive openings at a meaningful personal cost to secure an advantage.",
+      "source": "https://daggerheartsrd.com/abilities/reckless/"
+    },
+    {
+      "abilityId": "blade-scramble",
+      "name": "Scramble",
+      "domain": "Blade",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "dodge",
+        "escape",
+        "positioning",
+        "mobility",
+        "agility",
+        "anticipation",
+        "melee"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "scout"
+      ],
+      "discoveryTrigger": "The crawler narrowly escapes a threatening melee attack through a creative evasive movement and gets out of reach.",
+      "source": "https://daggerheartsrd.com/abilities/scramble/"
+    },
+    {
+      "abilityId": "blade-versatile-fighter",
+      "name": "Versatile Fighter",
+      "domain": "Blade",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "weapon-mastery",
+        "improvise",
+        "heavy-strike",
+        "adaptation",
+        "precision",
+        "melee"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "skirmisher"
+      ],
+      "discoveryTrigger": "The crawler repeatedly adapts unusual weapons or techniques to personal strengths and finds ways to make the strikes more effective.",
+      "source": "https://daggerheartsrd.com/abilities/versatile-fighter/"
+    },
+    {
+      "abilityId": "blade-deadly-focus",
+      "name": "Deadly Focus",
+      "domain": "Blade",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "single-target",
+        "weapon-mastery",
+        "precision",
+        "observe",
+        "exploit-weakness",
+        "planning"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "hunter"
+      ],
+      "discoveryTrigger": "During dangerous encounters, the crawler concentrates on a priority adversary and methodically exploits its weaknesses rather than scattering attacks.",
+      "source": "https://daggerheartsrd.com/abilities/deadly-focus/"
+    },
+    {
+      "abilityId": "blade-fortified-armor",
+      "name": "Fortified Armor",
+      "domain": "Blade",
+      "level": 4,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "armor",
+        "training",
+        "endure-damage",
+        "block",
+        "repair",
+        "endurance"
+      ],
+      "archetypeTags": [
+        "tank",
+        "fighter"
+      ],
+      "discoveryTrigger": "Through genuine armored combat and deliberate practice, the crawler develops a way of bracing or positioning that makes their armor more effective.",
+      "source": "https://daggerheartsrd.com/abilities/fortified-armor/"
+    },
+    {
+      "abilityId": "blade-champions-edge",
+      "name": "Champion’s Edge",
+      "domain": "Blade",
+      "level": 5,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "critical-hit",
+        "heavy-strike",
+        "comeback",
+        "precision",
+        "weapon-mastery",
+        "momentum"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "An extraordinary precision strike turns a losing fight around, creating an opportunity to recover or decisively injure a major threat.",
+      "source": "https://daggerheartsrd.com/abilities/champions-edge/"
+    },
+    {
+      "abilityId": "blade-vitality",
+      "name": "Vitality",
+      "domain": "Blade",
+      "level": 5,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "near-death",
+        "endurance",
+        "recovery",
+        "determination",
+        "endure-damage",
+        "training"
+      ],
+      "archetypeTags": [
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "The crawler survives and recovers from a major involuntary ordeal that demonstrates a lasting increase in physical resilience. Permanent benefits still use the existing equip-and-claim rules.",
+      "source": "https://daggerheartsrd.com/abilities/vitality/"
+    },
+    {
+      "abilityId": "blade-battle-hardened",
+      "name": "Battle-Hardened",
+      "domain": "Blade",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "near-death",
+        "determination",
+        "comeback",
+        "endure-damage",
+        "endurance",
+        "recovery"
+      ],
+      "archetypeTags": [
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "The crawler genuinely approaches death in a consequential encounter and survives through extraordinary resolve or assistance. Never reward intentional death farming.",
+      "source": "https://daggerheartsrd.com/abilities/battle-hardened/"
+    },
+    {
+      "abilityId": "blade-rage-up",
+      "name": "Rage Up",
+      "domain": "Blade",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "heavy-strike",
+        "aggression",
+        "risk-taking",
+        "strength",
+        "melee",
+        "stress"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter"
+      ],
+      "discoveryTrigger": "The crawler repeatedly channels physical effort or anger into exceptionally forceful attacks at a meaningful cost.",
+      "source": "https://daggerheartsrd.com/abilities/rage-up/"
+    },
+    {
+      "abilityId": "blade-blade-touched",
+      "name": "Blade-Touched",
+      "domain": "Blade",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "weapon-mastery",
+        "domain-affinity",
+        "training",
+        "precision",
+        "melee",
+        "heavy-strike"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Recognize sustained mastery of several Blade techniques during a defining combat achievement or dedicated training milestone. Discovery does not bypass the four-affinity activation rule.",
+      "source": "https://daggerheartsrd.com/abilities/blade-touched/"
+    },
+    {
+      "abilityId": "blade-glancing-blow",
+      "name": "Glancing Blow",
+      "domain": "Blade",
+      "level": 7,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "weapon-mastery",
+        "precision",
+        "improvise",
+        "adaptation",
+        "determination",
+        "comeback"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "skirmisher"
+      ],
+      "discoveryTrigger": "The crawler repeatedly converts narrowly missed attacks into useful pressure through adaptation, positioning or clever follow-through.",
+      "source": "https://daggerheartsrd.com/abilities/glancing-blow/"
+    },
+    {
+      "abilityId": "blade-battle-cry",
+      "name": "Battle Cry",
+      "domain": "Blade",
+      "level": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "encourage-ally",
+        "leadership",
+        "comeback",
+        "morale",
+        "teamwork",
+        "coordination"
+      ],
+      "archetypeTags": [
+        "leader",
+        "support",
+        "fighter"
+      ],
+      "discoveryTrigger": "A rallying call while personally charging into serious danger inspires the entire party to reverse a desperate situation.",
+      "source": "https://daggerheartsrd.com/abilities/battle-cry/"
+    },
+    {
+      "abilityId": "blade-frenzy",
+      "name": "Frenzy",
+      "domain": "Blade",
+      "level": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "aggression",
+        "risk-taking",
+        "endurance",
+        "heavy-strike",
+        "melee",
+        "stress"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter"
+      ],
+      "discoveryTrigger": "During a major encounter, the crawler maintains an overwhelming offensive momentum while abandoning defensive opportunities, despite genuine danger.",
+      "source": "https://daggerheartsrd.com/abilities/frenzy/"
+    },
+    {
+      "abilityId": "blade-gore-and-glory",
+      "name": "Gore and Glory",
+      "domain": "Blade",
+      "level": 9,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "critical-hit",
+        "finisher",
+        "comeback",
+        "momentum",
+        "recovery",
+        "morale"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "In a defining victory against meaningful opposition, the crawler repeatedly turns decisive attacks or enemy defeats into renewed momentum despite exhaustion.",
+      "source": "https://daggerheartsrd.com/abilities/gore-and-glory/"
+    },
+    {
+      "abilityId": "blade-reapers-strike",
+      "name": "Reaper’s Strike",
+      "domain": "Blade",
+      "level": 9,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "precision",
+        "finisher",
+        "training",
+        "exploit-weakness",
+        "weapon-mastery",
+        "single-target"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "hunter"
+      ],
+      "discoveryTrigger": "Master a rare finishing technique through advanced training or a remarkable victory where the crawler identifies and exploits a decisive opening in a formidable enemy.",
+      "source": "https://daggerheartsrd.com/abilities/reapers-strike/"
+    },
+    {
+      "abilityId": "blade-battle-monster",
+      "name": "Battle Monster",
+      "domain": "Blade",
+      "level": 10,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": null,
+      "behaviourTags": [
+        "near-death",
+        "heavy-strike",
+        "endurance",
+        "stress",
+        "risk-taking",
+        "determination"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "tank"
+      ],
+      "discoveryTrigger": "Award through an extraordinary quest, boss reward or Ability Box. Ordinary injury and aggression are not enough to awaken this capstone.",
+      "source": "https://daggerheartsrd.com/abilities/battle-monster/"
+    },
+    {
+      "abilityId": "blade-onslaught",
+      "name": "Onslaught",
+      "domain": "Blade",
+      "level": 10,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heavy-strike",
+        "weapon-mastery",
+        "protect-ally",
+        "multi-target",
+        "aggression",
+        "melee"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "tank"
+      ],
+      "discoveryTrigger": "At a major campaign milestone, the crawler demonstrates consistent overwhelming weapon effectiveness while immediately answering threats to allies. Not awarded for a single high roll.",
+      "source": "https://daggerheartsrd.com/abilities/onslaught/"
+    },
+    {
+      "abilityId": "bone-deft-maneuvers",
+      "name": "Deft Maneuvers",
+      "domain": "Bone",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "sprint",
+        "mobility",
+        "charge",
+        "positioning",
+        "melee"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "fighter",
+        "scout"
+      ],
+      "discoveryTrigger": "Close a dangerous gap with a decisive sprint and immediately capitalize on the new position.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-i-see-it-coming",
+      "name": "I See It Coming",
+      "domain": "Bone",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "dodge",
+        "ranged-defense",
+        "anticipation",
+        "awareness",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "scout",
+        "skirmisher",
+        "tank"
+      ],
+      "discoveryTrigger": "Spot an incoming distant attack in time to evade it through a deliberate reading of the threat.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-untouchable",
+      "name": "Untouchable",
+      "domain": "Bone",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "dodge",
+        "mobility",
+        "agility",
+        "anticipation",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "scout",
+        "assassin"
+      ],
+      "discoveryTrigger": "Consistently avoid credible attacks through agile footwork and intelligent positioning.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-ferocity",
+      "name": "Ferocity",
+      "domain": "Bone",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "aggression",
+        "dodge",
+        "melee",
+        "positioning",
+        "momentum"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "skirmisher",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Develop a habit of pressing successful attacks while moving out of the enemy's immediate retaliation.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-strategic-approach",
+      "name": "Strategic Approach",
+      "domain": "Bone",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "planning",
+        "charge",
+        "positioning",
+        "teamwork",
+        "exploit-weakness"
+      ],
+      "archetypeTags": [
+        "tactician",
+        "fighter",
+        "support"
+      ],
+      "discoveryTrigger": "Plan an opening that turns approach routes and ally positions into a clear advantage in several encounters.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-brace",
+      "name": "Brace",
+      "domain": "Bone",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "armor",
+        "block",
+        "endure-damage",
+        "risk-taking",
+        "determination"
+      ],
+      "archetypeTags": [
+        "tank",
+        "guardian",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Commit to a deliberate armored defense that absorbs a dangerous blow which would otherwise break the crawler's stance.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-tactician",
+      "name": "Tactician",
+      "domain": "Bone",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "teamwork",
+        "planning",
+        "leadership",
+        "assist-ally",
+        "coordination"
+      ],
+      "archetypeTags": [
+        "tactician",
+        "support",
+        "leader"
+      ],
+      "discoveryTrigger": "Repeatedly share useful expertise or coordinate a joint maneuver that lets an ally accomplish something difficult.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-boost",
+      "name": "Boost",
+      "domain": "Bone",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "acrobatic",
+        "teamwork",
+        "charge",
+        "mobility",
+        "improvise",
+        "melee"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "fighter",
+        "tactician"
+      ],
+      "discoveryTrigger": "Use a willing companion as part of a creative leap or assisted maneuver to reach an otherwise difficult target.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-redirect",
+      "name": "Redirect",
+      "domain": "Bone",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "ranged-defense",
+        "dodge",
+        "redirect",
+        "positioning",
+        "improvise",
+        "anticipation"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "tactician",
+        "guardian"
+      ],
+      "discoveryTrigger": "Turn an incoming ranged threat against an enemy through clever positioning or deliberate deflection during a real fight.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-know-thy-enemy",
+      "name": "Know Thy Enemy",
+      "domain": "Bone",
+      "level": 5,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "observe",
+        "exploit-weakness",
+        "planning",
+        "investigate",
+        "knowledge",
+        "anticipation"
+      ],
+      "archetypeTags": [
+        "tactician",
+        "hunter",
+        "scholar",
+        "scout"
+      ],
+      "discoveryTrigger": "Study an unfamiliar adversary's behavior across a meaningful encounter and uncover a weakness that changes the party's plan.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-signature-move",
+      "name": "Signature Move",
+      "domain": "Bone",
+      "level": 5,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "weapon-mastery",
+        "signature-technique",
+        "improvise",
+        "determination",
+        "precision"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "skirmisher",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Develop a distinctive named combat maneuver and make it a reliable part of the crawler's fighting identity.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-rapid-riposte",
+      "name": "Rapid Riposte",
+      "domain": "Bone",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "counterattack",
+        "dodge",
+        "melee",
+        "anticipation",
+        "precision"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "skirmisher",
+        "assassin"
+      ],
+      "discoveryTrigger": "Repeatedly capitalize on genuine openings immediately after an enemy misses at close quarters.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-recovery",
+      "name": "Recovery",
+      "domain": "Bone",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "recovery",
+        "rest",
+        "resource-management",
+        "assist-ally",
+        "endurance"
+      ],
+      "archetypeTags": [
+        "support",
+        "medic",
+        "survivor"
+      ],
+      "discoveryTrigger": "Discover a reliable recovery routine during pressured expeditions and use it to help the party stay functional.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-bone-touched",
+      "name": "Bone-Touched",
+      "domain": "Bone",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "training",
+        "agility",
+        "dodge",
+        "anticipation",
+        "weapon-mastery"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "fighter",
+        "tactician"
+      ],
+      "discoveryTrigger": "Show deep Bone mastery by navigating a defining combat trial through timing, mobility and awareness rather than brute strength.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-cruel-precision",
+      "name": "Cruel Precision",
+      "domain": "Bone",
+      "level": 7,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "precision",
+        "agility",
+        "weapon-mastery",
+        "exploit-weakness",
+        "melee"
+      ],
+      "archetypeTags": [
+        "assassin",
+        "fighter",
+        "skirmisher"
+      ],
+      "discoveryTrigger": "Win a demanding encounter through consistently accurate, agile weapon work against difficult openings.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-breaking-blow",
+      "name": "Breaking Blow",
+      "domain": "Bone",
+      "level": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heavy-strike",
+        "exploit-weakness",
+        "teamwork",
+        "coordination",
+        "single-target"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter",
+        "tactician"
+      ],
+      "discoveryTrigger": "Create a decisive opening against a formidable foe that a subsequent attack by the crawler or an ally can exploit.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-wrangle",
+      "name": "Wrangle",
+      "domain": "Bone",
+      "level": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "grapple",
+        "forced-movement",
+        "positioning",
+        "multi-target",
+        "battlefield-control",
+        "teamwork"
+      ],
+      "archetypeTags": [
+        "controller",
+        "guardian",
+        "tactician"
+      ],
+      "discoveryTrigger": "Reorganize a chaotic battlefield by moving several creatures into positions that materially change the outcome.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-on-the-brink",
+      "name": "On the Brink",
+      "domain": "Bone",
+      "level": 9,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "near-death",
+        "endure-damage",
+        "determination",
+        "endurance",
+        "comeback"
+      ],
+      "archetypeTags": [
+        "survivor",
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Survive a genuinely desperate encounter while critically injured, relying on composure to withstand further pressure.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-splintering-strike",
+      "name": "Splintering Strike",
+      "domain": "Bone",
+      "level": 9,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "multi-target",
+        "precision",
+        "weapon-mastery",
+        "heavy-strike",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "skirmisher",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Master a remarkable attack that allocates force intelligently among several threatening enemies in a decisive battle.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-deathrun",
+      "name": "Deathrun",
+      "domain": "Bone",
+      "level": 10,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "sprint",
+        "mobility",
+        "multi-target",
+        "charge",
+        "melee",
+        "positioning",
+        "agility"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "fighter",
+        "assassin"
+      ],
+      "discoveryTrigger": "Execute a defining high-risk run through hostile territory, striking several enemies without losing momentum.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "bone-swift-step",
+      "name": "Swift Step",
+      "domain": "Bone",
+      "level": 10,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": null,
+      "behaviourTags": [
+        "dodge",
+        "agility",
+        "mobility",
+        "recovery",
+        "anticipation"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "scout",
+        "assassin"
+      ],
+      "discoveryTrigger": "Grant as a capstone training quest or exceptional reward for an established evasive fighter; routine dodging is insufficient.",
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "abilityId": "codex-codex-touched",
+      "name": "Codex-Touched",
+      "domain": "Codex",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "spellcasting",
+        "knowledge",
+        "study",
+        "training",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "mage",
+        "scholar",
+        "tactician"
+      ],
+      "discoveryTrigger": "Master a diverse collection of Codex techniques and solve a demanding magical problem through preparation and adaptation.",
+      "source": "https://daggerheartsrd.com/domains/codex/"
+    },
+    {
+      "abilityId": "dread-dread-touched",
+      "name": "Dread-Touched",
+      "domain": "Dread",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "spellcasting",
+        "fear",
+        "stress",
+        "magical-exposure",
+        "training"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller",
+        "occultist"
+      ],
+      "discoveryTrigger": "Demonstrate disciplined use of Dread magic during a consequential encounter in which fear becomes a resource rather than a liability.",
+      "source": "https://daggerheartsrd.com/domains/dread/"
+    },
+    {
+      "abilityId": "dread-savor-the-anguish",
+      "name": "Savor the Anguish",
+      "domain": "Dread",
+      "level": 9,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heavy-strike",
+        "stress",
+        "recovery",
+        "magical-exposure",
+        "fear",
+        "observe"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "bruiser",
+        "mage"
+      ],
+      "discoveryTrigger": "Develop a profound connection to Dread during a dangerous supernatural encounter involving overwhelming enemy distress.",
+      "source": "https://daggerheartsrd.com/domains/dread/"
+    },
+    {
+      "abilityId": "dread-invoke-torment",
+      "name": "Invoke Torment",
+      "domain": "Dread",
+      "level": 10,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": null,
+      "behaviourTags": [
+        "stress",
+        "exploit-weakness",
+        "finisher",
+        "heavy-strike",
+        "fear"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Reserve for a major Dread-related quest, patron reward or rare card; ordinary intimidation does not unlock this capstone.",
+      "source": "https://daggerheartsrd.com/domains/dread/"
+    },
+    {
+      "abilityId": "grace-deft-deceiver",
+      "name": "Deft Deceiver",
+      "domain": "Grace",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "deceive",
+        "persuade",
+        "improvise",
+        "social",
+        "disguise"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "diplomat",
+        "trickster"
+      ],
+      "discoveryTrigger": "Convince a suspicious NPC of a plausible lie that materially helps the party resolve a risky situation.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-inspirational-words",
+      "name": "Inspirational Words",
+      "domain": "Grace",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "encourage-ally",
+        "assist-ally",
+        "leadership",
+        "morale",
+        "heal-ally",
+        "recovery"
+      ],
+      "archetypeTags": [
+        "support",
+        "leader",
+        "medic",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Use words of encouragement at a genuinely difficult moment to help a companion regain confidence or continue despite hardship.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-troublemaker",
+      "name": "Troublemaker",
+      "domain": "Grace",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "taunt",
+        "provoke",
+        "deceive",
+        "social",
+        "battlefield-control",
+        "stress"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "controller",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Repeatedly draw meaningful reactions from enemies through provocative words that create opportunities for the group.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-soothing-speech",
+      "name": "Soothing Speech",
+      "domain": "Grace",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "comfort-ally",
+        "heal-ally",
+        "rest",
+        "recovery",
+        "assist-ally",
+        "bonding"
+      ],
+      "archetypeTags": [
+        "medic",
+        "support",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Build a practice of comforting wounded companions while caring for them during stressful downtime.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-never-upstaged",
+      "name": "Never Upstaged",
+      "domain": "Grace",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "endure-damage",
+        "counterattack",
+        "comeback",
+        "determination",
+        "heavy-strike"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter",
+        "trickster"
+      ],
+      "discoveryTrigger": "Turn a major setback or painful enemy hit into a dramatic and decisive response in a difficult encounter.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-endless-charisma",
+      "name": "Endless Charisma",
+      "domain": "Grace",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "persuade",
+        "deceive",
+        "social",
+        "negotiate",
+        "performance",
+        "training"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "trickster",
+        "leader"
+      ],
+      "discoveryTrigger": "Show remarkable social versatility by winning over radically different audiences when the stakes are high.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-grace-touched",
+      "name": "Grace-Touched",
+      "domain": "Grace",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "spellcasting",
+        "social",
+        "stress",
+        "training",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "mage",
+        "trickster",
+        "controller"
+      ],
+      "discoveryTrigger": "Demonstrate deep mastery of Grace techniques by changing the course of a difficult confrontation through social or magical influence.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "grace-master-of-the-craft",
+      "name": "Master of the Craft",
+      "domain": "Grace",
+      "level": 9,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "training",
+        "study",
+        "signature-technique",
+        "knowledge",
+        "determination",
+        "craft"
+      ],
+      "archetypeTags": [
+        "scholar",
+        "specialist",
+        "tactician"
+      ],
+      "discoveryTrigger": "Complete a major personal mastery milestone in a defined Experience, validated through a meaningful test or mentor-led challenge.",
+      "source": "https://daggerheartsrd.com/abilities/master-of-the-craft/"
+    },
+    {
+      "abilityId": "grace-notorious",
+      "name": "Notorious",
+      "domain": "Grace",
+      "level": 10,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "reputation",
+        "social",
+        "negotiate",
+        "persuade",
+        "leadership",
+        "performance"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "leader",
+        "trickster"
+      ],
+      "discoveryTrigger": "Earn a lasting dungeon-wide reputation through multiple remarkable public deeds, then leverage that recognition in a meaningful negotiation.",
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "abilityId": "midnight-pick-and-pull",
+      "name": "Pick and Pull",
+      "domain": "Midnight",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "lockpick",
+        "trap-disarm",
+        "steal",
+        "stealth",
+        "improvise",
+        "precision"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "scout",
+        "trickster"
+      ],
+      "discoveryTrigger": "Bypass a genuinely consequential mundane lock or trap, or retrieve a guarded object through clever sleight of hand.",
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "abilityId": "midnight-chokehold",
+      "name": "Chokehold",
+      "domain": "Midnight",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "grapple",
+        "restrain",
+        "stealth",
+        "melee",
+        "disable"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "assassin",
+        "controller"
+      ],
+      "discoveryTrigger": "Use controlled close-quarters restraint to neutralize a dangerous foe or interrupt their actions without relying on a weapon strike alone.",
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "abilityId": "midnight-stealth-expertise",
+      "name": "Stealth Expertise",
+      "domain": "Midnight",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "stealth",
+        "infiltration",
+        "assist-ally",
+        "awareness",
+        "positioning",
+        "teamwork"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "scout",
+        "assassin"
+      ],
+      "discoveryTrigger": "Guide yourself and companions through multiple dangerous areas unnoticed by reading patrols and correcting mistakes.",
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "abilityId": "midnight-midnight-touched",
+      "name": "Midnight-Touched",
+      "domain": "Midnight",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "stealth",
+        "spellcasting",
+        "fear",
+        "training",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "assassin",
+        "mage",
+        "occultist"
+      ],
+      "discoveryTrigger": "Show sustained Midnight mastery in a defining infiltration or shadow-magic challenge under severe pressure.",
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "abilityId": "midnight-shadowhunter",
+      "name": "Shadowhunter",
+      "domain": "Midnight",
+      "level": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "stealth",
+        "ambush",
+        "darkness",
+        "dodge",
+        "positioning",
+        "precision"
+      ],
+      "archetypeTags": [
+        "assassin",
+        "hunter",
+        "infiltrator",
+        "scout"
+      ],
+      "discoveryTrigger": "Defeat a formidable enemy by exploiting low light and movement with exceptional discipline throughout the encounter.",
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "abilityId": "midnight-twilight-toll",
+      "name": "Twilight Toll",
+      "domain": "Midnight",
+      "level": 9,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "observe",
+        "planning",
+        "exploit-weakness",
+        "single-target",
+        "disable",
+        "finisher"
+      ],
+      "archetypeTags": [
+        "assassin",
+        "tactician",
+        "hunter",
+        "controller"
+      ],
+      "discoveryTrigger": "Spend a demanding encounter studying and disrupting one powerful target before executing a decisive prepared strike.",
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "abilityId": "sage-gifted-tracker",
+      "name": "Gifted Tracker",
+      "domain": "Sage",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "tracking",
+        "observe",
+        "awareness",
+        "investigate",
+        "nature",
+        "exploration"
+      ],
+      "archetypeTags": [
+        "scout",
+        "hunter",
+        "survivor"
+      ],
+      "discoveryTrigger": "Follow subtle signs of passage to find a creature or uncover useful information about its route in a consequential situation.",
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "abilityId": "sage-natures-tongue",
+      "name": "Nature’s Tongue",
+      "domain": "Sage",
+      "level": 1,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "animal-handling",
+        "nature",
+        "communication",
+        "observe",
+        "empathy",
+        "training"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "scout",
+        "mage"
+      ],
+      "discoveryTrigger": "Establish meaningful rapport with wild creatures or natural life through patient observation, care and attempts at communication.",
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "abilityId": "sage-forager",
+      "name": "Forager",
+      "domain": "Sage",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "forage",
+        "nature",
+        "exploration",
+        "resource-management",
+        "rest",
+        "craft"
+      ],
+      "archetypeTags": [
+        "survivor",
+        "naturalist",
+        "medic",
+        "support"
+      ],
+      "discoveryTrigger": "Consistently identify useful natural supplies and turn scavenged resources into practical aid during an expedition.",
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "abilityId": "sage-sage-touched",
+      "name": "Sage-Touched",
+      "domain": "Sage",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "nature",
+        "spellcasting",
+        "agility",
+        "training",
+        "awareness"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "mage",
+        "scout"
+      ],
+      "discoveryTrigger": "Demonstrate deep Sage mastery through a consequential challenge solved by combining natural awareness and primal magic.",
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "abilityId": "sage-fane-of-the-wilds",
+      "name": "Fane of the Wilds",
+      "domain": "Sage",
+      "level": 9,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "nature",
+        "spellcasting",
+        "domain-affinity",
+        "training",
+        "magical-exposure",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "mage",
+        "scholar"
+      ],
+      "discoveryTrigger": "Complete a major primal magic trial or safeguard a significant natural site while demonstrating breadth of Sage knowledge.",
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "abilityId": "splendor-reassurance",
+      "name": "Reassurance",
+      "domain": "Splendor",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "encourage-ally",
+        "assist-ally",
+        "comfort-ally",
+        "morale",
+        "teamwork"
+      ],
+      "archetypeTags": [
+        "support",
+        "leader",
+        "medic"
+      ],
+      "discoveryTrigger": "Offer timely help or reassurance that gives a companion a meaningful second chance during a difficult task.",
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "abilityId": "splendor-second-wind",
+      "name": "Second Wind",
+      "domain": "Splendor",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "recovery",
+        "comeback",
+        "encourage-ally",
+        "melee",
+        "determination",
+        "assist-ally"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "support",
+        "medic",
+        "survivor"
+      ],
+      "discoveryTrigger": "Repeatedly regain composure through successful actions in a pressured fight and share that momentum with companions.",
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "abilityId": "splendor-voice-of-reason",
+      "name": "Voice of Reason",
+      "domain": "Splendor",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "deescalate",
+        "persuade",
+        "leadership",
+        "stress",
+        "social",
+        "determination"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "leader",
+        "support"
+      ],
+      "discoveryTrigger": "Defuse a genuinely dangerous confrontation through calm authority, particularly when the crawler is personally under strain.",
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "abilityId": "splendor-splendor-touched",
+      "name": "Splendor-Touched",
+      "domain": "Splendor",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "spellcasting",
+        "protect-ally",
+        "endure-damage",
+        "resource-management",
+        "training"
+      ],
+      "archetypeTags": [
+        "medic",
+        "mage",
+        "guardian"
+      ],
+      "discoveryTrigger": "Show deep Splendor mastery by preserving life through a defining ordeal that demands personal sacrifice and disciplined magic.",
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "abilityId": "valor-bare-bones",
+      "name": "Bare Bones",
+      "domain": "Valor",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "unarmored",
+        "endure-damage",
+        "block",
+        "endurance",
+        "determination"
+      ],
+      "archetypeTags": [
+        "tank",
+        "bruiser",
+        "survivor"
+      ],
+      "discoveryTrigger": "Fight effectively without armor across several credible challenges, relying on conditioning and defensive awareness rather than deliberate damage farming.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-forceful-push",
+      "name": "Forceful Push",
+      "domain": "Valor",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "heavy-strike",
+        "knockback",
+        "forced-movement",
+        "melee",
+        "positioning",
+        "improvise"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter",
+        "controller"
+      ],
+      "discoveryTrigger": "Use a powerful melee strike to displace a dangerous enemy in a way that creates a meaningful tactical advantage.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-i-am-your-shield",
+      "name": "I Am Your Shield",
+      "domain": "Valor",
+      "level": 1,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "protect-ally",
+        "intercept",
+        "block",
+        "armor",
+        "risk-taking",
+        "teamwork"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "support"
+      ],
+      "discoveryTrigger": "Put yourself between a companion and a genuine incoming threat, accepting meaningful personal risk to keep them safe.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-body-basher",
+      "name": "Body Basher",
+      "domain": "Valor",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "heavy-strike",
+        "melee",
+        "strength",
+        "aggression",
+        "weapon-mastery"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter",
+        "tank"
+      ],
+      "discoveryTrigger": "Consistently bring full-body strength into effective close-range strikes against meaningful opposition.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-bold-presence",
+      "name": "Bold Presence",
+      "domain": "Valor",
+      "level": 2,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "intimidate",
+        "persuade",
+        "social",
+        "strength",
+        "condition-resistance",
+        "determination"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "bruiser",
+        "leader"
+      ],
+      "discoveryTrigger": "Use imposing confidence or physical presence to stand firm against a consequential attempt to cow or hinder the crawler.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-critical-inspiration",
+      "name": "Critical Inspiration",
+      "domain": "Valor",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "critical-hit",
+        "encourage-ally",
+        "morale",
+        "teamwork",
+        "melee",
+        "leadership"
+      ],
+      "archetypeTags": [
+        "leader",
+        "fighter",
+        "support"
+      ],
+      "discoveryTrigger": "Develop a pattern of turning outstanding attacks into morale-boosting moments that help companions recover or act confidently.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-lean-on-me",
+      "name": "Lean on Me",
+      "domain": "Valor",
+      "level": 3,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "comfort-ally",
+        "encourage-ally",
+        "assist-ally",
+        "teamwork",
+        "recovery",
+        "bonding"
+      ],
+      "archetypeTags": [
+        "support",
+        "medic",
+        "leader"
+      ],
+      "discoveryTrigger": "Console a companion after a significant failure and help them regain the resolve to continue.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-goad-them-on",
+      "name": "Goad Them on",
+      "domain": "Valor",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "taunt",
+        "provoke",
+        "protect-ally",
+        "battlefield-control",
+        "intimidate",
+        "risk-taking"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "controller"
+      ],
+      "discoveryTrigger": "Deliberately draw a hostile creature's attention away from vulnerable companions at a real tactical cost.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-support-tank",
+      "name": "Support Tank",
+      "domain": "Valor",
+      "level": 4,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "assist-ally",
+        "protect-ally",
+        "teamwork",
+        "coordination",
+        "encourage-ally"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "support",
+        "tactician"
+      ],
+      "discoveryTrigger": "Repeatedly support struggling allies from the front line, intervening at moments when their efforts would otherwise fail.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-armorer",
+      "name": "Armorer",
+      "domain": "Valor",
+      "level": 5,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "armor",
+        "craft",
+        "repair",
+        "rest",
+        "assist-ally",
+        "training"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "specialist",
+        "support"
+      ],
+      "discoveryTrigger": "Learn to maintain defensive equipment under dungeon conditions and complete a substantial repair that keeps the party protected.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-rousing-strike",
+      "name": "Rousing Strike",
+      "domain": "Valor",
+      "level": 5,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "critical-hit",
+        "encourage-ally",
+        "heal-ally",
+        "morale",
+        "comeback",
+        "leadership"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "leader",
+        "medic",
+        "support"
+      ],
+      "discoveryTrigger": "Land a defining strike in a dire battle that visibly rallies and revitalizes companions who were close to giving up.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-inevitable",
+      "name": "Inevitable",
+      "domain": "Valor",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "determination",
+        "comeback",
+        "improvise",
+        "adaptation",
+        "stress"
+      ],
+      "archetypeTags": [
+        "survivor",
+        "fighter",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Repeatedly turn meaningful failures into improved subsequent attempts rather than repeating an ineffective action unchanged.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-rise-up",
+      "name": "Rise Up",
+      "domain": "Valor",
+      "level": 6,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "endure-damage",
+        "comeback",
+        "recovery",
+        "determination",
+        "stress",
+        "endurance"
+      ],
+      "archetypeTags": [
+        "tank",
+        "bruiser",
+        "survivor"
+      ],
+      "discoveryTrigger": "Overcome a punishing encounter by maintaining focus and finding renewed resolve after taking serious damage.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-shrug-it-off",
+      "name": "Shrug It Off",
+      "domain": "Valor",
+      "level": 7,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "block",
+        "endure-damage",
+        "condition-resistance",
+        "endurance",
+        "determination"
+      ],
+      "archetypeTags": [
+        "tank",
+        "guardian",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Weather an extraordinary threat through trained composure and physical resilience when ordinary defenses are inadequate.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-valor-touched",
+      "name": "Valor-Touched",
+      "domain": "Valor",
+      "level": 7,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "domain-affinity",
+        "armor",
+        "protect-ally",
+        "block",
+        "endure-damage",
+        "training"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "fighter"
+      ],
+      "discoveryTrigger": "Demonstrate sustained Valor mastery by protecting companions during a defining defensive challenge while managing limited defenses.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-full-surge",
+      "name": "Full Surge",
+      "domain": "Valor",
+      "level": 8,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "strength",
+        "endurance",
+        "stress",
+        "determination",
+        "training",
+        "risk-taking"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "fighter",
+        "survivor"
+      ],
+      "discoveryTrigger": "Complete a substantial conditioning trial that requires exceptional effort across different physical and mental challenges.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-ground-pound",
+      "name": "Ground Pound",
+      "domain": "Valor",
+      "level": 8,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heavy-strike",
+        "strength",
+        "knockback",
+        "forced-movement",
+        "multi-target",
+        "battlefield-control",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "controller",
+        "fighter"
+      ],
+      "discoveryTrigger": "Develop a supernatural impact technique through a major strength trial or training challenge that reshapes a decisive encounter.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-hold-the-line",
+      "name": "Hold the Line",
+      "domain": "Valor",
+      "level": 9,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "protect-ally",
+        "restrain",
+        "positioning",
+        "battlefield-control",
+        "block",
+        "forced-movement"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "controller"
+      ],
+      "discoveryTrigger": "Hold a crucial chokepoint against superior opposition and prevent enemies from reaching vulnerable allies.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-lead-by-example",
+      "name": "Lead by Example",
+      "domain": "Valor",
+      "level": 9,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "leadership",
+        "encourage-ally",
+        "teamwork",
+        "coordination",
+        "melee",
+        "morale"
+      ],
+      "archetypeTags": [
+        "leader",
+        "support",
+        "fighter",
+        "tactician"
+      ],
+      "discoveryTrigger": "Lead a decisive assault by personally taking the initiative and creating an opening that an ally capitalizes on.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-unbreakable",
+      "name": "Unbreakable",
+      "domain": "Valor",
+      "level": 10,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": null,
+      "behaviourTags": [
+        "near-death",
+        "endurance",
+        "comeback",
+        "recovery",
+        "endure-damage"
+      ],
+      "archetypeTags": [
+        "tank",
+        "survivor",
+        "guardian"
+      ],
+      "discoveryTrigger": "Reserve for a major survival milestone, extraordinary quest or rare card; the DM must not reward deliberate near-death farming.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "abilityId": "valor-unyielding-armor",
+      "name": "Unyielding Armor",
+      "domain": "Valor",
+      "level": 10,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "armor",
+        "block",
+        "endure-damage",
+        "training",
+        "repair",
+        "weapon-mastery"
+      ],
+      "archetypeTags": [
+        "tank",
+        "guardian",
+        "specialist"
+      ],
+      "discoveryTrigger": "Complete a master-level defensive trial while using armor intelligently to endure an otherwise overwhelming threat.",
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    }
+  ]
+}
