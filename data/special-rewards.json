@@ -1,0 +1,15 @@
+[
+  {
+    "id": "item-zergit-polished-silver-hand",
+    "name": "Polished Silver Hand",
+    "tier": 2,
+    "kind": "item",
+    "c": 8,
+    "homebrew": true,
+    "source": "Special reward",
+    "lootEligible": false,
+    "effect": "Functional Prosthesis — Passive: Functions as a natural hand, allowing the wearer to wield weapons, manipulate objects and perform ordinary tasks without penalties related to the missing hand. Silver Elegance — Passive: Gain +1 Presence while this prosthesis is equipped.",
+    "guidance": "Apply +1 Presence as an equipment modifier on the character sheet while the prosthesis is equipped. Remove the bonus if the prosthesis is replaced or unequipped. This is not a permanent trait increase.",
+    "description": "An elegantly crafted prosthetic hand made of polished silver, with finely articulated fingers and an almost mirror-like finish."
+  }
+]

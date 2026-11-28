@@ -2,7 +2,7 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.6  
+**Current stable version:** v3.6.1  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
@@ -35,7 +35,7 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 - Weapon, Armor, Adventurer's, Arcane and Ability loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
 - 898 original loot-pool entries across five general box types, plus eight specialized and two resource box types (overlap is intentional).
 - Ability Box: exactly one card per box, weighted ability-level odds, all 92 abilities eligible, manual learning and trade/sale of unlearned cards.
-- Item Compendium: searchable reference for 91 custom weapons, equipment and consumable entries, with manual character-update guidance.
+- Item Compendium: searchable reference for 92 custom weapons, equipment and consumable entries, with manual character-update guidance.
 - No identical items in a single box; duplicates across boxes are allowed.
 - Loot pools are independent of crawler level and dungeon floor.
 - Arcane Codex: shared crawler selection, Mana tracking, spellbooks and a searchable catalog of 138 spells.
@@ -59,6 +59,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
+| [special-rewards.json](data/special-rewards.json) | Compendium-only, manually awarded homebrew equipment (not eligible for randomized boxes) |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
@@ -77,6 +78,12 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.6.1 — Polished Silver Hand
+
+- Added an Uncommon prosthetic equipment item to the Item Compendium: fully functional replacement hand and +1 Presence while equipped.
+- The bonus is tracked manually on the character sheet and removed when unequipped or replaced.
+- Added a separate special-reward reference dataset; the prosthesis is not eligible for random loot boxes. Existing loot probabilities and catalogs are unchanged.
 
 ### v3.5 — Dark Rose Companion Registry (stable)
 
