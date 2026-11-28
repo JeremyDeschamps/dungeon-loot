@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "v3.4 released — provisional balance",
+  "status": "v3.7 — provisional balance",
   "baseCommit": "2056dc0d8e5e8f4a7921219d402bafa2de4511ef",
-  "enemyBaseXPFormula": "floor(25 * 1.12^(monsterLevel - 1))",
+  "enemyBaseXPFormula": "floor(75 * 1.12^(monsterLevel - 1))",
   "ranks": [
     {
       "id": "minion",
@@ -84,7 +84,8 @@
   "notes": [
     "Rank and level override affect XP only, never original stat block.",
     "No automatic profile awards or custom mechanical stat block editing. Generator provides an estimated battle point budget, not a guaranteed difficulty rating.",
-    "Regional and Celestial multipliers, split policy and penalties are provisional. Celestial rank requires explicit endgame opt-in."
+    "Regional and Celestial multipliers, split policy and penalties are provisional. Celestial rank requires explicit endgame opt-in.",
+    "DM XP Reward Terminal permits explicit manual awards to local crawler profiles, including full accomplishment XP. Encounter Builder itself remains an estimate tool. Reward meaningful encounter resolution, not exclusively kills."
   ],
   "generator": {
     "status": "provisional, not playtested",
@@ -148,5 +149,63 @@
       "constraint": "All monsters must share one selected group, except unrestricted mode. Exact count, family, levels and tier constraints remain in force.",
       "fallback": "Try other eligible groups; report failure if no coherent solution. Never silently relax."
     }
+  },
+  "enemyBaseXP": 75,
+  "accomplishment": {
+    "baseFormula": "floor(100 * 1.12^(areaLevel - 1))",
+    "distribution": "full per selected participant",
+    "rounding": "floor final reward",
+    "types": [
+      {
+        "id": "0",
+        "name": "Minor discovery",
+        "multiplier": 0.1
+      },
+      {
+        "id": "1",
+        "name": "New area discovered",
+        "multiplier": 0.25
+      },
+      {
+        "id": "2",
+        "name": "Secret room discovered",
+        "multiplier": 0.5
+      },
+      {
+        "id": "3",
+        "name": "Puzzle solved",
+        "multiplier": 0.5
+      },
+      {
+        "id": "4",
+        "name": "Dangerous obstacle overcome",
+        "multiplier": 0.75
+      },
+      {
+        "id": "5",
+        "name": "Minor quest completed",
+        "multiplier": 1
+      },
+      {
+        "id": "6",
+        "name": "Major discovery",
+        "multiplier": 1.5
+      },
+      {
+        "id": "7",
+        "name": "Major quest completed",
+        "multiplier": 2
+      },
+      {
+        "id": "8",
+        "name": "Exceptional accomplishment",
+        "multiplier": 3
+      },
+      {
+        "id": "9",
+        "name": "Floor completed",
+        "multiplier": 3
+      }
+    ]
   }
 }

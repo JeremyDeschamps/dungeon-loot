@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.6.2  
+**Current stable version:** v3.7  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- DM-only emerald XP Reward Terminal: combat, accomplishment and manual rewards; multi-crawler awards, individual overlevel penalties, level-cap-aware previews and existing pet XP sharing. Monster base XP boosted from 25 to 75 in both combat calculators. Player profile XP entry remains manual.
 
 - Character XP reward-type selector with shared Encounter Builder rank multipliers, calculated XP preview, retained input and rank, and automatic pet XP sharing.
 
@@ -80,6 +82,15 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.7 — XP Reward Terminal
+
+- Added DM-only XP Rewards tab with Combat, Accomplishment and Manual modes, selection of local crawler profiles, per-crawler previews, confirmation and batch awards.
+- Raised monster base XP to floor(75 × 1.12^(monster level − 1)); retained rank multipliers, individual overlevel penalties and optional equal-share/full combat distribution.
+- Accomplishment XP uses floor(100 × 1.12^(area level − 1)) multiplied by accomplishment type, floored again and awarded in full to each selected participant.
+- Meaningful encounter resolution counts, not only killing. Player Profiles now accept final manual XP only. Advanced calculators are DM-only presentation controls, not authentication.
+- Existing character and pet progression, advancement logging and cap rules remain intact. Batch awards persist locally; no cross-device synchronization.
+- Reward balance is provisional. See encounter-xp-rules.json for the shared tables.
 
 ### v3.6.2 — Character XP multipliers
 
