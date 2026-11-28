@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.4  
+**Current stable version:** v3.5  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Player-facing Pets / Companion Registry: dark rose companion sheets, independent pet levels and XP, Evasion, HP and Stress trackers, status, attacks, optional abilities, notes and growth history. Each registered pet receives 50% of positive owner XP awards without reducing the owner's reward.
 
 - DM Encounter Builder and faction-aware Encounter Generator: 264 reusable monster templates, boss reskins, automatic battle-point or exact-count generation, explicit pack template selection, separate boss level ranges, 41 curated encounter groups and 26 standalone groups, individual crawler XP estimates, and a crimson interface.
 
@@ -72,6 +74,14 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.5 — Dark Rose Companion Registry (stable)
+
+- Added a player-facing Pets tab in both modes, linked to the active crawler, with multiple pets per owner, a simplified combat sheet, editable details, resource tracking and growth notes.
+- Each registered pet gains exactly half of positive XP actually awarded to its owner, retaining fractional XP. Manual owner XP corrections do not grant pet XP. Pets use the existing 1–100 crawler XP curve; combat stats and abilities remain manually controlled. No automatic evolution or combat scaling.
+- Includes optional Franky and Juvenile Earth Wraith starting templates, with unassigned levels and combat statistics. No pet profiles are created automatically.
+- Pet records persist in the local crawler registry and are included in shared crawler JSON backups. No cross-device synchronization. Desktop and mobile Chromium preview tests passed; Safari/iPad and gameplay balance remain unverified.
+- Dark plum, muted berry and dusty pink companion theme; existing ten embedded catalogs are unchanged.
 
 ### v3.4 — Faction-aware Encounter Builder & XP Calculator (stable)
 
@@ -377,10 +387,11 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Ability loadout and vault | Complete (v3.0.2) |
 | Domain Affinity | Complete (v3.0.3) |
 | Ability / Arcane Codex integration | Complete (v3.0.4) |
-| Ability Box | Next (v3.1) |
+| Ability Box | Implemented (v3.1) |
 | Archetype-specific loot boxes | Implemented (v3.2) |
 | Monster Compendium (DM mode) | Implemented (v3.3) |
 | Encounter Builder and XP calculator (DM mode) | Implemented (v3.4) |
+| Pet Management / Companion Registry | Implemented (v3.5) |
 | Medical Box | Planned |
 | Treasure Box | Planned |
 | Consumables Box | Planned |
