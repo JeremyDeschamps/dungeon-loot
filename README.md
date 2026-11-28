@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.6.1  
+**Current stable version:** v3.6.2  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Character XP reward-type selector with shared Encounter Builder rank multipliers, calculated XP preview, retained input and rank, and automatic pet XP sharing.
 
 - V3.6 adds Endurance, Sadistic, Goblin, Medical and Consumables boxes; 68 Zergit homebrew rewards (12 weapons, 17 reusable items and 39 consumables), six classification tags, a Bleeding reference, and multi-reward resource boxes with duplicate prevention.
 
@@ -78,6 +80,15 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.6.2 — Character XP multipliers
+
+- Added a reward-type selector to Grant Character XP, sourced from the existing Encounter Builder rank table (Minion ×0.25 through Celestial Boss ×250).
+- Displays the calculated integer XP reward before submission; floors fractional results and disables zero or invalid awards. Celestial Boss awards require confirmation.
+- Normal / Manual XP (×1) is the default for direct or already-calculated rewards. Party sharing and overlevel penalties are not repeated here.
+- Retains the base XP input and selected rank after each award; clears only the optional note. Records non-normal rank and multiplier in XP history.
+- Existing character progression and pet XP sharing are unchanged: pets receive half of positive XP actually awarded to their owner.
+- No data catalog changes.
 
 ### v3.6.1 — Polished Silver Hand
 
