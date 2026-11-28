@@ -7,6 +7,8 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 
 ## Features
 
+- **Boss Box** awards a guaranteed boss-exclusive main reward plus bonus supplies. Bronze begins at Gold quality. Celestial has its own reward pool. Greater Healing Potion clears 1d8 HP, up to maximum HP.
+
 - DM-only emerald XP Reward Terminal: combat, accomplishment and manual rewards; multi-crawler awards, individual overlevel penalties, level-cap-aware previews and existing pet XP sharing. Monster base XP boosted from 25 to 75 in both combat calculators. Player profile XP entry remains manual.
 
 - Character XP reward-type selector with shared Encounter Builder rank multipliers, calculated XP preview, retained input and rank, and automatic pet XP sharing.
@@ -82,6 +84,19 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### Boss Box
+
+| Boss Box | Reward quality | Main | Bonus |
+| --- | --- | ---: | ---: |
+| Bronze | Gold | 1 | 1 |
+| Silver | Gold / Platinum | 2 | 1 |
+| Gold | Platinum | 2 | 2 |
+| Platinum | Platinum / Legendary | 3 | 2 |
+| Legendary | Legendary | 3 | 3 |
+| Celestial | Celestial | 4 | 3 |
+
+Main rewards include weapons, armor, accessories, abilities and spells. Bonus rewards include consumables and single-use upgrades. The first main reward comes from the boss-exclusive pool. Each box excludes repeat reward names. The item effects, quality bands and quantities are in [loot-box-rules.json](data/loot-box-rules.json).
 
 ### Encounter and progression update
 

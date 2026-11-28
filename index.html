@@ -1353,6 +1353,7 @@ body.discovery-theme #terminal>.spellnav button.active{background:#362b24;border
     <button id="abilityTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m12 7 1.5 3.5 3.5 1.5-3.5 1.5L12 17l-1.5-3.5L7 12l3.5-1.5Z"/></svg><span><strong>Abilities</strong><small>Loadout &amp; vault</small></span></button>
     <button id="petTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="6" cy="8" rx="2" ry="3"/><ellipse cx="11" cy="5" rx="2" ry="3"/><ellipse cx="16" cy="7" rx="2" ry="3"/><ellipse cx="20" cy="11" rx="2" ry="3"/><path d="M6 17c0-3 3-6 6-6s7 4 7 7c0 5-5 2-7 2s-6 2-6-3Z"/></svg><span><strong>Pets</strong><small>Companion registry</small></span></button><button id="discoveryTab" data-dm-only aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg><span><strong>Discovery</strong><small>DM reward suggestions</small></span></button>
     <button id="monsterTab" data-dm-only aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg><span><strong>Monsters</strong><small>DM adversary archive</small></span></button><button id="encounterTab" data-dm-only aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 3 16 16M20 3 4 19M3 16l5 5m8-5 5 5M3 3l5 1m12-1-1 5"/></svg><span><strong>Encounters</strong><small>DM builder &amp; XP</small></span></button><button id="xpRewardTab" data-dm-only aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8z"/></svg><span><strong>XP Rewards</strong><small>DM reward terminal</small></span></button><button id="compendiumTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 7-9 11L3 10l9-7ZM3 10h18M8 10l4 11 4-11M8 10l4-7 4 7"/></svg><span><strong>Item Compendium</strong><small>Custom item archive</small></span></button></nav><div id="lootView"><div class="loot-heading"><div class="eyebrow">REWARD TERMINAL</div><h2>Loot Boxes</h2><p class="muted">Choose your reward category and rarity.</p></div><section class="loot-picker" aria-label="Box selection"><div class="picker-label"><span>01</span><h3>Box category</h3></div><div class="box-categories" role="group" aria-label="Box category">
+        <button id="bossType" class="category-card" style="--category:#da999f" type="button"><span aria-hidden="true">♛</span><span><strong>Boss Box</strong><small>Trophies, gear &amp; supplies</small></span><span class="category-check" aria-hidden="true">✓</span></button>
         <button id="weaponType" class="category-card active" style="--category:#dcad78" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 3 5 1 10 10-4 4L5 8 4 3Zm10 12-4 4m2-2 4 4m-8-8-5 5m0 0 3 3m-3-3 3-3M20 3l-5 1-3 3m5 5 3-3 1-6"/></svg><span><strong>Weapon Box</strong><small>Primary &amp; secondary weapons</small></span><span class="category-check" aria-hidden="true">✓</span></button>
         <button id="armorType" class="category-card" style="--category:#91b9de" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 5 8 8 9 3-1 8-4 8-9V6l-8-3Z"/><path d="M12 7v10M8 11h8"/></svg><span><strong>Armor Box</strong><small>Protection &amp; armor</small></span><span class="category-check" aria-hidden="true">✓</span></button>
         <button id="adventurerType" class="category-card" style="--category:#99c4a1" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2M5 12h14M9 12v4h6v-4"/></svg><span><strong>Adventurer’s Box</strong><small>Items &amp; consumables</small></span><span class="category-check" aria-hidden="true">✓</span></button>
@@ -4394,6 +4395,292 @@ function spReward(w){if(w.origin){const d=document.createElement('div');d.classN
 function renderSpecializedRules(){const root=$('specializedRules'),b=specializedBoxes.get(kind);root.replaceChildren();if(b.resourceGroups){const p=document.createElement('p');p.textContent='Roll each reward independently; exclude already won rewards and renormalize eligible groups and rarity ranks. No automatic inventory assignment.';root.append(p,arcaneTable('Initial category probabilities',['Rarity',...b.resourceGroups.map(g=>g.label)],boxes.map((x,i)=>[x[0],...resourceOdds(i,b).map(spPercent)])),arcaneTable('Base rarity odds',['Rarity',...lootRanks],boxes.map((x,i)=>[x[0],...specializedData.itemRarityOdds[i].map(spPercent)])));return;}const p=document.createElement('p');p.textContent='One themed reward. Roll reward category first, then card level, equipment tier or item rarity. Technique rolls use '+b.abilityWeight+'% ability / '+b.spellWeight+'% spell when both are available at that level. Materials use 80% primary / 20% compatible when both are present at the rolled rank; otherwise use the available group. Empty ranks or categories are excluded and remaining odds normalized. No automatic learning or inventory assignment.';root.append(p,arcaneTable('Effective category probabilities',['Box',...spCategoryLabels],boxes.map((x,i)=>[x[0],...spCategoryOdds(i,b).map(spPercent)])),arcaneTable('Technique level odds (conditional)',['Level',...boxes.map(b=>b[0])],Array.from({length:10},(_,i)=>[i+1,...boxes.map((_,j)=>spPercent(specializedOdds(j,b)[i]))])),arcaneTable('Overall reward-type probabilities',['Rarity','Ability','Spell','Equipment','Item','Consumable'],boxes.map((x,i)=>{let c=spCategoryOdds(i,b),a=specializedEffective(i,b);return [x[0],spPercent(c[0]*a/100),spPercent(c[0]*(100-a)/100),...c.slice(1).map(spPercent)]})));for(let c=1;c<4;c++)root.append(arcaneTable(spCategoryLabels[c]+' rank odds (conditional)',['Rank',...boxes.map(b=>b[0])],Array.from({length:4},(_,i)=>[c===1?'Tier/rank '+(i+1):lootRanks[i],...boxes.map((_,j)=>spPercent(spMaterialOdds(j,b,c)[i]))])));root.append(arcaneTable('Effective primary material chance (conditional on category)',['Rarity',...spCategoryLabels.slice(1)],boxes.map((x,i)=>[x[0],...[1,2,3].map(c=>spPercent(spPrimaryPercent(i,b,c)))])));}
 function renderSpecializedPools(){const root=$('pool'),b=specializedBoxes.get(kind);root.replaceChildren();if(b.resourceGroups){for(const g of b.resourceGroups){const d=document.createElement('details'),h=document.createElement('summary'),p=document.createElement('p'),ids=new Set(g.ids);h.textContent=g.label+' — '+g.ids.length+' rewards';p.textContent=spMaterialCatalog.filter(w=>ids.has(w.id)).map(w=>w.name+' ('+lootRanks[w.tier-1]+')').join(' • ')||'None';d.append(h,p);root.append(d);}$('pooltitle').textContent='Browse '+b.resourceGroups.reduce((n,g)=>n+g.ids.length,0)+' '+kind.toLowerCase()+' rewards';return;}function group(label,levels,describe){const outer=document.createElement('details'),h=document.createElement('summary');h.textContent=label+' — '+levels.flat().length+' rewards';outer.append(h);levels.forEach((pool,i)=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=describe(i)+' — '+pool.length+' rewards';p.textContent=pool.map(w=>w.name+(w.rewardType==='ability'||w.rewardType==='spell'?' ('+w.rewardType+')':w.match?' ['+w.match+']':'')).join(' • ')||'None';d.append(s,p);outer.append(d)});root.append(outer);}group('Techniques',b.pools.map(p=>p.flat()),i=>'Level '+(i+1));b.materials.forEach((pool,i)=>group(spCategoryLabels[i+1],pool,j=>i===0?'Tier/rank '+(j+1):lootRanks[j]));$('pooltitle').textContent='Browse '+(b.rewardIds.length+b.materials.flat(2).length)+' '+kind.toLowerCase()+' rewards';}
 
+const bossBoxData = {
+  "tiers": [
+    {
+      "name": "Bronze",
+      "main": 1,
+      "bonus": 1,
+      "grades": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Silver",
+      "main": 2,
+      "bonus": 1,
+      "grades": [
+        "Gold",
+        "Platinum"
+      ]
+    },
+    {
+      "name": "Gold",
+      "main": 2,
+      "bonus": 2,
+      "grades": [
+        "Platinum"
+      ]
+    },
+    {
+      "name": "Platinum",
+      "main": 3,
+      "bonus": 2,
+      "grades": [
+        "Platinum",
+        "Legendary"
+      ]
+    },
+    {
+      "name": "Legendary",
+      "main": 3,
+      "bonus": 3,
+      "grades": [
+        "Legendary"
+      ]
+    },
+    {
+      "name": "Celestial",
+      "main": 4,
+      "bonus": 3,
+      "grades": [
+        "Celestial"
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "name": "Giant Slayer",
+      "type": "Heavy blade",
+      "effect": "Strength · Melee · d10 physical · Two-handed. On a hit against a boss, add 1d6 damage.",
+      "grade": "Gold",
+      "slot": "main"
+    },
+    {
+      "name": "Tollkeeper’s Buckler",
+      "type": "Shield",
+      "effect": "Once per rest, when a nearby ally marks HP, mark 1 Stress to reduce their HP loss by 1.",
+      "grade": "Gold",
+      "slot": "main"
+    },
+    {
+      "name": "Greater Healing Potion",
+      "type": "Consumable",
+      "effect": "Drink to clear 1d8 HP, up to your maximum.",
+      "grade": "Gold",
+      "slot": "bonus"
+    },
+    {
+      "name": "Embercap Whetstone",
+      "type": "Upgrade material",
+      "effect": "Consume during a rest to temper one weapon. Its next hit deals an extra 1d8 magic damage.",
+      "grade": "Gold",
+      "slot": "bonus"
+    },
+    {
+      "name": "Kneebreaker’s Maul",
+      "type": "Heavy weapon",
+      "effect": "Strength · Melee · d12 physical · Two-handed. Once per scene on a hit, mark 1 Stress to make the target Vulnerable until its next action.",
+      "grade": "Platinum",
+      "slot": "main"
+    },
+    {
+      "name": "Mantle of the Last Watch",
+      "type": "Accessory",
+      "effect": "Once per rest, when a nearby ally takes damage, move beside them and mark an Armor Slot to reduce their damage by one threshold.",
+      "grade": "Platinum",
+      "slot": "main"
+    },
+    {
+      "name": "Second-Wind Phial",
+      "type": "Consumable",
+      "effect": "Drink to clear 1d8 HP and 2 Stress.",
+      "grade": "Platinum",
+      "slot": "bonus"
+    },
+    {
+      "name": "Thunderheart Rivet",
+      "type": "Upgrade material",
+      "effect": "Consume during a rest to reinforce one shield or suit of armor. The wearer can clear one marked Armor Slot once before their next rest.",
+      "grade": "Platinum",
+      "slot": "bonus"
+    },
+    {
+      "name": "Oathbreaker’s Glaive",
+      "type": "Heavy weapon",
+      "effect": "Strength · Very Close · d12+3 physical · Two-handed. Once per scene after hitting a boss, clear 2 Stress and deal an extra 2d8 damage.",
+      "grade": "Legendary",
+      "slot": "main"
+    },
+    {
+      "name": "Crown of the Unbowed",
+      "type": "Accessory",
+      "effect": "Once per rest, when a hit would mark your last HP, spend 1 Hope to stay at 1 HP and move to Close range.",
+      "grade": "Legendary",
+      "slot": "main"
+    },
+    {
+      "name": "Phoenixheart Elixir",
+      "type": "Consumable",
+      "effect": "Give to a living crawler within Melee range. They clear 1d8 HP and all marked Stress.",
+      "grade": "Legendary",
+      "slot": "bonus"
+    },
+    {
+      "name": "Aegis Core",
+      "type": "Upgrade material",
+      "effect": "Fuse to armor during a rest. The next time its wearer would mark 3 HP from one attack, they mark 1 HP instead. The core then shatters.",
+      "grade": "Legendary",
+      "slot": "bonus"
+    },
+    {
+      "name": "The Last Word",
+      "type": "Heavy blade",
+      "effect": "Presence · Melee · d12+5 magic · One-handed. Once per rest after hitting a boss, add 3d12 damage and let an ally within Close range clear 2 Stress.",
+      "grade": "Celestial",
+      "slot": "main"
+    },
+    {
+      "name": "Worldroot Aegis",
+      "type": "Shield",
+      "effect": "Once per rest, when a creature within Close range would mark HP, cancel that HP loss and mark 2 Stress.",
+      "grade": "Celestial",
+      "slot": "main"
+    },
+    {
+      "name": "Starweaver’s Loom",
+      "type": "Accessory",
+      "effect": "Once per rest after a failed Spellcast Roll, spend 1 Hope to reroll both Duality Dice. Use the new result.",
+      "grade": "Celestial",
+      "slot": "main"
+    },
+    {
+      "name": "Seven-League Spurs",
+      "type": "Accessory",
+      "effect": "Once per scene, teleport yourself and one willing ally within Melee range to a visible point within Far range.",
+      "grade": "Celestial",
+      "slot": "main"
+    },
+    {
+      "name": "Dawn at the Bottom of the Bottle",
+      "type": "Consumable",
+      "effect": "Drink to clear all HP and Stress and gain 1 Hope.",
+      "grade": "Celestial",
+      "slot": "bonus"
+    },
+    {
+      "name": "Fallen Star Ingot",
+      "type": "Upgrade material",
+      "effect": "Temper a weapon during a rest. On its next hit, add 4d12 magic damage and ignore the target’s resistance to that attack.",
+      "grade": "Celestial",
+      "slot": "bonus"
+    },
+    {
+      "name": "Spool of Yesterday",
+      "type": "Consumable",
+      "effect": "Snap the thread immediately after an ally within Close range rolls. They may reroll every die in that roll and choose either result.",
+      "grade": "Celestial",
+      "slot": "bonus"
+    },
+    {
+      "name": "First-Light Amber",
+      "type": "Upgrade material",
+      "effect": "Set in armor during a rest. When its wearer next marks their last HP, the amber breaks and they immediately clear 1d8 HP.",
+      "grade": "Celestial",
+      "slot": "bonus"
+    }
+  ],
+  "qualityBands": {
+    "Gold": {
+      "materialTiers": [
+        2,
+        3
+      ],
+      "techniqueLevels": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Platinum": {
+      "materialTiers": [
+        3,
+        4
+      ],
+      "techniqueLevels": [
+        6,
+        7
+      ]
+    },
+    "Legendary": {
+      "materialTiers": [
+        4
+      ],
+      "techniqueLevels": [
+        8,
+        9,
+        10
+      ]
+    },
+    "Celestial": {
+      "materialTiers": [],
+      "techniqueLevels": []
+    }
+  }
+};
+const bossRarities = bossBoxData.tiers.map((tier, index) => {
+    const count = tier.main + tier.bonus;
+    return [tier.name, ['#c58e60','#b8c4d3','#e4be55','#77c4ed','#c49aff','#98eadd'][index], count, count, []];
+});
+function bossCandidates(grade, slot, exclusive) {
+    const custom = bossBoxData.catalog.filter(w => w.grade === grade && w.slot === slot);
+    if (exclusive) return custom;
+    const band = bossBoxData.qualityBands[grade];
+    const materials = spMaterialCatalog.filter(w => !w.origin && band.materialTiers.includes(w.tier) &&
+        (w.rewardType === 'consumable') === (slot === 'bonus'));
+    const techniques = slot === 'main' ? specializedCatalog.filter(w => band.techniqueLevels.includes(w.level)) : [];
+    return [...custom, ...materials, ...techniques];
+}
+function drawBossReward(tier, won) {
+    const slot = won.length < tier.main ? 'main' : 'bonus';
+    const used = new Set(won.map(w => w.name));
+    const grade = tier.grades[roll(tier.grades.length) - 1];
+    const pool = bossCandidates(grade, slot, won.length === 0).filter(w => !used.has(w.name));
+    return pool[roll(pool.length) - 1];
+}
+function bossSummary(tier) {
+    return tier.main + ' main + ' + tier.bonus + ' bonus · ' + tier.grades.join(' / ') + ' quality';
+}
+function bossRewardText(w) {
+    return w.grade ? w.name + ' (' + w.grade + ' · ' + w.type + ') — ' + w.effect : spRewardText(w);
+}
+function bossRewardCard(w) {
+    if (!w.grade) return spReward(w);
+    const card = document.createElement('div');
+    card.className = 'reward';
+    const title = document.createElement('strong'), meta = document.createElement('p'), effect = document.createElement('p');
+    title.textContent = w.name;
+    meta.className = 'muted';
+    meta.textContent = [w.grade, w.type, 'Boss exclusive'].join(' · ');
+    effect.textContent = w.effect;
+    card.append(title, meta, effect);
+    return card;
+}
+function renderBossPools() {
+    const root = $('pool');
+    root.replaceChildren();
+    $('pooltitle').textContent = 'Browse Boss Box rewards';
+    for (const grade of Object.keys(bossBoxData.qualityBands)) {
+        for (const slot of ['main','bonus']) {
+            const details = document.createElement('details'), title = document.createElement('summary'), body = document.createElement('p');
+            const pool = bossCandidates(grade, slot, false);
+            title.textContent = grade + ' · ' + slot + ' · ' + pool.length + ' rewards';
+            body.textContent = pool.map(w => w.grade ? bossRewardText(w) : w.name).join(' • ');
+            details.append(title, body);
+            root.append(details);
+        }
+    }
+}
 let kind = "Weapon";
 const activePools = () => kind === "Adventurer" ? adventurerPools : kind === "Armor" ? armorPools : pools;
 const boxes = [
@@ -4404,7 +4691,7 @@ const boxes = [
     ['Legendary', '#c49aff', 2, 4, [0, 0, 25, 75]]
 ];
 const adventurerQty = [[1, 2], [2, 3], [2, 4], [3, 5], [4, 6]], adventurerOdds = [[98, 2, 0, 0], [85, 14, 1, 0], [60, 34, 5.5, 0.5], [35, 45, 18, 2], [10, 30, 45, 15]], reusableOdds = [30, 40, 50, 65, 80], lootRanks = ['Common', 'Uncommon', 'Rare', 'Legendary'];
-const activeBox = (i) => isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
+const activeBox = (i) => kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
 const tierLabel = w => w.c >= 4 ? lootRanks[w.tier - 1] : 'Tier ' + w.tier;
 const boxKind = () => kind === 'Adventurer' ? 'Adventurer’s' : kind;
 const types = ['Physical primary', 'Magical primary', 'Secondary', 'Armor', 'Reusable item', 'Consumable'], colors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
@@ -4439,6 +4726,7 @@ function choose(i) {
     $('boxname').textContent = n + ' ' + boxKind() + ' Box';
     $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + ' reward(s)';
     $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (isSpecialized() && specializedBoxes.get(kind).resourceGroups ? resourceOdds(i,specializedBoxes.get(kind)).map((v,j)=>specializedBoxes.get(kind).resourceGroups[j].label+': '+spPercent(v)).join(' / ') : isSpecialized() ? spCategoryOdds(i,specializedBoxes.get(kind)).map((v,j)=>spCategoryLabels[j]+': '+spPercent(v)).join(' / ') : kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
+    if (kind === 'Boss') $('odds').textContent = bossSummary(bossBoxData.tiers[i]) + ' · Guaranteed boss exclusive';
     [...$('choices').children].forEach((b, j) => {
         b.classList.toggle('active', j === i);
         b.setAttribute('aria-pressed', j === i);
@@ -4446,7 +4734,7 @@ function choose(i) {
     $('open').textContent = 'OPEN ' + boxKind().toUpperCase() + ' BOX';
     $('results').hidden = true;
 }
-boxes.forEach(([n, col, min, max, p], i) => {
+[...boxes, bossRarities[5]].forEach(([n, col], i) => {
     let b = document.createElement('button');
     b.textContent = n;
     b.style.setProperty('--accent', col);
@@ -4455,6 +4743,20 @@ boxes.forEach(([n, col, min, max, p], i) => {
     $('choices').append(b);
 });
 function renderRules() {
+    if (kind === 'Boss') {
+        $('rules').parentElement.hidden = true;
+        for (const id of ['abilityRules','arcaneRules','adventurerRules','mixTable']) $(id).hidden = true;
+        const root = $('specializedRules');
+        root.hidden = false;
+        root.replaceChildren();
+        for (const tier of bossBoxData.tiers) {
+            const row = document.createElement('p');
+            row.textContent = tier.name + ' — ' + bossSummary(tier);
+            root.append(row);
+        }
+        root.append('The first main reward is boss-exclusive. Split quality bands have equal odds per slot. Each eligible entry in the chosen pool has equal weight. Exact names cannot repeat within a box.');
+        return;
+    }
     $('rules').parentElement.hidden = kind === 'Ability' || isSpecialized();
     $('specializedRules').hidden = !isSpecialized();
     if(isSpecialized()){ $('abilityRules').hidden=true; $('arcaneRules').hidden=true; $('adventurerRules').hidden=true; $('mixTable').hidden=true; renderSpecializedRules(); return; }
@@ -4518,6 +4820,7 @@ function url(w) {
 $('open').onclick = () => {
     let [n, col, min, max, p] = activeBox(selected), count = min + roll(max - min + 1) - 1, won = [];
     for (let i = 0; i < count; i++) {
+        if (kind === 'Boss') { won.push(drawBossReward(bossBoxData.tiers[selected], won)); continue; }
         if (isSpecialized()) { const reward=specializedDraw(selected,won);if(!reward)break;won.push(reward); continue; }
         if (kind === 'Ability') { won.push(abilityDraw(selected, won)); continue; }
         if (kind === 'Arcane') {
@@ -4532,6 +4835,7 @@ $('open').onclick = () => {
     $('resulttitle').textContent = 'Congratulations, Crawler! ' + count + ' reward' + (count === 1 ? '' : 's');
     $('rewards').replaceChildren();
     won.forEach(w => {
+        if (kind === 'Boss') { $('rewards').append(bossRewardCard(w)); return; }
         if (isSpecialized()) { $('rewards').append(spReward(w)); return; }
         if (kind === 'Ability') { $('rewards').append(abilityReward(w)); return; }
         if (kind === 'Arcane') {
@@ -4560,7 +4864,7 @@ $('open').onclick = () => {
         d.append(a);
         $('rewards').append(d);
     });
-    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
+    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => kind === 'Boss' ? bossRewardText(w) : isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
     history.unshift(new Date().toLocaleString() + ' — ' + last);
     history = history.slice(0, 100);
     save();
@@ -4588,6 +4892,7 @@ $('clear').onclick = () => {
     }
 };
 function renderPools() {
+    if (kind === 'Boss') { renderBossPools(); return; }
     if(isSpecialized()){renderSpecializedPools();return;}
     if (kind === 'Ability') { renderAbilityPools(); return; }
     if (kind === 'Arcane') {
@@ -4606,7 +4911,9 @@ function renderPools() {
 }
 function chooseType(k) {
     kind = k;
-    for (const v of ['Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys()]) {
+    $('choices').lastElementChild.hidden = k !== 'Boss';
+    if (k !== 'Boss' && selected >= boxes.length) selected = boxes.length - 1;
+    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys()]) {
         let b = $(v.toLowerCase() + 'Type');
         b.classList.toggle('active', v === k);
         b.setAttribute('aria-pressed', v === k);
@@ -4615,6 +4922,7 @@ function chooseType(k) {
     renderRules();
     choose(selected);
 }
+$('bossType').onclick = () => chooseType('Boss');
 $('weaponType').onclick = () => chooseType('Weapon');
 $('armorType').onclick = () => chooseType('Armor');
 $('adventurerType').onclick = () => chooseType('Adventurer');
