@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.1  
+**Current stable version:** v3.1.3  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- DM Discovery Terminal: searchable suggestions across all 230 ability and spell discoveries; canonical behaviour tags, aliases, search groups, Any/All tag matching, advanced filters, crawler-aware learned-card and slot filtering, and copyable reward suggestions. No automatic learning.
 
 - Arcane Codex affinity integration: per-spell contributions, upcoming mastery milestones, shared domain colors and Domain-Touched activation/deactivation notifications.
 - Separate spell acquisition and owned spellbook panels, with independent searches and an obsidian/deep-violet interface.
@@ -58,6 +60,14 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.1.3 — DM Discovery Terminal (stable)
+
+- Added a DM-only Discovery tab covering all 92 abilities and 138 spells, with 128 shared behaviour tags, 22 archetypes, aliases and broad search groups such as Crowd Control.
+- Browse tags by category, combine Any/All matches and filter by card type, domain, level, acquisition type, difficulty and archetype.
+- Shared crawler selection, learned-card filtering, weighted slot costs, Mana context, individual discovery triggers, original rules links and copyable reward suggestions.
+- Offline, deterministic search. Suggestions never automatically learn cards or change crawler data. Player Mode hides the Discovery tab (presentation only, not authorization).
+- Preserved the existing loot boxes, catalogs and progression mechanics. Chromium testing passed; actual Safari/iPad behavior remains unverified.
 
 ### v3.1.2 — Spell Discovery metadata (data-only)
 
