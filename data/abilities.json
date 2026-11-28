@@ -1,0 +1,1002 @@
+{
+  "schemaVersion": 1,
+  "source": "Daggerheart SRD 2.0",
+  "sourceIndex": "https://daggerheartsrd.com/rules/domains/",
+  "status": "v3.0.1 — approved reference catalog; runtime integration pending",
+  "notes": [
+    "Includes only cards classified as Ability in the ten SRD 2.0 domains. Spells and grimoires remain in their existing catalogs.",
+    "Level and recallCost reproduce the original card metadata. Tier is derived from the original Daggerheart level.",
+    "Use source links for full original effects, Hope/Stress requirements, cooldowns and triggers. This catalog does not classify every effect as active/passive/reactive.",
+    "No Mana or individual mastery XP for abilities. The approved homebrew rules below are reference metadata, not yet implemented.",
+    "Permanent-vault and forced-vault effects retain their special handling; the approved permanent-benefit claim procedure is documented below."
+  ],
+  "homebrewRules": {
+    "slotCostFormula": "1 + max(0, abilityTier - crawlerTier)",
+    "baseCapacityFormula": "min(5, daggerheartLevel + 1)",
+    "equippingRequiresAvailableSlots": true,
+    "unlimitedLearnedAbilities": true,
+    "domainRestrictions": false,
+    "abilityMastery": false,
+    "manaCost": 0,
+    "recallCostUsesOriginalStress": true,
+    "restSwapCost": 0,
+    "domainAffinity": {
+      "equippedAbilityPoints": 1,
+      "spellMasteryBrackets": [
+        {
+          "min": 1,
+          "max": 19,
+          "points": 0
+        },
+        {
+          "min": 20,
+          "max": 39,
+          "points": 1
+        },
+        {
+          "min": 40,
+          "max": 59,
+          "points": 2
+        },
+        {
+          "min": 60,
+          "max": 79,
+          "points": 3
+        },
+        {
+          "min": 80,
+          "max": 100,
+          "points": 4
+        }
+      ],
+      "requiredPoints": 4,
+      "domainTouchedCountsItself": true,
+      "requiresDomainTouchedEquipped": true
+    },
+    "permanentBenefitClaims": {
+      "requiresEquippingWithAvailableWeightedSlots": true,
+      "oncePerCrawlerPerAbility": true,
+      "afterClaim": "permanently-vault",
+      "releasesOccupiedSlots": true,
+      "canReequipAfterClaim": false,
+      "applyBenefitsManually": true
+    }
+  },
+  "abilities": [
+    {
+      "id": "arcana-arcana-touched",
+      "name": "Arcana-Touched",
+      "domain": "Arcana",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/arcana/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "blade-get-back-up",
+      "name": "Get Back Up",
+      "domain": "Blade",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-not-good-enough",
+      "name": "Not Good Enough",
+      "domain": "Blade",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-whirlwind",
+      "name": "Whirlwind",
+      "domain": "Blade",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-a-soldiers-bond",
+      "name": "A Soldier’s Bond",
+      "domain": "Blade",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-reckless",
+      "name": "Reckless",
+      "domain": "Blade",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-scramble",
+      "name": "Scramble",
+      "domain": "Blade",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-versatile-fighter",
+      "name": "Versatile Fighter",
+      "domain": "Blade",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-deadly-focus",
+      "name": "Deadly Focus",
+      "domain": "Blade",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-fortified-armor",
+      "name": "Fortified Armor",
+      "domain": "Blade",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-champions-edge",
+      "name": "Champion’s Edge",
+      "domain": "Blade",
+      "level": 5,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-vitality",
+      "name": "Vitality",
+      "domain": "Blade",
+      "level": 5,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/abilities/vitality/",
+      "specialRule": "permanent-vault-after-benefit",
+      "implementationNote": "Equip using normal weighted slot cost before claiming the original permanent benefits once per crawler. After claiming, permanently vault this card and release its occupied slots; it cannot be equipped or claimed again. Apply the original benefits manually at the table."
+    },
+    {
+      "id": "blade-battle-hardened",
+      "name": "Battle-Hardened",
+      "domain": "Blade",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-rage-up",
+      "name": "Rage Up",
+      "domain": "Blade",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-blade-touched",
+      "name": "Blade-Touched",
+      "domain": "Blade",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "blade-glancing-blow",
+      "name": "Glancing Blow",
+      "domain": "Blade",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-battle-cry",
+      "name": "Battle Cry",
+      "domain": "Blade",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-frenzy",
+      "name": "Frenzy",
+      "domain": "Blade",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 3,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-gore-and-glory",
+      "name": "Gore and Glory",
+      "domain": "Blade",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-reapers-strike",
+      "name": "Reaper’s Strike",
+      "domain": "Blade",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 3,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-battle-monster",
+      "name": "Battle Monster",
+      "domain": "Blade",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "blade-onslaught",
+      "name": "Onslaught",
+      "domain": "Blade",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 3,
+      "source": "https://daggerheartsrd.com/domains/blade/"
+    },
+    {
+      "id": "bone-deft-maneuvers",
+      "name": "Deft Maneuvers",
+      "domain": "Bone",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-i-see-it-coming",
+      "name": "I See It Coming",
+      "domain": "Bone",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-untouchable",
+      "name": "Untouchable",
+      "domain": "Bone",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-ferocity",
+      "name": "Ferocity",
+      "domain": "Bone",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-strategic-approach",
+      "name": "Strategic Approach",
+      "domain": "Bone",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-brace",
+      "name": "Brace",
+      "domain": "Bone",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-tactician",
+      "name": "Tactician",
+      "domain": "Bone",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-boost",
+      "name": "Boost",
+      "domain": "Bone",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-redirect",
+      "name": "Redirect",
+      "domain": "Bone",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-know-thy-enemy",
+      "name": "Know Thy Enemy",
+      "domain": "Bone",
+      "level": 5,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-signature-move",
+      "name": "Signature Move",
+      "domain": "Bone",
+      "level": 5,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-rapid-riposte",
+      "name": "Rapid Riposte",
+      "domain": "Bone",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-recovery",
+      "name": "Recovery",
+      "domain": "Bone",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-bone-touched",
+      "name": "Bone-Touched",
+      "domain": "Bone",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/bone/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "bone-cruel-precision",
+      "name": "Cruel Precision",
+      "domain": "Bone",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-breaking-blow",
+      "name": "Breaking Blow",
+      "domain": "Bone",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 3,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-wrangle",
+      "name": "Wrangle",
+      "domain": "Bone",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-on-the-brink",
+      "name": "On the Brink",
+      "domain": "Bone",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-splintering-strike",
+      "name": "Splintering Strike",
+      "domain": "Bone",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 3,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-deathrun",
+      "name": "Deathrun",
+      "domain": "Bone",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "bone-swift-step",
+      "name": "Swift Step",
+      "domain": "Bone",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/bone/"
+    },
+    {
+      "id": "codex-codex-touched",
+      "name": "Codex-Touched",
+      "domain": "Codex",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/codex/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "dread-dread-touched",
+      "name": "Dread-Touched",
+      "domain": "Dread",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/dread/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "dread-savor-the-anguish",
+      "name": "Savor the Anguish",
+      "domain": "Dread",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/dread/"
+    },
+    {
+      "id": "dread-invoke-torment",
+      "name": "Invoke Torment",
+      "domain": "Dread",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/dread/"
+    },
+    {
+      "id": "grace-deft-deceiver",
+      "name": "Deft Deceiver",
+      "domain": "Grace",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "grace-inspirational-words",
+      "name": "Inspirational Words",
+      "domain": "Grace",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "grace-troublemaker",
+      "name": "Troublemaker",
+      "domain": "Grace",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "grace-soothing-speech",
+      "name": "Soothing Speech",
+      "domain": "Grace",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "grace-never-upstaged",
+      "name": "Never Upstaged",
+      "domain": "Grace",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "grace-endless-charisma",
+      "name": "Endless Charisma",
+      "domain": "Grace",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "grace-grace-touched",
+      "name": "Grace-Touched",
+      "domain": "Grace",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/grace/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "grace-master-of-the-craft",
+      "name": "Master of the Craft",
+      "domain": "Grace",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/abilities/master-of-the-craft/",
+      "specialRule": "permanent-vault-after-benefit",
+      "implementationNote": "Equip using normal weighted slot cost before claiming the original permanent benefits once per crawler. After claiming, permanently vault this card and release its occupied slots; it cannot be equipped or claimed again. Apply the original benefits manually at the table."
+    },
+    {
+      "id": "grace-notorious",
+      "name": "Notorious",
+      "domain": "Grace",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/grace/"
+    },
+    {
+      "id": "midnight-pick-and-pull",
+      "name": "Pick and Pull",
+      "domain": "Midnight",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "id": "midnight-chokehold",
+      "name": "Chokehold",
+      "domain": "Midnight",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "id": "midnight-stealth-expertise",
+      "name": "Stealth Expertise",
+      "domain": "Midnight",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "id": "midnight-midnight-touched",
+      "name": "Midnight-Touched",
+      "domain": "Midnight",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/midnight/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "midnight-shadowhunter",
+      "name": "Shadowhunter",
+      "domain": "Midnight",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "id": "midnight-twilight-toll",
+      "name": "Twilight Toll",
+      "domain": "Midnight",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/midnight/"
+    },
+    {
+      "id": "sage-gifted-tracker",
+      "name": "Gifted Tracker",
+      "domain": "Sage",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "id": "sage-natures-tongue",
+      "name": "Nature’s Tongue",
+      "domain": "Sage",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "id": "sage-forager",
+      "name": "Forager",
+      "domain": "Sage",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "id": "sage-sage-touched",
+      "name": "Sage-Touched",
+      "domain": "Sage",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/sage/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "sage-fane-of-the-wilds",
+      "name": "Fane of the Wilds",
+      "domain": "Sage",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/sage/"
+    },
+    {
+      "id": "splendor-reassurance",
+      "name": "Reassurance",
+      "domain": "Splendor",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "id": "splendor-second-wind",
+      "name": "Second Wind",
+      "domain": "Splendor",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "id": "splendor-voice-of-reason",
+      "name": "Voice of Reason",
+      "domain": "Splendor",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/splendor/"
+    },
+    {
+      "id": "splendor-splendor-touched",
+      "name": "Splendor-Touched",
+      "domain": "Splendor",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/splendor/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "valor-bare-bones",
+      "name": "Bare Bones",
+      "domain": "Valor",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-forceful-push",
+      "name": "Forceful Push",
+      "domain": "Valor",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-i-am-your-shield",
+      "name": "I Am Your Shield",
+      "domain": "Valor",
+      "level": 1,
+      "tier": 1,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-body-basher",
+      "name": "Body Basher",
+      "domain": "Valor",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-bold-presence",
+      "name": "Bold Presence",
+      "domain": "Valor",
+      "level": 2,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 0,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-critical-inspiration",
+      "name": "Critical Inspiration",
+      "domain": "Valor",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-lean-on-me",
+      "name": "Lean on Me",
+      "domain": "Valor",
+      "level": 3,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-goad-them-on",
+      "name": "Goad Them on",
+      "domain": "Valor",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-support-tank",
+      "name": "Support Tank",
+      "domain": "Valor",
+      "level": 4,
+      "tier": 2,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-armorer",
+      "name": "Armorer",
+      "domain": "Valor",
+      "level": 5,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-rousing-strike",
+      "name": "Rousing Strike",
+      "domain": "Valor",
+      "level": 5,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-inevitable",
+      "name": "Inevitable",
+      "domain": "Valor",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-rise-up",
+      "name": "Rise Up",
+      "domain": "Valor",
+      "level": 6,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-shrug-it-off",
+      "name": "Shrug It Off",
+      "domain": "Valor",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/",
+      "specialRule": "may-return-to-vault-on-use"
+    },
+    {
+      "id": "valor-valor-touched",
+      "name": "Valor-Touched",
+      "domain": "Valor",
+      "level": 7,
+      "tier": 3,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/",
+      "domainAffinityRequirement": 4
+    },
+    {
+      "id": "valor-full-surge",
+      "name": "Full Surge",
+      "domain": "Valor",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-ground-pound",
+      "name": "Ground Pound",
+      "domain": "Valor",
+      "level": 8,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 2,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-hold-the-line",
+      "name": "Hold the Line",
+      "domain": "Valor",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-lead-by-example",
+      "name": "Lead by Example",
+      "domain": "Valor",
+      "level": 9,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 3,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-unbreakable",
+      "name": "Unbreakable",
+      "domain": "Valor",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 4,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    },
+    {
+      "id": "valor-unyielding-armor",
+      "name": "Unyielding Armor",
+      "domain": "Valor",
+      "level": 10,
+      "tier": 4,
+      "type": "ability",
+      "recallCost": 1,
+      "source": "https://daggerheartsrd.com/domains/valor/"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.0  
+**Current stable version:** v3.0 (application) / v3.0.1 (ability data)  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
@@ -25,7 +25,7 @@ The application runs in a browser without a backend. The mode selector is a pres
 
 ## Data reference files
 
-The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the application. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
+The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the application, plus the approved ability reference catalog for future integration. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
 
 | File | Contents |
 | --- | --- |
@@ -40,12 +40,21 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
+| [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, weighted slot rules, Domain Affinity and permanent-benefit claim rules (reference only) |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.0.1 — Ability reference database
+
+- Added 92 Ability cards across all ten Daggerheart SRD 2.0 domains, separate from the existing 138 spell entries.
+- Recorded IDs, domains, original card levels, tiers, Recall Costs and SRD links. Full card effects remain in the linked rules.
+- Documented unlimited learned abilities, weighted slot costs, base capacity and Domain Affinity requirements.
+- Approved special handling for Vitality and Master of the Craft: equip with sufficient weighted capacity before claiming original permanent benefits once per crawler; permanently vault afterward, releasing the occupied slots. Apply benefits manually at the table.
+- No runtime changes: the ability catalog and rules are reference data pending loadout implementation. The application remains v3.0.
 
 ### v3.0 — Crawler Profiles & Character Progression (stable)
 
@@ -243,8 +252,8 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Item Compendium | Complete (initial custom item reference) |
 | Player / DM mode | Complete (v2.2) |
 | Crawler Profiles and character XP | Complete (v3.0) |
-| Complete Ability JSON database | Next (v3.0.1) |
-| Ability loadout and vault | Planned (v3.0.2) |
+| Complete Ability JSON database | Complete (v3.0.1) |
+| Ability loadout and vault | Next (v3.0.2) |
 | Domain Affinity | Planned (v3.0.3) |
 | Ability / Arcane Codex integration | Planned (v3.0.4) |
 | Ability Box | Planned (v3.1) |
