@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Daggerheart SRD 2.0",
   "sourceIndex": "https://daggerheartsrd.com/rules/domains/",
-  "status": "v3.0.3 — integrated ability catalog with automatic Domain Affinity",
+  "status": "v3.1 — ability catalog with automatic Domain Affinity and Ability Box rewards",
   "notes": [
     "Includes only cards classified as Ability in the ten SRD 2.0 domains. Spells and grimoires remain in their existing catalogs.",
     "Level and recallCost reproduce the original card metadata. Tier is derived from the original Daggerheart level.",
@@ -68,7 +68,8 @@
       "applyBenefitsManually": true
     },
     "duplicateLearning": "blocked",
-    "capacityReduction": "Vault most recently equipped abilities until loadout fits"
+    "capacityReduction": "Vault most recently equipped abilities until loadout fits",
+    "duplicateRewardHandling": "Unlearned Ability Cards may be traded or sold manually at the table. Learning consumes the card. No automatic inventory or currency tracking."
   },
   "abilities": [
     {

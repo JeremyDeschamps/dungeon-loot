@@ -2,7 +2,7 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.0.4  
+**Current stable version:** v3.1  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
@@ -19,8 +19,9 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 
 - Player / DM mode selector: both modes retain loot opening, spell management, crawler profiles, history and the Item Compendium. Player Mode hides loot odds and complete loot pools; DM Mode reveals them. The preference is saved locally.
 
-- Weapon, Armor, Adventurer's and Arcane loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
-- 806 loot-pool entries across four box types (some rewards appear in multiple pools).
+- Weapon, Armor, Adventurer's, Arcane and Ability loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
+- 898 loot-pool entries across five box types (some rewards appear in multiple pools).
+- Ability Box: exactly one card per box, weighted ability-level odds, all 92 abilities eligible, manual learning and trade/sale of unlearned cards.
 - Item Compendium: searchable reference for 23 custom equipment and consumable entries, with manual character-update guidance.
 - No identical items in a single box; duplicates across boxes are allowed.
 - Loot pools are independent of crawler level and dungeon floor.
@@ -54,6 +55,14 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.1 — Ability Box (stable)
+
+- Added the fifth loot category, Ability Box, with a walnut-and-brass category and domain-colored reward cards.
+- Exactly one Ability Card per rarity; roll ability level first, then choose uniformly among eligible abilities of that level. All 92 cards are eligible across the five rarities. Ability odds are separate from spell odds.
+- DM Mode reveals level probabilities and the complete ability reward pool; Player Mode hides them.
+- Unlearned cards may be traded or sold at the table. Learning remains manual and consumes the card; known abilities cannot be learned twice. No automatic profile assignment, inventory, or currency tracking.
+- Preserved the existing ability catalog, slot/affinity rules, spell systems and other loot boxes. Natural Ability Discovery remains a future feature.
 
 ### v3.0.4 — Arcane Codex integration (stable)
 

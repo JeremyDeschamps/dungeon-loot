@@ -1325,7 +1325,9 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) { background:#292
 #spellView #learnStatus:not(:empty) { color:#f0d9b8; background:#2e261d; border:1px solid #8c714b; border-left:3px solid #d3b17e; }
 #spellView #manaStatus:not(:empty) { color:#dbc0ff; background:#251b34; border:1px solid #7656a0; border-left:3px solid #b993f0; }
 
-</style><main id="terminal" data-mode="player"><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted"><span id="modeSubtitle">Crawler console</span> / Loot &amp; Crawler Management v3.0.4</div><div class="modebar"><span class="mode-label" id="modeLabel">Terminal mode</span><div class="modebuttons" role="group" aria-labelledby="modeLabel"><button id="playerMode" type="button" aria-pressed="true">Player Mode</button><button id="dmMode" type="button" aria-pressed="false">DM Mode</button></div><p class="modehint" id="modeHint" aria-live="polite">Loot odds and full reward pools are hidden to avoid spoilers.</p></div></header><nav class="spellnav" aria-label="Console sections"><div class="nav-caption">TERMINAL / SECTIONS</div>
+
+.box-categories #abilityType{grid-column:1/-1;background:linear-gradient(115deg,#3a2b20,#231d18);border-color:#705338}.box-categories #abilityType.active{border-color:#c6a16e;background:linear-gradient(115deg,#523a25,#2e241b);box-shadow:inset 3px 0 #c6a16e}#abilityType small{color:#c4ae95}.reward.ability-reward{background:linear-gradient(115deg,#35271d,#221c18);border-color:#785b3c;border-left-color:var(--tier);color:#f0e0cd}.ability-reward .ability-meta{color:var(--tier);font-size:12px;letter-spacing:.04em}.ability-reward .ability-note{color:#cbb69b;font-size:12px}.ability-reward a{color:#e4c295}#abilityRules{overflow-x:auto}#abilityRules[hidden]{display:none}
+</style><main id="terminal" data-mode="player"><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted"><span id="modeSubtitle">Crawler console</span> / Loot &amp; Crawler Management v3.1</div><div class="modebar"><span class="mode-label" id="modeLabel">Terminal mode</span><div class="modebuttons" role="group" aria-labelledby="modeLabel"><button id="playerMode" type="button" aria-pressed="true">Player Mode</button><button id="dmMode" type="button" aria-pressed="false">DM Mode</button></div><p class="modehint" id="modeHint" aria-live="polite">Loot odds and full reward pools are hidden to avoid spoilers.</p></div></header><nav class="spellnav" aria-label="Console sections"><div class="nav-caption">TERMINAL / SECTIONS</div>
     <button id="lootTab" class="active" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M6 8V5h12v3M10 12v3h4v-3"/></svg><span><strong>Loot Boxes</strong><small>Open rewards</small></span></button>
     <button id="crawlerTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span><strong>Crawler Profiles</strong><small>Character progression</small></span></button>
     <button id="spellTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-2-1-6-1-9 2Z"/><path d="M6 9h3m6 0h3m-12 4h3m6 0h3"/></svg><span><strong>Arcane Codex</strong><small>Spells &amp; Mana</small></span></button>
@@ -1334,7 +1336,7 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) { background:#292
         <button id="weaponType" class="category-card active" style="--category:#dcad78" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 3 5 1 10 10-4 4L5 8 4 3Zm10 12-4 4m2-2 4 4m-8-8-5 5m0 0 3 3m-3-3 3-3M20 3l-5 1-3 3m5 5 3-3 1-6"/></svg><span><strong>Weapon Box</strong><small>Primary &amp; secondary weapons</small></span><span class="category-check" aria-hidden="true">✓</span></button>
         <button id="armorType" class="category-card" style="--category:#91b9de" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 5 8 8 9 3-1 8-4 8-9V6l-8-3Z"/><path d="M12 7v10M8 11h8"/></svg><span><strong>Armor Box</strong><small>Protection &amp; armor</small></span><span class="category-check" aria-hidden="true">✓</span></button>
         <button id="adventurerType" class="category-card" style="--category:#99c4a1" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2M5 12h14M9 12v4h6v-4"/></svg><span><strong>Adventurer’s Box</strong><small>Items &amp; consumables</small></span><span class="category-check" aria-hidden="true">✓</span></button>
-        <button id="arcaneType" class="category-card" style="--category:#c09bf0" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2ZM19 3v4m-2-2h4"/></svg><span><strong>Arcane Box</strong><small>Spells &amp; magical items</small></span><span class="category-check" aria-hidden="true">✓</span></button></div><div class="picker-label rarity-heading"><span>02</span><h3>Box rarity</h3></div><div id="choices" class="choices" role="group" aria-label="Box rarity"></div></section><section class="panel hero" id="hero"><div class="chest">⬡</div><h2 id="boxname"></h2><p id="odds" class="muted" data-dm-only></p><p id="playerQuantity" class="muted" data-player-only></p><button class="open" id="open">OPEN WEAPON BOX</button></section><section id="results" class="panel" hidden aria-live="polite"><h2 id="resulttitle"></h2><div id="rewards"></div><div class="actions"><button id="copy">Copy rewards</button><span id="status" role="status"></span></div></section><section class="panel"><details data-dm-only><summary>Loot rules & probabilities</summary><p>No level scaling. No exact duplicates inside one box. Duplicates across boxes allowed. Primary and secondary weapons share each tier pool. Armor uses its own tier pools; shields remain secondary weapons. Celestial excluded.</p><p id="adventurerRules" hidden>Adventurer’s Box: 120 reusable items and 120 consumables, including Hope &amp; Fear. Each table’s rows 1–15, 16–30, 31–45 and 46–60 form our custom Common, Uncommon, Rare and Legendary pools. Each reward independently rolls a tier (d1000, allowing half-percent odds) and a category; no exact duplicates within one box. <span id="mixRules"></span></p><table><thead><tr><th>Box</th><th>Qty</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody id="rules"></tbody></table><div id="mixTable" hidden></div><div id="arcaneRules" hidden></div></details><details data-dm-only><summary id="pooltitle">Browse weapon pools</summary><div id="pool"></div></details><details open><summary>Session history</summary><div id="history"></div><button id="clear">Clear history</button></details></section><footer>Unofficial homebrew tool. Weapon names from the <a href="https://daggerheartsrd.com/rules/primary-weapon-tables/" target="_blank" rel="noopener">primary</a> and <a href="https://daggerheartsrd.com/rules/secondary-weapon-tables/" target="_blank" rel="noopener">secondary</a> Daggerheart SRD tables. Armor data from the <a href="https://daggerheartsrd.com/rules/armor-tables/" target="_blank" rel="noopener">SRD armor table</a>. Adventurer loot names and table positions from the <a href="https://daggerheartsrd.com/rules/loot/" target="_blank" rel="noopener">items</a> and <a href="https://daggerheartsrd.com/rules/consumables/" target="_blank" rel="noopener">consumables</a> tables. Rolls work offline; stat references require internet. History is stored locally when browser permissions allow.</footer></div><section id="crawlerView" hidden>
+        <button id="arcaneType" class="category-card" style="--category:#c09bf0" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2ZM19 3v4m-2-2h4"/></svg><span><strong>Arcane Box</strong><small>Spells &amp; magical items</small></span><span class="category-check" aria-hidden="true">✓</span></button><button id="abilityType" class="category-card" style="--category:#c6a16e" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m12 7 1.5 3.5 3.5 1.5-3.5 1.5L12 17l-1.5-3.5L7 12l3.5-1.5Z"/></svg><span><strong>Ability Box</strong><small>Discover combat techniques &amp; talents</small></span><span class="category-check" aria-hidden="true">✓</span></button></div><div class="picker-label rarity-heading"><span>02</span><h3>Box rarity</h3></div><div id="choices" class="choices" role="group" aria-label="Box rarity"></div></section><section class="panel hero" id="hero"><div class="chest">⬡</div><h2 id="boxname"></h2><p id="odds" class="muted" data-dm-only></p><p id="playerQuantity" class="muted" data-player-only></p><button class="open" id="open">OPEN WEAPON BOX</button></section><section id="results" class="panel" hidden aria-live="polite"><h2 id="resulttitle"></h2><div id="rewards"></div><div class="actions"><button id="copy">Copy rewards</button><span id="status" role="status"></span></div></section><section class="panel"><details data-dm-only><summary>Loot rules & probabilities</summary><p>No level scaling. No exact duplicates inside one box. Duplicates across boxes allowed. Primary and secondary weapons share each tier pool. Armor uses its own tier pools; shields remain secondary weapons. Celestial excluded.</p><p id="adventurerRules" hidden>Adventurer’s Box: 120 reusable items and 120 consumables, including Hope &amp; Fear. Each table’s rows 1–15, 16–30, 31–45 and 46–60 form our custom Common, Uncommon, Rare and Legendary pools. Each reward independently rolls a tier (d1000, allowing half-percent odds) and a category; no exact duplicates within one box. <span id="mixRules"></span></p><table><thead><tr><th>Box</th><th>Qty</th><th>T1</th><th>T2</th><th>T3</th><th>T4</th></tr></thead><tbody id="rules"></tbody></table><div id="mixTable" hidden></div><div id="arcaneRules" hidden></div><div id="abilityRules" hidden></div></details><details data-dm-only><summary id="pooltitle">Browse weapon pools</summary><div id="pool"></div></details><details open><summary>Session history</summary><div id="history"></div><button id="clear">Clear history</button></details></section><footer>Unofficial homebrew tool. Weapon names from the <a href="https://daggerheartsrd.com/rules/primary-weapon-tables/" target="_blank" rel="noopener">primary</a> and <a href="https://daggerheartsrd.com/rules/secondary-weapon-tables/" target="_blank" rel="noopener">secondary</a> Daggerheart SRD tables. Armor data from the <a href="https://daggerheartsrd.com/rules/armor-tables/" target="_blank" rel="noopener">SRD armor table</a>. Adventurer loot names and table positions from the <a href="https://daggerheartsrd.com/rules/loot/" target="_blank" rel="noopener">items</a> and <a href="https://daggerheartsrd.com/rules/consumables/" target="_blank" rel="noopener">consumables</a> tables. Rolls work offline; stat references require internet. History is stored locally when browser permissions allow.</footer></div><section id="crawlerView" hidden>
 <div class="progress-banner"><div class="eyebrow">ZERGIT • CRAWLER REGISTRY</div><h2>Crawler Profiles</h2><p>Character progression · 100 crawler levels · 10 mechanical Daggerheart levels</p></div>
 <section class="panel"><div class="spellhead"><h2>Crawler registry</h2><button id="newCrawler" type="button" aria-expanded="false" aria-controls="newCrawlerForm">+ Add crawler</button></div>    <form id="newCrawlerForm" hidden><div class="spellfields"><label for="newCrawlerName">Crawler name<input id="newCrawlerName" maxlength="80" required autocomplete="off" placeholder="Enter crawler name"></label></div><div class="actions"><button type="submit">Create crawler</button><button id="cancelNewCrawler" type="button">Cancel</button></div><p id="newCrawlerStatus" role="status" class="muted"></p></form>
 <label>Active crawler<select id="progressSelect"></select></label><p class="muted" id="progressEmpty">Add a crawler to start tracking character XP.</p><p class="muted">Your active crawler is shared across the terminal, including the Arcane Codex and future ability tools.</p></section>
@@ -1407,7 +1409,7 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) { background:#292
     <section class="panel"><div class="eyebrow">ABILITY CATALOG</div><h2>Learn an ability</h2><p class="muted">92 original Ability cards. Learning does not require available slots. No automatic loot acquisition.</p>
       <div class="ability-fields"><label>Search<input type="search" id="abilitySearch" placeholder="Name or domain"></label><label>Domain<select id="abilityDomain"><option value="">All domains</option></select></label><label>Card level<select id="abilityLevel"><option value="">All levels</option></select></label></div><p id="abilityCatalogCount" class="muted"></p><div id="abilityCatalog"></div>
     </section>
-    <section class="panel"><details><summary>Loadout rules</summary><p>Slot cost = 1 + max(0, ability card level − internal Daggerheart level). Internal level = ceil(crawler level / 10). Abilities above your internal level cost extra slots, even within the same tier. Base capacity = min(5, internal Daggerheart level + 1). Duplicate learning is blocked; duplicate reward handling is not yet defined. Domain-Touched effects are active only while equipped with at least 4 affinity in their domain. Equipping an inactive Domain-Touched card is permitted if its slot cost fits.</p><p>Vitality and Master of the Craft must be equipped before claiming their permanent benefits once. After claiming, they are permanently vaulted. Apply the original benefits manually. If a level correction reduces capacity, the newest equipped cards return to the vault until the loadout fits.</p></details><details><summary>Ability history</summary><div id="abilityHistory"></div></details></section>
+    <section class="panel"><details><summary>Loadout rules</summary><p>Slot cost = 1 + max(0, ability card level − internal Daggerheart level). Internal level = ceil(crawler level / 10). Abilities above your internal level cost extra slots, even within the same tier. Base capacity = min(5, internal Daggerheart level + 1). Duplicate learning is blocked. Unlearned Ability Cards can be traded or sold at the table; learning consumes the card. No automatic inventory or currency tracking. Domain-Touched effects are active only while equipped with at least 4 affinity in their domain. Equipping an inactive Domain-Touched card is permitted if its slot cost fits.</p><p>Vitality and Master of the Craft must be equipped before claiming their permanent benefits once. After claiming, they are permanently vaulted. Apply the original benefits manually. If a level correction reduces capacity, the newest equipped cards return to the vault until the loadout fits.</p></details><details><summary>Ability history</summary><div id="abilityHistory"></div></details></section>
   </div>
 </section>
 <section id="compendiumView" hidden>
@@ -4163,6 +4165,48 @@ function renderArcanePools() {
     });
     $('pooltitle').textContent = 'Browse ' + arcaneCount + ' arcane entries';
 }
+const rewardAbilityCatalog = JSON.parse(document.getElementById('abilityCatalogData').textContent);
+const abilityLevelOdds = [
+    [85, 14, 1, 0, 0, 0, 0, 0, 0, 0],
+    [50, 35, 12, 2.5, .5, 0, 0, 0, 0, 0],
+    [25, 35, 25, 10, 4, .8, .2, 0, 0, 0],
+    [5, 15, 25, 25, 15, 10, 4, .8, .2, 0],
+    [1, 4, 10, 15, 25, 20, 12, 8, 4, 1]
+];
+const abilityRewardPools = Array.from({length:10}, (_,i) => rewardAbilityCatalog.filter(a => a.level === i+1));
+const abilityRewardColors = {Arcana:'#c39aff',Blade:'#f08b84',Bone:'#bfc7d3',Codex:'#83bafa',Dread:'#d193b9',Grace:'#f3bd78',Midnight:'#929cf4',Sage:'#91d29a',Splendor:'#f5dc7b',Valor:'#64c9ca'};
+function abilityDraw(index, won) {
+    const remaining = abilityRewardPools.map(pool => pool.filter(a => !won.some(w => w.id === a.id)));
+    const level = weightedIndex(abilityLevelOdds[index].map((p,i) => remaining[i].length ? p : 0));
+    if (level < 0) throw Error('No eligible ability rewards');
+    return remaining[level][roll(remaining[level].length)-1];
+}
+function abilityRewardDescription(a) {
+    return a.domain + ' · Level ' + a.level + ' · Tier ' + a.tier + ' · Recall ' + a.recallCost + ' Stress';
+}
+function abilityReward(a) {
+    const d = document.createElement('div'); d.className='reward ability-reward';
+    d.style.setProperty('--tier', abilityRewardColors[a.domain] || '#c6a16e');
+    const meta=document.createElement('p'); meta.className='ability-meta'; meta.textContent=a.domain.toUpperCase()+' · ABILITY CARD · LEVEL '+a.level;
+    const title=document.createElement('strong'); title.textContent=a.name;
+    const info=document.createElement('p'); info.textContent='Tier '+a.tier+' · Recall cost: '+a.recallCost+' Stress';
+    d.append(meta,title,info);
+    if(a.domainAffinityRequirement){const p=document.createElement('p');p.textContent='Effect requires '+a.domainAffinityRequirement+' '+a.domain+' affinity while equipped.';d.append(p);}
+    const note=document.createElement('p'); note.className='ability-note'; note.textContent='Learn manually in Ability Management. Unlearned cards may be traded or sold at the table. Known abilities cannot be learned twice.';
+    d.append(note);
+    if(a.source){const link=document.createElement('a');link.href=a.source;link.target='_blank';link.rel='noopener';link.textContent='View original ability rules ↗';d.append(link);}
+    return d;
+}
+function renderAbilityRules(){
+    const root=$('abilityRules');root.replaceChildren();
+    const p=document.createElement('p');p.textContent='Exactly one Ability Card. Roll original ability level, then uniformly choose an ability at that level. All domains are eligible. No crawler-level scaling. Duplicate cards across boxes may be traded or sold; learning remains manual.';
+    root.append(p,arcaneTable('Ability level odds — one card per box',['Level',...boxes.map(b=>b[0])],abilityRewardPools.map((_,i)=>[i+1,...abilityLevelOdds.map(row=>row[i]+'%')])));
+}
+function renderAbilityPools(){
+    const root=$('pool');root.replaceChildren();
+    abilityRewardPools.forEach((pool,i)=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent='Level '+(i+1)+' — '+pool.length+' abilities';p.textContent=pool.map(a=>a.name+' ('+a.domain+')').join(' • ');d.append(s,p);root.append(d);});
+    $('pooltitle').textContent='Browse '+rewardAbilityCatalog.length+' ability cards';
+}
 let kind = "Weapon";
 const activePools = () => kind === "Adventurer" ? adventurerPools : kind === "Armor" ? armorPools : pools;
 const boxes = [
@@ -4173,7 +4217,7 @@ const boxes = [
     ['Legendary', '#c49aff', 2, 4, [0, 0, 25, 75]]
 ];
 const adventurerQty = [[1, 2], [2, 3], [2, 4], [3, 5], [4, 6]], adventurerOdds = [[98, 2, 0, 0], [85, 14, 1, 0], [60, 34, 5.5, 0.5], [35, 45, 18, 2], [10, 30, 45, 15]], reusableOdds = [30, 40, 50, 65, 80], lootRanks = ['Common', 'Uncommon', 'Rare', 'Legendary'];
-const activeBox = (i) => kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
+const activeBox = (i) => kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
 const tierLabel = w => w.c >= 4 ? lootRanks[w.tier - 1] : 'Tier ' + w.tier;
 const boxKind = () => kind === 'Adventurer' ? 'Adventurer’s' : kind;
 const types = ['Physical primary', 'Magical primary', 'Secondary', 'Armor', 'Reusable item', 'Consumable'], colors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
@@ -4207,7 +4251,7 @@ function choose(i) {
     $('hero').style.setProperty('--accent', col);
     $('boxname').textContent = n + ' ' + boxKind() + ' Box';
     $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + ' reward(s)';
-    $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
+    $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
     [...$('choices').children].forEach((b, j) => {
         b.classList.toggle('active', j === i);
         b.setAttribute('aria-pressed', j === i);
@@ -4224,6 +4268,15 @@ boxes.forEach(([n, col, min, max, p], i) => {
     $('choices').append(b);
 });
 function renderRules() {
+    $('rules').parentElement.hidden = kind === 'Ability';
+    $('abilityRules').hidden = kind !== 'Ability';
+    if(kind === 'Ability'){
+        $('arcaneRules').hidden=true;
+        $('adventurerRules').hidden=true;
+        $('mixTable').hidden=true;
+        renderAbilityRules();
+        return;
+    }
     renderArcaneRules();
     $('rules').replaceChildren();
     const header = $('rules').parentElement.querySelector('thead tr');
@@ -4276,6 +4329,7 @@ function url(w) {
 $('open').onclick = () => {
     let [n, col, min, max, p] = activeBox(selected), count = min + roll(max - min + 1) - 1, won = [];
     for (let i = 0; i < count; i++) {
+        if (kind === 'Ability') { won.push(abilityDraw(selected, won)); continue; }
         if (kind === 'Arcane') {
             won.push(arcaneDraw(selected, won));
             continue;
@@ -4287,6 +4341,7 @@ $('open').onclick = () => {
     $('resulttitle').textContent = 'Congratulations, Crawler! ' + count + ' reward' + (count === 1 ? '' : 's');
     $('rewards').replaceChildren();
     won.forEach(w => {
+        if (kind === 'Ability') { $('rewards').append(abilityReward(w)); return; }
         if (kind === 'Arcane') {
             $('rewards').append(arcaneReward(w));
             return;
@@ -4313,7 +4368,7 @@ $('open').onclick = () => {
         d.append(a);
         $('rewards').append(d);
     });
-    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
+    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
     history.unshift(new Date().toLocaleString() + ' — ' + last);
     history = history.slice(0, 100);
     save();
@@ -4341,6 +4396,7 @@ $('clear').onclick = () => {
     }
 };
 function renderPools() {
+    if (kind === 'Ability') { renderAbilityPools(); return; }
     if (kind === 'Arcane') {
         renderArcanePools();
         return;
@@ -4357,7 +4413,7 @@ function renderPools() {
 }
 function chooseType(k) {
     kind = k;
-    for (const v of ['Weapon', 'Armor', 'Adventurer', 'Arcane']) {
+    for (const v of ['Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability']) {
         let b = $(v.toLowerCase() + 'Type');
         b.classList.toggle('active', v === k);
         b.setAttribute('aria-pressed', v === k);
@@ -4369,6 +4425,7 @@ function chooseType(k) {
 $('weaponType').onclick = () => chooseType('Weapon');
 $('armorType').onclick = () => chooseType('Armor');
 $('adventurerType').onclick = () => chooseType('Adventurer');
+$('abilityType').onclick = () => chooseType('Ability');
 $('arcaneType').onclick = () => chooseType('Arcane');
 chooseType('Weapon');
 showHistory();

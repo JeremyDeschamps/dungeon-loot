@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "2.1.1",
+  "gameVersion": "3.1",
   "notes": [
     "All weights are percentages per reward.",
     "No character level or dungeon floor scaling.",
     "No identical rewards within a box; duplicates across boxes allowed.",
-    "Arcane category and level odds are renormalized over eligible nonempty pools."
+    "Arcane category and level odds are renormalized over eligible nonempty pools.",
+    "Ability Box: exactly one unlearned Ability Card; roll level then select uniformly from that level's catalog pool. No automatic profile assignment. Unlearned cards may be traded or sold manually; duplicate learning is blocked.",
+    "Ability level odds are independent of spell odds and are renormalized over nonempty eligible pools."
   ],
   "equipmentTiers": [
     1,
@@ -109,6 +111,24 @@
           0,
           0
         ]
+      },
+      "ability": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "levelOdds": [
+          85,
+          14,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     },
     {
@@ -180,6 +200,24 @@
           65,
           30,
           5,
+          0
+        ]
+      },
+      "ability": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "levelOdds": [
+          50,
+          35,
+          12,
+          2.5,
+          0.5,
+          0,
+          0,
+          0,
+          0,
           0
         ]
       }
@@ -255,6 +293,24 @@
           14,
           1
         ]
+      },
+      "ability": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "levelOdds": [
+          25,
+          35,
+          25,
+          10,
+          4,
+          0.8,
+          0.2,
+          0,
+          0,
+          0
+        ]
       }
     },
     {
@@ -327,6 +383,24 @@
           30,
           60,
           10
+        ]
+      },
+      "ability": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "levelOdds": [
+          5,
+          15,
+          25,
+          25,
+          15,
+          10,
+          4,
+          0.8,
+          0.2,
+          0
         ]
       }
     },
@@ -401,7 +475,37 @@
           25,
           75
         ]
+      },
+      "ability": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "levelOdds": [
+          1,
+          4,
+          10,
+          15,
+          25,
+          20,
+          12,
+          8,
+          4,
+          1
+        ]
       }
     }
+  ],
+  "abilityLevels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }
