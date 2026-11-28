@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.0 (application) / v3.0.1 (ability data)  
+**Current stable version:** v3.0.2  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Ability Management: 92 searchable abilities, unlimited vault, level-weighted loadout slots, Recall Cost guidance, permanent-benefit claims, shared crawler backups and a warm wood/brass theme.
 
 - Dedicated Crawler Profiles: 100 player-facing levels, character XP, progression history, tier, base Proficiency, profile editing and shared backups.
 - Responsive navigation sidebar on desktop and compact navigation grid on smaller screens; separate loot category cards and rarity selectors.
@@ -25,7 +27,7 @@ The application runs in a browser without a backend. The mode selector is a pres
 
 ## Data reference files
 
-The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the application, plus the approved ability reference catalog for future integration. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
+The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the application. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
 
 | File | Contents |
 | --- | --- |
@@ -40,13 +42,28 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
-| [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, weighted slot rules, Domain Affinity and permanent-benefit claim rules (reference only) |
+| [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, level-weighted slot rules, planned Domain Affinity and permanent-benefit claim rules |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.0.2 — Ability Management (stable)
+
+Consolidates the approved ability loadout, balance and visual previews.
+
+- Added a dedicated Ability Management tab, with a searchable 92-card catalog, domain and level filters, unlimited learned ability vault and shared crawler profiles.
+- Replaced tier-based slot costs with `1 + max(0, abilityLevel - daggerheartLevel)`; base capacity remains `min(5, daggerheartLevel + 1)`. No hard restriction on learning abilities.
+- A crawler at level 21 has four slots and needs eight slots for a level 10 ability; the earliest base-capacity opportunity to equip a level 10 ability is crawler level 51.
+- Original Stress Recall Costs are shown for swaps outside rests; rest swaps are free. Apply Stress manually.
+- Vitality and Master of the Craft must be equipped before claiming their original permanent benefits once per crawler; claimed cards are permanently vaulted and free their slots. Benefits are applied manually.
+- Duplicate learning is blocked until duplicate reward rules are designed. Capacity reductions automatically vault the most recently equipped abilities until the loadout fits.
+- Ability state and history are included in shared local storage and crawler backups.
+- Added a distinct walnut-brown, wood and brass aesthetic, including a sword/shield crest, loadout indicators and themed navigation.
+- Updated the ability reference database to match the new level-based formula.
+- Domain-Touched requirements are displayed; automatic Domain Affinity calculation and enforcement remain pending in v3.0.3.
 
 ### Maintenance — HTML readability
 
@@ -260,8 +277,8 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Player / DM mode | Complete (v2.2) |
 | Crawler Profiles and character XP | Complete (v3.0) |
 | Complete Ability JSON database | Complete (v3.0.1) |
-| Ability loadout and vault | Next (v3.0.2) |
-| Domain Affinity | Planned (v3.0.3) |
+| Ability loadout and vault | Complete (v3.0.2) |
+| Domain Affinity | Next (v3.0.3) |
 | Ability / Arcane Codex integration | Planned (v3.0.4) |
 | Ability Box | Planned (v3.1) |
 | Archetype-specific loot boxes | Planned (v3.2) |
@@ -282,7 +299,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 4. Commit the approved version to GitHub in one consolidated update, including its patch notes.
 5. GitHub Pages deploys the updated application.
 
-If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0`).
+If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0.2`).
 
 ## References
 
