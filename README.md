@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.2  
+**Current stable version:** v3.3  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- DM Monster Compendium: 264 complete SRD 2.0 adversaries, 914 features, 15 homebrew monster families, provisional monster levels 1–100, full-text search, family filters and dual-handle level-range selector.
 
 - Five specialized loot boxes (Guardian, Assassin, Controller, Berserker and Healer), generated from classified techniques and material rewards with explicit compatibility rules and rarity-aware primary/compatible weighting.
 - Shared classification registry: 92 abilities, 138 spells, 635 unique material rewards, 145 canonical behaviour tags and 22 archetypes.
@@ -58,6 +60,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [ability-discovery.json](data/ability-discovery.json) | Discovery classifications and triggers for all 92 abilities |
 | [spell-discovery.json](data/spell-discovery.json) | Discovery classifications and triggers for all 138 spells |
 | [material-classification.json](data/material-classification.json) | Canonical material reward identities, mechanical classifications, tags and archetypes |
+| [monster-compendium.json](data/monster-compendium.json) | Full adversary stats, features, source attribution, homebrew families and provisional monster levels |
 | [specialized-loot-boxes.json](data/specialized-loot-boxes.json) | Specialized category weights, compatibility rules and generated pool snapshots |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
@@ -65,6 +68,14 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.3 — Monster Compendium (stable)
+
+- Imported all 264 adversary stat blocks and 914 feature descriptions from the SRD 2.0 archive (2026-08-25), cross-checked against its individual Markdown stat blocks. Preserved unusual published statistics and feature mechanics.
+- Added 15 homebrew monster families and provisional levels 1–100, calculated within the original tier using weighted combat statistics. Levels do not modify stats and are not dungeon floors; XP and encounter balancing remain planned.
+- Added a DM-only level-first bestiary with full-text search, family and sorting controls, a dual-handle level range selector and quick ranges. Original combat roles and tiers remain available as secondary rules metadata.
+- Preserved the existing loot, crawler and discovery datasets. Chromium testing passed; actual Safari/iPad behavior and the provisional level balance remain unverified.
+- Source: Daggerheart SRD 2.0, © 2026 Critical Role LLC. Public Game Content under the [Darrington Press Community Gaming License](https://www.darringtonpress.com/license). Imported from the [third-party SRD transcription](https://github.com/matthttam/daggerheart-srd-2.0/tree/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96). This homebrew tool is not an official Daggerheart product.
 
 ### v3.2 — Classification-driven specialized loot boxes (stable)
 
@@ -355,7 +366,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Ability / Arcane Codex integration | Complete (v3.0.4) |
 | Ability Box | Next (v3.1) |
 | Archetype-specific loot boxes | Implemented (v3.2) |
-| Monster Compendium (DM mode) | Planned (v3.3) |
+| Monster Compendium (DM mode) | Implemented (v3.3) |
 | Encounter Builder and XP calculator (DM mode) | Planned (v3.4) |
 | Medical Box | Planned |
 | Treasure Box | Planned |
