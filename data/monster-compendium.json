@@ -12,18 +12,18 @@
     "tierRanges": {
       "1": [
         1,
-        10
+        6
       ],
       "2": [
-        11,
-        40
+        7,
+        33
       ],
       "3": [
-        41,
-        70
+        34,
+        69
       ],
       "4": [
-        71,
+        70,
         100
       ]
     },
@@ -36,12 +36,16 @@
       "featureCountPlusRelentlessBonus": 0.1,
       "stress": 0.05
     },
-    "formula": "Normalize each metric min–max within original tier, weight and sum, then rescale the scores to the tier level range and round to nearest integer. Missing thresholds/stress contribute zero to the heuristic only; published fields remain null. Feature proxy = feature count + 2 per extra fixed Relentless spotlight. No direct role weighting. Variable spotlight counts and individual feature severity require DM review."
+    "formula": "Normalize each metric min–max within original tier, weight and sum, then rescale the scores to the tier level range and round to nearest integer. Missing thresholds/stress contribute zero to the heuristic only; published fields remain null. Feature proxy = feature count + 2 per extra fixed Relentless spotlight. No direct role weighting. Variable spotlight counts and individual feature severity require DM review. Use the original 1–10, 11–40, 41–70 and 71–100 provisional levels as the strength ordering. Normalize within the original tier, raise the fraction to 3.25 for Tier 2 or 2 for other tiers, then interpolate across the new tier range and round half up. Apply listed campaign overrides last.",
+    "campaignOverrides": {
+      "landshark-behemoth": 15
+    }
   },
   "notes": [
     "Monster families are proposed homebrew categories, not official SRD types. One primary family per creature.",
     "Published statistics, feature names and descriptions preserved; all cross-checked against the individual Markdown exports from the same archive, not independently against the PDF.",
-    "Monster level is not dungeon floor, and does not modify stats. No XP or boss rank assigned."
+    "Monster level is not dungeon floor, and does not modify stats. No XP or boss rank assigned.",
+    "Zergit originals have campaign-homebrew status. Their source links identify numerical reference profiles. Boss variants have dedicated combat features and suggested XP ranks. All new encounters need table testing."
   ],
   "battlePoints": {
     "Bruiser": 4,
@@ -266,7 +270,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Darkweave%20Crawler.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 2,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -307,7 +311,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Minor%20Treant.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 2,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -352,7 +356,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Redcap%20Skinner.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 2,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -393,7 +397,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Sellsword.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 2,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -438,7 +442,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Tangle%20Bramble.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 2,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -479,7 +483,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Octopus.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 3,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -524,7 +528,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Phantom.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 3,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -569,7 +573,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Poltergeist.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 3,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -606,7 +610,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Tiny%20Green%20Ooze.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 3,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -643,7 +647,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Tiny%20Red%20Ooze.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 3,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -688,7 +692,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Viper.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 3,
+      "monsterLevel": 1,
       "levelStatus": "provisional"
     },
     {
@@ -725,7 +729,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archer%20Guard.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -766,7 +770,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Courtier.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -807,7 +811,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Merchant.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -849,7 +853,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Rabble%20Mawb.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -890,7 +894,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Shambling%20Zombie.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -931,7 +935,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Skeleton%20Archer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -972,7 +976,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Skeleton%20Warrior.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1018,7 +1022,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Will-O-The-Wisps.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 8,
-      "monsterLevel": 4,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1059,7 +1063,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Bladed%20Guard.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1100,7 +1104,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Common%20Ruffian.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1141,7 +1145,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Darkweave%20Spinner.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1183,7 +1187,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Darkweave%20Swarmlings.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 8,
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1224,7 +1228,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dire%20Wolf.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1265,7 +1269,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Elk.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1306,7 +1310,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Falcon.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1352,7 +1356,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Mosquitoes.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 5,
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1401,7 +1405,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Green%20Ooze.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1443,7 +1447,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Grimmling%20Warband.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 4,
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1484,7 +1488,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Harpy.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1525,7 +1529,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Harrier.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1566,7 +1570,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Shadow.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1603,7 +1607,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Sniper.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1652,7 +1656,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Kelpie.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1697,7 +1701,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Petty%20Noble.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1738,7 +1742,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Redcap%20Butcher.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1783,7 +1787,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Sawtoothed%20Gillbeast.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1825,7 +1829,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Swarm%20of%20Rats.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 10,
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1870,7 +1874,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Sylvan%20Soldier.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1912,7 +1916,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Zombie%20Pack.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 2,
-      "monsterLevel": 5,
+      "monsterLevel": 2,
       "levelStatus": "provisional"
     },
     {
@@ -1957,7 +1961,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Ahuizotl.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2002,7 +2006,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Atototl.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2043,7 +2047,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Bandit.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2084,7 +2088,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Hexer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2125,7 +2129,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Mechanorb.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2166,7 +2170,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Panther.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2208,7 +2212,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Pirate%20Raiders.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2253,7 +2257,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Red%20Ooze.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2295,7 +2299,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Redcap%20Biters.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2336,7 +2340,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spellbound%20Armor.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2382,7 +2386,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Tangle%20Bramble%20Swarm.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2427,7 +2431,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Young%20Dryad.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2476,7 +2480,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Yufo.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 6,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2521,7 +2525,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Brawny%20Zombie.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2566,7 +2570,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Bugboar.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2607,7 +2611,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Deeproot%20Defender.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2652,7 +2656,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Scorpion.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2697,7 +2701,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Glass%20Snake.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2738,7 +2742,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Kneebreaker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2787,7 +2791,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Lieutenant.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2828,7 +2832,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Pirate%20Tough.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2869,7 +2873,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Redcap%20Breaker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2914,7 +2918,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Redcap%20Candlemaker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -2959,7 +2963,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Skeleton%20Knight.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 7,
+      "monsterLevel": 3,
       "levelStatus": "provisional"
     },
     {
@@ -3004,7 +3008,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Bear.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 8,
+      "monsterLevel": 4,
       "levelStatus": "provisional"
     },
     {
@@ -3053,7 +3057,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cave%20Ogre.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 8,
+      "monsterLevel": 4,
       "levelStatus": "provisional"
     },
     {
@@ -3098,7 +3102,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Soul-Shattered%20Mage.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 8,
+      "monsterLevel": 4,
       "levelStatus": "provisional"
     },
     {
@@ -3147,7 +3151,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spellblade.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 8,
+      "monsterLevel": 4,
       "levelStatus": "provisional"
     },
     {
@@ -3192,7 +3196,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Weaponmaster.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 8,
+      "monsterLevel": 4,
       "levelStatus": "provisional"
     },
     {
@@ -3241,7 +3245,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Acid%20Burrower.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3286,7 +3290,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Head%20Guard.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3339,7 +3343,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Masque%20Muerte.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3392,7 +3396,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Minor%20Chaos%20Elemental.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3445,7 +3449,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Minor%20Demon.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3498,7 +3502,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Minor%20Fire%20Elemental.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3559,7 +3563,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Mountain%20Troll.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3608,7 +3612,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Patchwork%20Zombie%20Hulk.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3657,7 +3661,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Pirate%20Captain.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 9,
+      "monsterLevel": 5,
       "levelStatus": "provisional"
     },
     {
@@ -3710,7 +3714,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Construct.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 10,
+      "monsterLevel": 6,
       "levelStatus": "provisional"
     },
     {
@@ -3763,7 +3767,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Darkweave%20Queen.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 10,
+      "monsterLevel": 6,
       "levelStatus": "provisional"
     },
     {
@@ -3816,7 +3820,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Rugaru.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 10,
+      "monsterLevel": 6,
       "levelStatus": "provisional"
     },
     {
@@ -3869,7 +3873,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Waxwork%20Creation.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 10,
+      "monsterLevel": 6,
       "levelStatus": "provisional"
     },
     {
@@ -3910,7 +3914,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Apprentice%20Assassin.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 11,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -3951,7 +3955,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Conscript.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 11,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -3996,7 +4000,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Stonemason.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 11,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4037,7 +4041,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cult%20Initiate.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 12,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4082,7 +4086,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fungispunj%20Sporeling.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 12,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4123,7 +4127,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Recruit.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 13,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4168,7 +4172,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Sprite.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 13,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4217,7 +4221,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Spirit%20Beast.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 14,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4262,7 +4266,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jack-O-Lantern.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 15,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4299,7 +4303,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Courtesan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 17,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4344,7 +4348,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Royal%20Advisor.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 19,
+      "monsterLevel": 7,
       "levelStatus": "provisional"
     },
     {
@@ -4385,7 +4389,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hive%20Walker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 21,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4431,7 +4435,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archer%20Squadron.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 2,
-      "monsterLevel": 22,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4472,7 +4476,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Rust%20Eater.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 22,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4513,7 +4517,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spectral%20Archer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 22,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4554,7 +4558,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Berserker%20Initiate.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 23,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4599,7 +4603,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Necropriest.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 23,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4640,7 +4644,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Merchant%20Baron.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 23,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4681,7 +4685,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Scarecrow.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 23,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4722,7 +4726,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spy.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 23,
+      "monsterLevel": 8,
       "levelStatus": "provisional"
     },
     {
@@ -4763,7 +4767,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Basilisk.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 24,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -4808,7 +4812,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Failed%20Experiment.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 24,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -4850,7 +4854,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Flock%20of%20Feather%20Fiends.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 24,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -4891,7 +4895,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spectral%20Guardian.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 24,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -4936,7 +4940,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Assassin%20Poisoner.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -4985,7 +4989,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Banshee.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5034,7 +5038,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cult%20Adept.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5075,7 +5079,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Doppelhound.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5117,7 +5121,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Electric%20Eels.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 2,
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5158,7 +5162,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Elite%20Soldier.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5204,7 +5208,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Skin%20Beetles.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 5,
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5253,7 +5257,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Eagle.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5294,7 +5298,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Shifter.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5335,7 +5339,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Masked%20Thief.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5380,7 +5384,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Ravenous%20Mockery.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5421,7 +5425,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Siren.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 25,
+      "monsterLevel": 9,
       "levelStatus": "provisional"
     },
     {
@@ -5462,7 +5466,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cult%20Fang.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 26,
+      "monsterLevel": 10,
       "levelStatus": "provisional"
     },
     {
@@ -5503,7 +5507,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Elite%20Guard.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 26,
+      "monsterLevel": 10,
       "levelStatus": "provisional"
     },
     {
@@ -5552,7 +5556,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Spirit%20Singer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 26,
+      "monsterLevel": 10,
       "levelStatus": "provisional"
     },
     {
@@ -5601,7 +5605,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Urco.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 26,
+      "monsterLevel": 10,
       "levelStatus": "provisional"
     },
     {
@@ -5650,7 +5654,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Centaur%20Warden.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 27,
+      "monsterLevel": 11,
       "levelStatus": "provisional"
     },
     {
@@ -5699,7 +5703,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Chaos%20Skull.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 28,
+      "monsterLevel": 12,
       "levelStatus": "provisional"
     },
     {
@@ -5745,7 +5749,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demonic%20Hound%20Pack.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 1,
-      "monsterLevel": 28,
+      "monsterLevel": 12,
       "levelStatus": "provisional"
     },
     {
@@ -5794,7 +5798,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Stonewraith.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 29,
+      "monsterLevel": 13,
       "levelStatus": "provisional"
     },
     {
@@ -5839,7 +5843,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Berserker%20Alpha.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 30,
+      "monsterLevel": 14,
       "levelStatus": "provisional"
     },
     {
@@ -5884,7 +5888,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Landshark.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 30,
+      "monsterLevel": 14,
       "levelStatus": "provisional"
     },
     {
@@ -5929,7 +5933,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dragon%20Knight.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 31,
+      "monsterLevel": 15,
       "levelStatus": "provisional"
     },
     {
@@ -5970,7 +5974,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Elephant.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 31,
+      "monsterLevel": 15,
       "levelStatus": "provisional"
     },
     {
@@ -6015,7 +6019,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Gargoyle.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 31,
+      "monsterLevel": 15,
       "levelStatus": "provisional"
     },
     {
@@ -6060,7 +6064,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Shark.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 31,
+      "monsterLevel": 15,
       "levelStatus": "provisional"
     },
     {
@@ -6109,7 +6113,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Valdenhax.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 31,
+      "monsterLevel": 15,
       "levelStatus": "provisional"
     },
     {
@@ -6158,7 +6162,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fungispunj%20Sporophore.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 32,
+      "monsterLevel": 16,
       "levelStatus": "provisional"
     },
     {
@@ -6203,7 +6207,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Beastmaster.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 32,
+      "monsterLevel": 16,
       "levelStatus": "provisional"
     },
     {
@@ -6256,7 +6260,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Alebrujo.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 32,
+      "monsterLevel": 16,
       "levelStatus": "provisional"
     },
     {
@@ -6305,7 +6309,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Fang%20Lord.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 32,
+      "monsterLevel": 16,
       "levelStatus": "provisional"
     },
     {
@@ -6354,7 +6358,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Battle%20Box.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6403,7 +6407,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dire%20Pangolati.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6460,7 +6464,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Empress.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6505,7 +6509,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Brawler.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6554,7 +6558,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Knight%20of%20the%20Realm.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6603,7 +6607,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spectral%20Captain.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6648,7 +6652,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Triceratops.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6693,7 +6697,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Tyrannosaurus.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6746,7 +6750,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/War%20Wizard.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 33,
+      "monsterLevel": 18,
       "levelStatus": "provisional"
     },
     {
@@ -6791,7 +6795,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Chicken-Foot%20Hut.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -6844,7 +6848,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Cat%20Beast.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -6889,7 +6893,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fowlbear.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -6938,7 +6942,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Gobstalker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -6987,7 +6991,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Master%20Assassin.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -7032,7 +7036,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Minotaur%20Wrecker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -7081,7 +7085,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Secret-Keeper.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 34,
+      "monsterLevel": 19,
       "levelStatus": "provisional"
     },
     {
@@ -7130,7 +7134,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Mortal%20Hunter.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 35,
+      "monsterLevel": 21,
       "levelStatus": "provisional"
     },
     {
@@ -7179,7 +7183,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Giant%20Octopus.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 37,
+      "monsterLevel": 25,
       "levelStatus": "provisional"
     },
     {
@@ -7232,7 +7236,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hill%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 38,
+      "monsterLevel": 28,
       "levelStatus": "provisional"
     },
     {
@@ -7281,7 +7285,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Juvenile%20Flickerfly.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 38,
+      "monsterLevel": 28,
       "levelStatus": "provisional"
     },
     {
@@ -7330,7 +7334,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Stone%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 39,
+      "monsterLevel": 30,
       "levelStatus": "provisional"
     },
     {
@@ -7383,7 +7387,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Gorgon.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 40,
+      "monsterLevel": 33,
       "levelStatus": "provisional"
     },
     {
@@ -7432,7 +7436,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Landshark%20Behemoth.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 40,
+      "monsterLevel": 15,
       "levelStatus": "provisional"
     },
     {
@@ -7473,7 +7477,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Elemental%20Spark.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 41,
+      "monsterLevel": 34,
       "levelStatus": "provisional"
     },
     {
@@ -7514,7 +7518,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Treant%20Sapling.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 41,
+      "monsterLevel": 34,
       "levelStatus": "provisional"
     },
     {
@@ -7559,7 +7563,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dire%20Bat.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 49,
+      "monsterLevel": 37,
       "levelStatus": "provisional"
     },
     {
@@ -7604,7 +7608,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Viscera%20Sucker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 49,
+      "monsterLevel": 37,
       "levelStatus": "provisional"
     },
     {
@@ -7653,7 +7657,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cryptimoth.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 50,
+      "monsterLevel": 37,
       "levelStatus": "provisional"
     },
     {
@@ -7694,7 +7698,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Vault%20Guardian%20Gaoler.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 50,
+      "monsterLevel": 37,
       "levelStatus": "provisional"
     },
     {
@@ -7739,7 +7743,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cursed%20Merfolk.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 51,
+      "monsterLevel": 38,
       "levelStatus": "provisional"
     },
     {
@@ -7780,7 +7784,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Drake.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 51,
+      "monsterLevel": 38,
       "levelStatus": "provisional"
     },
     {
@@ -7825,7 +7829,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Monarch.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 51,
+      "monsterLevel": 38,
       "levelStatus": "provisional"
     },
     {
@@ -7866,7 +7870,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Pain%20Priest.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 51,
+      "monsterLevel": 38,
       "levelStatus": "provisional"
     },
     {
@@ -7907,7 +7911,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Vampire.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 51,
+      "monsterLevel": 38,
       "levelStatus": "provisional"
     },
     {
@@ -7952,7 +7956,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Greater%20Water%20Elemental.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 52,
+      "monsterLevel": 39,
       "levelStatus": "provisional"
     },
     {
@@ -8001,7 +8005,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Huge%20Green%20Ooze.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 52,
+      "monsterLevel": 39,
       "levelStatus": "provisional"
     },
     {
@@ -8046,7 +8050,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Lamplight%20Beguiler.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 52,
+      "monsterLevel": 39,
       "levelStatus": "provisional"
     },
     {
@@ -8092,7 +8096,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Vampire%20Bat%20Swarm.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 5,
-      "monsterLevel": 52,
+      "monsterLevel": 39,
       "levelStatus": "provisional"
     },
     {
@@ -8137,7 +8141,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Catrin.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8182,7 +8186,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demon%20of%20Avarice.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8231,7 +8235,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demon%20of%20Despair.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8277,7 +8281,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Night%20Children.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 2,
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8318,7 +8322,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Plesiosaurus.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8363,7 +8367,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Sandwyrm.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8416,7 +8420,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Shapeshifting%20Fiend.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8465,7 +8469,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Vault%20Guardian%20Turret.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8510,7 +8514,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Wyvern.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 53,
+      "monsterLevel": 40,
       "levelStatus": "provisional"
     },
     {
@@ -8559,7 +8563,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demon%20of%20Jealousy.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 54,
+      "monsterLevel": 41,
       "levelStatus": "provisional"
     },
     {
@@ -8604,7 +8608,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Lamia.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 54,
+      "monsterLevel": 41,
       "levelStatus": "provisional"
     },
     {
@@ -8649,7 +8653,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Oak%20Treant.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 54,
+      "monsterLevel": 41,
       "levelStatus": "provisional"
     },
     {
@@ -8698,7 +8702,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Vault%20Guardian%20Sentinel.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 54,
+      "monsterLevel": 41,
       "levelStatus": "provisional"
     },
     {
@@ -8743,7 +8747,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Whisper%20Wraith.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 54,
+      "monsterLevel": 41,
       "levelStatus": "provisional"
     },
     {
@@ -8792,7 +8796,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demon%20of%20Wrath.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 55,
+      "monsterLevel": 42,
       "levelStatus": "provisional"
     },
     {
@@ -8837,7 +8841,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dryad.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 55,
+      "monsterLevel": 42,
       "levelStatus": "provisional"
     },
     {
@@ -8886,7 +8890,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dullahan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 55,
+      "monsterLevel": 42,
       "levelStatus": "provisional"
     },
     {
@@ -8932,7 +8936,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Phoenix.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 55,
+      "monsterLevel": 42,
       "levelStatus": "provisional"
     },
     {
@@ -8977,7 +8981,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Stag%20Knight.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 55,
+      "monsterLevel": 42,
       "levelStatus": "provisional"
     },
     {
@@ -9026,7 +9030,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Unicorn.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 55,
+      "monsterLevel": 42,
       "levelStatus": "provisional"
     },
     {
@@ -9075,7 +9079,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Deep%20Dweller.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 56,
+      "monsterLevel": 43,
       "levelStatus": "provisional"
     },
     {
@@ -9128,7 +9132,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demon%20of%20Hubris.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 56,
+      "monsterLevel": 43,
       "levelStatus": "provisional"
     },
     {
@@ -9181,7 +9185,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fellmounted%20Shadow%20King.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 56,
+      "monsterLevel": 43,
       "levelStatus": "provisional"
     },
     {
@@ -9234,7 +9238,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Head%20Vampire.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 57,
+      "monsterLevel": 45,
       "levelStatus": "provisional"
     },
     {
@@ -9287,7 +9291,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archmage.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 58,
+      "monsterLevel": 46,
       "levelStatus": "provisional"
     },
     {
@@ -9336,7 +9340,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Chimera.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 58,
+      "monsterLevel": 46,
       "levelStatus": "provisional"
     },
     {
@@ -9389,7 +9393,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hydra.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 58,
+      "monsterLevel": 46,
       "levelStatus": "provisional"
     },
     {
@@ -9442,7 +9446,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Greater%20Earth%20Elemental.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 59,
+      "monsterLevel": 47,
       "levelStatus": "provisional"
     },
     {
@@ -9499,7 +9503,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fire%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 60,
+      "monsterLevel": 49,
       "levelStatus": "provisional"
     },
     {
@@ -9552,7 +9556,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Frost%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 60,
+      "monsterLevel": 49,
       "levelStatus": "provisional"
     },
     {
@@ -9609,7 +9613,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Shapeshifting%20Fiend%20Revealed.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 60,
+      "monsterLevel": 49,
       "levelStatus": "provisional"
     },
     {
@@ -9666,7 +9670,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Crimson%20Lepus.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 61,
+      "monsterLevel": 51,
       "levelStatus": "provisional"
     },
     {
@@ -9744,7 +9748,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Vampire%20Lord.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 61,
+      "monsterLevel": 51,
       "levelStatus": "provisional"
     },
     {
@@ -9801,7 +9805,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Young%20Fire%20Dragon.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 62,
+      "monsterLevel": 52,
       "levelStatus": "provisional"
     },
     {
@@ -9862,7 +9866,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Adult%20Flickerfly.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 63,
+      "monsterLevel": 54,
       "levelStatus": "provisional"
     },
     {
@@ -9915,7 +9919,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Gargantuan%20Sea%20Turtle.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 63,
+      "monsterLevel": 54,
       "levelStatus": "provisional"
     },
     {
@@ -9972,7 +9976,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Manticore.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 63,
+      "monsterLevel": 54,
       "levelStatus": "provisional"
     },
     {
@@ -10036,7 +10040,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Roc.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 63,
+      "monsterLevel": 54,
       "levelStatus": "provisional"
     },
     {
@@ -10097,7 +10101,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Young%20Ice%20Dragon.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 63,
+      "monsterLevel": 54,
       "levelStatus": "provisional"
     },
     {
@@ -10150,7 +10154,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Storm%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 70,
+      "monsterLevel": 69,
       "levelStatus": "provisional"
     },
     {
@@ -10195,7 +10199,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cephilith%20Novitiate.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 71,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10236,7 +10240,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Outer%20Realms%20Thrall.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 72,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10281,7 +10285,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Wyrmfiend.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 72,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10326,7 +10330,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cephilith%20Hatchling.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 73,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10371,7 +10375,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fallen%20Shock%20Troop.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 73,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10416,7 +10420,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hallowed%20Soldier.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 73,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10461,7 +10465,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Severed%20Shadow.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 74,
+      "monsterLevel": 70,
       "levelStatus": "provisional"
     },
     {
@@ -10502,7 +10506,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hallowed%20Archer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 82,
+      "monsterLevel": 74,
       "levelStatus": "provisional"
     },
     {
@@ -10548,7 +10552,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hallowed%20Choir.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 6,
-      "monsterLevel": 83,
+      "monsterLevel": 75,
       "levelStatus": "provisional"
     },
     {
@@ -10605,7 +10609,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cloud%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 84,
+      "monsterLevel": 76,
       "levelStatus": "provisional"
     },
     {
@@ -10651,7 +10655,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Ghastly%20Legion.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 10,
-      "monsterLevel": 84,
+      "monsterLevel": 76,
       "levelStatus": "provisional"
     },
     {
@@ -10692,7 +10696,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Griffin.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 84,
+      "monsterLevel": 76,
       "levelStatus": "provisional"
     },
     {
@@ -10733,7 +10737,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Outer%20Realms%20Corrupter.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 84,
+      "monsterLevel": 76,
       "levelStatus": "provisional"
     },
     {
@@ -10779,7 +10783,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Wyrmlings.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 84,
+      "monsterLevel": 76,
       "levelStatus": "provisional"
     },
     {
@@ -10828,7 +10832,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fallen%20Sorcerer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 85,
+      "monsterLevel": 77,
       "levelStatus": "provisional"
     },
     {
@@ -10881,7 +10885,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Owl%20Witch.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 85,
+      "monsterLevel": 77,
       "levelStatus": "provisional"
     },
     {
@@ -10931,7 +10935,7 @@
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Zombie%20Legion.md",
       "statsStatus": "imported-crosschecked",
       "creaturesPerHP": 3,
-      "monsterLevel": 85,
+      "monsterLevel": 77,
       "levelStatus": "provisional"
     },
     {
@@ -10988,7 +10992,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Harbinger%20of%20Famine.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 86,
+      "monsterLevel": 78,
       "levelStatus": "provisional"
     },
     {
@@ -11037,7 +11041,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Outer%20Realms%20Abomination.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 89,
+      "monsterLevel": 82,
       "levelStatus": "provisional"
     },
     {
@@ -11090,7 +11094,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Ruby%20Dragon.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 89,
+      "monsterLevel": 82,
       "levelStatus": "provisional"
     },
     {
@@ -11143,7 +11147,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cephilith%20Abomination.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 90,
+      "monsterLevel": 83,
       "levelStatus": "provisional"
     },
     {
@@ -11200,7 +11204,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Harbinger%20of%20Death.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 90,
+      "monsterLevel": 83,
       "levelStatus": "provisional"
     },
     {
@@ -11257,7 +11261,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Volcanic%20Dragon%20Obsidian%20Predator.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 90,
+      "monsterLevel": 83,
       "levelStatus": "provisional"
     },
     {
@@ -11310,7 +11314,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Harbinger%20of%20Pestilence.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 91,
+      "monsterLevel": 84,
       "levelStatus": "provisional"
     },
     {
@@ -11355,7 +11359,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cephilith%20Priest.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 92,
+      "monsterLevel": 86,
       "levelStatus": "provisional"
     },
     {
@@ -11412,7 +11416,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fallen%20Warlord%20Realm-Breaker.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 93,
+      "monsterLevel": 87,
       "levelStatus": "provisional"
     },
     {
@@ -11469,7 +11473,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cipactli.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 94,
+      "monsterLevel": 89,
       "levelStatus": "provisional"
     },
     {
@@ -11522,7 +11526,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/High%20Seraph.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 94,
+      "monsterLevel": 89,
       "levelStatus": "provisional"
     },
     {
@@ -11571,7 +11575,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Perfected%20Zombie.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 94,
+      "monsterLevel": 89,
       "levelStatus": "provisional"
     },
     {
@@ -11624,7 +11628,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Temporal%20Enforcer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 94,
+      "monsterLevel": 89,
       "levelStatus": "provisional"
     },
     {
@@ -11685,7 +11689,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Volcanic%20Dragon%20Molten%20Scourge.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 94,
+      "monsterLevel": 89,
       "levelStatus": "provisional"
     },
     {
@@ -11738,7 +11742,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Arch-Necromancer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 95,
+      "monsterLevel": 91,
       "levelStatus": "provisional"
     },
     {
@@ -11795,7 +11799,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dragon%20Mother%20Mitera.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 95,
+      "monsterLevel": 91,
       "levelStatus": "provisional"
     },
     {
@@ -11848,7 +11852,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fire%20Titan%20Warlord.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 95,
+      "monsterLevel": 91,
       "levelStatus": "provisional"
     },
     {
@@ -11909,7 +11913,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Volcanic%20Dragon%20Ashen%20Tyrant.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 95,
+      "monsterLevel": 91,
       "levelStatus": "provisional"
     },
     {
@@ -11967,7 +11971,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cephilith%20Titan.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 96,
+      "monsterLevel": 92,
       "levelStatus": "provisional"
     },
     {
@@ -12028,7 +12032,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Fallen%20Warlord%20Undefeated%20Champion.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 96,
+      "monsterLevel": 92,
       "levelStatus": "provisional"
     },
     {
@@ -12081,7 +12085,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Harbinger%20of%20War.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 96,
+      "monsterLevel": 92,
       "levelStatus": "provisional"
     },
     {
@@ -12138,7 +12142,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Oracle%20of%20Doom.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 96,
+      "monsterLevel": 92,
       "levelStatus": "provisional"
     },
     {
@@ -12187,7 +12191,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Water%20Mother.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 96,
+      "monsterLevel": 92,
       "levelStatus": "provisional"
     },
     {
@@ -12240,7 +12244,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Gargantuan%20War%20Machine.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 98,
+      "monsterLevel": 96,
       "levelStatus": "provisional"
     },
     {
@@ -12293,7 +12297,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Kraken.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 98,
+      "monsterLevel": 96,
       "levelStatus": "provisional"
     },
     {
@@ -12350,7 +12354,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Xero%20the%20Castle%20Killer.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 98,
+      "monsterLevel": 96,
       "levelStatus": "provisional"
     },
     {
@@ -12403,7 +12407,7 @@
       ],
       "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Demon%20Lord%20Berzug.md",
       "statsStatus": "imported-crosschecked",
-      "monsterLevel": 99,
+      "monsterLevel": 98,
       "levelStatus": "provisional"
     },
     {
@@ -12461,6 +12465,1632 @@
       "statsStatus": "imported-crosschecked",
       "monsterLevel": 100,
       "levelStatus": "provisional"
+    },
+    {
+      "id": "zergit-pipe-tapper",
+      "name": "Cairn Listener",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "A blind lizard taps a hollow stone with one long toe. The next cairn answers.",
+      "motivesAndTactics": "Listen for separated travelers; follow the loudest footfall.",
+      "difficulty": 12,
+      "hp": 4,
+      "stress": 3,
+      "thresholds": {
+        "major": 5,
+        "severe": 9
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Hooked toes",
+        "range": "Melee",
+        "damage": "1d6+2",
+        "damageOriginal": "1d6+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Answering Stone - Action",
+          "text": "Mark 1 Stress to move to a vibration within Close before attacking. Knocking on a different stone draws the listener there instead."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dire%20Wolf.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "dire-wolf",
+      "encounterGroup": "Barrow Warrens",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-lane-painter",
+      "name": "Chalk Quill",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "This white hedgehog rolls in powdered bone. At dusk its tracks shine more clearly than the path.",
+      "motivesAndTactics": "Mark prey for the warren.",
+      "difficulty": 10,
+      "hp": 3,
+      "stress": 2,
+      "thresholds": {
+        "major": 4,
+        "severe": 8
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Bone quill",
+        "range": "Far",
+        "damage": "1d8+3",
+        "damageOriginal": "1d8+3 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Grave Dust - Reaction",
+          "text": "After a hit, mark 1 Stress to coat the target in pale dust. The brood can follow their tracks in darkness until they cross water or spend an action wiping it away."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archer%20Guard.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "archer-guard",
+      "encounterGroup": "Barrow Warrens",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-asphalt-limpet",
+      "name": "Threshold Snail",
+      "family": "Monstrosity",
+      "tier": 2,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "Its shell bears the spiral cut into the oldest tomb doors. It sleeps exactly where a doorway used to be.",
+      "motivesAndTactics": "Guard the boundary and feed on vibrations.",
+      "difficulty": 12,
+      "hp": 5,
+      "stress": 2,
+      "thresholds": {
+        "major": 10,
+        "severe": 18
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Grinding foot",
+        "range": "Melee",
+        "damage": "2d6+4",
+        "damageOriginal": "2d6+4 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Seal the Barrow - Action",
+          "text": "Instead of attacking, seal a narrow opening within Melee with its shell. Moving it or luring it away with a sustained vibration opens the passage."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Rust%20Eater.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 8,
+      "levelStatus": "provisional",
+      "balanceReference": "rust-eater",
+      "encounterGroup": "Barrow Warrens",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-median-jackal",
+      "name": "Forkjaw Jackal",
+      "family": "Beast",
+      "tier": 2,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "Two muzzles share one jaw. One sniffs the path into the barrow and the other sniffs the path out.",
+      "motivesAndTactics": "Drive the rearmost traveler away from their companions.",
+      "difficulty": 14,
+      "hp": 4,
+      "stress": 4,
+      "thresholds": {
+        "major": 8,
+        "severe": 16
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Split jaw",
+        "range": "Close",
+        "damage": "2d8+1",
+        "damageOriginal": "2d8+1 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Parting Bite - Reaction",
+          "text": "After a hit, mark 1 Stress to drive the target one range band along an open path of the target’s choice."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Assassin%20Poisoner.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "assassin-poisoner",
+      "encounterGroup": "Barrow Warrens",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-culvert-mole",
+      "name": "Cairnback Mole",
+      "family": "Beast",
+      "tier": 2,
+      "role": "Bruiser",
+      "roleOriginal": "Bruiser",
+      "description": "Flat stones settle into the fur on its back while it sleeps. Pilgrims sometimes add one of their own.",
+      "motivesAndTactics": "Tunnel under shelters and scatter those taking cover.",
+      "difficulty": 14,
+      "hp": 7,
+      "stress": 3,
+      "thresholds": {
+        "major": 14,
+        "severe": 25
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Spade claws",
+        "range": "Very Close",
+        "damage": "2d10+2",
+        "damageOriginal": "2d10+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Hollow Ground - Action",
+          "text": "Mark 1 Stress and indicate a sagging patch within Close. On its next spotlight the mole may collapse it instead of attacking. Anyone still there falls into a shallow pit and must climb out."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Landshark.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 14,
+      "levelStatus": "provisional",
+      "balanceReference": "landshark",
+      "encounterGroup": "Barrow Warrens",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-many-armed-landshark",
+      "name": "Many-Armed Landshark",
+      "family": "Monstrosity",
+      "tier": 2,
+      "role": "Solo",
+      "roleOriginal": "Solo",
+      "description": "Rows of human arms jut from both flanks. When it sounds beneath a burial mound, the hands rise through the turf first, feeling for ankles.",
+      "motivesAndTactics": "Erupt beneath clustered prey, then drag one crawler away from help.",
+      "difficulty": 15,
+      "hp": 11,
+      "stress": 4,
+      "thresholds": {
+        "major": 15,
+        "severe": 28
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Hauling Maw",
+        "range": "Very Close",
+        "damage": "2d12+6",
+        "damageOriginal": "2d12+6 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Relentless (2) - Passive",
+          "text": "This boss can be spotlighted twice per GM turn. Spend Fear as usual for an additional spotlight. A crawler must have an opportunity to act between declaring a telegraphed move and resolving it."
+        },
+        {
+          "name": "Forceful Eruption - Action",
+          "text": "From underground, surface and force every crawler within Very Close to make an Agility Reaction Roll. On a failure they fall and become Vulnerable until they make an action roll. Gain 1 Fear for each crawler made Vulnerable this way."
+        },
+        {
+          "name": "Hauling Maw - Reaction",
+          "text": "After a standard attack hits, mark 1 Stress to catch the target in the maw and pull them into Melee. The arms then drag both one range band along solid ground. Only one target can be held. A held target is Restrained and can escape with a successful Strength or Finesse action roll. An ally in Melee can free them with the same roll. The shark releases them if it burrows or takes Major or Severe damage."
+        },
+        {
+          "name": "Hands Before Teeth - Action",
+          "text": "Release any held crawler and burrow. The rows of hands ripple visibly along the floor, revealing where the shark will surface. It cannot attack while underground. It must surface on its next spotlight, either normally or with Forceful Eruption."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Landshark%20Behemoth.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 15,
+      "levelStatus": "provisional",
+      "balanceReference": "landshark-behemoth",
+      "encounterGroup": "Barrow Warrens",
+      "bossRank": "neighborhood",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-ticket-finch",
+      "name": "Tithe Finch",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "Gold thread tangles around its toes. It listens for the sound of a tribute bowl being lifted.",
+      "motivesAndTactics": "Pin loose valuables and carry them to the ford.",
+      "difficulty": 10,
+      "hp": 3,
+      "stress": 2,
+      "thresholds": {
+        "major": 4,
+        "severe": 8
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Thorn pin",
+        "range": "Far",
+        "damage": "1d8+3",
+        "damageOriginal": "1d8+3 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Thorn Pledge - Action",
+          "text": "Instead of dealing damage on a hit, pin a loose carried object to a surface within Very Close. A crawler can retrieve it with an action."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archer%20Guard.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "archer-guard",
+      "encounterGroup": "The Hollow King's Tithe",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-suitcase-crab",
+      "name": "Coffer Crab",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "An old reliquary walks sideways at low tide. Little black eyes peer from beneath its lid.",
+      "motivesAndTactics": "Bar the way to the tribute hoard.",
+      "difficulty": 14,
+      "hp": 5,
+      "stress": 3,
+      "thresholds": {
+        "major": 6,
+        "severe": 10
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Gilt pincers",
+        "range": "Very Close",
+        "damage": "1d8+2",
+        "damageOriginal": "1d8+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Close the Coffer - Reaction",
+          "text": "Once per scene when hit, mark 1 Stress to reduce incoming damage by one threshold. The crab cannot move until its next spotlight."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Glass%20Snake.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 3,
+      "levelStatus": "provisional",
+      "balanceReference": "glass-snake",
+      "encounterGroup": "The Hollow King's Tithe",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-claim-hound",
+      "name": "Widow's Hound",
+      "family": "Beast",
+      "tier": 2,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "A ribbon from a funeral wreath is knotted around its muzzle. It can pick one mourner’s scent out of a hundred.",
+      "motivesAndTactics": "Follow a garment back to its owner.",
+      "difficulty": 14,
+      "hp": 4,
+      "stress": 5,
+      "thresholds": {
+        "major": 9,
+        "severe": 17
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Ivory teeth",
+        "range": "Very Close",
+        "damage": "2d8+2",
+        "damageOriginal": "2d8+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Borrowed Scent - Action",
+          "text": "Mark 1 Stress to pinpoint the wearer of a garment it has sniffed within Close, even behind cover. Dropping the garment fools it until it reaches the item."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Doppelhound.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "doppelhound",
+      "encounterGroup": "The Hollow King's Tithe",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-porter-frame",
+      "name": "Bronze Pallbearer",
+      "family": "Construct",
+      "tier": 2,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "Four bronze boots carry a bier between them, though there is nobody beneath the shroud.",
+      "motivesAndTactics": "Carry tribute to the crypt and shove trespassers aside.",
+      "difficulty": 15,
+      "hp": 4,
+      "stress": 3,
+      "thresholds": {
+        "major": 9,
+        "severe": 18
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Bronze bier",
+        "range": "Very Close",
+        "damage": "2d8+4",
+        "damageOriginal": "2d8+4 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Make Way - Reaction",
+          "text": "On a hit, push the target to Very Close range. A target braced against fixed cover can stay put."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Elite%20Soldier.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "elite-soldier",
+      "encounterGroup": "The Hollow King's Tithe",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-tag-reader",
+      "name": "Candle at the Ford",
+      "family": "Construct",
+      "tier": 2,
+      "role": "Support",
+      "roleOriginal": "Support",
+      "description": "A bronze handbell hangs beneath the candle flame. It rings whenever someone tries to cross empty-handed.",
+      "motivesAndTactics": "Reveal those trying to slip past the toll.",
+      "difficulty": 14,
+      "hp": 4,
+      "stress": 6,
+      "thresholds": {
+        "major": 9,
+        "severe": 18
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Ghost light",
+        "range": "Far",
+        "damage": "2d4+3",
+        "damageOriginal": "2d4+3 mag",
+        "damageType": "mag"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Witness Flame - Action",
+          "text": "Mark 1 Stress to illuminate a target within Close. The next ally to attack them has advantage. The light breaks if the target gets behind cover."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cult%20Adept.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "cult-adept",
+      "encounterGroup": "The Hollow King's Tithe",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-the-claimant",
+      "name": "The Hollow King",
+      "family": "Construct",
+      "tier": 2,
+      "role": "Solo",
+      "roleOriginal": "Solo",
+      "description": "A crown rests on a frame of interlocked human arms. Hundreds of fingers reach from under its cloak, each wearing a dead subject’s wedding ring.",
+      "motivesAndTactics": "Claim a tribute, weigh it, then drag the debtor to the ford.",
+      "difficulty": 15,
+      "hp": 9,
+      "stress": 6,
+      "thresholds": {
+        "major": 10,
+        "severe": 20
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Scepter of river iron",
+        "range": "Melee",
+        "damage": "2d6+3",
+        "damageOriginal": "2d6+3 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Relentless (2) - Passive",
+          "text": "This boss can be spotlighted twice per GM turn. Spend Fear as usual for an additional spotlight. A crawler must have an opportunity to act between declaring a telegraphed move and resolving it."
+        },
+        {
+          "name": "Ring of Debt - Action",
+          "text": "Mark a loose item or garment carried by a target within Close with a visible gold ring. Only one ring can be active. The crawler can discard the item or spend an action slipping the ring off."
+        },
+        {
+          "name": "Gather the Tithe - Action",
+          "text": "Consume the ring to draw its item into the king’s hands from within Close. Its bearer can let go or be dragged into Melee and mark 1 Stress. An unattended item arrives harmlessly."
+        },
+        {
+          "name": "Weight of Gold - Reaction",
+          "text": "Once per scene after taking Major or Severe damage, the king tips his tribute bowl. Move everyone standing in the ford one range band downstream. A crawler can throw a freely given keepsake into the bowl to cancel the surge and leave the king Vulnerable until its next spotlight."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Battle%20Box.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 18,
+      "levelStatus": "provisional",
+      "balanceReference": "battle-box",
+      "encounterGroup": "The Hollow King's Tithe",
+      "bossRank": "neighborhood",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-dial-cricket",
+      "name": "Vesper Cricket",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "Two wing cases chime like the abbey bells. It waits for a reply before it jumps.",
+      "motivesAndTactics": "Draw intruders away from the choir.",
+      "difficulty": 14,
+      "hp": 5,
+      "stress": 3,
+      "thresholds": {
+        "major": 6,
+        "severe": 10
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Spurred kick",
+        "range": "Very Close",
+        "damage": "1d8+2",
+        "damageOriginal": "1d8+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Borrowed Echo - Action",
+          "text": "Instead of attacking, imitate the last sound it heard from a point within Close. Anyone watching its wings can tell where the sound originated."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Glass%20Snake.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 3,
+      "levelStatus": "provisional",
+      "balanceReference": "glass-snake",
+      "encounterGroup": "Choir of the Drowned Abbey",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-switchboard-kite",
+      "name": "Belfry Kite",
+      "family": "Construct",
+      "tier": 2,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "A pale bird threads its tail feathers through the bell ropes. Its flight sets the smallest bell swinging.",
+      "motivesAndTactics": "Keep the upper galleries clear.",
+      "difficulty": 13,
+      "hp": 3,
+      "stress": 3,
+      "thresholds": {
+        "major": 6,
+        "severe": 14
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Bone dart",
+        "range": "Far",
+        "damage": "2d10+2",
+        "damageOriginal": "2d10+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Bell Rope Slide - Reaction",
+          "text": "After a successful attack, mark 1 Stress to slide along a connected bell rope to a perch within Close. Cutting the rope grounds it."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spectral%20Archer.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 8,
+      "levelStatus": "provisional",
+      "balanceReference": "spectral-archer",
+      "encounterGroup": "Choir of the Drowned Abbey",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-echo-usher",
+      "name": "Hush Brother",
+      "family": "Spirit",
+      "tier": 2,
+      "role": "Support",
+      "roleOriginal": "Support",
+      "description": "An empty habit raises one sleeve to the space where its lips should be.",
+      "motivesAndTactics": "Shelter a chorister and hush the loudest voice.",
+      "difficulty": 13,
+      "hp": 3,
+      "stress": 7,
+      "thresholds": {
+        "major": 8,
+        "severe": 16
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Whispered rebuke",
+        "range": "Far",
+        "damage": "2d6+2",
+        "damageOriginal": "2d6+2 mag",
+        "damageType": "mag"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Vow of Silence - Action",
+          "text": "Mark 1 Stress to let an ally within Close slip one range band toward cover. A crawler in Melee with that ally may mark 1 Stress to keep it in place."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Entombed%20Necropriest.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 8,
+      "levelStatus": "provisional",
+      "balanceReference": "entombed-necropriest",
+      "encounterGroup": "Choir of the Drowned Abbey",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-bellows-toad",
+      "name": "Vesper Toad",
+      "family": "Beast",
+      "tier": 2,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "Its throat swells like a funeral bell. Midges gather when it sounds the evening hour.",
+      "motivesAndTactics": "Feed on bell midges and defend the chapel door.",
+      "difficulty": 13,
+      "hp": 3,
+      "stress": 3,
+      "thresholds": {
+        "major": 12,
+        "severe": 23
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Throat slam",
+        "range": "Melee",
+        "damage": "2d6+5",
+        "damageOriginal": "2d6+5 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Living Bell - Action",
+          "text": "Instead of attacking, swell up to block a narrow doorway. Taking damage makes the toad exhale and opens the door."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Failed%20Experiment.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "failed-experiment",
+      "encounterGroup": "Choir of the Drowned Abbey",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-cable-widow",
+      "name": "Psalter Widow",
+      "family": "Monstrosity",
+      "tier": 2,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "This spider spins strings across the empty choir stalls. It listens to their pitch through its feet.",
+      "motivesAndTactics": "Trip the first runner and hide beneath a pew.",
+      "difficulty": 13,
+      "hp": 6,
+      "stress": 3,
+      "thresholds": {
+        "major": 11,
+        "severe": 22
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Thread fangs",
+        "range": "Melee",
+        "damage": "2d8+6",
+        "damageOriginal": "2d8+6 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Harp Thread - Action",
+          "text": "Mark 1 Stress to string a visible thread between anchors within Very Close. The first creature to rush through must succeed on an Agility Reaction Roll or fall prone. Cutting it or moving carefully avoids the roll."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Stonewraith.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 13,
+      "levelStatus": "provisional",
+      "balanceReference": "stonewraith",
+      "encounterGroup": "Choir of the Drowned Abbey",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-the-hold-operator",
+      "name": "The Nine-Throated Cantor",
+      "family": "Aberration",
+      "tier": 2,
+      "role": "Solo",
+      "roleOriginal": "Solo",
+      "description": "Nine human throats hang like organ pipes inside a single rib cage. Each inhales a moment after the last.",
+      "motivesAndTactics": "Cut a voice out of the chorus, then sing through the silence.",
+      "difficulty": 14,
+      "hp": 7,
+      "stress": 5,
+      "thresholds": {
+        "major": 13,
+        "severe": 26
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Funeral note",
+        "range": "Very Close",
+        "damage": "2d10+4",
+        "damageOriginal": "2d10+4 mag",
+        "damageType": "mag"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Relentless (2) - Passive",
+          "text": "This boss can be spotlighted twice per GM turn. Spend Fear as usual for an additional spotlight. A crawler must have an opportunity to act between declaring a telegraphed move and resolving it."
+        },
+        {
+          "name": "Stolen Verse - Action",
+          "text": "Mark 1 Stress to conjure a black reed growing from the stone beside a crawler within Close. Within Very Close of the reed they cannot hear their allies. They can move away or use an action to uproot it. Only one reed can sing at a time."
+        },
+        {
+          "name": "Sing Through Bone - Action",
+          "text": "If a crawler is still within Very Close of the singing reed, make a standard attack against them through it. The reed splits after the attempt, hit or miss."
+        },
+        {
+          "name": "Rest Between Verses - Reaction",
+          "text": "Once per scene when a crawler uproots the reed, mark 1 Stress to slip into a flooded choir stall within Close. Bubbles rise there before the Cantor appears."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Alebrujo.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 16,
+      "levelStatus": "provisional",
+      "balanceReference": "guahalan-alebrujo",
+      "encounterGroup": "Choir of the Drowned Abbey",
+      "bossRank": "borough",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-lint-kitten",
+      "name": "Thistledown Cat",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "A patch of thistledown opens two green eyes beside the hearth. Its tracks stop at the crack beneath the door.",
+      "motivesAndTactics": "Steal warmth and hide among the roots.",
+      "difficulty": 12,
+      "hp": 4,
+      "stress": 3,
+      "thresholds": {
+        "major": 5,
+        "severe": 9
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Needle claws",
+        "range": "Melee",
+        "damage": "1d6+2",
+        "damageOriginal": "1d6+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Through the Keyhole - Action",
+          "text": "Instead of attacking, flatten and slip through a finger-width opening to a space within Close. Wet thistledown cannot flatten."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dire%20Wolf.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "dire-wolf",
+      "encounterGroup": "The Red Weaver's Glen",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-clothespin-rook",
+      "name": "Briar Rook",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "This rook combs its feathers with thorn pins stolen from the weaver’s basket.",
+      "motivesAndTactics": "Pin travelers’ sleeves and steal loose thread.",
+      "difficulty": 10,
+      "hp": 3,
+      "stress": 2,
+      "thresholds": {
+        "major": 4,
+        "severe": 8
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Hooked thorn",
+        "range": "Far",
+        "damage": "1d8+3",
+        "damageOriginal": "1d8+3 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Briar Pin - Reaction",
+          "text": "On a hit beside a wall or tree, mark 1 Stress to pin the target’s sleeve. They can leave by tearing it or spend an action to undo the pin."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archer%20Guard.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "archer-guard",
+      "encounterGroup": "The Red Weaver's Glen",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-spin-cycle-ram",
+      "name": "Spindle Ram",
+      "family": "Construct",
+      "tier": 1,
+      "role": "Bruiser",
+      "roleOriginal": "Bruiser",
+      "description": "A wooden ram wound with red fleece grazes beneath the loom. Its horns whirr when it lowers its head.",
+      "motivesAndTactics": "Run down anything that crosses its thread.",
+      "difficulty": 13,
+      "hp": 5,
+      "stress": 3,
+      "thresholds": {
+        "major": 8,
+        "severe": 15
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Spindle horns",
+        "range": "Very Close",
+        "damage": "1d8+6",
+        "damageOriginal": "1d8+6 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Unwind - Action",
+          "text": "Mark 1 Stress to charge a target within Close and make a standard attack. On a miss it rolls past and is Vulnerable until its next spotlight."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Bugboar.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 3,
+      "levelStatus": "provisional",
+      "balanceReference": "bugboar",
+      "encounterGroup": "The Red Weaver's Glen",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-mangle-eel",
+      "name": "Reed Eel",
+      "family": "Beast",
+      "tier": 2,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "Its two jaws turn like spindles. Red scraps wash up where it feeds.",
+      "motivesAndTactics": "Pull intruders off the stepping stones.",
+      "difficulty": 12,
+      "hp": 5,
+      "stress": 2,
+      "thresholds": {
+        "major": 10,
+        "severe": 18
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Roller bite",
+        "range": "Melee",
+        "damage": "2d6+4",
+        "damageOriginal": "2d6+4 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Into the Reeds - Reaction",
+          "text": "On a hit beside water, the target chooses to step into the water or mark 1 Stress to hold their ground."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Rust%20Eater.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 8,
+      "levelStatus": "provisional",
+      "balanceReference": "rust-eater",
+      "encounterGroup": "The Red Weaver's Glen",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-sheet-mimic",
+      "name": "Walking Shroud",
+      "family": "Monstrosity",
+      "tier": 2,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "A white shroud hangs from a branch with no wind behind it. When someone passes underneath, its hem lifts.",
+      "motivesAndTactics": "Hide among the hanging cloths and blind isolated prey.",
+      "difficulty": 14,
+      "hp": 4,
+      "stress": 5,
+      "thresholds": {
+        "major": 8,
+        "severe": 17
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Weighted hem",
+        "range": "Melee",
+        "damage": "2d8+3",
+        "damageOriginal": "2d8+3 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Draw the Veil - Action",
+          "text": "Instead of dealing damage on a hit, drape over the target. They cannot see beyond Very Close until they or an adjacent ally use an action to pull it off. Taking damage makes the shroud fall away."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Masked%20Thief.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "masked-thief",
+      "encounterGroup": "The Red Weaver's Glen",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-mother-mangle",
+      "name": "Grandmother of the Red Loom",
+      "family": "Undead",
+      "tier": 1,
+      "role": "Solo",
+      "roleOriginal": "Solo",
+      "description": "Human forearms form the uprights of her loom. One pair of hands keeps folding a child’s blanket, even while the others fight.",
+      "motivesAndTactics": "Pin trespassers between the warp threads and recover the blanket.",
+      "difficulty": 13,
+      "hp": 11,
+      "stress": 3,
+      "thresholds": {
+        "major": 8,
+        "severe": 15
+      },
+      "attack": {
+        "modifier": 4,
+        "modifierExpression": "+4",
+        "name": "Ashwood shuttle",
+        "range": "Very Close",
+        "damage": "1d20",
+        "damageOriginal": "1d20 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Relentless (2) - Passive",
+          "text": "This boss can be spotlighted twice per GM turn. Spend Fear as usual for an additional spotlight. A crawler must have an opportunity to act between declaring a telegraphed move and resolving it."
+        },
+        {
+          "name": "Cast the Warp - Action",
+          "text": "Lay two red threads in a straight lane within Close. On her next spotlight Grandmother may snap them together. Each crawler still between them must succeed on an Agility Reaction Roll or take standard attack damage. Ducking beneath a fixed ledge avoids the threads. The threads then fall slack."
+        },
+        {
+          "name": "The Unfinished Blanket - Passive",
+          "text": "A crawler within Melee can steal the little blanket with a successful Finesse roll. Grandmother drops any taut threads and spends her next spotlight searching for it. This works once per scene."
+        },
+        {
+          "name": "Catch the Hem - Reaction",
+          "text": "After a standard attack hits, mark 1 Stress to sweep the target into a thorn thicket within Very Close. They can mark 1 Stress to catch a branch and stay where they are."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Patchwork%20Zombie%20Hulk.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 5,
+      "levelStatus": "provisional",
+      "balanceReference": "patchwork-zombie-hulk",
+      "encounterGroup": "The Red Weaver's Glen",
+      "bossRank": "neighborhood",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "zergit-thermal-tick",
+      "name": "Ember Tick",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "A black bead on the snow glows red after it feeds. The herders check their cuffs before entering the pass.",
+      "motivesAndTactics": "Seek a warm body and cling to it.",
+      "difficulty": 14,
+      "hp": 5,
+      "stress": 3,
+      "thresholds": {
+        "major": 6,
+        "severe": 10
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Ember bite",
+        "range": "Very Close",
+        "damage": "1d8+2",
+        "damageOriginal": "1d8+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Banked Ember - Reaction",
+          "text": "On a hit, cling instead of dealing damage. On its next spotlight it can make its standard attack with advantage if still attached. An adjacent creature can brush it off with an action."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Glass%20Snake.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 3,
+      "levelStatus": "provisional",
+      "balanceReference": "glass-snake",
+      "encounterGroup": "The Winter Procession",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-freezer-skater",
+      "name": "Rime Skater",
+      "family": "Beast",
+      "tier": 1,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "A long-legged insect glides over frozen pools on feet like sickles.",
+      "motivesAndTactics": "Circle isolated prey on clear ice.",
+      "difficulty": 12,
+      "hp": 4,
+      "stress": 3,
+      "thresholds": {
+        "major": 5,
+        "severe": 9
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Blade feet",
+        "range": "Melee",
+        "damage": "1d6+2",
+        "damageOriginal": "1d6+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Wide Turn - Reaction",
+          "text": "After crossing ice to attack, mark 1 Stress to skate to a clear spot within Very Close. Grit or broken ice prevents the move."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Dire%20Wolf.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "dire-wolf",
+      "encounterGroup": "The Winter Procession",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-shelfback-ox",
+      "name": "Cairn Ox",
+      "family": "Beast",
+      "tier": 2,
+      "role": "Bruiser",
+      "roleOriginal": "Bruiser",
+      "description": "Slabs of blue ice grow along its shoulders. Tiny offerings freeze into them as it walks.",
+      "motivesAndTactics": "Protect the procession and scatter intruders.",
+      "difficulty": 14,
+      "hp": 7,
+      "stress": 3,
+      "thresholds": {
+        "major": 14,
+        "severe": 25
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Glacial horns",
+        "range": "Very Close",
+        "damage": "2d10+2",
+        "damageOriginal": "2d10+2 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Calving Ice - Action",
+          "text": "Instead of attacking, tip a slab into a lane within Close. Anyone there chooses to step aside or mark 1 Stress to catch it and keep their position."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Landshark.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 14,
+      "levelStatus": "provisional",
+      "balanceReference": "landshark",
+      "encounterGroup": "The Winter Procession",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-defrost-warden",
+      "name": "Rimehart",
+      "family": "Construct",
+      "tier": 2,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "An ivory stag carved for a burial sledge steps down from its plinth when the pass begins to thaw.",
+      "motivesAndTactics": "Hide the procession and keep travelers from following it.",
+      "difficulty": 14,
+      "hp": 5,
+      "stress": 3,
+      "thresholds": {
+        "major": 10,
+        "severe": 19
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Frost tine",
+        "range": "Far",
+        "damage": "2d8+4",
+        "damageOriginal": "2d8+4 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "White Breath - Action",
+          "text": "Mark 1 Stress to fog an opening within Close until the next GM spotlight. Attacks through the fog have disadvantage in either direction."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Centaur%20Warden.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 11,
+      "levelStatus": "provisional",
+      "balanceReference": "centaur-warden",
+      "encounterGroup": "The Winter Procession",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-pallet-stalker",
+      "name": "Moraine Stalker",
+      "family": "Monstrosity",
+      "tier": 2,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "Its long flat forearms lie under the snow like buried antlers. Fresh snow never quite covers their tips.",
+      "motivesAndTactics": "Wait below an ice shelf and lift prey away from the herd.",
+      "difficulty": 13,
+      "hp": 6,
+      "stress": 3,
+      "thresholds": {
+        "major": 11,
+        "severe": 22
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Forked claws",
+        "range": "Melee",
+        "damage": "2d8+6",
+        "damageOriginal": "2d8+6 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Heave - Reaction",
+          "text": "On a hit, mark 1 Stress to lift the target onto a ledge within Very Close. The target can drop immediately by marking 1 Stress or climb down on their action."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Stonewraith.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 13,
+      "levelStatus": "provisional",
+      "balanceReference": "stonewraith",
+      "encounterGroup": "The Winter Procession",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "zergit-the-last-delivery",
+      "name": "The Winter Bier",
+      "family": "Construct",
+      "tier": 2,
+      "role": "Solo",
+      "roleOriginal": "Solo",
+      "description": "A slab of burial stone rides on the bare feet of the fallen. Every foot knows the path to the tomb. None knows the way home.",
+      "motivesAndTactics": "Carry its burden to the tomb and clear the old funeral road.",
+      "difficulty": 14,
+      "hp": 11,
+      "stress": 5,
+      "thresholds": {
+        "major": 13,
+        "severe": 26
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Runestone maul",
+        "range": "Very Close",
+        "damage": "2d10+4",
+        "damageOriginal": "2d10+4 phy",
+        "damageType": "phy"
+      },
+      "experience": null,
+      "features": [
+        {
+          "name": "Relentless (2) - Passive",
+          "text": "This boss can be spotlighted twice per GM turn. Spend Fear as usual for an additional spotlight. A crawler must have an opportunity to act between declaring a telegraphed move and resolving it."
+        },
+        {
+          "name": "The Funeral Road - Action",
+          "text": "Rime gathers on a standing stone within Close. On its next spotlight the bier may charge straight to the stone. Anyone still in its path must succeed on an Agility Reaction Roll or take standard attack damage. Fixed cover shelters a creature."
+        },
+        {
+          "name": "Seal the Barrow - Reaction",
+          "text": "After reaching the marked stone, mark 1 Stress to lower an ice lintel between two adjacent areas. Lifting the carved hand on either side opens it with an action."
+        },
+        {
+          "name": "The Last Rite - Passive",
+          "text": "Once per scene, a crawler at the marked stone can lay down a funeral token or invent a convincing rite with a successful Presence roll. The bier cancels its charge and spends its next spotlight kneeling to receive the offering."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Hill%20Titan.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 28,
+      "levelStatus": "provisional",
+      "balanceReference": "hill-titan",
+      "encounterGroup": "The Winter Procession",
+      "bossRank": "borough",
+      "suggestedFloor": 2
+    },
+    {
+      "id": "embercap-lookout",
+      "name": "Goblin Lookout",
+      "family": "Goblin",
+      "tier": 1,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "Two notches in her hazel whistle sound exactly like the local owls. The camp listens for a third note.",
+      "motivesAndTactics": "Count the intruders, warn the cooks first, then disappear into the roots.",
+      "difficulty": 12,
+      "hp": 3,
+      "stress": 3,
+      "thresholds": {
+        "major": 4,
+        "severe": 8
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Antler knife",
+        "range": "Melee",
+        "damage": "1d4+4",
+        "damageOriginal": "1d4+4 phy",
+        "damageType": "phy"
+      },
+      "experience": "Camp trails +2",
+      "features": [
+        {
+          "name": "Third Note - Action",
+          "text": "Raise the alarm. One goblin within Far may immediately move one range band toward cover or the mess pot. The call never adds enemies to the encounter."
+        },
+        {
+          "name": "Rabbit Run - Reaction",
+          "text": "After an attack misses the lookout, mark 1 Stress to duck through a gap and move to cover within Very Close. A crawler blocking the gap prevents the move."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Shadow.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "jagged-knife-shadow",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-archer",
+      "name": "Goblin Archer",
+      "family": "Goblin",
+      "tier": 1,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "A strip of red wool on each arrow catches the breeze. Her firing perch has two exits and a very good view of the stew pot.",
+      "motivesAndTactics": "Watch the walkways and change perches before anyone closes.",
+      "difficulty": 10,
+      "hp": 3,
+      "stress": 2,
+      "thresholds": {
+        "major": 4,
+        "severe": 8
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Hazel bow",
+        "range": "Far",
+        "damage": "1d8+3",
+        "damageOriginal": "1d8+3 phy",
+        "damageType": "phy"
+      },
+      "experience": "Tree climbing +2",
+      "features": [
+        {
+          "name": "Branch to Branch - Reaction",
+          "text": "After hitting with the bow, mark 1 Stress to swing to another perch within Very Close. Both perches must share a branch or rope."
+        },
+        {
+          "name": "Nail the Cloak - Action",
+          "text": "Make a bow attack against a target beside wood. On a hit, forgo damage to pin their clothing. They may tear free immediately by marking 1 Stress or use an action to pull the arrow loose."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Archer%20Guard.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 2,
+      "levelStatus": "provisional",
+      "balanceReference": "archer-guard",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-skirmisher",
+      "name": "Goblin Skirmisher",
+      "family": "Goblin",
+      "tier": 1,
+      "role": "Standard",
+      "roleOriginal": "Standard",
+      "description": "She carries her supper spoon and her hooked knife on the same cord. A good raid gets everybody home for supper.",
+      "motivesAndTactics": "Draw attention, steal ground, retreat behind a friend.",
+      "difficulty": 12,
+      "hp": 5,
+      "stress": 3,
+      "thresholds": {
+        "major": 8,
+        "severe": 14
+      },
+      "attack": {
+        "modifier": 1,
+        "modifierExpression": "+1",
+        "name": "Hooked knife",
+        "range": "Melee",
+        "damage": "1d8+1",
+        "damageOriginal": "1d8+1 phy",
+        "damageType": "phy"
+      },
+      "experience": "Scrambling +2",
+      "features": [
+        {
+          "name": "Underfoot - Reaction",
+          "text": "After a successful Melee attack, mark 1 Stress to slip past the target and move to Very Close range without dealing additional damage."
+        },
+        {
+          "name": "Greycap Puff - Action",
+          "text": "Once per scene, throw a charm that pops into a cloud of grey moths within Close. It fills a Very Close area until the next GM spotlight. Attacks through the moths have disadvantage in either direction."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Bandit.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 3,
+      "levelStatus": "provisional",
+      "balanceReference": "jagged-knife-bandit",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-alchemist",
+      "name": "Goblin Alchemist",
+      "family": "Goblin",
+      "tier": 1,
+      "role": "Support",
+      "roleOriginal": "Support",
+      "description": "Tiny green lights swim in the acorns on her belt. When one starts laughing, she throws it.",
+      "motivesAndTactics": "Flush foes from cover and keep the hearth-sprite fed.",
+      "difficulty": 13,
+      "hp": 4,
+      "stress": 4,
+      "thresholds": {
+        "major": 5,
+        "severe": 9
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Wisp spark",
+        "range": "Far",
+        "damage": "1d6+2",
+        "damageOriginal": "1d6+2 mag",
+        "damageType": "mag"
+      },
+      "experience": "Fae bargains +2",
+      "features": [
+        {
+          "name": "Laughing Cinder - Action",
+          "text": "Mark 1 Stress to toss a laughing acorn at a spot within Close. After a crawler has had an opportunity to act, use the alchemist’s next spotlight to burst it. Everyone within Very Close of the spot makes an Agility Reaction Roll or takes the alchemist’s standard magic damage. A creature in Melee can use an action to toss the acorn into an empty space. Only one of this alchemist’s acorns can be live at once."
+        },
+        {
+          "name": "Merciful Little Lights - Passive",
+          "text": "An acorn dropped into water turns into a harmless firefly. It gives off enough light to show the path back to the camp."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Jagged%20Knife%20Hexer.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 3,
+      "levelStatus": "provisional",
+      "balanceReference": "jagged-knife-hexer",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-artificer",
+      "name": "Goblin Artificer",
+      "family": "Goblin",
+      "tier": 2,
+      "role": "Support",
+      "roleOriginal": "Support",
+      "description": "His carved wooden goat stands patiently while he repairs its legs. A bead of foxfire shines behind each horn.",
+      "motivesAndTactics": "Pull allies out of danger and deny whichever bridge the enemy needs.",
+      "difficulty": 14,
+      "hp": 4,
+      "stress": 6,
+      "thresholds": {
+        "major": 9,
+        "severe": 18
+      },
+      "attack": {
+        "modifier": 2,
+        "modifierExpression": "+2",
+        "name": "Rowan wand",
+        "range": "Far",
+        "damage": "2d4+3",
+        "damageOriginal": "2d4+3 mag",
+        "damageType": "mag"
+      },
+      "experience": "Rune carving +2",
+      "features": [
+        {
+          "name": "Fetch, Brindle - Action",
+          "text": "Mark 1 Stress. The wooden goat carries a willing ally within Close one range band to open ground. It must have a clear path wide enough for its passenger."
+        },
+        {
+          "name": "Stubborn Goat - Action",
+          "text": "Set Brindle across a narrow opening within Close. It blocks passage until a creature uses an action to move it, hits it with an attack, or the artificer calls it away. Brindle cannot block an opening while carrying someone."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Cult%20Adept.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "cult-adept",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-bombardier",
+      "name": "Goblin Bombardier",
+      "family": "Goblin",
+      "tier": 2,
+      "role": "Ranged",
+      "roleOriginal": "Ranged",
+      "description": "She sights along her thumb and asks each stone where it wants to land. Most of them answer rather loudly.",
+      "motivesAndTactics": "Control the open yard and keep friends clear of the chalk rings.",
+      "difficulty": 13,
+      "hp": 3,
+      "stress": 3,
+      "thresholds": {
+        "major": 6,
+        "severe": 14
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Thunderstone sling",
+        "range": "Far",
+        "damage": "2d10+2",
+        "damageOriginal": "2d10+2 phy",
+        "damageType": "phy"
+      },
+      "experience": "Judging distance +2",
+      "features": [
+        {
+          "name": "Three Skips - Action",
+          "text": "Mark 1 Stress and name three spots in a line within Far. A glowing stone hops along that line. After a crawler has had a chance to act, spend this goblin’s next spotlight to burst it at the last spot. Creatures within Very Close there must succeed on an Agility Reaction Roll or take standard physical damage. A crawler beside any marked spot can use an action to catch the stone early, ending the effect."
+        },
+        {
+          "name": "Down! - Reaction",
+          "text": "Once per scene when a visible burst would catch another goblin within Very Close, mark 1 Stress to pull that goblin behind adjacent solid cover. If no cover is within reach, the reaction is unavailable."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Spectral%20Archer.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 8,
+      "levelStatus": "provisional",
+      "balanceReference": "spectral-archer",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-rope-dancer",
+      "name": "Goblin Rope-Dancer",
+      "family": "Goblin",
+      "tier": 2,
+      "role": "Skulk",
+      "roleOriginal": "Skulk",
+      "description": "Even at breakfast he keeps one foot hooked around the rope overhead. His belt jingles with stolen pilgrim bells.",
+      "motivesAndTactics": "Guard the upper walkways and separate anyone who follows.",
+      "difficulty": 14,
+      "hp": 4,
+      "stress": 5,
+      "thresholds": {
+        "major": 8,
+        "severe": 17
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Crooked saber",
+        "range": "Melee",
+        "damage": "2d8+3",
+        "damageOriginal": "2d8+3 phy",
+        "damageType": "phy"
+      },
+      "experience": "Ropewalking +3",
+      "features": [
+        {
+          "name": "Cut Across - Action",
+          "text": "Swing along a rope to a target within Close and make a standard attack. If the attack misses, the dancer lands prone beside the target."
+        },
+        {
+          "name": "Tug the Warning Bell - Reaction",
+          "text": "Once per scene when a crawler climbs onto a walkway, mark 1 Stress to tip it. The crawler can drop onto open ground within Very Close or stay on the walkway and mark 1 Stress."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Masked%20Thief.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 9,
+      "levelStatus": "provisional",
+      "balanceReference": "masked-thief",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1
+    },
+    {
+      "id": "embercap-chief",
+      "name": "Chief Rikka Nine-Sparks, Goblin Hearthkeeper",
+      "family": "Goblin",
+      "tier": 2,
+      "role": "Solo",
+      "roleOriginal": "Solo",
+      "description": "Rikka wears an iron crown with nine black acorn cups. Inside it lives the little hearth-sprite that once warmed the whole valley. When she tips the crown, a coal rolls uphill.",
+      "motivesAndTactics": "Hold the split oak, scatter attackers, and bargain before the camp or its people burn.",
+      "difficulty": 15,
+      "hp": 10,
+      "stress": 5,
+      "thresholds": {
+        "major": 13,
+        "severe": 26
+      },
+      "attack": {
+        "modifier": 3,
+        "modifierExpression": "+3",
+        "name": "Hearth crook",
+        "range": "Very Close",
+        "damage": "2d10+4",
+        "damageOriginal": "2d10+4 mag",
+        "damageType": "mag"
+      },
+      "experience": "Camp command +3",
+      "features": [
+        {
+          "name": "Relentless (2) - Passive",
+          "text": "Rikka can be spotlighted twice per GM turn. Spend Fear as usual for the additional spotlight. Give a crawler an opportunity to act before resolving a newly declared crown burst."
+        },
+        {
+          "name": "Nine Sparks - Action",
+          "text": "Mark 1 Stress to roll a singing ember into a spot within Close. A red ring appears in a Very Close area around it. On a later spotlight, Rikka may spend her action to burst the ring. Each creature still inside must succeed on an Agility Reaction Roll or take her standard magic damage. Anyone in Melee can use an action to smother the ember, cancelling the burst. Rikka must finish or dismiss her current rings before starting Nine Sparks again. When Rikka has 5 or fewer HP remaining, she may mark 1 additional Stress to place a second ring at a different spot within Close. Both rings give crawlers time to act. Rikka can burst only one per action. The other goes dark when the first bursts. Smothering one ring leaves the other active."
+        },
+        {
+          "name": "Over Your Head - Reaction",
+          "text": "When a Melee attack misses Rikka, mark 1 Stress to vault over the attacker to open ground within Very Close. If another crawler is guarding the landing spot, she stays put."
+        },
+        {
+          "name": "A Seat at the Hearth - Passive",
+          "text": "Once per scene a crawler within Close can offer the sprite a still-warm portion of their own meal. The sprite leaves the crown long enough to eat. Cancel all active rings; Rikka cannot use Nine Sparks again until she spends a spotlight coaxing it back. Her crook still works."
+        }
+      ],
+      "source": "https://github.com/matthttam/daggerheart-srd-2.0/blob/5bf4cb55556f2565f9f1048f1d0443e4b4ae2f96/adversaries/Guahalan%20Alebrujo.md",
+      "statsStatus": "campaign-homebrew",
+      "monsterLevel": 15,
+      "levelStatus": "provisional",
+      "balanceReference": "guahalan-alebrujo",
+      "encounterGroup": "Embercap Goblin Camp",
+      "suggestedFloor": 1,
+      "bossRank": "borough"
     }
   ]
 }

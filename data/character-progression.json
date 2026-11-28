@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "gameVersion": "3.0",
   "maxCrawlerLevel": 100,
-  "internalDaggerheartLevelFormula": "ceil(crawlerLevel / 10)",
+  "internalDaggerheartLevelFormula": "Look up daggerheartLevel in the inclusive crawler level brackets in character-progression.json.",
   "xpToNextLevelFormula": "floor(100 * 1.12^(crawlerLevel - 1))",
   "baseAbilitySlotsFormula": "min(5, daggerheartLevel + 1)",
-  "abilityCapacityStatus": "Reference only; ability loadouts are not yet implemented.",
+  "abilityCapacityStatus": "Base capacity for the weighted ability loadout.",
   "notes": [
     "Character XP is independent of spell mastery XP.",
     "Major Daggerheart advancement benefits are applied manually at the table.",
-    "Enemy XP and encounter calculation are available in the DM Encounter Builder (v3.4); see encounter-xp-rules.json. XP awards remain manual; crawler XP thresholds are unchanged.",
-    "Levels above 91 do not unlock additional standard Daggerheart advancements.",
+    "Combat estimates use encounter-xp-rules.json. The DM XP Reward Terminal can award XP to participating crawlers.",
+    "Crawler level 99 unlocks the final standard Daggerheart advancement.",
     "Registered pets receive 50% of positive XP actually awarded to their owner (no deduction from owner XP), including fractional XP. Pets share the 1–100 crawler level thresholds, with manually assigned combat statistics and abilities. Manual owner level/XP corrections do not grant pet XP."
   ],
   "legacyMigration": "Map a legacy Daggerheart level to the first crawler level in its bracket, using the corresponding cumulative XP threshold.",
@@ -18,7 +18,7 @@
     {
       "daggerheartLevel": 1,
       "minCrawlerLevel": 1,
-      "maxCrawlerLevel": 10,
+      "maxCrawlerLevel": 6,
       "characterTier": 1,
       "baseProficiency": 1,
       "baseAbilitySlots": 2,
@@ -27,93 +27,93 @@
     },
     {
       "daggerheartLevel": 2,
-      "minCrawlerLevel": 11,
-      "maxCrawlerLevel": 20,
+      "minCrawlerLevel": 7,
+      "maxCrawlerLevel": 14,
       "characterTier": 2,
       "baseProficiency": 2,
       "baseAbilitySlots": 3,
       "baseMana": 40,
-      "minimumLifetimeXP": 1752
+      "minimumLifetimeXP": 810
     },
     {
       "daggerheartLevel": 3,
-      "minCrawlerLevel": 21,
-      "maxCrawlerLevel": 30,
+      "minCrawlerLevel": 15,
+      "maxCrawlerLevel": 23,
       "characterTier": 2,
       "baseProficiency": 2,
       "baseAbilitySlots": 4,
       "baseMana": 65,
-      "minimumLifetimeXP": 7197
+      "minimumLifetimeXP": 3234
     },
     {
       "daggerheartLevel": 4,
-      "minCrawlerLevel": 31,
-      "maxCrawlerLevel": 40,
+      "minCrawlerLevel": 24,
+      "maxCrawlerLevel": 33,
       "characterTier": 2,
       "baseProficiency": 2,
       "baseAbilitySlots": 5,
       "baseMana": 100,
-      "minimumLifetimeXP": 24121
+      "minimumLifetimeXP": 10451
     },
     {
       "daggerheartLevel": 5,
-      "minCrawlerLevel": 41,
-      "maxCrawlerLevel": 50,
+      "minCrawlerLevel": 34,
+      "maxCrawlerLevel": 44,
       "characterTier": 3,
       "baseProficiency": 3,
       "baseAbilitySlots": 5,
       "baseMana": 145,
-      "minimumLifetimeXP": 76692
+      "minimumLifetimeXP": 34229
     },
     {
       "daggerheartLevel": 6,
-      "minCrawlerLevel": 51,
-      "maxCrawlerLevel": 60,
+      "minCrawlerLevel": 45,
+      "maxCrawlerLevel": 56,
       "characterTier": 3,
       "baseProficiency": 3,
       "baseAbilitySlots": 5,
       "baseMana": 200,
-      "minimumLifetimeXP": 239979
+      "minimumLifetimeXP": 121162
     },
     {
       "daggerheartLevel": 7,
-      "minCrawlerLevel": 61,
-      "maxCrawlerLevel": 70,
+      "minCrawlerLevel": 57,
+      "maxCrawlerLevel": 69,
       "characterTier": 3,
       "baseProficiency": 3,
       "baseAbilitySlots": 5,
       "baseMana": 265,
-      "minimumLifetimeXP": 747137
+      "minimumLifetimeXP": 474508
     },
     {
       "daggerheartLevel": 8,
-      "minCrawlerLevel": 71,
-      "maxCrawlerLevel": 80,
+      "minCrawlerLevel": 70,
+      "maxCrawlerLevel": 83,
       "characterTier": 4,
       "baseProficiency": 4,
       "baseAbilitySlots": 5,
       "baseMana": 340,
-      "minimumLifetimeXP": 2322300
+      "minimumLifetimeXP": 2073390
     },
     {
       "daggerheartLevel": 9,
-      "minCrawlerLevel": 81,
-      "maxCrawlerLevel": 90,
+      "minCrawlerLevel": 84,
+      "maxCrawlerLevel": 98,
       "characterTier": 4,
       "baseProficiency": 4,
       "baseAbilitySlots": 5,
       "baseMana": 425,
-      "minimumLifetimeXP": 7214529
+      "minimumLifetimeXP": 10136247
     },
     {
       "daggerheartLevel": 10,
-      "minCrawlerLevel": 91,
+      "minCrawlerLevel": 99,
       "maxCrawlerLevel": 100,
       "characterTier": 4,
       "baseProficiency": 4,
       "baseAbilitySlots": 5,
       "baseMana": 520,
-      "minimumLifetimeXP": 22409068
+      "minimumLifetimeXP": 55485317
     }
   ],
   "levels": [

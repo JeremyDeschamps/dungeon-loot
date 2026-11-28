@@ -22,34 +22,40 @@
     {
       "id": "neighborhood",
       "name": "Neighborhood Boss",
-      "multiplier": 10
+      "perCrawler": true,
+      "multiplier": 1
     },
     {
       "id": "borough",
       "name": "Borough Boss",
-      "multiplier": 25
+      "multiplier": 1.5,
+      "perCrawler": true
     },
     {
       "id": "city",
       "name": "City Boss",
-      "multiplier": 50
+      "multiplier": 2,
+      "perCrawler": true
     },
     {
       "id": "regional",
       "name": "Regional Boss",
-      "multiplier": 75
+      "multiplier": 3,
+      "perCrawler": true
     },
     {
       "id": "floor",
       "name": "Floor Boss",
-      "multiplier": 100
+      "multiplier": 4,
+      "perCrawler": true
     },
     {
       "id": "celestial",
       "name": "Celestial Boss",
-      "multiplier": 250,
+      "multiplier": 6,
       "reserved": true,
-      "suggestedFloor": 18
+      "suggestedFloor": 18,
+      "perCrawler": true
     }
   ],
   "overlevelFactors": [
@@ -85,7 +91,8 @@
     "Rank and level override affect XP only, never original stat block.",
     "No automatic profile awards or custom mechanical stat block editing. Generator provides an estimated battle point budget, not a guaranteed difficulty rating.",
     "Regional and Celestial multipliers, split policy and penalties are provisional. Celestial rank requires explicit endgame opt-in.",
-    "DM XP Reward Terminal permits explicit manual awards to local crawler profiles, including full accomplishment XP. Encounter Builder itself remains an estimate tool. Reward meaningful encounter resolution, not exclusively kills."
+    "DM XP Reward Terminal permits explicit manual awards to local crawler profiles, including full accomplishment XP. Encounter Builder itself remains an estimate tool. Reward meaningful encounter resolution, not exclusively kills.",
+    "Boss XP is per participating crawler before overlevel penalties, independent of party splitting."
   ],
   "generator": {
     "status": "provisional, not playtested",
@@ -133,7 +140,7 @@
     "packTemplateSelection": "Optional explicit template within current filters.",
     "bossLevelRange": {
       "defaultMinimum": "party reference level",
-      "defaultMaximum": "party reference level + 9, capped at allowed tier unless higher-tier opt-in",
+      "defaultMaximum": "party reference level + 10, capped at allowed tier unless higher-tier opt-in",
       "editable": true
     },
     "bossTemplateRolePolicy": "Prefer Bruiser, Leader, Solo; other combat roles with HP > 1 eligible except Minion and Social.",
@@ -207,5 +214,10 @@
         "multiplier": 3
       }
     ]
+  },
+  "bossBaseXP": {
+    "referenceLevel": 15,
+    "xp": 600,
+    "growth": 1.12
   }
 }

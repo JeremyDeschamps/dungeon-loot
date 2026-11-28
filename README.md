@@ -15,9 +15,9 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 
 - Player-facing Pets / Companion Registry: dark rose companion sheets, independent pet levels and XP, Evasion, HP and Stress trackers, status, attacks, optional abilities, notes and growth history. Each registered pet receives 50% of positive owner XP awards without reducing the owner's reward.
 
-- DM Encounter Builder and faction-aware Encounter Generator: 264 reusable monster templates, boss reskins, automatic battle-point or exact-count generation, explicit pack template selection, separate boss level ranges, 41 curated encounter groups and 26 standalone groups, individual crawler XP estimates, and a crimson interface.
+- DM Encounter Builder and faction-aware Encounter Generator: 302 reusable monster templates, boss reskins, automatic battle-point or exact-count generation, explicit pack template selection, separate boss level ranges, 47 curated encounter groups and 26 standalone groups, individual crawler XP estimates, and a crimson interface.
 
-- DM Monster Compendium: 264 complete SRD 2.0 adversaries, 914 features, 15 homebrew monster families, provisional monster levels 1–100, full-text search, family filters and dual-handle level-range selector.
+- DM Monster Compendium: 264 SRD 2.0 adversaries and 38 campaign adversaries, 977 features, 16 monster families, provisional monster levels 1–100, full-text search, family and encounter group filters, a shared option to hide 1-HP minions, and a dual-handle level-range selector.
 
 - Eight single-reward specialized loot boxes (Guardian, Assassin, Controller, Berserker, Healer, Endurance, Sadistic and Goblin), generated from classified techniques and material rewards with explicit compatibility rules and rarity-aware primary/compatible weighting.
 - Shared classification registry: 92 abilities, 138 spells, 703 unique material rewards, 151 canonical behaviour tags and 22 archetypes.
@@ -74,7 +74,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [material-classification.json](data/material-classification.json) | Canonical material reward identities, mechanical classifications, tags and archetypes |
 | [monster-compendium.json](data/monster-compendium.json) | Full adversary stats, features, source attribution, homebrew families and provisional monster levels |
 | [encounter-xp-rules.json](data/encounter-xp-rules.json) | Monster XP formula, rank multipliers, overlevel penalties, sharing and encounter generation rules |
-| [encounter-affinity.json](data/encounter-affinity.json) | 41 curated faction/theme groups plus 26 standalone monster groups |
+| [encounter-affinity.json](data/encounter-affinity.json) | 47 curated faction, theme and habitat groups plus 26 standalone monster groups |
 | [specialized-loot-boxes.json](data/specialized-loot-boxes.json) | Specialized category weights, compatibility rules and generated pool snapshots |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
@@ -82,6 +82,12 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### Encounter and progression update
+
+- Select **Goblin** as the monster family or **Embercap Goblin Camp** as the encounter group in Monster Search and the Encounter Generator. The camp has eight members, including Chief Rikka Nine-Sparks, a level-15 Borough Boss.
+- Major advancements now unlock at crawler levels 7, 15, 24, 34, 45, 57, 70, 84 and 99. The same brackets determine internal Daggerheart level for Mana and ability loadouts.
+- Boss XP is awarded per participating crawler before individual overlevel penalties. See [encounter XP rules](data/encounter-xp-rules.json) for the boss curve and rank multipliers.
 
 ### v3.7 — XP Reward Terminal
 
@@ -394,7 +400,7 @@ The approved V3.0 previews are consolidated into this release. Ability acquisiti
 - Before class selection, the highest trait acts as the temporary Spellcast trait.
 - Spells from any domain can be learned; future classes will provide specialization bonuses instead of restricting domains.
 - Spells have no hard character-level requirement. Sufficient Mana and the spell's other applicable requirements determine whether it can be cast.
-- Base Mana: `floor((20 + 5 × daggerheartLevel²) × (1 + 0.15 × Knowledge))`, before equipment modifiers. Internal Daggerheart level is ceil(crawlerLevel / 10).
+- Base Mana: `floor((20 + 5 × daggerheartLevel²) × (1 + 0.15 × Knowledge))`, before equipment modifiers. Look up the internal Daggerheart level in [the crawler progression brackets](data/character-progression.json).
 - Base Mana costs for spell levels 1–10: 8, 15, 30, 60, 100, 150, 220, 300, 400, 500.
 - Hybrid casting resource system: Mana, with additional Hope or Stress costs where appropriate. Individual conversions remain to be decided.
 - No spell limit or hotbar requirement for learned spells; physical items use the separate four-slot hotbar.

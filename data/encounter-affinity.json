@@ -869,6 +869,92 @@
       "monsterIds": [
         "xero-the-castle-killer"
       ]
+    },
+    {
+      "id": "zergit-underpass-brood",
+      "name": "Barrow Warrens",
+      "description": "Floor 1. Below the cairns, pale beasts follow footsteps through the earth. Offerings of milk keep them away from fresh graves.",
+      "kind": "habitat",
+      "monsterIds": [
+        "zergit-pipe-tapper",
+        "zergit-lane-painter",
+        "zergit-asphalt-limpet",
+        "zergit-median-jackal",
+        "zergit-culvert-mole",
+        "zergit-many-armed-landshark"
+      ]
+    },
+    {
+      "id": "zergit-lost-property",
+      "name": "The Hollow King's Tithe",
+      "description": "Floor 2. At the river crossing, the dead king still collects the toll he was promised. His servants accept gifts surrendered freely.",
+      "kind": "habitat",
+      "monsterIds": [
+        "zergit-ticket-finch",
+        "zergit-suitcase-crab",
+        "zergit-claim-hound",
+        "zergit-porter-frame",
+        "zergit-tag-reader",
+        "zergit-the-claimant"
+      ]
+    },
+    {
+      "id": "zergit-municipal-choir",
+      "name": "Choir of the Drowned Abbey",
+      "description": "Floor 2. The monks learned a hymn from under the lake. The abbey sank on the final verse, but something still sings at vespers.",
+      "kind": "habitat",
+      "monsterIds": [
+        "zergit-dial-cricket",
+        "zergit-switchboard-kite",
+        "zergit-echo-usher",
+        "zergit-bellows-toad",
+        "zergit-cable-widow",
+        "zergit-the-hold-operator"
+      ]
+    },
+    {
+      "id": "zergit-night-laundry",
+      "name": "The Red Weaver's Glen",
+      "description": "Floor 1. Red wool hangs from the thorn trees. Travelers who take a strand dream of a woman asking for her child's blanket back.",
+      "kind": "habitat",
+      "monsterIds": [
+        "zergit-lint-kitten",
+        "zergit-clothespin-rook",
+        "zergit-spin-cycle-ram",
+        "zergit-mangle-eel",
+        "zergit-sheet-mimic",
+        "zergit-mother-mangle"
+      ]
+    },
+    {
+      "id": "zergit-cold-storage",
+      "name": "The Winter Procession",
+      "description": "Floor 2. Hoofprints lead across the glacier to a tomb that never thaws. Whenever its occupant stirs, the procession walks the route again.",
+      "kind": "habitat",
+      "monsterIds": [
+        "zergit-thermal-tick",
+        "zergit-freezer-skater",
+        "zergit-shelfback-ox",
+        "zergit-defrost-warden",
+        "zergit-pallet-stalker",
+        "zergit-the-last-delivery"
+      ]
+    },
+    {
+      "id": "embercap-goblins",
+      "name": "Embercap Goblin Camp",
+      "kind": "faction",
+      "description": "Floor 1. Beneath the split oak, the Embercaps feed a stolen hearth-sprite in exchange for explosive cinder acorns. Three knocks on the mess pot mean guests may approach under truce. The goblins want the camp well fed and their hearth kept burning.",
+      "monsterIds": [
+        "embercap-lookout",
+        "embercap-archer",
+        "embercap-skirmisher",
+        "embercap-alchemist",
+        "embercap-artificer",
+        "embercap-bombardier",
+        "embercap-rope-dancer",
+        "embercap-chief"
+      ]
     }
   ]
 }
