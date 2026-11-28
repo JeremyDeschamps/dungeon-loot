@@ -175,6 +175,7 @@ footer {
   opacity: .45;
   cursor: not-allowed;
 }
+/* keep main mana panel strongly arcane */
 .manaValue {
   font-size: 34px;
   color: #91baff;
@@ -368,7 +369,8 @@ body.spell-theme .spellnav button.active {
 #spellView .dangerbutton {
   color: #ffb3c6;
 }
-#spellView .manaValue {
+#spellView /* keep main mana panel strongly arcane */
+.manaValue {
   color: #d1b1ff;
   text-shadow: 0 0 22px #a87bf358;
 }
@@ -387,7 +389,7 @@ body.spell-theme .spellnav button.active {
 #spellView .xpTrack div {
   background: linear-gradient(90deg,#8355c7,#dfb9ff);
 }
-#spellView .spellcard {
+#spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52; 
   background: linear-gradient(115deg,#241734,#1b1429);
   border-color: #503668;
   border-left-color: #be91f5;
@@ -737,6 +739,23 @@ body.ability-theme #terminal>.spellnav button:hover:not(.active) { background:#2
 #abilityView .ability-status { color:#f0cda1; }
 #abilityView details { border-color:#6d4d36; background:#19120e; }
 #abilityView summary { color:#e6ceb1; }
+/* Arcane Codex — domain-colored spell cards and mastery notices. */
+#spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;  --domain-color:#c39aff; padding:20px; border-left-color:var(--domain-color); }
+#spellView .spellcard .spell-title { font-size:20px; }
+#spellView .spellcard .spell-domain { color:var(--domain-color); font-size:13px; margin:5px 0; }
+#spellView .spellcard .spell-mastery { font-weight:700; margin-top:16px; color:#f1e6ff; }
+#spellView .spellcard .spell-rule-link { display:inline-block; font-size:12px; margin:2px 0 5px; }
+#spellView .spellcard .spell-affinity { border-top:1px solid #503c69; margin-top:14px; padding-top:12px; }
+#spellView .spell-affinity .affinity-label,#spellView .spell-affinity .affinity-value { color:var(--domain-color); }
+#spellView .spell-affinity .affinity-value { font-weight:700; white-space:nowrap; }
+#spellView .spell-affinity .affinity-next { font-size:13px; margin:5px 0 10px; }
+#spellView #catalogInfo .spell-domain { font-weight:700; }
+#spellView #spellStatus { white-space:pre-line; overflow-wrap:anywhere; }
+#spellView #spellStatus:not(:empty) { background:#251b34; border:1px solid #7656a0; border-left:3px solid #b993f0; border-radius:8px; padding:12px 15px; line-height:1.6; }
+#spellView #spellStatus:empty { display:none; }
+#spellView .spellcard .spellhead { align-items:baseline; }
+@media(max-width:500px) { #spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;  padding:14px; } }
+
 /* Domain Affinity: compact wood-and-brass domain ledger. */
 #abilityView .affinity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:16px 0; }
 #abilityView .affinity-domain { --domain-color:#d2a471; min-width:0; border:1px solid #6d4d36; border-left:3px solid var(--domain-color); border-radius:6px; background:#211710; padding:12px; }
@@ -1264,7 +1283,49 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) {
 .ability-warning { color:#e5bf88; }
 @media(max-width:600px) { .ability-fields { grid-template-columns:repeat(2,minmax(0,1fr)); } .ability-fields label:first-child { grid-column:1/-1; } .ability-stat { padding:9px; } .ability-stat strong { font-size:20px; } }
 
-</style><main id="terminal" data-mode="player"><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted"><span id="modeSubtitle">Crawler console</span> / Loot &amp; Crawler Management v3.0.3</div><div class="modebar"><span class="mode-label" id="modeLabel">Terminal mode</span><div class="modebuttons" role="group" aria-labelledby="modeLabel"><button id="playerMode" type="button" aria-pressed="true">Player Mode</button><button id="dmMode" type="button" aria-pressed="false">DM Mode</button></div><p class="modehint" id="modeHint" aria-live="polite">Loot odds and full reward pools are hidden to avoid spoilers.</p></div></header><nav class="spellnav" aria-label="Console sections"><div class="nav-caption">TERMINAL / SECTIONS</div>
+
+/* Arcane Codex: charcoal surfaces, violet magic, warm acquisition accents. */
+body.spell-theme {
+  color: #eeeaf4;
+  background-color: #111218;
+  background-image: radial-gradient(ellipse at 65% 0%,#30213f 0%,transparent 48%),radial-gradient(circle at 1px 1px,#c8b1ec13 1px,transparent 1.5px);
+  background-size: auto,37px 37px;
+}
+body.spell-theme header { border-color:#3c3548; }
+body.spell-theme .muted,body.spell-theme small { color:#b8b2c4; }
+body.spell-theme #terminal>.spellnav { background:#181820; border-color:#393343; }
+body.spell-theme .spellnav button { background:#1d1c25; border-color:#393343; color:#d6d0df; }
+body.spell-theme #terminal>.spellnav button:hover:not(.active) { background:#292531; }
+#spellView .panel { background:#1c1c25; border-color:#46404f; box-shadow:0 8px 22px #09080d40; }
+#spellView .panel::before { background:none; }
+#spellView .arcane-banner { border-color:#494052; }
+#spellView .arcane-mana { background:linear-gradient(125deg,#262137,#1c1c25 70%); border-color:#665184; border-left:3px solid #b990f5; }
+#spellView .arcane-mana::before { background:linear-gradient(90deg,transparent,#b990f56b,transparent); }
+#spellView .arcane-acquisition { background:linear-gradient(140deg,#1d1825,#121218 68%); border-color:#56436f; border-left:3px solid #9c7bd8; }
+#spellView .arcane-acquisition .eyebrow { color:#b899f0; }
+#spellView .arcane-acquisition h2 { color:#eee7fb; }
+#spellView .arcane-acquisition #learnSubmit { background:linear-gradient(135deg,#7f5fbe,#5d4297); color:#f6f0ff; border-color:#a68ae0; }
+#spellView .arcane-intro { margin:5px 0 16px; }
+#spellView .arcane-spellbook { background:linear-gradient(140deg,#15161c,#101117 72%); border-color:#45465a; }
+#spellView .arcane-spellbook .eyebrow { color:#b99af2; }
+#spellView .arcane-book-head { align-items:center; }
+#spellView .owned-count { font-size:13px; color:#c7bfda; white-space:normal; text-align:right; }
+#spellView label { color:#d4cfdd; }
+#spellView input:not([type=file]),#spellView select { background:#12131a; border-color:#514a5e; color:#efebf5; }
+#spellView input::placeholder { color:#9f97ae; }
+#spellView button { background:#292733; border-color:#575064; color:#eee9f5; }
+#spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;  background:linear-gradient(115deg,#24232e,#1d1d27); border-color:#4b4558; border-left-color:var(--domain-color); box-shadow:0 4px 14px #09090d35; }
+#spellView .spellcard .spell-affinity { border-top-color:#484252; }
+#spellView .spellcard .spell-mastery,#spellView .spellcard strong { color:#f1edf5; }
+#spellView .spellcard .rank { color:#cbb5e8; }
+#spellView .spellcard .actions button:first-child { background:#5b3f80; border-color:#9b76c9; color:#fff; }
+#spellView .spellcard details { background:#191923; border-color:#413b4d; }
+#spellView .arcane-feedback { white-space:pre-line; overflow-wrap:anywhere; border-radius:8px; padding:12px 15px; line-height:1.6; background:rgba(124,94,181,.08); border:1px solid rgba(166,138,224,.18); }
+#spellView .arcane-feedback:empty { display:none; }
+#spellView #learnStatus:not(:empty) { color:#f0d9b8; background:#2e261d; border:1px solid #8c714b; border-left:3px solid #d3b17e; }
+#spellView #manaStatus:not(:empty) { color:#dbc0ff; background:#251b34; border:1px solid #7656a0; border-left:3px solid #b993f0; }
+
+</style><main id="terminal" data-mode="player"><header><div class="eyebrow">ZERGIT • CRAWLER REWARD SYSTEM</div><h1>Dungeon Loot Terminal</h1><div class="muted"><span id="modeSubtitle">Crawler console</span> / Loot &amp; Crawler Management v3.0.4</div><div class="modebar"><span class="mode-label" id="modeLabel">Terminal mode</span><div class="modebuttons" role="group" aria-labelledby="modeLabel"><button id="playerMode" type="button" aria-pressed="true">Player Mode</button><button id="dmMode" type="button" aria-pressed="false">DM Mode</button></div><p class="modehint" id="modeHint" aria-live="polite">Loot odds and full reward pools are hidden to avoid spoilers.</p></div></header><nav class="spellnav" aria-label="Console sections"><div class="nav-caption">TERMINAL / SECTIONS</div>
     <button id="lootTab" class="active" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M6 8V5h12v3M10 12v3h4v-3"/></svg><span><strong>Loot Boxes</strong><small>Open rewards</small></span></button>
     <button id="crawlerTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span><strong>Crawler Profiles</strong><small>Character progression</small></span></button>
     <button id="spellTab" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-2-1-6-1-9 2Z"/><path d="M6 9h3m6 0h3m-12 4h3m6 0h3"/></svg><span><strong>Arcane Codex</strong><small>Spells &amp; Mana</small></span></button>
@@ -1293,24 +1354,33 @@ body.spell-theme #terminal>.spellnav button:hover:not(.active) {
 </section>
 <section id="spellView" hidden>
 <div class="arcane-banner"><svg class="sigil" viewBox="0 0 100 100" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="50" cy="50" r="45" stroke-width=".8" opacity=".55"/><circle cx="50" cy="50" r="38" stroke-width="1.4"/><circle cx="50" cy="50" r="32" stroke-width=".7" stroke-dasharray="2 5"/><path d="M50 15 80 67 20 67Z M50 85 20 33 80 33Z" stroke-width="1.1" opacity=".8"/><path d="M50 29 56 44 71 50 56 56 50 71 44 56 29 50 44 44Z" stroke-width="1.5" fill="#b98aff" fill-opacity=".18"/><circle cx="50" cy="50" r="5" fill="currentColor" stroke="none"/><path d="M50 1v8m0 82v8M1 50h8m82 0h8" stroke-width="1.5"/></svg><div><div class="eyebrow">ZERGIT • ARCANE ARCHIVE</div><h2>Arcane Codex</h2><p>Manage your crawlers’ Mana reserves, learned spells and mastery.</p></div></div>
-  <section class="panel">
+  <section class="panel arcane-crawler">
     <div class="spellhead"><div><div class="eyebrow">ACTIVE CRAWLER</div><h2>Spell Management</h2></div><button id="openProfiles" type="button">Manage profiles</button></div>
     <label for="crawlerSelect">Active crawler</label><select id="crawlerSelect"></select>
     <p id="emptyCrawler" class="muted">Create a crawler in Crawler Profiles to start tracking their Mana and spells.</p>
   </section>
   <div id="spellWorkspace" hidden>
-    <section class="panel">
+    <section class="panel arcane-mana">
       <div class="eyebrow">MANA RESERVE</div><div class="spellhead"><div><h2 id="manaValue" class="manaValue"></h2><p class="muted" id="manaBreakdown"></p></div><button id="restMana">Full rest / restore Mana</button></div>
       <div class="manaTrack"><div id="manaFill"></div></div>
       <div class="actions"><label>Manual Mana adjustment <input id="manaAmount" type="number" min="1" max="1000000" step="1" value="15"></label><button id="manaGain">+ Restore</button><button id="manaSpend">− Spend</button></div>
       <p class="muted">No automatic regeneration. This tool tracks Mana only; Hope, Stress and other rest effects remain on the character sheet.</p>
+      <p id="manaStatus" class="arcane-feedback" role="status" aria-live="polite"></p>
     </section>
-    <section class="panel">
-      <div class="spellhead"><div><div class="eyebrow">UNLIMITED SPELLBOOK</div><h2 id="spellCount">Known spells</h2></div></div>
+    <section class="panel arcane-acquisition" aria-labelledby="acquisitionHeading">
+      <div class="eyebrow">SPELL ACQUISITION</div>
+      <h2 id="acquisitionHeading">Learn a spell</h2>
+      <p class="muted arcane-intro">Add a new spell from the catalog, or claim a duplicate to improve its mastery.</p>
       <form id="learnSpell" class="learnform catalogform"><label>Search spell catalog<input id="catalogSearch" type="search" placeholder="Name, domain, grimoire…" autocomplete="off"></label><label>Domain<select id="catalogDomain"><option value="">All domains</option></select></label><label>Spell level<select id="catalogLevel"><option value="">All levels</option></select></label><label class="catalogwide">Choose a spell<select id="catalogSelect" required></select></label><p id="catalogInfo" class="muted catalogwide" aria-live="polite"></p><label id="customNameLabel" hidden>Custom spell name<input id="spellName" maxlength="100" placeholder="Enter custom spell name"></label><label id="customLevelLabel" hidden>Original spell level<select id="spellLevel"></select></label><button type="submit" id="learnSubmit" class="catalogwide">Learn / duplicate</button></form>
-      <p class="muted">A duplicate grants +10 XP. New spells begin at mastery level 1. Spells do not occupy hotbar slots.</p>
-      <label>Find a spell<input id="spellSearch" placeholder="Search spellbook"></label><div id="spellList"></div>
+      <p class="muted">A duplicate grants +10 XP. New spells begin at mastery level 1.</p>
+      <p id="learnStatus" class="arcane-feedback" role="status" aria-live="polite"></p>
+    </section>
+    <section class="panel arcane-spellbook" aria-labelledby="spellbookHeading">
+      <div class="spellhead arcane-book-head"><div><div class="eyebrow">YOUR SPELLS</div><h2 id="spellbookHeading">Spellbook</h2></div><span id="spellCount" class="owned-count">Known spells</span></div>
+      <p class="muted arcane-intro">Cast your learned spells and track their mastery. No hotbar slots are required.</p>
+      <label>Search your spellbook<input id="spellSearch" type="search" placeholder="Search learned spells only"></label>
       <p id="spellStatus" role="status" aria-live="polite"></p>
+      <div id="spellList"></div>
     </section>
     <section class="panel"><details><summary>Magic rules &amp; mastery milestones</summary><p>Base Mana = 20 + 5 × internal Daggerheart level² (not displayed crawler level). Knowledge grants ±15% per permanent trait point. Base spell costs: 8 / 15 / 30 / 60 / 100 / 150 / 220 / 300 / 400 / 500. Any learned spell may be cast with enough Mana; no class or level gate. Original rolls and any remaining Hope or Stress requirements are resolved at the table.</p><p>Meaningful casting attempts (successful or failed) grant +1 XP. Duplicate spells grant +10 XP. XP to advance from mastery level M = ceil(1.045^(M−1)). Mastery 100 unlocks a GM-defined enhancement.</p><table><thead><tr><th>Mastery</th><th>Starting XP</th><th>Discount</th></tr></thead><tbody id="masteryTable"></tbody></table></details><details><summary>Recent spell activity</summary><div id="spellHistory"></div></details></section>
   </div>
@@ -4458,8 +4528,9 @@ showHistory();
         c.log.unshift(new Date().toLocaleString() + ' — ' + text);
         c.log = c.log.slice(0, 100);
     }
-    function status(text) {
-        by('spellStatus').textContent = text;
+    function status(text, target = 'spellStatus') {
+        for (const id of ['spellStatus', 'learnStatus', 'manaStatus'])
+            by(id).textContent = id === target ? text : '';
     }
     function changeTab(tab) {
         const spells = tab === 'spell';
@@ -4511,7 +4582,9 @@ showHistory();
             info.textContent = 'Select a spell to see its cost.';
             return;
         }
-        info.append(document.createTextNode(`${s.domain} · Spell level ${s.level} · ${s.baseMana} base Mana${s.grimoire ? ' · ' + s.grimoire : ''} · `));
+        const domainLabel = make('span', s.domain, 'spell-domain');
+        domainLabel.style.color = affinityColors[s.domain] || '#c39aff';
+        info.append(domainLabel, document.createTextNode(` · Spell level ${s.level} · ${s.baseMana} base Mana${s.grimoire ? ' · ' + s.grimoire : ''} · `));
         const a = make('a', 'Original spell rules ↗');
         a.href = s.source;
         a.target = '_blank';
@@ -4528,9 +4601,11 @@ showHistory();
         for (const domain of [...new Set(matching.map(s => s.domain))]) {
             const group = make('optgroup');
             group.label = domain;
+            group.style.color = affinityColors[domain] || '#c39aff';
             for (const s of matching.filter(s => s.domain === domain)) {
                 const o = make('option', `${s.name} — Lv ${s.level} · ${s.baseMana} Mana${s.grimoire ? ' · ' + s.grimoire : ''}`);
                 o.value = s.id;
+                o.style.color = affinityColors[s.domain] || '#c39aff';
                 group.append(o);
             }
             catalogSelect.append(group);
@@ -4580,11 +4655,35 @@ showHistory();
         by('manaBreakdown').textContent = `Crawler level ${c.crawlerLevel} · Base ${20 + 5 * c.level * c.level} · with Knowledge ${natural(c)} · equipment ${c.mult >= 1 ? '+' : ''}${Number(((c.mult - 1) * 100).toFixed(8))}% Mana +${c.flat}`;
         by('manaFill').style.width = (max ? 100 * c.mana / max : 0) + '%';
     }
+    // Capture the existing derived state before a spell changes; no new saved fields.
+    function spellAffinitySnapshot(c, s) {
+        const domain = catalogFor(s)?.domain;
+        return { mastery: mastery(s), bracket: bracket(s), domain, total: domain ? affinityTotal(domainAffinity(c)[domain]) : 0 };
+    }
+    function spellAffinityChanges(c, s, previous, forgotten = false) {
+        const next = forgotten ? { ...previous, bracket: 0, total: previous.domain ? affinityTotal(domainAffinity(c)[previous.domain]) : 0 } : spellAffinitySnapshot(c, s);
+        const lines = [];
+        if (!forgotten && next.bracket !== previous.bracket)
+            lines.push(`Mana cost reduction (mastery): ${previous.bracket * 10}% → ${next.bracket * 10}%`);
+        if (previous.domain && next.bracket !== previous.bracket)
+            lines.push(`${previous.domain} Affinity contribution: +${previous.bracket} → +${next.bracket}`);
+        if (previous.domain) {
+            for (const record of c.abilities) {
+                const def = abilityById.get(record.id);
+                if (!record.equipped || record.claimed || def?.domain !== previous.domain || !def.domainAffinityRequirement) continue;
+                const wasActive = previous.total >= def.domainAffinityRequirement;
+                const isActive = next.total >= def.domainAffinityRequirement;
+                if (wasActive !== isActive) lines.push(`${def.name} is now ${isActive ? 'ACTIVE' : 'INACTIVE'}.`);
+            }
+        }
+        return lines;
+    }
     function rewardXP(c, s, amount, why) {
-        const before = mastery(s);
+        const previous = spellAffinitySnapshot(c, s);
+        const before = previous.mastery;
         s.xp = int(s.xp + amount, 0, MAX_XP);
         const after = mastery(s);
-        const msg = `${s.name}: ${why}${after !== before ? ' · Mastery ' + before + ' → ' + after : ''}${after === 100 && before < 100 ? ' · GM enhancement unlocked!' : ''}`;
+        const msg = [`${s.name}: ${why}${after !== before ? ' · Mastery ' + before + ' → ' + after : ''}${after === 100 && before < 100 ? ' · GM enhancement unlocked!' : ''}`, ...spellAffinityChanges(c, s, previous)].join('\n');
         log(c, msg);
         return msg;
     }
@@ -4602,20 +4701,32 @@ showHistory();
         visible.forEach(s => {
             const m = mastery(s), b = bracket(s), cost = price(c, s), d = make('article', undefined, 'reward spellcard');
             const head = make('div', undefined, 'spellhead');
-            head.append(make('strong', s.name), make('span', cost + ' Mana', 'cost'));
+            head.append(make('strong', s.name, 'spell-title'), make('span', cost + ' Mana', 'cost'));
             const definition = catalogFor(s);
+            d.style.setProperty('--domain-color', affinityColors[definition?.domain] || '#c39aff');
+            d.append(head, make('p', `${definition ? definition.domain : 'Custom spell'} · Spell level ${s.level}`, 'spell-domain'));
             if (definition) {
-                const source = make('a', 'Original spell rules ↗');
+                const source = make('a', 'Original spell rules ↗', 'spell-rule-link');
                 source.href = definition.source;
                 source.target = '_blank';
                 source.rel = 'noopener';
-                head.append(source);
+                d.append(source);
             }
-            d.append(head, make('p', `${definition ? definition.domain + ' · ' : ''}Spell level ${s.level} · Mastery ${m}/100 — ${names[b]} · ${b * 10}% mastery discount`, 'rank'));
+            d.append(make('p', `Mastery ${m} / 100 — ${names[b]}`, 'spell-mastery'));
             const progress = make('div', undefined, 'xpTrack'), fill = make('div');
             fill.style.width = (m === 100 ? 100 : 100 * (s.xp - thresholds[m - 1]) / (thresholds[m] - thresholds[m - 1])) + '%';
             progress.append(fill);
             d.append(progress, make('p', m === 100 ? 'Maximum mastery · GM enhancement unlocked' : `${s.xp} total XP · ${thresholds[m] - s.xp} XP to level ${m + 1}`, 'muted'));
+            d.append(make('p', `${b * 10}% Mana cost reduction from mastery`, 'rank'));
+            const affinity = make('div', undefined, 'spell-affinity');
+            if (definition) {
+                const line = make('div', undefined, 'spellhead');
+                line.append(make('span', `${definition.domain} Affinity`, 'affinity-label'), make('span', `+${b} ${b === 1 ? 'point' : 'points'}`, 'affinity-value'));
+                affinity.append(line, make('p', b === 4 ? 'Maximum affinity contribution reached' : `Next affinity point at Mastery ${(b + 1) * 20}`, 'muted affinity-next'));
+            } else {
+                affinity.append(make('p', 'No catalog domain — no affinity contribution.', 'muted affinity-next'));
+            }
+            d.append(affinity);
             const actions = make('div', undefined, 'actions'), cast = make('button', `Cast (−${cost} Mana, +1 XP)`), duplicate = make('button', 'Duplicate (+10 XP)');
             cast.disabled = c.mana < cost;
             cast.onclick = () => {
@@ -4646,20 +4757,25 @@ showHistory();
             xp.setAttribute('aria-label', 'Total XP for ' + s.name);
             const set = make('button', 'Set total XP');
             set.onclick = () => {
+                const previous = spellAffinitySnapshot(c, s);
                 s.xp = int(xp.value, 0, MAX_XP, s.xp);
-                log(c, `${s.name}: GM set XP to ${s.xp}`);
+                const message = [`${s.name}: GM set XP to ${s.xp} · Mastery ${previous.mastery} → ${mastery(s)}`, ...spellAffinityChanges(c, s, previous)].join('\n');
+                log(c, message);
                 persist();
                 render();
-                status('XP updated');
+                status(message);
             };
             const remove = make('button', 'Forget spell', 'dangerbutton');
             remove.onclick = () => {
                 if (!confirm('Remove ' + s.name + ' and its mastery progress?'))
                     return;
+                const previous = spellAffinitySnapshot(c, s);
                 c.spells = c.spells.filter(x => x.id !== s.id);
+                const message = [`${s.name}: spell removed`, ...spellAffinityChanges(c, s, previous, true)].join('\n');
+                log(c, message);
                 persist();
                 render();
-                status('Spell removed');
+                status(message);
             };
             adjust.append(xp, set, remove);
             more.append(summary, adjust);
@@ -4764,7 +4880,7 @@ showHistory();
         log(c, 'Full Mana restored');
         persist();
         render();
-        status('Mana restored');
+        status('Mana restored', 'manaStatus');
     };
     for (const [id, sign] of [['manaGain', 1], ['manaSpend', -1]])
         by(id).onclick = () => {
@@ -4800,7 +4916,7 @@ showHistory();
         by('spellSearch').value = '';
         persist();
         render();
-        status(message);
+        status(message, 'learnStatus');
     };
     by('spellSearch').oninput = renderSpells;
     by('exportSpells').onclick = () => {

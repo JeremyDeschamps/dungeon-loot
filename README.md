@@ -2,10 +2,13 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.0.3  
+**Current stable version:** v3.0.4  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Arcane Codex affinity integration: per-spell contributions, upcoming mastery milestones, shared domain colors and Domain-Touched activation/deactivation notifications.
+- Separate spell acquisition and owned spellbook panels, with independent searches and an obsidian/deep-violet interface.
 
 - Live Domain Affinity ledger across ten domains, with individual domain colors and automatic Domain-Touched eligibility indicators.
 
@@ -51,6 +54,15 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.0.4 — Arcane Codex integration (stable)
+
+- Added domain-colored affinity contributions and next affinity milestones to learned spell cards.
+- Added mastery-bracket notifications covering Mana cost reductions, affinity changes and Domain-Touched activation/deactivation.
+- Separated spell acquisition from the owned spellbook, with independent catalog and learned-spell searches.
+- Kept Mana Reserve as the strongest magical visual section; refined the acquisition panel to obsidian and deep violet and the spellbook to neutral dark tones.
+- Preserved existing domain colors, shared crawler state, spell catalog and ability catalog.
+- No gameplay formula changes or new data files.
 
 ### v3.0.3 — Domain Affinity (stable)
 
@@ -291,8 +303,8 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Complete Ability JSON database | Complete (v3.0.1) |
 | Ability loadout and vault | Complete (v3.0.2) |
 | Domain Affinity | Complete (v3.0.3) |
-| Ability / Arcane Codex integration | Next (v3.0.4) |
-| Ability Box | Planned (v3.1) |
+| Ability / Arcane Codex integration | Complete (v3.0.4) |
+| Ability Box | Next (v3.1) |
 | Archetype-specific loot boxes | Planned (v3.2) |
 | Monster Compendium (DM mode) | Planned (v3.3) |
 | Encounter Builder and XP calculator (DM mode) | Planned (v3.4) |
@@ -311,7 +323,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 4. Commit the approved version to GitHub in one consolidated update, including its patch notes.
 5. GitHub Pages deploys the updated application.
 
-If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0.3`).
+If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0.4`).
 
 ## References
 
