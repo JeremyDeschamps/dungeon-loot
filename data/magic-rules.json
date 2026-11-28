@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "2.1.1",
+  "gameVersion": "3.0",
   "baseManaCosts": [
     8,
     15,
@@ -14,9 +14,11 @@
     500
   ],
   "maximumMana": {
-    "baseFormula": "floor((20 + 5 * characterLevel^2) * (100 + 15 * knowledge) / 100)",
+    "baseFormula": "floor((20 + 5 * daggerheartLevel^2) * (100 + 15 * knowledge) / 100)",
     "equipmentFormula": "floor(baseMana * (1 + equipmentManaBonusPercent / 100) + flatManaBonus)",
-    "minimum": 0
+    "minimum": 0,
+    "daggerheartLevelFormula": "ceil(crawlerLevel / 10)",
+    "notes": "Mana uses the internal Daggerheart level, not the player-facing crawler level. Existing numerical balance is preserved."
   },
   "mastery": {
     "maxLevel": 100,

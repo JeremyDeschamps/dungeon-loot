@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "3.0",
+  "maxCrawlerLevel": 100,
+  "internalDaggerheartLevelFormula": "ceil(crawlerLevel / 10)",
+  "xpToNextLevelFormula": "floor(100 * 1.12^(crawlerLevel - 1))",
+  "baseAbilitySlotsFormula": "min(5, daggerheartLevel + 1)",
+  "abilityCapacityStatus": "Reference only; ability loadouts are not yet implemented.",
+  "notes": [
+    "Character XP is independent of spell mastery XP.",
+    "Major Daggerheart advancement benefits are applied manually at the table.",
+    "Enemy XP rewards and encounter calculation are not yet implemented.",
+    "Levels above 91 do not unlock additional standard Daggerheart advancements."
+  ],
+  "legacyMigration": "Map a legacy Daggerheart level to the first crawler level in its bracket, using the corresponding cumulative XP threshold.",
+  "brackets": [
+    {
+      "daggerheartLevel": 1,
+      "minCrawlerLevel": 1,
+      "maxCrawlerLevel": 10,
+      "characterTier": 1,
+      "baseProficiency": 1,
+      "baseAbilitySlots": 2,
+      "baseMana": 25,
+      "minimumLifetimeXP": 0
+    },
+    {
+      "daggerheartLevel": 2,
+      "minCrawlerLevel": 11,
+      "maxCrawlerLevel": 20,
+      "characterTier": 2,
+      "baseProficiency": 2,
+      "baseAbilitySlots": 3,
+      "baseMana": 40,
+      "minimumLifetimeXP": 1752
+    },
+    {
+      "daggerheartLevel": 3,
+      "minCrawlerLevel": 21,
+      "maxCrawlerLevel": 30,
+      "characterTier": 2,
+      "baseProficiency": 2,
+      "baseAbilitySlots": 4,
+      "baseMana": 65,
+      "minimumLifetimeXP": 7197
+    },
+    {
+      "daggerheartLevel": 4,
+      "minCrawlerLevel": 31,
+      "maxCrawlerLevel": 40,
+      "characterTier": 2,
+      "baseProficiency": 2,
+      "baseAbilitySlots": 5,
+      "baseMana": 100,
+      "minimumLifetimeXP": 24121
+    },
+    {
+      "daggerheartLevel": 5,
+      "minCrawlerLevel": 41,
+      "maxCrawlerLevel": 50,
+      "characterTier": 3,
+      "baseProficiency": 3,
+      "baseAbilitySlots": 5,
+      "baseMana": 145,
+      "minimumLifetimeXP": 76692
+    },
+    {
+      "daggerheartLevel": 6,
+      "minCrawlerLevel": 51,
+      "maxCrawlerLevel": 60,
+      "characterTier": 3,
+      "baseProficiency": 3,
+      "baseAbilitySlots": 5,
+      "baseMana": 200,
+      "minimumLifetimeXP": 239979
+    },
+    {
+      "daggerheartLevel": 7,
+      "minCrawlerLevel": 61,
+      "maxCrawlerLevel": 70,
+      "characterTier": 3,
+      "baseProficiency": 3,
+      "baseAbilitySlots": 5,
+      "baseMana": 265,
+      "minimumLifetimeXP": 747137
+    },
+    {
+      "daggerheartLevel": 8,
+      "minCrawlerLevel": 71,
+      "maxCrawlerLevel": 80,
+      "characterTier": 4,
+      "baseProficiency": 4,
+      "baseAbilitySlots": 5,
+      "baseMana": 340,
+      "minimumLifetimeXP": 2322300
+    },
+    {
+      "daggerheartLevel": 9,
+      "minCrawlerLevel": 81,
+      "maxCrawlerLevel": 90,
+      "characterTier": 4,
+      "baseProficiency": 4,
+      "baseAbilitySlots": 5,
+      "baseMana": 425,
+      "minimumLifetimeXP": 7214529
+    },
+    {
+      "daggerheartLevel": 10,
+      "minCrawlerLevel": 91,
+      "maxCrawlerLevel": 100,
+      "characterTier": 4,
+      "baseProficiency": 4,
+      "baseAbilitySlots": 5,
+      "baseMana": 520,
+      "minimumLifetimeXP": 22409068
+    }
+  ],
+  "levels": [
+    {
+      "crawlerLevel": 1,
+      "totalXP": 0,
+      "xpToNext": 100
+    },
+    {
+      "crawlerLevel": 2,
+      "totalXP": 100,
+      "xpToNext": 112
+    },
+    {
+      "crawlerLevel": 3,
+      "totalXP": 212,
+      "xpToNext": 125
+    },
+    {
+      "crawlerLevel": 4,
+      "totalXP": 337,
+      "xpToNext": 140
+    },
+    {
+      "crawlerLevel": 5,
+      "totalXP": 477,
+      "xpToNext": 157
+    },
+    {
+      "crawlerLevel": 6,
+      "totalXP": 634,
+      "xpToNext": 176
+    },
+    {
+      "crawlerLevel": 7,
+      "totalXP": 810,
+      "xpToNext": 197
+    },
+    {
+      "crawlerLevel": 8,
+      "totalXP": 1007,
+      "xpToNext": 221
+    },
+    {
+      "crawlerLevel": 9,
+      "totalXP": 1228,
+      "xpToNext": 247
+    },
+    {
+      "crawlerLevel": 10,
+      "totalXP": 1475,
+      "xpToNext": 277
+    },
+    {
+      "crawlerLevel": 11,
+      "totalXP": 1752,
+      "xpToNext": 310
+    },
+    {
+      "crawlerLevel": 12,
+      "totalXP": 2062,
+      "xpToNext": 347
+    },
+    {
+      "crawlerLevel": 13,
+      "totalXP": 2409,
+      "xpToNext": 389
+    },
+    {
+      "crawlerLevel": 14,
+      "totalXP": 2798,
+      "xpToNext": 436
+    },
+    {
+      "crawlerLevel": 15,
+      "totalXP": 3234,
+      "xpToNext": 488
+    },
+    {
+      "crawlerLevel": 16,
+      "totalXP": 3722,
+      "xpToNext": 547
+    },
+    {
+      "crawlerLevel": 17,
+      "totalXP": 4269,
+      "xpToNext": 613
+    },
+    {
+      "crawlerLevel": 18,
+      "totalXP": 4882,
+      "xpToNext": 686
+    },
+    {
+      "crawlerLevel": 19,
+      "totalXP": 5568,
+      "xpToNext": 768
+    },
+    {
+      "crawlerLevel": 20,
+      "totalXP": 6336,
+      "xpToNext": 861
+    },
+    {
+      "crawlerLevel": 21,
+      "totalXP": 7197,
+      "xpToNext": 964
+    },
+    {
+      "crawlerLevel": 22,
+      "totalXP": 8161,
+      "xpToNext": 1080
+    },
+    {
+      "crawlerLevel": 23,
+      "totalXP": 9241,
+      "xpToNext": 1210
+    },
+    {
+      "crawlerLevel": 24,
+      "totalXP": 10451,
+      "xpToNext": 1355
+    },
+    {
+      "crawlerLevel": 25,
+      "totalXP": 11806,
+      "xpToNext": 1517
+    },
+    {
+      "crawlerLevel": 26,
+      "totalXP": 13323,
+      "xpToNext": 1700
+    },
+    {
+      "crawlerLevel": 27,
+      "totalXP": 15023,
+      "xpToNext": 1904
+    },
+    {
+      "crawlerLevel": 28,
+      "totalXP": 16927,
+      "xpToNext": 2132
+    },
+    {
+      "crawlerLevel": 29,
+      "totalXP": 19059,
+      "xpToNext": 2388
+    },
+    {
+      "crawlerLevel": 30,
+      "totalXP": 21447,
+      "xpToNext": 2674
+    },
+    {
+      "crawlerLevel": 31,
+      "totalXP": 24121,
+      "xpToNext": 2995
+    },
+    {
+      "crawlerLevel": 32,
+      "totalXP": 27116,
+      "xpToNext": 3355
+    },
+    {
+      "crawlerLevel": 33,
+      "totalXP": 30471,
+      "xpToNext": 3758
+    },
+    {
+      "crawlerLevel": 34,
+      "totalXP": 34229,
+      "xpToNext": 4209
+    },
+    {
+      "crawlerLevel": 35,
+      "totalXP": 38438,
+      "xpToNext": 4714
+    },
+    {
+      "crawlerLevel": 36,
+      "totalXP": 43152,
+      "xpToNext": 5279
+    },
+    {
+      "crawlerLevel": 37,
+      "totalXP": 48431,
+      "xpToNext": 5913
+    },
+    {
+      "crawlerLevel": 38,
+      "totalXP": 54344,
+      "xpToNext": 6623
+    },
+    {
+      "crawlerLevel": 39,
+      "totalXP": 60967,
+      "xpToNext": 7417
+    },
+    {
+      "crawlerLevel": 40,
+      "totalXP": 68384,
+      "xpToNext": 8308
+    },
+    {
+      "crawlerLevel": 41,
+      "totalXP": 76692,
+      "xpToNext": 9305
+    },
+    {
+      "crawlerLevel": 42,
+      "totalXP": 85997,
+      "xpToNext": 10421
+    },
+    {
+      "crawlerLevel": 43,
+      "totalXP": 96418,
+      "xpToNext": 11672
+    },
+    {
+      "crawlerLevel": 44,
+      "totalXP": 108090,
+      "xpToNext": 13072
+    },
+    {
+      "crawlerLevel": 45,
+      "totalXP": 121162,
+      "xpToNext": 14641
+    },
+    {
+      "crawlerLevel": 46,
+      "totalXP": 135803,
+      "xpToNext": 16398
+    },
+    {
+      "crawlerLevel": 47,
+      "totalXP": 152201,
+      "xpToNext": 18366
+    },
+    {
+      "crawlerLevel": 48,
+      "totalXP": 170567,
+      "xpToNext": 20570
+    },
+    {
+      "crawlerLevel": 49,
+      "totalXP": 191137,
+      "xpToNext": 23039
+    },
+    {
+      "crawlerLevel": 50,
+      "totalXP": 214176,
+      "xpToNext": 25803
+    },
+    {
+      "crawlerLevel": 51,
+      "totalXP": 239979,
+      "xpToNext": 28900
+    },
+    {
+      "crawlerLevel": 52,
+      "totalXP": 268879,
+      "xpToNext": 32368
+    },
+    {
+      "crawlerLevel": 53,
+      "totalXP": 301247,
+      "xpToNext": 36252
+    },
+    {
+      "crawlerLevel": 54,
+      "totalXP": 337499,
+      "xpToNext": 40602
+    },
+    {
+      "crawlerLevel": 55,
+      "totalXP": 378101,
+      "xpToNext": 45475
+    },
+    {
+      "crawlerLevel": 56,
+      "totalXP": 423576,
+      "xpToNext": 50932
+    },
+    {
+      "crawlerLevel": 57,
+      "totalXP": 474508,
+      "xpToNext": 57043
+    },
+    {
+      "crawlerLevel": 58,
+      "totalXP": 531551,
+      "xpToNext": 63889
+    },
+    {
+      "crawlerLevel": 59,
+      "totalXP": 595440,
+      "xpToNext": 71555
+    },
+    {
+      "crawlerLevel": 60,
+      "totalXP": 666995,
+      "xpToNext": 80142
+    },
+    {
+      "crawlerLevel": 61,
+      "totalXP": 747137,
+      "xpToNext": 89759
+    },
+    {
+      "crawlerLevel": 62,
+      "totalXP": 836896,
+      "xpToNext": 100530
+    },
+    {
+      "crawlerLevel": 63,
+      "totalXP": 937426,
+      "xpToNext": 112594
+    },
+    {
+      "crawlerLevel": 64,
+      "totalXP": 1050020,
+      "xpToNext": 126105
+    },
+    {
+      "crawlerLevel": 65,
+      "totalXP": 1176125,
+      "xpToNext": 141238
+    },
+    {
+      "crawlerLevel": 66,
+      "totalXP": 1317363,
+      "xpToNext": 158187
+    },
+    {
+      "crawlerLevel": 67,
+      "totalXP": 1475550,
+      "xpToNext": 177169
+    },
+    {
+      "crawlerLevel": 68,
+      "totalXP": 1652719,
+      "xpToNext": 198430
+    },
+    {
+      "crawlerLevel": 69,
+      "totalXP": 1851149,
+      "xpToNext": 222241
+    },
+    {
+      "crawlerLevel": 70,
+      "totalXP": 2073390,
+      "xpToNext": 248910
+    },
+    {
+      "crawlerLevel": 71,
+      "totalXP": 2322300,
+      "xpToNext": 278779
+    },
+    {
+      "crawlerLevel": 72,
+      "totalXP": 2601079,
+      "xpToNext": 312233
+    },
+    {
+      "crawlerLevel": 73,
+      "totalXP": 2913312,
+      "xpToNext": 349701
+    },
+    {
+      "crawlerLevel": 74,
+      "totalXP": 3263013,
+      "xpToNext": 391665
+    },
+    {
+      "crawlerLevel": 75,
+      "totalXP": 3654678,
+      "xpToNext": 438665
+    },
+    {
+      "crawlerLevel": 76,
+      "totalXP": 4093343,
+      "xpToNext": 491305
+    },
+    {
+      "crawlerLevel": 77,
+      "totalXP": 4584648,
+      "xpToNext": 550262
+    },
+    {
+      "crawlerLevel": 78,
+      "totalXP": 5134910,
+      "xpToNext": 616293
+    },
+    {
+      "crawlerLevel": 79,
+      "totalXP": 5751203,
+      "xpToNext": 690248
+    },
+    {
+      "crawlerLevel": 80,
+      "totalXP": 6441451,
+      "xpToNext": 773078
+    },
+    {
+      "crawlerLevel": 81,
+      "totalXP": 7214529,
+      "xpToNext": 865848
+    },
+    {
+      "crawlerLevel": 82,
+      "totalXP": 8080377,
+      "xpToNext": 969750
+    },
+    {
+      "crawlerLevel": 83,
+      "totalXP": 9050127,
+      "xpToNext": 1086120
+    },
+    {
+      "crawlerLevel": 84,
+      "totalXP": 10136247,
+      "xpToNext": 1216454
+    },
+    {
+      "crawlerLevel": 85,
+      "totalXP": 11352701,
+      "xpToNext": 1362429
+    },
+    {
+      "crawlerLevel": 86,
+      "totalXP": 12715130,
+      "xpToNext": 1525920
+    },
+    {
+      "crawlerLevel": 87,
+      "totalXP": 14241050,
+      "xpToNext": 1709031
+    },
+    {
+      "crawlerLevel": 88,
+      "totalXP": 15950081,
+      "xpToNext": 1914114
+    },
+    {
+      "crawlerLevel": 89,
+      "totalXP": 17864195,
+      "xpToNext": 2143808
+    },
+    {
+      "crawlerLevel": 90,
+      "totalXP": 20008003,
+      "xpToNext": 2401065
+    },
+    {
+      "crawlerLevel": 91,
+      "totalXP": 22409068,
+      "xpToNext": 2689193
+    },
+    {
+      "crawlerLevel": 92,
+      "totalXP": 25098261,
+      "xpToNext": 3011896
+    },
+    {
+      "crawlerLevel": 93,
+      "totalXP": 28110157,
+      "xpToNext": 3373324
+    },
+    {
+      "crawlerLevel": 94,
+      "totalXP": 31483481,
+      "xpToNext": 3778123
+    },
+    {
+      "crawlerLevel": 95,
+      "totalXP": 35261604,
+      "xpToNext": 4231497
+    },
+    {
+      "crawlerLevel": 96,
+      "totalXP": 39493101,
+      "xpToNext": 4739277
+    },
+    {
+      "crawlerLevel": 97,
+      "totalXP": 44232378,
+      "xpToNext": 5307990
+    },
+    {
+      "crawlerLevel": 98,
+      "totalXP": 49540368,
+      "xpToNext": 5944949
+    },
+    {
+      "crawlerLevel": 99,
+      "totalXP": 55485317,
+      "xpToNext": 6658343
+    },
+    {
+      "crawlerLevel": 100,
+      "totalXP": 62143660,
+      "xpToNext": null
+    }
+  ]
+}

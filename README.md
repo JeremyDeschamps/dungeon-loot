@@ -2,10 +2,13 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v2.2  
+**Current stable version:** v3.0  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Dedicated Crawler Profiles: 100 player-facing levels, character XP, progression history, tier, base Proficiency, profile editing and shared backups.
+- Responsive navigation sidebar on desktop and compact navigation grid on smaller screens; separate loot category cards and rarity selectors.
 
 - Player / DM mode selector: both modes retain loot opening, spell management, crawler profiles, history and the Item Compendium. Player Mode hides loot odds and complete loot pools; DM Mode reveals them. The preference is saved locally.
 
@@ -14,7 +17,7 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 - Item Compendium: searchable reference for 23 custom equipment and consumable entries, with manual character-update guidance.
 - No identical items in a single box; duplicates across boxes are allowed.
 - Loot pools are independent of crawler level and dungeon floor.
-- Arcane Codex: individual crawler profiles, Mana tracking, spellbooks and a searchable catalog of 138 spells.
+- Arcane Codex: shared crawler selection, Mana tracking, spellbooks and a searchable catalog of 138 spells.
 - Spell Mastery progression from 1 to 100, with five mechanical brackets.
 - Local browser storage, loot history and JSON backup/import for crawler data.
 
@@ -22,7 +25,7 @@ The application runs in a browser without a backend. The mode selector is a pres
 
 ## Data reference files
 
-The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the v2.1.1 application. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
+The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the application. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
 
 | File | Contents |
 | --- | --- |
@@ -36,12 +39,54 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
+| [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.0 — Crawler Profiles & Character Progression (stable)
+
+The approved V3.0 previews are consolidated into this release. Ability acquisition and loadout management are planned for subsequent iterations, not included in this release.
+
+#### Final UI refinement (preview)
+- Renamed Permanent Knowledge to Knowledge for readability.
+- Retained the entered XP amount after awarding XP, allowing repeated identical rewards without retyping.
+- Kept the optional reward source/note reset after each award.
+
+#### Navigation refresh (preview)
+- Introduced a responsive desktop sidebar and compact navigation grid for smaller screens.
+- Separated primary navigation, loot category cards and rarity selectors visually.
+- Preserved the Arcane Codex theme and Player / DM mode.
+
+#### Dedicated Crawler Profiles (preview)
+- Moved profile creation, editing, deletion, XP management and backups into their own tab.
+- Arcane Codex retains casting, Mana and spell mastery with a shared active crawler.
+- Existing profiles migrate to the first crawler level in their original Daggerheart bracket.
+
+#### Initial character progression (preview)
+- Added crawler levels 1–100, with internal Daggerheart levels 1–10.
+- Character XP uses floor(100 × 1.12^(crawlerLevel − 1)) for the next level; multiple level gains are supported.
+- Added XP history, manual corrections and major advancement notifications.
+- Major advancements at levels 11, 21, 31, 41, 51, 61, 71, 81 and 91 retain original Daggerheart progression; advancement choices are handled manually.
+- Mana uses the internal Daggerheart level to preserve existing balancing.
+- Base ability capacity is displayed for reference only; loadouts are not implemented.
+- Added a JSON reference for character progression and clarified the Mana formula's level input in the magic rules.
+
+| Crawler Level | DH Level | Tier | Base Proficiency | Base ability slots | Base Mana |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1–10 | 1 | 1 | 1 | 2 | 25 |
+| 11–20 | 2 | 2 | 2 | 3 | 40 |
+| 21–30 | 3 | 2 | 2 | 4 | 65 |
+| 31–40 | 4 | 2 | 2 | 5 | 100 |
+| 41–50 | 5 | 3 | 3 | 5 | 145 |
+| 51–60 | 6 | 3 | 3 | 5 | 200 |
+| 61–70 | 7 | 3 | 3 | 5 | 265 |
+| 71–80 | 8 | 4 | 4 | 5 | 340 |
+| 81–90 | 9 | 4 | 4 | 5 | 425 |
+| 91–100 | 10 | 4 | 4 | 5 | 520 |
 
 ### v2.2 — Player / DM Mode (stable)
 
@@ -177,7 +222,7 @@ Versions are listed newest first. Preview iterations are included for developmen
 - Before class selection, the highest trait acts as the temporary Spellcast trait.
 - Spells from any domain can be learned; future classes will provide specialization bonuses instead of restricting domains.
 - Spells have no hard character-level requirement. Sufficient Mana and the spell's other applicable requirements determine whether it can be cast.
-- Base Mana: `floor((20 + 5 × characterLevel²) × (1 + 0.15 × Knowledge))`, before equipment modifiers.
+- Base Mana: `floor((20 + 5 × daggerheartLevel²) × (1 + 0.15 × Knowledge))`, before equipment modifiers. Internal Daggerheart level is ceil(crawlerLevel / 10).
 - Base Mana costs for spell levels 1–10: 8, 15, 30, 60, 100, 150, 220, 300, 400, 500.
 - Hybrid casting resource system: Mana, with additional Hope or Stress costs where appropriate. Individual conversions remain to be decided.
 - No spell limit or hotbar requirement for learned spells; physical items use the separate four-slot hotbar.
@@ -197,7 +242,11 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Arcane Box | Complete |
 | Item Compendium | Complete (initial custom item reference) |
 | Player / DM mode | Complete (v2.2) |
-| Crawler Management, character XP and Ability System | Next (v3.0; planned) |
+| Crawler Profiles and character XP | Complete (v3.0) |
+| Complete Ability JSON database | Next (v3.0.1) |
+| Ability loadout and vault | Planned (v3.0.2) |
+| Domain Affinity | Planned (v3.0.3) |
+| Ability / Arcane Codex integration | Planned (v3.0.4) |
 | Ability Box | Planned (v3.1) |
 | Archetype-specific loot boxes | Planned (v3.2) |
 | Monster Compendium (DM mode) | Planned (v3.3) |
@@ -217,7 +266,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 4. Commit the approved version to GitHub in one consolidated update, including its patch notes.
 5. GitHub Pages deploys the updated application.
 
-If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=2.2`).
+If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0`).
 
 ## References
 
