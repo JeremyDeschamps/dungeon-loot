@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.3  
+**Current stable version:** v3.4  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- DM Encounter Builder and faction-aware Encounter Generator: 264 reusable monster templates, boss reskins, automatic battle-point or exact-count generation, explicit pack template selection, separate boss level ranges, 41 curated encounter groups and 26 standalone groups, individual crawler XP estimates, and a crimson interface.
 
 - DM Monster Compendium: 264 complete SRD 2.0 adversaries, 914 features, 15 homebrew monster families, provisional monster levels 1–100, full-text search, family filters and dual-handle level-range selector.
 
@@ -61,6 +63,8 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [spell-discovery.json](data/spell-discovery.json) | Discovery classifications and triggers for all 138 spells |
 | [material-classification.json](data/material-classification.json) | Canonical material reward identities, mechanical classifications, tags and archetypes |
 | [monster-compendium.json](data/monster-compendium.json) | Full adversary stats, features, source attribution, homebrew families and provisional monster levels |
+| [encounter-xp-rules.json](data/encounter-xp-rules.json) | Monster XP formula, rank multipliers, overlevel penalties, sharing and encounter generation rules |
+| [encounter-affinity.json](data/encounter-affinity.json) | 41 curated faction/theme groups plus 26 standalone monster groups |
 | [specialized-loot-boxes.json](data/specialized-loot-boxes.json) | Specialized category weights, compatibility rules and generated pool snapshots |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
@@ -68,6 +72,15 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.4 — Faction-aware Encounter Builder & XP Calculator (stable)
+
+- Added a DM-only crimson Encounter Builder, with template-based enemy customization, encounter roster, participant selection, manual or imported crawler levels and copyable XP summaries. Original stat blocks are preserved; rank and level overrides affect XP only.
+- XP uses floor(25 × 1.12^(monster level − 1)), rank multipliers and per-crawler overlevel penalties. Equal sharing is the default; full XP per participant is optional. Six boss ranks: Neighborhood, Borough, City, Regional, Floor and Celestial. No Miniboss rank. Celestial requires explicit endgame opt-in (suggested Floor 18).
+- Added mixed groups, packs, elite/boss escorts and solo boss generation, with automatic Battle Point planning or exact individual counts, explicit pack template selection, separate boss level bounds, and warnings rather than silently relaxing filters. Combat roles are secondary template preferences for bosses, not mandatory boss ranks.
+- Default automatic coherence requires a shared encounter group. Added 41 curated faction/theme groups and 26 standalone groups covering all 264 monsters. Explicit group selection and unrestricted mode are optional. Associations are provisional homebrew suggestions, not canon alliances.
+- Generating and rerolling do not mutate the roster until accepted. XP awards remain manual and encounter state is session-only. Difficulty estimates, XP balance and affiliations remain unplaytested; actual Safari/iPad behavior remains unverified.
+- Regression tests include 36 randomized coherent encounters, strict group filters, three Dire Wolves versus three level-one crawlers, Neighborhood Boss generation on Floor 1, responsive layouts and all ten original loot boxes. All eight existing embedded catalogs are unchanged.
 
 ### v3.3 — Monster Compendium (stable)
 
@@ -367,7 +380,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Ability Box | Next (v3.1) |
 | Archetype-specific loot boxes | Implemented (v3.2) |
 | Monster Compendium (DM mode) | Implemented (v3.3) |
-| Encounter Builder and XP calculator (DM mode) | Planned (v3.4) |
+| Encounter Builder and XP calculator (DM mode) | Implemented (v3.4) |
 | Medical Box | Planned |
 | Treasure Box | Planned |
 | Consumables Box | Planned |

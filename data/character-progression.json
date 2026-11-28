@@ -9,7 +9,7 @@
   "notes": [
     "Character XP is independent of spell mastery XP.",
     "Major Daggerheart advancement benefits are applied manually at the table.",
-    "Enemy XP rewards and encounter calculation are not yet implemented.",
+    "Enemy XP and encounter calculation are available in the DM Encounter Builder (v3.4); see encounter-xp-rules.json. XP awards remain manual; crawler XP thresholds are unchanged.",
     "Levels above 91 do not unlock additional standard Daggerheart advancements."
   ],
   "legacyMigration": "Map a legacy Daggerheart level to the first crawler level in its bracket, using the corresponding cumulative XP threshold.",

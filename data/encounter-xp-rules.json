@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "status": "v3.4 released — provisional balance",
+  "baseCommit": "2056dc0d8e5e8f4a7921219d402bafa2de4511ef",
+  "enemyBaseXPFormula": "floor(25 * 1.12^(monsterLevel - 1))",
+  "ranks": [
+    {
+      "id": "minion",
+      "name": "Minion",
+      "multiplier": 0.25
+    },
+    {
+      "id": "normal",
+      "name": "Normal",
+      "multiplier": 1
+    },
+    {
+      "id": "elite",
+      "name": "Elite",
+      "multiplier": 3
+    },
+    {
+      "id": "neighborhood",
+      "name": "Neighborhood Boss",
+      "multiplier": 10
+    },
+    {
+      "id": "borough",
+      "name": "Borough Boss",
+      "multiplier": 25
+    },
+    {
+      "id": "city",
+      "name": "City Boss",
+      "multiplier": 50
+    },
+    {
+      "id": "regional",
+      "name": "Regional Boss",
+      "multiplier": 75
+    },
+    {
+      "id": "floor",
+      "name": "Floor Boss",
+      "multiplier": 100
+    },
+    {
+      "id": "celestial",
+      "name": "Celestial Boss",
+      "multiplier": 250,
+      "reserved": true,
+      "suggestedFloor": 18
+    }
+  ],
+  "overlevelFactors": [
+    {
+      "min": 0,
+      "max": 5,
+      "factor": 1
+    },
+    {
+      "min": 6,
+      "max": 10,
+      "factor": 0.75
+    },
+    {
+      "min": 11,
+      "max": 20,
+      "factor": 0.4
+    },
+    {
+      "min": 21,
+      "max": 30,
+      "factor": 0.1
+    },
+    {
+      "min": 31,
+      "max": 99,
+      "factor": 0.01
+    }
+  ],
+  "splitDefault": "equal-share",
+  "rounding": "Floor base XP; floor once per crawler after summing adjusted shares. Raw encounter total retains fractional minion XP. No bonus for fighting above level.",
+  "notes": [
+    "Rank and level override affect XP only, never original stat block.",
+    "No automatic profile awards or custom mechanical stat block editing. Generator provides an estimated battle point budget, not a guaranteed difficulty rating.",
+    "Regional and Celestial multipliers, split policy and penalties are provisional. Celestial rank requires explicit endgame opt-in."
+  ],
+  "generator": {
+    "status": "provisional, not playtested",
+    "budgetFormula": "3 * participants + 2",
+    "difficultyAdjustments": {
+      "easy": -1,
+      "standard": 0,
+      "hard": 2
+    },
+    "adjustments": {
+      "lowerTierPresent": 1,
+      "noBruiserHordeLeaderSolo": 1,
+      "twoOrMoreSolos": -2
+    },
+    "minionGroupSize": "party size",
+    "maxSolos": 1,
+    "partySizeRange": [
+      1,
+      12
+    ],
+    "defaultLevelSpread": 4,
+    "bossTemplateRoles": [
+      "Bruiser",
+      "Leader",
+      "Solo"
+    ],
+    "source": "Daggerheart SRD 2.0 (2026-08-25), Building Balanced Encounters, user-provided archive",
+    "notes": [
+      "Budget is a planning heuristic. Boss rank and XP level never scale mechanical stats.",
+      "One Solo maximum; Social templates excluded from random combat. Higher tiers require opt-in.",
+      "No added damage modifier. Never relax explicit level or family filters.",
+      "Draft generation does not mutate roster or crawler profiles.",
+      "Exact count uses individual monsters and can be over or under budget. Boss selection uses its own level bounds; roles are preferences."
+    ],
+    "monsterCount": {
+      "default": "auto",
+      "exactRange": [
+        1,
+        100
+      ],
+      "includesBoss": true,
+      "soloCount": 1,
+      "budgetPolicy": "Exact count takes precedence over budget; warn if exceeded."
+    },
+    "packTemplateSelection": "Optional explicit template within current filters.",
+    "bossLevelRange": {
+      "defaultMinimum": "party reference level",
+      "defaultMaximum": "party reference level + 9, capped at allowed tier unless higher-tier opt-in",
+      "editable": true
+    },
+    "bossTemplateRolePolicy": "Prefer Bruiser, Leader, Solo; other combat roles with HP > 1 eligible except Minion and Social.",
+    "exactMinionGroupSize": 1,
+    "affinity": {
+      "default": "auto",
+      "modes": [
+        "auto",
+        "theme",
+        "off"
+      ],
+      "reference": "encounter-affinity.json",
+      "constraint": "All monsters must share one selected group, except unrestricted mode. Exact count, family, levels and tier constraints remain in force.",
+      "fallback": "Try other eligible groups; report failure if no coherent solution. Never silently relax."
+    }
+  }
+}

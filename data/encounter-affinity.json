@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 1,
+  "status": "provisional homebrew encounter affinity",
+  "notes": [
+    "Groups are encounter suggestions, not universal alliances or canon faction membership.",
+    "Automatic coherence selects one shared group. Overlapping memberships allow cross-family encounters.",
+    "If no compatible group fits, never fall back to unrestricted mixing. Standalone templates have no proposed allies yet."
+  ],
+  "groups": [
+    {
+      "id": "jagged-knife",
+      "name": "Jagged Knife gang",
+      "kind": "faction",
+      "description": "Named bandit faction and plausible hired muscle.",
+      "monsterIds": [
+        "jagged-knife-lackey",
+        "jagged-knife-shadow",
+        "jagged-knife-sniper",
+        "jagged-knife-bandit",
+        "jagged-knife-hexer",
+        "jagged-knife-kneebreaker",
+        "jagged-knife-lieutenant",
+        "common-ruffian",
+        "sellsword",
+        "harrier",
+        "apprentice-assassin",
+        "assassin-poisoner",
+        "master-assassin",
+        "masked-thief"
+      ]
+    },
+    {
+      "id": "street-gang",
+      "name": "Street gang & hired muscle",
+      "kind": "theme",
+      "description": "Street criminals, hired fighters and assassins.",
+      "monsterIds": [
+        "common-ruffian",
+        "sellsword",
+        "harrier",
+        "weaponmaster",
+        "spellblade",
+        "masked-thief",
+        "apprentice-assassin",
+        "assassin-poisoner",
+        "master-assassin",
+        "jagged-knife-bandit",
+        "jagged-knife-lackey",
+        "jagged-knife-kneebreaker",
+        "jagged-knife-shadow"
+      ]
+    },
+    {
+      "id": "city-watch",
+      "name": "City watch & soldiers",
+      "kind": "theme",
+      "description": "Organized guards, soldiers and military support.",
+      "monsterIds": [
+        "archer-guard",
+        "bladed-guard",
+        "head-guard",
+        "conscript",
+        "archer-squadron",
+        "elite-soldier",
+        "knight-of-the-realm",
+        "war-wizard",
+        "sellsword",
+        "weaponmaster",
+        "spellblade",
+        "gargoyle",
+        "spellbound-armor"
+      ]
+    },
+    {
+      "id": "pirates",
+      "name": "Pirate crew",
+      "kind": "faction",
+      "description": "Pirate crews and hired fighters.",
+      "monsterIds": [
+        "pirate-raiders",
+        "pirate-tough",
+        "pirate-captain",
+        "sellsword",
+        "common-ruffian",
+        "harrier"
+      ]
+    },
+    {
+      "id": "cult",
+      "name": "Occult cult",
+      "kind": "theme",
+      "description": "Cult members, ritual casters and summoned fiends.",
+      "monsterIds": [
+        "cult-initiate",
+        "cult-adept",
+        "cult-fang",
+        "soul-shattered-mage",
+        "pain-priest",
+        "minor-demon",
+        "demonic-hound-pack",
+        "demon-of-despair",
+        "demon-of-wrath",
+        "demon-of-jealousy",
+        "demon-of-avarice",
+        "demon-of-hubris",
+        "shapeshifting-fiend",
+        "shapeshifting-fiend-revealed"
+      ]
+    },
+    {
+      "id": "zombies",
+      "name": "Zombie outbreak",
+      "kind": "theme",
+      "description": "Reanimated corpses, necromancy and experiments.",
+      "monsterIds": [
+        "rotted-zombie",
+        "shambling-zombie",
+        "brawny-zombie",
+        "zombie-pack",
+        "patchwork-zombie-hulk",
+        "hive-walker",
+        "failed-experiment",
+        "zombie-legion",
+        "perfected-zombie",
+        "arch-necromancer"
+      ]
+    },
+    {
+      "id": "skeletons",
+      "name": "Skeleton legion",
+      "kind": "theme",
+      "description": "Skeletal warriors serving a necromancer.",
+      "monsterIds": [
+        "skeleton-dredge",
+        "skeleton-archer",
+        "skeleton-warrior",
+        "skeleton-knight",
+        "arch-necromancer",
+        "chaos-skull"
+      ]
+    },
+    {
+      "id": "haunted",
+      "name": "Haunted ruins",
+      "kind": "theme",
+      "description": "Ghosts, haunted constructs and spectral guardians.",
+      "monsterIds": [
+        "phantom",
+        "poltergeist",
+        "spectral-archer",
+        "spectral-guardian",
+        "spectral-captain",
+        "banshee",
+        "whisper-wraith",
+        "dullahan",
+        "ghastly-legion",
+        "fellmounted-shadow-king",
+        "severed-shadow",
+        "jack-o-lantern",
+        "scarecrow",
+        "spellbound-armor",
+        "flock-of-feather-fiends",
+        "urco"
+      ]
+    },
+    {
+      "id": "entombed",
+      "name": "Entombed dynasty",
+      "kind": "faction",
+      "description": "Tomb guardians and creatures found in the crypt.",
+      "monsterIds": [
+        "entombed-stonemason",
+        "entombed-necropriest",
+        "entombed-skin-beetles",
+        "entombed-elite-guard",
+        "entombed-empress",
+        "entombed-cat-beast"
+      ]
+    },
+    {
+      "id": "vampire",
+      "name": "Vampire court",
+      "kind": "theme",
+      "description": "Vampires and their loyal nocturnal creatures.",
+      "monsterIds": [
+        "vampire",
+        "head-vampire",
+        "vampire-lord",
+        "dire-bat",
+        "vampire-bat-swarm",
+        "night-children",
+        "mortal-hunter"
+      ]
+    },
+    {
+      "id": "darkweave",
+      "name": "Darkweave colony",
+      "kind": "faction",
+      "description": "Members of a darkweave nest.",
+      "monsterIds": [
+        "darkweave-crawler",
+        "darkweave-spinner",
+        "darkweave-swarmlings",
+        "darkweave-queen"
+      ]
+    },
+    {
+      "id": "redcap",
+      "name": "Redcap gang",
+      "kind": "faction",
+      "description": "Redcap raiders and their specialists.",
+      "monsterIds": [
+        "redcap-skinner",
+        "redcap-butcher",
+        "redcap-biters",
+        "redcap-breaker",
+        "redcap-candlemaker"
+      ]
+    },
+    {
+      "id": "woodland",
+      "name": "Woodland wildlife",
+      "kind": "theme",
+      "description": "Predatory woodland animals that can plausibly share an encounter.",
+      "monsterIds": [
+        "dire-wolf",
+        "panther",
+        "bear",
+        "viper",
+        "bugboar",
+        "giant-eagle",
+        "fowlbear",
+        "doppelhound"
+      ]
+    },
+    {
+      "id": "wolf",
+      "name": "Wolf pack",
+      "kind": "theme",
+      "description": "Dire wolves hunting together.",
+      "monsterIds": [
+        "dire-wolf"
+      ]
+    },
+    {
+      "id": "forest-guardians",
+      "name": "Forest guardians",
+      "kind": "theme",
+      "description": "Animated plants, forest spirits and their allies.",
+      "monsterIds": [
+        "minor-treant",
+        "tangle-bramble",
+        "tangle-bramble-swarm",
+        "young-dryad",
+        "deeproot-defender",
+        "dryad",
+        "oak-treant",
+        "treant-sapling",
+        "sylvan-soldier",
+        "centaur-warden",
+        "sprite",
+        "stag-knight",
+        "unicorn"
+      ]
+    },
+    {
+      "id": "fungal",
+      "name": "Fungal infestation",
+      "kind": "theme",
+      "description": "Fungal organisms and infected walkers.",
+      "monsterIds": [
+        "fungispunj-sporeling",
+        "fungispunj-sporophore",
+        "hive-walker"
+      ]
+    },
+    {
+      "id": "cavern",
+      "name": "Cavern predators",
+      "kind": "theme",
+      "description": "Subterranean creatures and territorial monsters.",
+      "monsterIds": [
+        "acid-burrower",
+        "giant-scorpion",
+        "cave-ogre",
+        "rust-eater",
+        "gobstalker",
+        "glass-snake",
+        "viper",
+        "giant-rat",
+        "swarm-of-rats",
+        "basilisk",
+        "landshark",
+        "landshark-behemoth",
+        "sandwyrm"
+      ]
+    },
+    {
+      "id": "swamp",
+      "name": "Swamp & river predators",
+      "kind": "theme",
+      "description": "Wetland and river creatures.",
+      "monsterIds": [
+        "ahuizotl",
+        "kelpie",
+        "sawtoothed-gillbeast",
+        "giant-mosquitoes",
+        "electric-eels",
+        "viper",
+        "cipactli",
+        "water-mother",
+        "lamia",
+        "rugaru"
+      ]
+    },
+    {
+      "id": "marine",
+      "name": "Deep-water predators",
+      "kind": "theme",
+      "description": "Aquatic wildlife and sea monsters.",
+      "monsterIds": [
+        "octopus",
+        "giant-octopus",
+        "shark",
+        "electric-eels",
+        "sawtoothed-gillbeast",
+        "plesiosaurus",
+        "gargantuan-sea-turtle",
+        "lamplight-beguiler",
+        "kraken",
+        "water-mother",
+        "siren",
+        "cursed-merfolk"
+      ]
+    },
+    {
+      "id": "prehistoric",
+      "name": "Prehistoric wildlife",
+      "kind": "theme",
+      "description": "Large prehistoric animals.",
+      "monsterIds": [
+        "triceratops",
+        "tyrannosaurus",
+        "plesiosaurus"
+      ]
+    },
+    {
+      "id": "mountain",
+      "name": "Mountain predators",
+      "kind": "theme",
+      "description": "Highland beasts and winged monsters.",
+      "monsterIds": [
+        "mountain-troll",
+        "cave-ogre",
+        "giant-eagle",
+        "falcon",
+        "harpy",
+        "roc",
+        "manticore",
+        "griffin",
+        "wyvern",
+        "frost-titan"
+      ]
+    },
+    {
+      "id": "giants",
+      "name": "Giant warband",
+      "kind": "theme",
+      "description": "Giants and giant beastmaster companions.",
+      "monsterIds": [
+        "giant-recruit",
+        "giant-beastmaster",
+        "giant-brawler",
+        "hill-titan",
+        "stone-titan",
+        "cave-ogre",
+        "mountain-troll",
+        "dire-pangolati",
+        "elephant",
+        "storm-titan",
+        "cloud-titan"
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "Firebound forces",
+      "kind": "theme",
+      "description": "Fire elementals, flame titans and fire dragons.",
+      "monsterIds": [
+        "minor-fire-elemental",
+        "elemental-spark",
+        "phoenix",
+        "fire-titan",
+        "fire-titan-warlord",
+        "young-fire-dragon",
+        "ruby-dragon",
+        "volcanic-dragon-obsidian-predator",
+        "volcanic-dragon-molten-scourge",
+        "volcanic-dragon-ashen-tyrant"
+      ]
+    },
+    {
+      "id": "earth",
+      "name": "Earthbound forces",
+      "kind": "theme",
+      "description": "Stone creatures and earth elementals.",
+      "monsterIds": [
+        "greater-earth-elemental",
+        "stone-titan",
+        "stonewraith",
+        "gargoyle"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Waterbound forces",
+      "kind": "theme",
+      "description": "Water elementals and aquatic monsters.",
+      "monsterIds": [
+        "greater-water-elemental",
+        "water-mother",
+        "kelpie",
+        "electric-eels"
+      ]
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos manifestations",
+      "kind": "theme",
+      "description": "Unstable magical manifestations.",
+      "monsterIds": [
+        "minor-chaos-elemental",
+        "will-o-the-wisps",
+        "chaos-skull",
+        "outer-realms-corrupter"
+      ]
+    },
+    {
+      "id": "constructs",
+      "name": "Arcane constructs",
+      "kind": "theme",
+      "description": "Construct guards and magical automatons.",
+      "monsterIds": [
+        "mechanorb",
+        "spellbound-armor",
+        "construct",
+        "waxwork-creation",
+        "scarecrow",
+        "gargoyle",
+        "battle-box",
+        "chicken-foot-hut",
+        "gargantuan-war-machine",
+        "archmage"
+      ]
+    },
+    {
+      "id": "vault",
+      "name": "Vault guardians",
+      "kind": "faction",
+      "description": "Purpose-built guardians of a vault.",
+      "monsterIds": [
+        "vault-guardian-gaoler",
+        "vault-guardian-turret",
+        "vault-guardian-sentinel",
+        "mechanorb",
+        "construct"
+      ]
+    },
+    {
+      "id": "ooze-green",
+      "name": "Green ooze colony",
+      "kind": "theme",
+      "description": "Green acid oozes of varying sizes.",
+      "monsterIds": [
+        "tiny-green-ooze",
+        "green-ooze",
+        "huge-green-ooze"
+      ]
+    },
+    {
+      "id": "ooze-red",
+      "name": "Red ooze colony",
+      "kind": "theme",
+      "description": "Red oozes of varying sizes.",
+      "monsterIds": [
+        "tiny-red-ooze",
+        "red-ooze"
+      ]
+    },
+    {
+      "id": "dragons",
+      "name": "Draconic retinue",
+      "kind": "theme",
+      "description": "Dragon kin, servants and knights.",
+      "monsterIds": [
+        "drake",
+        "wyvern",
+        "dragon-knight",
+        "wyrmfiend",
+        "wyrmlings",
+        "young-fire-dragon",
+        "young-ice-dragon",
+        "ruby-dragon",
+        "dragon-mother-mitera"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Frostbound forces",
+      "kind": "theme",
+      "description": "Cold-aligned giants and dragons.",
+      "monsterIds": [
+        "frost-titan",
+        "young-ice-dragon",
+        "drake",
+        "mountain-troll"
+      ]
+    },
+    {
+      "id": "guahalan",
+      "name": "Guahalan",
+      "kind": "faction",
+      "description": "Guahalan creatures and spirit allies.",
+      "monsterIds": [
+        "guahalan-spirit-beast",
+        "guahalan-shifter",
+        "guahalan-spirit-singer",
+        "guahalan-alebrujo",
+        "guahalan-fang-lord"
+      ]
+    },
+    {
+      "id": "cephilith",
+      "name": "Cephilith cult",
+      "kind": "faction",
+      "description": "Cephilith entities and their adherents.",
+      "monsterIds": [
+        "cephilith-novitiate",
+        "cephilith-hatchling",
+        "cephilith-abomination",
+        "cephilith-priest",
+        "cephilith-titan",
+        "outer-realms-thrall"
+      ]
+    },
+    {
+      "id": "outer-realms",
+      "name": "Outer Realms incursion",
+      "kind": "theme",
+      "description": "Extradimensional horrors and thralls.",
+      "monsterIds": [
+        "outer-realms-thrall",
+        "outer-realms-corrupter",
+        "outer-realms-abomination",
+        "severed-shadow",
+        "deep-dweller",
+        "cephilith-abomination",
+        "cephilith-hatchling"
+      ]
+    },
+    {
+      "id": "fallen",
+      "name": "Fallen host",
+      "kind": "faction",
+      "description": "Fallen warlords and sworn servants.",
+      "monsterIds": [
+        "fallen-shock-troop",
+        "fallen-sorcerer",
+        "fallen-warlord-realm-breaker",
+        "fallen-warlord-undefeated-champion",
+        "secret-keeper"
+      ]
+    },
+    {
+      "id": "hallowed",
+      "name": "Hallowed host",
+      "kind": "faction",
+      "description": "Divine host and its leaders.",
+      "monsterIds": [
+        "hallowed-soldier",
+        "hallowed-archer",
+        "hallowed-choir",
+        "high-seraph",
+        "supreme-demiurge-adonix"
+      ]
+    },
+    {
+      "id": "harbingers",
+      "name": "Harbingers",
+      "kind": "faction",
+      "description": "Apocalyptic harbingers.",
+      "monsterIds": [
+        "harbinger-of-famine",
+        "harbinger-of-death",
+        "harbinger-of-pestilence",
+        "harbinger-of-war"
+      ]
+    },
+    {
+      "id": "berserkers",
+      "name": "Berserker band",
+      "kind": "theme",
+      "description": "Berserker warriors and hired brawlers.",
+      "monsterIds": [
+        "berserker-initiate",
+        "berserker-alpha",
+        "minotaur-wrecker",
+        "weaponmaster"
+      ]
+    },
+    {
+      "id": "demon",
+      "name": "Demonic host",
+      "kind": "theme",
+      "description": "Demons and demonic hounds.",
+      "monsterIds": [
+        "minor-demon",
+        "demonic-hound-pack",
+        "viscera-sucker",
+        "demon-of-avarice",
+        "demon-of-despair",
+        "demon-of-jealousy",
+        "demon-of-wrath",
+        "demon-of-hubris",
+        "demon-lord-berzug",
+        "night-children"
+      ]
+    },
+    {
+      "id": "flickerfly",
+      "name": "Flickerfly brood",
+      "kind": "theme",
+      "description": "Juvenile and adult flickerflies.",
+      "monsterIds": [
+        "juvenile-flickerfly",
+        "adult-flickerfly"
+      ]
+    },
+    {
+      "id": "solo-courtier",
+      "name": "Courtier group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "courtier"
+      ]
+    },
+    {
+      "id": "solo-merchant",
+      "name": "Merchant group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "merchant"
+      ]
+    },
+    {
+      "id": "solo-rabble-mawb",
+      "name": "Rabble Mawb group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "rabble-mawb"
+      ]
+    },
+    {
+      "id": "solo-elk",
+      "name": "Elk group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "solo-grimmling-warband",
+      "name": "Grimmling Warband group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "grimmling-warband"
+      ]
+    },
+    {
+      "id": "solo-petty-noble",
+      "name": "Petty Noble group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "petty-noble"
+      ]
+    },
+    {
+      "id": "solo-atototl",
+      "name": "Atototl group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "atototl"
+      ]
+    },
+    {
+      "id": "solo-yufo",
+      "name": "Yufo group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "yufo"
+      ]
+    },
+    {
+      "id": "solo-masque-muerte",
+      "name": "Masque Muerte group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "masque-muerte"
+      ]
+    },
+    {
+      "id": "solo-courtesan",
+      "name": "Courtesan group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "courtesan"
+      ]
+    },
+    {
+      "id": "solo-royal-advisor",
+      "name": "Royal Advisor group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "royal-advisor"
+      ]
+    },
+    {
+      "id": "solo-merchant-baron",
+      "name": "Merchant Baron group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "merchant-baron"
+      ]
+    },
+    {
+      "id": "solo-spy",
+      "name": "Spy group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "spy"
+      ]
+    },
+    {
+      "id": "solo-ravenous-mockery",
+      "name": "Ravenous Mockery group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "ravenous-mockery"
+      ]
+    },
+    {
+      "id": "solo-valdenhax",
+      "name": "Valdenhax group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "valdenhax"
+      ]
+    },
+    {
+      "id": "solo-gorgon",
+      "name": "Gorgon group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "gorgon"
+      ]
+    },
+    {
+      "id": "solo-cryptimoth",
+      "name": "Cryptimoth group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "cryptimoth"
+      ]
+    },
+    {
+      "id": "solo-monarch",
+      "name": "Monarch group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "monarch"
+      ]
+    },
+    {
+      "id": "solo-catrin",
+      "name": "Catrin group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "catrin"
+      ]
+    },
+    {
+      "id": "solo-chimera",
+      "name": "Chimera group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "chimera"
+      ]
+    },
+    {
+      "id": "solo-hydra",
+      "name": "Hydra group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "hydra"
+      ]
+    },
+    {
+      "id": "solo-crimson-lepus",
+      "name": "Crimson Lepus group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "crimson-lepus"
+      ]
+    },
+    {
+      "id": "solo-owl-witch",
+      "name": "Owl Witch group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "owl-witch"
+      ]
+    },
+    {
+      "id": "solo-temporal-enforcer",
+      "name": "Temporal Enforcer group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "temporal-enforcer"
+      ]
+    },
+    {
+      "id": "solo-oracle-of-doom",
+      "name": "Oracle of Doom group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "oracle-of-doom"
+      ]
+    },
+    {
+      "id": "solo-xero-the-castle-killer",
+      "name": "Xero the Castle Killer group",
+      "kind": "standalone",
+      "description": "No curated allies yet; same-template encounters only.",
+      "monsterIds": [
+        "xero-the-castle-killer"
+      ]
+    }
+  ]
+}
