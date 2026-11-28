@@ -1,0 +1,1883 @@
+{
+  "schemaVersion": 3,
+  "status": "V3.2 — approved classification-driven loot boxes",
+  "baseCommit": "4cce7b0e7c904692b0f0233794f4fb6ee9f33873",
+  "quantity": 1,
+  "rarities": [
+    "Bronze",
+    "Silver",
+    "Gold",
+    "Platinum",
+    "Legendary"
+  ],
+  "levelOdds": [
+    [
+      85,
+      14,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      50,
+      35,
+      12,
+      2.5,
+      0.5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      25,
+      35,
+      25,
+      10,
+      4,
+      0.8,
+      0.2,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      15,
+      25,
+      25,
+      15,
+      10,
+      4,
+      0.8,
+      0.2,
+      0
+    ],
+    [
+      1,
+      4,
+      10,
+      15,
+      25,
+      20,
+      12,
+      8,
+      4,
+      1
+    ]
+  ],
+  "rules": [
+    "One reward; roll category, then card level/equipment tier/item rarity using the existing tables.",
+    "Techniques use the canonical archetype and documented additional rewards; roll ability/spell within the selected level.",
+    "Material primary match: exact archetype tag. Compatible match: one or more explicit category rules, excluding primary entries. Within a rolled rank, choose primary/compatible 80/20 when both exist; otherwise choose the available group. Then choose uniformly within the group.",
+    "Rule conditions are ANDed across fields; anyTags and anyArchetypes are OR lists; allTags requires every tag. No name-based selection.",
+    "Empty ranks/categories are excluded and remaining positive weights normalized; the configured zero-probability ranks remain zero. No automatic inventory or learning; existing duplicate rules apply."
+  ],
+  "boxes": [
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "archetypeTag": "guardian",
+      "description": "Protection & defensive magic",
+      "abilityWeight": 60,
+      "spellWeight": 40,
+      "additionalRewards": {},
+      "rewardIds": [
+        "bone-brace",
+        "bone-redirect",
+        "bone-wrangle",
+        "splendor-splendor-touched",
+        "valor-i-am-your-shield",
+        "valor-goad-them-on",
+        "valor-support-tank",
+        "valor-armorer",
+        "valor-shrug-it-off",
+        "valor-valor-touched",
+        "valor-hold-the-line",
+        "valor-unbreakable",
+        "valor-unyielding-armor",
+        "arcana-rune-ward",
+        "arcana-counterspell",
+        "arcana-preservation-blast",
+        "arcana-arcane-reflection",
+        "codex-tava-s-armor",
+        "codex-runic-lock",
+        "codex-rune-circle",
+        "codex-arcane-deflection",
+        "codex-repudiate",
+        "codex-wall-of-flame",
+        "codex-manifest-wall",
+        "codex-sigil-of-retribution",
+        "codex-safe-haven",
+        "codex-magic-immunity",
+        "codex-transcendent-union",
+        "dread-hideous-retribution",
+        "dread-chains-of-affliction",
+        "dread-spectral-mist",
+        "sage-wild-fortress",
+        "sage-rejuvenation-barrier",
+        "splendor-life-ward",
+        "splendor-zone-of-protection",
+        "splendor-shield-aura",
+        "splendor-stunning-sunlight"
+      ],
+      "levelCounts": [
+        {
+          "level": 1,
+          "abilities": 1,
+          "spells": 2
+        },
+        {
+          "level": 2,
+          "abilities": 0,
+          "spells": 2
+        },
+        {
+          "level": 3,
+          "abilities": 1,
+          "spells": 2
+        },
+        {
+          "level": 4,
+          "abilities": 3,
+          "spells": 6
+        },
+        {
+          "level": 5,
+          "abilities": 1,
+          "spells": 3
+        },
+        {
+          "level": 6,
+          "abilities": 0,
+          "spells": 2
+        },
+        {
+          "level": 7,
+          "abilities": 3,
+          "spells": 0
+        },
+        {
+          "level": 8,
+          "abilities": 1,
+          "spells": 5
+        },
+        {
+          "level": 9,
+          "abilities": 1,
+          "spells": 0
+        },
+        {
+          "level": 10,
+          "abilities": 2,
+          "spells": 2
+        }
+      ],
+      "categoryWeights": {
+        "technique": 45,
+        "equipment": 35,
+        "item": 10,
+        "consumable": 10
+      },
+      "effectiveTechniqueAbilityPercent": {
+        "Bronze": 51.6,
+        "Silver": 39,
+        "Gold": 38.6,
+        "Platinum": 46.68,
+        "Legendary": 52
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "reason": "Defensive gear for a durable front line.",
+            "allTags": [
+              "armor",
+              "endure-damage"
+            ],
+            "anyArchetypes": [
+              "tank"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "reason": "Resist strain or impairment while guarding.",
+            "anyTags": [
+              "condition-resistance",
+              "armor-recovery"
+            ],
+            "anyArchetypes": [
+              "tank",
+              "support"
+            ]
+          },
+          {
+            "reason": "Bolster nearby allies and their defenses.",
+            "anyTags": [
+              "assist-ally",
+              "protect-ally",
+              "counter-magic"
+            ],
+            "anyArchetypes": [
+              "support"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "reason": "Recover from injury or restore defensive capacity.",
+            "anyTags": [
+              "heal-self",
+              "armor-recovery"
+            ],
+            "anyArchetypes": [
+              "survivor",
+              "tank",
+              "medic"
+            ]
+          }
+        ]
+      },
+      "materialPoolSnapshot": {
+        "equipment": {
+          "primaryIds": [
+            "weapon-round-shield",
+            "weapon-tower-shield",
+            "weapon-fighting-cloak",
+            "weapon-rune-shield",
+            "weapon-enchanted-shillelagh",
+            "weapon-improved-round-shield",
+            "weapon-improved-tower-shield",
+            "weapon-improved-fighting-cloak",
+            "weapon-improved-rune-shield",
+            "weapon-spiked-shield",
+            "weapon-eldritch-vambrace",
+            "weapon-segmented-staff",
+            "weapon-bravesword",
+            "weapon-labrys-axe",
+            "weapon-soldiers-pike",
+            "weapon-advanced-round-shield",
+            "weapon-advanced-tower-shield",
+            "weapon-advanced-fighting-cloak",
+            "weapon-advanced-rune-shield",
+            "weapon-buckler",
+            "weapon-legendary-round-shield",
+            "weapon-legendary-tower-shield",
+            "weapon-legendary-fighting-cloak",
+            "weapon-legendary-rune-shield",
+            "weapon-braveshield",
+            "armor-scale-mail-armor",
+            "armor-chainmail-armor",
+            "armor-banded-armor",
+            "armor-full-plate-armor",
+            "armor-improved-scale-mail-armor",
+            "armor-improved-chainmail-armor",
+            "armor-improved-banded-armor",
+            "armor-improved-full-plate-armor",
+            "armor-stormthread-habit",
+            "armor-elundrian-chain-armor",
+            "armor-harrowbone-armor",
+            "armor-irontree-breastplate-armor",
+            "armor-runetan-floating-armor",
+            "armor-trollhide-cuirass",
+            "armor-gilded-sunplate",
+            "armor-advanced-scale-mail-armor",
+            "armor-advanced-chainmail-armor",
+            "armor-advanced-banded-armor",
+            "armor-advanced-full-plate-armor",
+            "armor-dragonscale-armor",
+            "armor-bladefare-armor",
+            "armor-monett-s-cloak",
+            "armor-runes-of-fortification",
+            "armor-legendary-scale-mail-armor",
+            "armor-legendary-chainmail-armor",
+            "armor-legendary-banded-armor",
+            "armor-legendary-full-plate-armor",
+            "armor-full-fortified-armor",
+            "armor-godbound-laminar",
+            "armor-rune-forged-exosuit",
+            "armor-dunamis-silkchain",
+            "armor-resonant-harness",
+            "armor-savior-chainmail"
+          ],
+          "compatibleIds": [
+            "armor-brigandine-armor",
+            "armor-improved-brigandine-armor",
+            "armor-advanced-brigandine-armor",
+            "armor-granminster-s-finery",
+            "armor-legendary-brigandine-armor"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 8,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 19,
+              "compatible": 1
+            },
+            {
+              "rank": 3,
+              "primary": 16,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 15,
+              "compatible": 1
+            }
+          ]
+        },
+        "item": {
+          "primaryIds": [
+            "item-companion-case",
+            "item-valorstone",
+            "item-ring-of-resistance",
+            "item-two-faced-aegis-brooch"
+          ],
+          "compatibleIds": [
+            "item-arcane-prism",
+            "item-calming-pendant",
+            "item-ring-of-unbreakable-resolve",
+            "item-belt-of-unity",
+            "item-hero-s-helm",
+            "item-rings-of-friendship",
+            "item-rings-of-camaraderie",
+            "item-rings-of-alliance",
+            "item-communion-relic"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 2,
+              "compatible": 0
+            },
+            {
+              "rank": 2,
+              "primary": 0,
+              "compatible": 2
+            },
+            {
+              "rank": 3,
+              "primary": 2,
+              "compatible": 0
+            },
+            {
+              "rank": 4,
+              "primary": 0,
+              "compatible": 7
+            }
+          ]
+        },
+        "consumable": {
+          "primaryIds": [
+            "consumable-armor-stitcher",
+            "consumable-circle-of-the-void",
+            "consumable-mirror-of-marigold",
+            "consumable-warding-candle",
+            "consumable-slayer-s-salt",
+            "consumable-instant-camp",
+            "consumable-self-sewing-thread",
+            "consumable-stonemason-s-fortune",
+            "consumable-steelskin-salve"
+          ],
+          "compatibleIds": [
+            "consumable-minor-health-potion",
+            "consumable-snap-powder",
+            "consumable-health-potion",
+            "consumable-sun-tree-sap",
+            "consumable-major-health-potion",
+            "consumable-feast-of-xuria",
+            "consumable-sweet-moss",
+            "consumable-yakamel-milk",
+            "consumable-sprite-bottle",
+            "consumable-godling-s-pomelo",
+            "consumable-tears-of-the-undying-hero"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 2,
+              "compatible": 2
+            },
+            {
+              "rank": 2,
+              "primary": 4,
+              "compatible": 3
+            },
+            {
+              "rank": 3,
+              "primary": 1,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 2,
+              "compatible": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "archetypeTag": "assassin",
+      "description": "Precision, stealth & escape",
+      "abilityWeight": 70,
+      "spellWeight": 30,
+      "additionalRewards": {
+        "bone-ferocity": "Close-range evasive aggression.",
+        "midnight-shadowbind": "Immobilize a target for a decisive strike.",
+        "codex-adjust-appearance": "Covert identity and infiltration.",
+        "bone-know-thy-enemy": "Study a target and exploit weaknesses.",
+        "bone-signature-move": "Develop a precise personal finishing technique.",
+        "midnight-hush": "Silence a target or disrupt magic during covert operations.",
+        "midnight-phantom-retreat": "Escape and reposition after an attack."
+      },
+      "rewardIds": [
+        "bone-untouchable",
+        "bone-ferocity",
+        "bone-know-thy-enemy",
+        "bone-signature-move",
+        "bone-rapid-riposte",
+        "bone-cruel-precision",
+        "bone-deathrun",
+        "bone-swift-step",
+        "midnight-chokehold",
+        "midnight-stealth-expertise",
+        "midnight-midnight-touched",
+        "midnight-shadowhunter",
+        "midnight-twilight-toll",
+        "arcana-cloaking-blast",
+        "codex-adjust-appearance",
+        "dread-jump-scare",
+        "midnight-rain-of-blades",
+        "midnight-shadowbind",
+        "midnight-glyph-of-nightfall",
+        "midnight-hush",
+        "midnight-phantom-retreat",
+        "midnight-vanishing-dodge"
+      ],
+      "levelCounts": [
+        {
+          "level": 1,
+          "abilities": 1,
+          "spells": 1
+        },
+        {
+          "level": 2,
+          "abilities": 1,
+          "spells": 2
+        },
+        {
+          "level": 3,
+          "abilities": 1,
+          "spells": 0
+        },
+        {
+          "level": 4,
+          "abilities": 1,
+          "spells": 1
+        },
+        {
+          "level": 5,
+          "abilities": 2,
+          "spells": 2
+        },
+        {
+          "level": 6,
+          "abilities": 1,
+          "spells": 1
+        },
+        {
+          "level": 7,
+          "abilities": 2,
+          "spells": 2
+        },
+        {
+          "level": 8,
+          "abilities": 1,
+          "spells": 0
+        },
+        {
+          "level": 9,
+          "abilities": 1,
+          "spells": 0
+        },
+        {
+          "level": 10,
+          "abilities": 2,
+          "spells": 0
+        }
+      ],
+      "categoryWeights": {
+        "technique": 45,
+        "equipment": 25,
+        "item": 15,
+        "consumable": 15
+      },
+      "effectiveTechniqueAbilityPercent": {
+        "Bronze": 70.3,
+        "Silver": 73.6,
+        "Gold": 77.5,
+        "Platinum": 77.8,
+        "Legendary": 76.9
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "reason": "Covert movement or evasive engagement.",
+            "anyTags": [
+              "stealth",
+              "concealment",
+              "dodge"
+            ],
+            "anyArchetypes": [
+              "infiltrator",
+              "skirmisher"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "reason": "Tools for covert access and concealment.",
+            "anyTags": [
+              "infiltration",
+              "stealth",
+              "concealment",
+              "escape"
+            ],
+            "anyArchetypes": [
+              "infiltrator"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "reason": "Escape, concealment or covert access.",
+            "anyTags": [
+              "stealth",
+              "concealment",
+              "escape",
+              "poison"
+            ],
+            "anyArchetypes": [
+              "infiltrator",
+              "assassin",
+              "trickster"
+            ]
+          }
+        ]
+      },
+      "materialPoolSnapshot": {
+        "equipment": {
+          "primaryIds": [
+            "weapon-dagger",
+            "weapon-twisted-dagger",
+            "weapon-crossbow",
+            "weapon-casting-dagger",
+            "weapon-small-dagger",
+            "weapon-throwing-knives",
+            "weapon-hand-crossbow",
+            "weapon-improved-dagger",
+            "weapon-improved-twisted-dagger",
+            "weapon-improved-crossbow",
+            "weapon-cane-sword",
+            "weapon-urok-broadsword",
+            "weapon-war-scythe",
+            "weapon-finehair-bow",
+            "weapon-improved-casting-dagger",
+            "weapon-devouring-dagger",
+            "weapon-displacement-razor",
+            "weapon-improved-small-dagger",
+            "weapon-improved-throwing-knives",
+            "weapon-improved-hand-crossbow",
+            "weapon-advanced-dagger",
+            "weapon-advanced-twisted-dagger",
+            "weapon-advanced-crossbow",
+            "weapon-platinum-estoc",
+            "weapon-meridian-cutlass",
+            "weapon-retractable-saber",
+            "weapon-talon-blades",
+            "weapon-advanced-casting-dagger",
+            "weapon-crystal-spear",
+            "weapon-advanced-small-dagger",
+            "weapon-advanced-throwing-knives",
+            "weapon-advanced-hand-crossbow",
+            "weapon-vorpal-shard",
+            "weapon-legendary-dagger",
+            "weapon-legendary-twisted-dagger",
+            "weapon-legendary-crossbow",
+            "weapon-curved-dagger",
+            "weapon-aantari-bow",
+            "weapon-legendary-casting-dagger",
+            "weapon-adders-fang",
+            "weapon-legendary-small-dagger",
+            "weapon-legendary-throwing-knives",
+            "weapon-legendary-hand-crossbow",
+            "weapon-void-needle",
+            "weapon-primer-shard",
+            "armor-tyris-soft-armor",
+            "armor-darkweave-shroud"
+          ],
+          "compatibleIds": [
+            "armor-gambeson-armor",
+            "armor-improved-gambeson-armor",
+            "armor-spidersilk-tunic",
+            "armor-runetan-floating-armor",
+            "armor-advanced-gambeson-armor",
+            "armor-skywarden-s-lamellar",
+            "armor-legendary-gambeson-armor",
+            "armor-dunamis-silkchain"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 7,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 14,
+              "compatible": 3
+            },
+            {
+              "rank": 3,
+              "primary": 13,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 13,
+              "compatible": 2
+            }
+          ]
+        },
+        "item": {
+          "primaryIds": [
+            "item-glamour-stone",
+            "item-skeleton-key",
+            "item-ring-of-silence",
+            "item-elusive-amulet",
+            "item-control-relic",
+            "item-gem-of-precision",
+            "item-boots-of-supple-mystique",
+            "item-whisperstep-anklet",
+            "item-map-of-revelation",
+            "item-crucible-frames",
+            "item-iron-dagger-pendant"
+          ],
+          "compatibleIds": [
+            "item-arcane-cloak",
+            "item-empty-chest",
+            "item-silee-s-folding-knife",
+            "item-thief-s-compass",
+            "item-mandragorian-torch",
+            "item-iron-veil",
+            "item-molepaw-mittens",
+            "item-warp-pendant"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 1,
+              "compatible": 4
+            },
+            {
+              "rank": 2,
+              "primary": 4,
+              "compatible": 2
+            },
+            {
+              "rank": 3,
+              "primary": 4,
+              "compatible": 0
+            },
+            {
+              "rank": 4,
+              "primary": 2,
+              "compatible": 2
+            }
+          ]
+        },
+        "consumable": {
+          "primaryIds": [
+            "consumable-control-potion",
+            "consumable-grindletooth-venom",
+            "consumable-improved-grindletooth-venom",
+            "consumable-morphing-clay",
+            "consumable-vial-of-darksmoke",
+            "consumable-major-control-potion",
+            "consumable-homet-s-secret-potion",
+            "consumable-redthorn-saliva",
+            "consumable-dripfang-poison",
+            "consumable-ogre-musk",
+            "consumable-death-tea",
+            "consumable-ciscan-fog-bottle",
+            "consumable-invisibility-potion"
+          ],
+          "compatibleIds": [
+            "consumable-blood-of-the-yorgi",
+            "consumable-mossmantle-potion",
+            "consumable-displacement-token",
+            "consumable-cacophonous-concoction",
+            "consumable-formoid-serum"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 4,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 3,
+              "compatible": 1
+            },
+            {
+              "rank": 3,
+              "primary": 4,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 2,
+              "compatible": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "controller",
+      "name": "Controller",
+      "archetypeTag": "controller",
+      "description": "Crowd control & positioning",
+      "abilityWeight": 35,
+      "spellWeight": 65,
+      "additionalRewards": {},
+      "rewardIds": [
+        "bone-wrangle",
+        "dread-dread-touched",
+        "dread-invoke-torment",
+        "grace-troublemaker",
+        "grace-grace-touched",
+        "midnight-chokehold",
+        "midnight-twilight-toll",
+        "valor-forceful-push",
+        "valor-goad-them-on",
+        "valor-ground-pound",
+        "valor-hold-the-line",
+        "arcana-preservation-blast",
+        "arcana-chain-lightning",
+        "arcana-telekinesis",
+        "arcana-earthquake",
+        "arcana-falling-sky",
+        "codex-ice-spike",
+        "codex-mysterious-mist",
+        "codex-power-push",
+        "codex-slumber",
+        "codex-wild-flame",
+        "codex-fireball",
+        "codex-levitation",
+        "codex-mystic-tether",
+        "codex-rune-circle",
+        "codex-time-lock",
+        "codex-wall-of-flame",
+        "codex-manifest-wall",
+        "codex-banish",
+        "codex-disintegration-wave",
+        "codex-eternal-enervation",
+        "codex-timejammer",
+        "dread-blighting-strike",
+        "dread-voice-of-dread",
+        "dread-terrify",
+        "dread-chains-of-affliction",
+        "dread-horror",
+        "dread-darkfire",
+        "dread-wall-of-hunger",
+        "dread-dark-army",
+        "grace-enrapture",
+        "grace-hypnotic-shimmer",
+        "grace-words-of-discord",
+        "grace-mass-enrapture",
+        "midnight-shadowbind",
+        "midnight-veil-of-night",
+        "midnight-hush",
+        "midnight-night-terror",
+        "midnight-eclipse",
+        "sage-vicious-entangle",
+        "sage-conjure-swarm",
+        "sage-corrosive-projectile",
+        "sage-towering-stalk",
+        "sage-death-grip",
+        "sage-wild-fortress",
+        "sage-plant-dominion",
+        "sage-tempest",
+        "splendor-zone-of-protection",
+        "splendor-stunning-sunlight"
+      ],
+      "levelCounts": [
+        {
+          "level": 1,
+          "abilities": 1,
+          "spells": 9
+        },
+        {
+          "level": 2,
+          "abilities": 1,
+          "spells": 2
+        },
+        {
+          "level": 3,
+          "abilities": 1,
+          "spells": 9
+        },
+        {
+          "level": 4,
+          "abilities": 1,
+          "spells": 6
+        },
+        {
+          "level": 5,
+          "abilities": 0,
+          "spells": 5
+        },
+        {
+          "level": 6,
+          "abilities": 0,
+          "spells": 4
+        },
+        {
+          "level": 7,
+          "abilities": 2,
+          "spells": 1
+        },
+        {
+          "level": 8,
+          "abilities": 2,
+          "spells": 3
+        },
+        {
+          "level": 9,
+          "abilities": 2,
+          "spells": 5
+        },
+        {
+          "level": 10,
+          "abilities": 1,
+          "spells": 4
+        }
+      ],
+      "categoryWeights": {
+        "technique": 50,
+        "equipment": 20,
+        "item": 15,
+        "consumable": 15
+      },
+      "effectiveTechniqueAbilityPercent": {
+        "Bronze": 35,
+        "Silver": 34.825,
+        "Gold": 33.32,
+        "Platinum": 26.25,
+        "Legendary": 19.25
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "reason": "Directly alters enemy position or actions.",
+            "anyTags": [
+              "knockback",
+              "forced-movement",
+              "restrain",
+              "disable",
+              "battlefield-control"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "reason": "Manipulate terrain for tactical positioning.",
+            "anyTags": [
+              "terrain-manipulation"
+            ],
+            "anyArchetypes": [
+              "tactician",
+              "trickster",
+              "naturalist"
+            ]
+          },
+          {
+            "reason": "Reposition allies or manipulate access.",
+            "anyTags": [
+              "teleportation"
+            ],
+            "anyArchetypes": [
+              "tactician",
+              "support"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "reason": "Restrict movement, actions, or alter terrain.",
+            "anyTags": [
+              "knockback",
+              "forced-movement",
+              "restrain",
+              "disable",
+              "battlefield-control",
+              "terrain-manipulation"
+            ]
+          }
+        ]
+      },
+      "materialPoolSnapshot": {
+        "equipment": {
+          "primaryIds": [
+            "weapon-whip",
+            "weapon-grappler",
+            "weapon-improved-whip",
+            "weapon-improved-grappler",
+            "weapon-collapsible-baton",
+            "weapon-razor-wire",
+            "weapon-rocket-maul",
+            "weapon-rime-scepter",
+            "weapon-advanced-whip",
+            "weapon-advanced-grappler",
+            "weapon-impact-gauntlet",
+            "weapon-swinging-ropeblade",
+            "weapon-adders-fang",
+            "weapon-gravity-arbalest",
+            "weapon-legendary-whip",
+            "weapon-legendary-grappler"
+          ],
+          "compatibleIds": [],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 2,
+              "compatible": 0
+            },
+            {
+              "rank": 2,
+              "primary": 4,
+              "compatible": 0
+            },
+            {
+              "rank": 3,
+              "primary": 4,
+              "compatible": 0
+            },
+            {
+              "rank": 4,
+              "primary": 6,
+              "compatible": 0
+            }
+          ]
+        },
+        "item": {
+          "primaryIds": [
+            "item-manacles",
+            "item-woven-net",
+            "item-bag-of-ficklesand",
+            "item-caltrops",
+            "item-knockback-bracelets"
+          ],
+          "compatibleIds": [
+            "item-suspended-rod",
+            "item-ball-bearings",
+            "item-zephyr-s-jar",
+            "item-soul-twin-circlets",
+            "item-portal-frames"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 3,
+              "compatible": 2
+            },
+            {
+              "rank": 2,
+              "primary": 0,
+              "compatible": 1
+            },
+            {
+              "rank": 3,
+              "primary": 2,
+              "compatible": 1
+            },
+            {
+              "rank": 4,
+              "primary": 0,
+              "compatible": 1
+            }
+          ]
+        },
+        "consumable": {
+          "primaryIds": [
+            "consumable-circle-of-the-void",
+            "consumable-blinding-orb",
+            "consumable-warding-candle",
+            "consumable-iridian-dust",
+            "consumable-verglasian-seed",
+            "consumable-slayer-s-salt",
+            "consumable-snapthorn-seed",
+            "consumable-gravity-bomb",
+            "consumable-night-hag-s-dust",
+            "consumable-stonemason-s-fortune",
+            "consumable-green-ooze-oil",
+            "consumable-staff-of-reversal",
+            "consumable-arcticite-shard",
+            "consumable-stake-of-abjuration"
+          ],
+          "compatibleIds": [
+            "consumable-acidpaste",
+            "consumable-bridge-seed",
+            "consumable-packet-of-space-dust",
+            "consumable-sunlight-orb",
+            "consumable-moonlight-orb"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 4,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 5,
+              "compatible": 1
+            },
+            {
+              "rank": 3,
+              "primary": 4,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 1,
+              "compatible": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "berserker",
+      "name": "Berserker",
+      "archetypeTag": "bruiser",
+      "description": "Heavy strikes & endurance",
+      "abilityWeight": 75,
+      "spellWeight": 25,
+      "additionalRewards": {},
+      "rewardIds": [
+        "blade-get-back-up",
+        "blade-not-good-enough",
+        "blade-whirlwind",
+        "blade-reckless",
+        "blade-champions-edge",
+        "blade-vitality",
+        "blade-battle-hardened",
+        "blade-rage-up",
+        "blade-blade-touched",
+        "blade-frenzy",
+        "blade-gore-and-glory",
+        "blade-battle-monster",
+        "bone-ferocity",
+        "bone-brace",
+        "bone-signature-move",
+        "bone-breaking-blow",
+        "bone-on-the-brink",
+        "bone-splintering-strike",
+        "dread-savor-the-anguish",
+        "grace-never-upstaged",
+        "valor-bare-bones",
+        "valor-forceful-push",
+        "valor-body-basher",
+        "valor-bold-presence",
+        "valor-inevitable",
+        "valor-rise-up",
+        "valor-shrug-it-off",
+        "valor-full-surge",
+        "valor-ground-pound",
+        "arcana-unleash-chaos",
+        "arcana-cinder-grasp",
+        "arcana-preservation-blast",
+        "arcana-earthquake",
+        "codex-power-push",
+        "codex-wild-flame",
+        "dread-siphon-essence",
+        "dread-eldritch-flesh",
+        "dread-damnation",
+        "dread-avatar-of-terror",
+        "midnight-spellcharge",
+        "sage-death-grip",
+        "sage-thorn-skin",
+        "sage-wild-surge",
+        "sage-force-of-nature",
+        "splendor-smite"
+      ],
+      "levelCounts": [
+        {
+          "level": 1,
+          "abilities": 5,
+          "spells": 3
+        },
+        {
+          "level": 2,
+          "abilities": 4,
+          "spells": 2
+        },
+        {
+          "level": 3,
+          "abilities": 1,
+          "spells": 0
+        },
+        {
+          "level": 4,
+          "abilities": 0,
+          "spells": 2
+        },
+        {
+          "level": 5,
+          "abilities": 3,
+          "spells": 2
+        },
+        {
+          "level": 6,
+          "abilities": 5,
+          "spells": 0
+        },
+        {
+          "level": 7,
+          "abilities": 2,
+          "spells": 1
+        },
+        {
+          "level": 8,
+          "abilities": 4,
+          "spells": 2
+        },
+        {
+          "level": 9,
+          "abilities": 4,
+          "spells": 2
+        },
+        {
+          "level": 10,
+          "abilities": 1,
+          "spells": 2
+        }
+      ],
+      "categoryWeights": {
+        "technique": 45,
+        "equipment": 35,
+        "item": 10,
+        "consumable": 10
+      },
+      "effectiveTechniqueAbilityPercent": {
+        "Bronze": 75.25,
+        "Silver": 76.125,
+        "Gold": 73.95,
+        "Platinum": 65,
+        "Legendary": 71.25
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "reason": "A strength-oriented melee weapon.",
+            "allTags": [
+              "melee",
+              "strength"
+            ],
+            "anyArchetypes": [
+              "fighter"
+            ]
+          },
+          {
+            "reason": "Withstand punishment during close combat.",
+            "allTags": [
+              "armor",
+              "endure-damage"
+            ],
+            "anyArchetypes": [
+              "tank"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "reason": "Survive heavy punishment.",
+            "allTags": [
+              "armor",
+              "endure-damage"
+            ],
+            "anyArchetypes": [
+              "tank"
+            ]
+          },
+          {
+            "reason": "Mitigate heavy incoming damage.",
+            "allTags": [
+              "block",
+              "endure-damage"
+            ],
+            "anyArchetypes": [
+              "tank"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "reason": "Recover from damage or push through strain.",
+            "anyTags": [
+              "heal-self",
+              "recovery"
+            ],
+            "allTags": [
+              "heal-self"
+            ],
+            "anyArchetypes": [
+              "survivor"
+            ]
+          }
+        ]
+      },
+      "materialPoolSnapshot": {
+        "equipment": {
+          "primaryIds": [
+            "weapon-battleaxe",
+            "weapon-brass-knuckles",
+            "weapon-greatsword",
+            "weapon-mace",
+            "weapon-warhammer",
+            "weapon-halberd",
+            "weapon-arcane-gauntlets",
+            "weapon-brightsword",
+            "weapon-hallowed-axe",
+            "weapon-hatchet",
+            "weapon-offhand-brass-knuckles",
+            "weapon-improved-battleaxe",
+            "weapon-improved-brass-knuckles",
+            "weapon-improved-greatsword",
+            "weapon-improved-mace",
+            "weapon-improved-warhammer",
+            "weapon-improved-halberd",
+            "weapon-gilded-falchion",
+            "weapon-knuckle-blades",
+            "weapon-war-pick",
+            "weapon-steelforged-halberd",
+            "weapon-greatbow",
+            "weapon-improved-arcane-gauntlets",
+            "weapon-improved-brightsword",
+            "weapon-improved-hallowed-axe",
+            "weapon-hammer-of-exota",
+            "weapon-yutari-bloodbow",
+            "weapon-elder-bow",
+            "weapon-improved-hatchet",
+            "weapon-improved-offhand-brass-knuckles",
+            "weapon-advanced-battleaxe",
+            "weapon-advanced-brass-knuckles",
+            "weapon-advanced-greatsword",
+            "weapon-advanced-mace",
+            "weapon-advanced-warhammer",
+            "weapon-advanced-halberd",
+            "weapon-blitz-hammer",
+            "weapon-bravesword",
+            "weapon-hammer-of-wrath",
+            "weapon-labrys-axe",
+            "weapon-double-flail",
+            "weapon-talon-blades",
+            "weapon-advanced-arcane-gauntlets",
+            "weapon-advanced-brightsword",
+            "weapon-advanced-hallowed-axe",
+            "weapon-rocket-maul",
+            "weapon-advanced-hatchet",
+            "weapon-advanced-offhand-brass-knuckles",
+            "weapon-tinkers-hammer",
+            "weapon-powered-gauntlet",
+            "weapon-legendary-battleaxe",
+            "weapon-legendary-brass-knuckles",
+            "weapon-legendary-greatsword",
+            "weapon-legendary-mace",
+            "weapon-legendary-warhammer",
+            "weapon-legendary-halberd",
+            "weapon-impact-gauntlet",
+            "weapon-sledge-axe",
+            "weapon-severed-dragon-claw",
+            "weapon-bec-de-corbin",
+            "weapon-black-powder-serpentine",
+            "weapon-legendary-arcane-gauntlets",
+            "weapon-legendary-brightsword",
+            "weapon-legendary-hallowed-axe",
+            "weapon-sword-of-light-flame",
+            "weapon-siphoning-gauntlets",
+            "weapon-storm-gods-greataxe",
+            "weapon-bloodstaff",
+            "weapon-legendary-hatchet",
+            "weapon-legendary-offhand-brass-knuckles",
+            "weapon-knuckle-claws",
+            "weapon-echo-blade",
+            "armor-brigandine-armor",
+            "armor-improved-brigandine-armor",
+            "armor-advanced-brigandine-armor",
+            "armor-spiked-plate-armor",
+            "armor-bloodstone-plate-armor",
+            "armor-legendary-brigandine-armor",
+            "armor-emberwoven-armor",
+            "armor-circle-forged-dreadplate"
+          ],
+          "compatibleIds": [
+            "weapon-round-shield",
+            "weapon-tower-shield",
+            "weapon-fighting-cloak",
+            "weapon-rune-shield",
+            "weapon-casting-sword",
+            "weapon-improved-round-shield",
+            "weapon-improved-tower-shield",
+            "weapon-improved-fighting-cloak",
+            "weapon-improved-rune-shield",
+            "weapon-collapsible-baton",
+            "weapon-advanced-round-shield",
+            "weapon-advanced-tower-shield",
+            "weapon-advanced-fighting-cloak",
+            "weapon-advanced-rune-shield",
+            "weapon-legendary-round-shield",
+            "weapon-legendary-tower-shield",
+            "weapon-legendary-fighting-cloak",
+            "weapon-legendary-rune-shield",
+            "weapon-braveshield",
+            "armor-scale-mail-armor",
+            "armor-chainmail-armor",
+            "armor-banded-armor",
+            "armor-full-plate-armor",
+            "armor-improved-scale-mail-armor",
+            "armor-improved-chainmail-armor",
+            "armor-improved-banded-armor",
+            "armor-improved-full-plate-armor",
+            "armor-elundrian-chain-armor",
+            "armor-harrowbone-armor",
+            "armor-irontree-breastplate-armor",
+            "armor-advanced-scale-mail-armor",
+            "armor-advanced-chainmail-armor",
+            "armor-advanced-banded-armor",
+            "armor-advanced-full-plate-armor",
+            "armor-granminster-s-finery",
+            "armor-dragonscale-armor",
+            "armor-bladefare-armor",
+            "armor-runes-of-fortification",
+            "armor-legendary-scale-mail-armor",
+            "armor-legendary-chainmail-armor",
+            "armor-legendary-banded-armor",
+            "armor-legendary-full-plate-armor",
+            "armor-full-fortified-armor",
+            "armor-rune-forged-exosuit",
+            "armor-resonant-harness",
+            "armor-savior-chainmail"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 12,
+              "compatible": 8
+            },
+            {
+              "rank": 2,
+              "primary": 20,
+              "compatible": 13
+            },
+            {
+              "rank": 3,
+              "primary": 23,
+              "compatible": 12
+            },
+            {
+              "rank": 4,
+              "primary": 25,
+              "compatible": 13
+            }
+          ]
+        },
+        "item": {
+          "primaryIds": [
+            "item-bloodstone",
+            "item-greatstone",
+            "item-bolster-relic",
+            "item-gem-of-might",
+            "item-titan-s-girdle",
+            "item-insomniac-s-periapt",
+            "item-quillshawl"
+          ],
+          "compatibleIds": [
+            "item-valorstone",
+            "item-ring-of-resistance",
+            "item-two-faced-aegis-brooch"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 0,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 3,
+              "compatible": 0
+            },
+            {
+              "rank": 3,
+              "primary": 2,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 2,
+              "compatible": 0
+            }
+          ]
+        },
+        "consumable": {
+          "primaryIds": [
+            "consumable-bolster-potion",
+            "consumable-grindletooth-venom",
+            "consumable-improved-grindletooth-venom",
+            "consumable-major-bolster-potion",
+            "consumable-redthorn-saliva",
+            "consumable-dragonbloom-tea",
+            "consumable-growing-potion",
+            "consumable-red-ooze-oil",
+            "consumable-green-ooze-oil",
+            "consumable-berserker-s-brew",
+            "consumable-emberite-shard",
+            "consumable-demiurge-s-draught",
+            "consumable-drakemantle",
+            "consumable-lionheart-tonic"
+          ],
+          "compatibleIds": [
+            "consumable-minor-health-potion",
+            "consumable-snap-powder",
+            "consumable-health-potion",
+            "consumable-sun-tree-sap",
+            "consumable-major-health-potion",
+            "consumable-feast-of-xuria",
+            "consumable-sweet-moss",
+            "consumable-yakamel-milk",
+            "consumable-sprite-bottle",
+            "consumable-godling-s-pomelo",
+            "consumable-tears-of-the-undying-hero"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 4,
+              "compatible": 2
+            },
+            {
+              "rank": 2,
+              "primary": 2,
+              "compatible": 3
+            },
+            {
+              "rank": 3,
+              "primary": 4,
+              "compatible": 2
+            },
+            {
+              "rank": 4,
+              "primary": 4,
+              "compatible": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "healer",
+      "name": "Healer",
+      "archetypeTag": "medic",
+      "description": "Recovery & restorative magic",
+      "abilityWeight": 30,
+      "spellWeight": 70,
+      "additionalRewards": {},
+      "rewardIds": [
+        "bone-recovery",
+        "grace-inspirational-words",
+        "grace-soothing-speech",
+        "sage-forager",
+        "splendor-reassurance",
+        "splendor-second-wind",
+        "splendor-splendor-touched",
+        "valor-lean-on-me",
+        "valor-rousing-strike",
+        "codex-shared-clarity",
+        "codex-transcendent-union",
+        "dread-shared-trauma",
+        "grace-share-the-burden",
+        "sage-healing-field",
+        "sage-rejuvenation-barrier",
+        "splendor-mending-touch",
+        "splendor-healing-hands",
+        "splendor-life-ward",
+        "splendor-restoration",
+        "splendor-healing-strike",
+        "splendor-salvation-beam",
+        "splendor-invigoration",
+        "splendor-resurrection"
+      ],
+      "levelCounts": [
+        {
+          "level": 1,
+          "abilities": 2,
+          "spells": 1
+        },
+        {
+          "level": 2,
+          "abilities": 0,
+          "spells": 1
+        },
+        {
+          "level": 3,
+          "abilities": 2,
+          "spells": 1
+        },
+        {
+          "level": 4,
+          "abilities": 1,
+          "spells": 2
+        },
+        {
+          "level": 5,
+          "abilities": 1,
+          "spells": 0
+        },
+        {
+          "level": 6,
+          "abilities": 2,
+          "spells": 2
+        },
+        {
+          "level": 7,
+          "abilities": 1,
+          "spells": 1
+        },
+        {
+          "level": 8,
+          "abilities": 0,
+          "spells": 2
+        },
+        {
+          "level": 9,
+          "abilities": 0,
+          "spells": 1
+        },
+        {
+          "level": 10,
+          "abilities": 0,
+          "spells": 3
+        }
+      ],
+      "categoryWeights": {
+        "technique": 45,
+        "equipment": 15,
+        "item": 15,
+        "consumable": 25
+      },
+      "effectiveTechniqueAbilityPercent": {
+        "Bronze": 25.8,
+        "Silver": 19.85,
+        "Gold": 22.3,
+        "Platinum": 35.7,
+        "Legendary": 42.4
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "reason": "Mana capacity or efficiency supports restorative casting.",
+            "allTags": [
+              "mana-management",
+              "spellcasting"
+            ],
+            "anyArchetypes": [
+              "mage"
+            ]
+          },
+          {
+            "reason": "Supportive magical weapon.",
+            "allTags": [
+              "assist-ally",
+              "spellcasting"
+            ],
+            "anyArchetypes": [
+              "support"
+            ]
+          },
+          {
+            "reason": "Defensive gear that helps a spellcaster stay active.",
+            "allTags": [
+              "armor",
+              "magical-defense"
+            ],
+            "anyArchetypes": [
+              "mage"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "reason": "Sustain the party through resource and rest support.",
+            "anyTags": [
+              "rest",
+              "recovery",
+              "stress"
+            ],
+            "anyArchetypes": [
+              "support",
+              "survivor"
+            ]
+          },
+          {
+            "reason": "Protect against lasting injury.",
+            "allTags": [
+              "scar-protection",
+              "near-death"
+            ],
+            "anyArchetypes": [
+              "survivor"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "reason": "Restore Mana used to cast healing magic.",
+            "allTags": [
+              "mana-management",
+              "recovery"
+            ],
+            "anyArchetypes": [
+              "mage"
+            ]
+          }
+        ]
+      },
+      "materialPoolSnapshot": {
+        "equipment": {
+          "primaryIds": [],
+          "compatibleIds": [
+            "weapon-staff-of-augma",
+            "armor-stormthread-habit",
+            "armor-elundrian-chain-armor",
+            "armor-monett-s-cloak",
+            "arcane-equipment-minor-mana-ring",
+            "arcane-equipment-apprentices-pendant",
+            "arcane-equipment-lesser-arcane-focus",
+            "arcane-equipment-greater-mana-ring",
+            "arcane-equipment-channelers-pendant",
+            "arcane-equipment-arcane-focus",
+            "arcane-equipment-scholars-circlet",
+            "arcane-equipment-arcane-battery",
+            "arcane-equipment-mana-amplifier",
+            "arcane-equipment-greater-arcane-focus",
+            "arcane-equipment-archmages-crown",
+            "arcane-equipment-heart-of-the-arcane",
+            "arcane-equipment-staff-of-the-archmage"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 0,
+              "compatible": 3
+            },
+            {
+              "rank": 2,
+              "primary": 0,
+              "compatible": 5
+            },
+            {
+              "rank": 3,
+              "primary": 0,
+              "compatible": 6
+            },
+            {
+              "rank": 4,
+              "primary": 0,
+              "compatible": 3
+            }
+          ]
+        },
+        "item": {
+          "primaryIds": [
+            "item-premium-bedroll",
+            "item-minor-stamina-potion-recipe",
+            "item-minor-health-potion-recipe",
+            "item-timekeeper-s-pendant",
+            "item-temporal-sanctuary"
+          ],
+          "compatibleIds": [
+            "item-calming-pendant",
+            "item-phoenix-feather",
+            "item-paragon-s-chain",
+            "item-hopekeeper-locket",
+            "item-gourmet-granules",
+            "item-reliquary-of-the-sightless-saint",
+            "item-insomniac-s-periapt",
+            "item-rings-of-camaraderie",
+            "item-phobophage-s-circlet"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 1,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 2,
+              "compatible": 2
+            },
+            {
+              "rank": 3,
+              "primary": 0,
+              "compatible": 4
+            },
+            {
+              "rank": 4,
+              "primary": 2,
+              "compatible": 2
+            }
+          ]
+        },
+        "consumable": {
+          "primaryIds": [
+            "consumable-minor-health-potion",
+            "consumable-minor-stamina-potion",
+            "consumable-potion-of-stability",
+            "consumable-health-potion",
+            "consumable-stamina-potion",
+            "consumable-major-health-potion",
+            "consumable-major-stamina-potion",
+            "consumable-sleeping-sap",
+            "consumable-feast-of-xuria",
+            "consumable-sweet-moss",
+            "consumable-pipeweed",
+            "consumable-yakamel-milk",
+            "consumable-ciscan-fog-bottle",
+            "consumable-sprite-bottle",
+            "consumable-self-sewing-thread",
+            "consumable-godling-s-pomelo",
+            "consumable-snakeskin-spirit",
+            "consumable-tears-of-the-undying-hero"
+          ],
+          "compatibleIds": [
+            "consumable-minor-mana-potion",
+            "consumable-mana-potion",
+            "consumable-major-mana-potion",
+            "consumable-superior-mana-potion",
+            "consumable-supreme-mana-potion"
+          ],
+          "rankCounts": [
+            {
+              "rank": 1,
+              "primary": 5,
+              "compatible": 1
+            },
+            {
+              "rank": 2,
+              "primary": 5,
+              "compatible": 1
+            },
+            {
+              "rank": 3,
+              "primary": 2,
+              "compatible": 1
+            },
+            {
+              "rank": 4,
+              "primary": 6,
+              "compatible": 2
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "equipmentTierOdds": [
+    [
+      95,
+      5,
+      0,
+      0
+    ],
+    [
+      65,
+      30,
+      5,
+      0
+    ],
+    [
+      20,
+      65,
+      14,
+      1
+    ],
+    [
+      0,
+      30,
+      60,
+      10
+    ],
+    [
+      0,
+      0,
+      25,
+      75
+    ]
+  ],
+  "itemRarityOdds": [
+    [
+      98,
+      2,
+      0,
+      0
+    ],
+    [
+      85,
+      14,
+      1,
+      0
+    ],
+    [
+      60,
+      34,
+      5.5,
+      0.5
+    ],
+    [
+      35,
+      45,
+      18,
+      2
+    ],
+    [
+      10,
+      30,
+      45,
+      15
+    ]
+  ],
+  "materialRegistry": "material-classification.json",
+  "tagRegistry": "ability-discovery-tags.json",
+  "materialMatchWeights": {
+    "primary": 80,
+    "compatible": 20
+  }
+}

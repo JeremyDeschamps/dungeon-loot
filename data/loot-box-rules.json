@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "3.1",
+  "gameVersion": "3.2",
   "notes": [
     "All weights are percentages per reward.",
     "No character level or dungeon floor scaling.",
     "No identical rewards within a box; duplicates across boxes allowed.",
     "Arcane category and level odds are renormalized over eligible nonempty pools.",
     "Ability Box: exactly one unlearned Ability Card; roll level then select uniformly from that level's catalog pool. No automatic profile assignment. Unlearned cards may be traded or sold manually; duplicate learning is blocked.",
-    "Ability level odds are independent of spell odds and are renormalized over nonempty eligible pools."
+    "Ability level odds are independent of spell odds and are renormalized over nonempty eligible pools.",
+    "Specialized boxes select one reward by category, then eligible level/tier/rarity. Material pools use primary archetype or explicit compatibility matches, with 80/20 weighting when both are available at the rolled rank. Full rules and pool snapshots are in specialized-loot-boxes.json."
   ],
   "equipmentTiers": [
     1,
@@ -507,5 +508,206 @@
     8,
     9,
     10
-  ]
+  ],
+  "specializedLootBoxes": {
+    "reference": "specialized-loot-boxes.json",
+    "materialRegistry": "material-classification.json",
+    "tagRegistry": "ability-discovery-tags.json",
+    "quantity": {
+      "min": 1,
+      "max": 1
+    },
+    "materialMatchWeights": {
+      "primary": 80,
+      "compatible": 20
+    },
+    "levelOdds": [
+      [
+        85,
+        14,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        50,
+        35,
+        12,
+        2.5,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        25,
+        35,
+        25,
+        10,
+        4,
+        0.8,
+        0.2,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        15,
+        25,
+        25,
+        15,
+        10,
+        4,
+        0.8,
+        0.2,
+        0
+      ],
+      [
+        1,
+        4,
+        10,
+        15,
+        25,
+        20,
+        12,
+        8,
+        4,
+        1
+      ]
+    ],
+    "equipmentTierOdds": [
+      [
+        95,
+        5,
+        0,
+        0
+      ],
+      [
+        65,
+        30,
+        5,
+        0
+      ],
+      [
+        20,
+        65,
+        14,
+        1
+      ],
+      [
+        0,
+        30,
+        60,
+        10
+      ],
+      [
+        0,
+        0,
+        25,
+        75
+      ]
+    ],
+    "itemRarityOdds": [
+      [
+        98,
+        2,
+        0,
+        0
+      ],
+      [
+        85,
+        14,
+        1,
+        0
+      ],
+      [
+        60,
+        34,
+        5.5,
+        0.5
+      ],
+      [
+        35,
+        45,
+        18,
+        2
+      ],
+      [
+        10,
+        30,
+        45,
+        15
+      ]
+    ],
+    "boxes": [
+      {
+        "id": "guardian",
+        "archetypeTag": "guardian",
+        "categoryWeights": {
+          "technique": 45,
+          "equipment": 35,
+          "item": 10,
+          "consumable": 10
+        },
+        "abilityWeight": 60,
+        "spellWeight": 40
+      },
+      {
+        "id": "assassin",
+        "archetypeTag": "assassin",
+        "categoryWeights": {
+          "technique": 45,
+          "equipment": 25,
+          "item": 15,
+          "consumable": 15
+        },
+        "abilityWeight": 70,
+        "spellWeight": 30
+      },
+      {
+        "id": "controller",
+        "archetypeTag": "controller",
+        "categoryWeights": {
+          "technique": 50,
+          "equipment": 20,
+          "item": 15,
+          "consumable": 15
+        },
+        "abilityWeight": 35,
+        "spellWeight": 65
+      },
+      {
+        "id": "berserker",
+        "archetypeTag": "bruiser",
+        "categoryWeights": {
+          "technique": 45,
+          "equipment": 35,
+          "item": 10,
+          "consumable": 10
+        },
+        "abilityWeight": 75,
+        "spellWeight": 25
+      },
+      {
+        "id": "healer",
+        "archetypeTag": "medic",
+        "categoryWeights": {
+          "technique": 45,
+          "equipment": 15,
+          "item": 15,
+          "consumable": 25
+        },
+        "abilityWeight": 30,
+        "spellWeight": 70
+      }
+    ]
+  }
 }

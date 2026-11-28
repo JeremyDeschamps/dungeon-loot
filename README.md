@@ -2,10 +2,13 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.1.3  
+**Current stable version:** v3.2  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Five specialized loot boxes (Guardian, Assassin, Controller, Berserker and Healer), generated from classified techniques and material rewards with explicit compatibility rules and rarity-aware primary/compatible weighting.
+- Shared classification registry: 92 abilities, 138 spells, 635 unique material rewards, 145 canonical behaviour tags and 22 archetypes.
 
 - DM Discovery Terminal: searchable suggestions across all 230 ability and spell discoveries; canonical behaviour tags, aliases, search groups, Any/All tag matching, advanced filters, crawler-aware learned-card and slot filtering, and copyable reward suggestions. No automatic learning.
 
@@ -22,7 +25,7 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 - Player / DM mode selector: both modes retain loot opening, spell management, crawler profiles, history and the Item Compendium. Player Mode hides loot odds and complete loot pools; DM Mode reveals them. The preference is saved locally.
 
 - Weapon, Armor, Adventurer's, Arcane and Ability loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
-- 898 loot-pool entries across five box types (some rewards appear in multiple pools).
+- 898 original loot-pool entries across five general box types, plus five specialized box types with 508 unique eligible rewards across them (overlap is intentional).
 - Ability Box: exactly one card per box, weighted ability-level odds, all 92 abilities eligible, manual learning and trade/sale of unlearned cards.
 - Item Compendium: searchable reference for 23 custom equipment and consumable entries, with manual character-update guidance.
 - No identical items in a single box; duplicates across boxes are allowed.
@@ -54,12 +57,23 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [ability-discovery-tags.json](data/ability-discovery-tags.json) | Canonical behaviour and archetype tags, definitions and search aliases |
 | [ability-discovery.json](data/ability-discovery.json) | Discovery classifications and triggers for all 92 abilities |
 | [spell-discovery.json](data/spell-discovery.json) | Discovery classifications and triggers for all 138 spells |
+| [material-classification.json](data/material-classification.json) | Canonical material reward identities, mechanical classifications, tags and archetypes |
+| [specialized-loot-boxes.json](data/specialized-loot-boxes.json) | Specialized category weights, compatibility rules and generated pool snapshots |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.2 — Classification-driven specialized loot boxes (stable)
+
+- Added Guardian, Assassin, Controller, Berserker and Healer boxes. Each grants exactly one technique, equipment piece, reusable item or consumable, using box-specific category weights and existing rank probabilities.
+- Classified all 655 material catalog appearances as 635 unique material rewards. Preserved original equipment variants and merged overlapping Arcane/Adventurer identities for specialized rewards.
+- Expanded the canonical registry to 145 behaviour tags while retaining 22 archetypes and all 230 original discovery classifications.
+- Specialized pools are generated from archetype and compatibility tag rules, with seven documented Assassin technique exceptions. Material rewards use 80% primary / 20% compatible weighting when both groups exist at the selected rank, otherwise the available group. Healer equipment is compatible-only.
+- DM Mode displays effective odds and eligible reward pools, including primary/compatible labels. Player Mode hides the pool details. No automatic inventory, learning, Mana or mastery changes.
+- Preserved the original five boxes and Discovery Terminal. 250,000 simulated rewards, all 25 box/rarity combinations and 508 eligible rewards tested; Chromium layout and regression checks passed. Actual Safari/iPad behavior remains unverified.
 
 ### v3.1.3 — DM Discovery Terminal (stable)
 
@@ -340,7 +354,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Domain Affinity | Complete (v3.0.3) |
 | Ability / Arcane Codex integration | Complete (v3.0.4) |
 | Ability Box | Next (v3.1) |
-| Archetype-specific loot boxes | Planned (v3.2) |
+| Archetype-specific loot boxes | Implemented (v3.2) |
 | Monster Compendium (DM mode) | Planned (v3.3) |
 | Encounter Builder and XP calculator (DM mode) | Planned (v3.4) |
 | Medical Box | Planned |

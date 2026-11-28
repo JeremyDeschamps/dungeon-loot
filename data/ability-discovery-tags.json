@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "status": "v3.1.2 — approved shared ability and spell discovery tag registry",
-  "baseCommit": "68a43089eb80ed50e15f37e490e3a4bf1424bcd1",
+  "status": "V3.2 — approved material classification",
+  "baseCommit": "4cce7b0e7c904692b0f0233794f4fb6ee9f33873",
   "notes": [
     "Stable lowercase kebab-case IDs are the only values stored in ability classifications. Labels and aliases are for search and display.",
     "Reuse an existing ID whenever its definition fits. Add a new ID only for a distinct observable concept. Aliases are not tags. Categories are UI groupings, not exclusive classifications.",
@@ -9,7 +9,8 @@
     "Behaviour tags describe discovery actions; archetype tags describe likely playstyles, not classes or restrictions. Counts include reward-only cards.",
     "The same canonical behaviour and archetype IDs are shared by abilities and spells. Spell behaviour may be mundane, magical, or a meaningful combination.",
     "Search groups expand umbrella terms to any member tag; they are not stored as classifications. The crowd control alias was moved from battlefield-control to the crowd-control search group.",
-    "abilityCount and spellCount count tagged catalog entries separately; totalCount is their sum."
+    "abilityCount and spellCount count tagged catalog entries separately; totalCount is their sum.",
+    "Material tags describe mechanical utility, not discovery triggers. Existing IDs remain unchanged. materialCount counts deduplicated material rewards."
   ],
   "behaviourTags": [
     {
@@ -26,7 +27,8 @@
       ],
       "abilityCount": 16,
       "spellCount": 8,
-      "totalCount": 24
+      "totalCount": 24,
+      "materialCount": 59
     },
     {
       "id": "melee",
@@ -40,7 +42,8 @@
       ],
       "abilityCount": 21,
       "spellCount": 4,
-      "totalCount": 25
+      "totalCount": 25,
+      "materialCount": 197
     },
     {
       "id": "weapon-mastery",
@@ -54,7 +57,8 @@
       ],
       "abilityCount": 16,
       "spellCount": 3,
-      "totalCount": 19
+      "totalCount": 19,
+      "materialCount": 300
     },
     {
       "id": "precision",
@@ -68,7 +72,8 @@
       ],
       "abilityCount": 13,
       "spellCount": 14,
-      "totalCount": 27
+      "totalCount": 27,
+      "materialCount": 66
     },
     {
       "id": "critical-hit",
@@ -82,7 +87,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 0,
-      "totalCount": 4
+      "totalCount": 4,
+      "materialCount": 5
     },
     {
       "id": "multi-target",
@@ -97,7 +103,8 @@
       ],
       "abilityCount": 6,
       "spellCount": 25,
-      "totalCount": 31
+      "totalCount": 31,
+      "materialCount": 46
     },
     {
       "id": "single-target",
@@ -110,7 +117,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 11,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 2
     },
     {
       "id": "finisher",
@@ -124,7 +132,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 3,
-      "totalCount": 7
+      "totalCount": 7,
+      "materialCount": 5
     },
     {
       "id": "aggression",
@@ -137,7 +146,8 @@
       ],
       "abilityCount": 6,
       "spellCount": 10,
-      "totalCount": 16
+      "totalCount": 16,
+      "materialCount": 0
     },
     {
       "id": "counterattack",
@@ -151,7 +161,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 8,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 4
     },
     {
       "id": "momentum",
@@ -164,7 +175,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 4,
-      "totalCount": 7
+      "totalCount": 7,
+      "materialCount": 0
     },
     {
       "id": "signature-technique",
@@ -177,7 +189,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 2,
-      "totalCount": 4
+      "totalCount": 4,
+      "materialCount": 0
     },
     {
       "id": "protect-ally",
@@ -192,7 +205,8 @@
       ],
       "abilityCount": 7,
       "spellCount": 28,
-      "totalCount": 35
+      "totalCount": 35,
+      "materialCount": 4
     },
     {
       "id": "intercept",
@@ -206,7 +220,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 4,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 0
     },
     {
       "id": "block",
@@ -220,7 +235,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 10,
-      "totalCount": 18
+      "totalCount": 18,
+      "materialCount": 58
     },
     {
       "id": "armor",
@@ -234,7 +250,8 @@
       ],
       "abilityCount": 6,
       "spellCount": 5,
-      "totalCount": 11
+      "totalCount": 11,
+      "materialCount": 98
     },
     {
       "id": "unarmored",
@@ -248,7 +265,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 0,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 0
     },
     {
       "id": "endure-damage",
@@ -262,7 +280,8 @@
       ],
       "abilityCount": 14,
       "spellCount": 6,
-      "totalCount": 20
+      "totalCount": 20,
+      "materialCount": 68
     },
     {
       "id": "dodge",
@@ -276,7 +295,8 @@
       ],
       "abilityCount": 9,
       "spellCount": 5,
-      "totalCount": 14
+      "totalCount": 14,
+      "materialCount": 15
     },
     {
       "id": "ranged-defense",
@@ -289,7 +309,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 0,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "condition-resistance",
@@ -303,7 +324,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 3,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 5
     },
     {
       "id": "redirect",
@@ -316,7 +338,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 2,
-      "totalCount": 3
+      "totalCount": 3,
+      "materialCount": 0
     },
     {
       "id": "mobility",
@@ -329,7 +352,8 @@
       ],
       "abilityCount": 6,
       "spellCount": 6,
-      "totalCount": 12
+      "totalCount": 12,
+      "materialCount": 28
     },
     {
       "id": "sprint",
@@ -343,7 +367,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 1,
-      "totalCount": 3
+      "totalCount": 3,
+      "materialCount": 0
     },
     {
       "id": "charge",
@@ -356,7 +381,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 1,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 1
     },
     {
       "id": "agility",
@@ -370,7 +396,8 @@
       ],
       "abilityCount": 7,
       "spellCount": 1,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 9
     },
     {
       "id": "acrobatic",
@@ -385,7 +412,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 3,
-      "totalCount": 4
+      "totalCount": 4,
+      "materialCount": 0
     },
     {
       "id": "escape",
@@ -399,7 +427,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 15,
-      "totalCount": 16
+      "totalCount": 16,
+      "materialCount": 8
     },
     {
       "id": "positioning",
@@ -413,7 +442,8 @@
       ],
       "abilityCount": 15,
       "spellCount": 15,
-      "totalCount": 30
+      "totalCount": 30,
+      "materialCount": 38
     },
     {
       "id": "knockback",
@@ -428,7 +458,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 4,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 7
     },
     {
       "id": "forced-movement",
@@ -443,7 +474,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 11,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 14
     },
     {
       "id": "grapple",
@@ -457,7 +489,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 5,
-      "totalCount": 7
+      "totalCount": 7,
+      "materialCount": 0
     },
     {
       "id": "restrain",
@@ -471,7 +504,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 8,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 6
     },
     {
       "id": "disable",
@@ -485,7 +519,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 17,
-      "totalCount": 19
+      "totalCount": 19,
+      "materialCount": 3
     },
     {
       "id": "battlefield-control",
@@ -498,7 +533,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 31,
-      "totalCount": 36
+      "totalCount": 36,
+      "materialCount": 27
     },
     {
       "id": "taunt",
@@ -512,7 +548,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 0,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "provoke",
@@ -526,7 +563,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 6,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 0
     },
     {
       "id": "planning",
@@ -540,7 +578,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 12,
-      "totalCount": 17
+      "totalCount": 17,
+      "materialCount": 0
     },
     {
       "id": "anticipation",
@@ -554,7 +593,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 6,
-      "totalCount": 14
+      "totalCount": 14,
+      "materialCount": 0
     },
     {
       "id": "exploit-weakness",
@@ -568,7 +608,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 8,
-      "totalCount": 16
+      "totalCount": 16,
+      "materialCount": 12
     },
     {
       "id": "observe",
@@ -582,7 +623,8 @@
       ],
       "abilityCount": 6,
       "spellCount": 12,
-      "totalCount": 18
+      "totalCount": 18,
+      "materialCount": 6
     },
     {
       "id": "awareness",
@@ -596,7 +638,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 4,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 10
     },
     {
       "id": "investigate",
@@ -610,7 +653,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 11,
-      "totalCount": 13
+      "totalCount": 13,
+      "materialCount": 8
     },
     {
       "id": "improvise",
@@ -624,7 +668,8 @@
       ],
       "abilityCount": 11,
       "spellCount": 11,
-      "totalCount": 22
+      "totalCount": 22,
+      "materialCount": 14
     },
     {
       "id": "adaptation",
@@ -638,7 +683,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 8,
-      "totalCount": 12
+      "totalCount": 12,
+      "materialCount": 38
     },
     {
       "id": "teamwork",
@@ -652,7 +698,8 @@
       ],
       "abilityCount": 14,
       "spellCount": 15,
-      "totalCount": 29
+      "totalCount": 29,
+      "materialCount": 13
     },
     {
       "id": "coordination",
@@ -666,7 +713,8 @@
       ],
       "abilityCount": 6,
       "spellCount": 7,
-      "totalCount": 13
+      "totalCount": 13,
+      "materialCount": 0
     },
     {
       "id": "assist-ally",
@@ -680,7 +728,8 @@
       ],
       "abilityCount": 11,
       "spellCount": 12,
-      "totalCount": 23
+      "totalCount": 23,
+      "materialCount": 14
     },
     {
       "id": "near-death",
@@ -694,7 +743,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 2,
-      "totalCount": 7
+      "totalCount": 7,
+      "materialCount": 8
     },
     {
       "id": "endurance",
@@ -708,7 +758,8 @@
       ],
       "abilityCount": 13,
       "spellCount": 2,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 0
     },
     {
       "id": "determination",
@@ -722,7 +773,8 @@
       ],
       "abilityCount": 19,
       "spellCount": 5,
-      "totalCount": 24
+      "totalCount": 24,
+      "materialCount": 1
     },
     {
       "id": "comeback",
@@ -736,7 +788,8 @@
       ],
       "abilityCount": 13,
       "spellCount": 2,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 0
     },
     {
       "id": "recovery",
@@ -750,7 +803,8 @@
       ],
       "abilityCount": 12,
       "spellCount": 6,
-      "totalCount": 18
+      "totalCount": 18,
+      "materialCount": 33
     },
     {
       "id": "rest",
@@ -765,7 +819,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 2,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 14
     },
     {
       "id": "risk-taking",
@@ -779,7 +834,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 8,
-      "totalCount": 16
+      "totalCount": 16,
+      "materialCount": 5
     },
     {
       "id": "resource-management",
@@ -793,7 +849,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 4,
-      "totalCount": 12
+      "totalCount": 12,
+      "materialCount": 47
     },
     {
       "id": "stress",
@@ -807,7 +864,8 @@
       ],
       "abilityCount": 13,
       "spellCount": 19,
-      "totalCount": 32
+      "totalCount": 32,
+      "materialCount": 87
     },
     {
       "id": "strength",
@@ -821,7 +879,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 8,
-      "totalCount": 13
+      "totalCount": 13,
+      "materialCount": 62
     },
     {
       "id": "social",
@@ -835,7 +894,8 @@
       ],
       "abilityCount": 7,
       "spellCount": 6,
-      "totalCount": 13
+      "totalCount": 13,
+      "materialCount": 8
     },
     {
       "id": "persuade",
@@ -849,7 +909,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 4,
-      "totalCount": 9
+      "totalCount": 9,
+      "materialCount": 5
     },
     {
       "id": "deceive",
@@ -864,7 +925,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 7,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 8
     },
     {
       "id": "intimidate",
@@ -878,7 +940,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 7,
-      "totalCount": 9
+      "totalCount": 9,
+      "materialCount": 0
     },
     {
       "id": "negotiate",
@@ -892,7 +955,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 0,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "deescalate",
@@ -906,7 +970,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 1,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "encourage-ally",
@@ -921,7 +986,8 @@
       ],
       "abilityCount": 10,
       "spellCount": 1,
-      "totalCount": 11
+      "totalCount": 11,
+      "materialCount": 0
     },
     {
       "id": "comfort-ally",
@@ -936,7 +1002,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 3,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 0
     },
     {
       "id": "morale",
@@ -949,7 +1016,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 0,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 0
     },
     {
       "id": "leadership",
@@ -963,7 +1031,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 2,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 0
     },
     {
       "id": "bonding",
@@ -977,7 +1046,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 11,
-      "totalCount": 14
+      "totalCount": 14,
+      "materialCount": 0
     },
     {
       "id": "performance",
@@ -991,7 +1061,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 4,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 0
     },
     {
       "id": "reputation",
@@ -1005,7 +1076,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 1,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "communication",
@@ -1018,7 +1090,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 9,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 6
     },
     {
       "id": "empathy",
@@ -1031,7 +1104,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 9,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 0
     },
     {
       "id": "heal-ally",
@@ -1046,7 +1120,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 11,
-      "totalCount": 14
+      "totalCount": 14,
+      "materialCount": 1
     },
     {
       "id": "stealth",
@@ -1060,7 +1135,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 12,
-      "totalCount": 17
+      "totalCount": 17,
+      "materialCount": 13
     },
     {
       "id": "infiltration",
@@ -1073,7 +1149,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 7,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 16
     },
     {
       "id": "ambush",
@@ -1086,7 +1163,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 4,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 1
     },
     {
       "id": "darkness",
@@ -1100,7 +1178,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 6,
-      "totalCount": 7
+      "totalCount": 7,
+      "materialCount": 2
     },
     {
       "id": "disguise",
@@ -1113,7 +1192,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 4,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 4
     },
     {
       "id": "lockpick",
@@ -1126,7 +1206,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 0,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 1
     },
     {
       "id": "trap-disarm",
@@ -1139,7 +1220,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 0,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 0
     },
     {
       "id": "steal",
@@ -1153,7 +1235,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 0,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 0
     },
     {
       "id": "tracking",
@@ -1167,7 +1250,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 0,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 5
     },
     {
       "id": "exploration",
@@ -1180,7 +1264,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 12,
-      "totalCount": 14
+      "totalCount": 14,
+      "materialCount": 3
     },
     {
       "id": "nature",
@@ -1194,7 +1279,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 16,
-      "totalCount": 21
+      "totalCount": 21,
+      "materialCount": 7
     },
     {
       "id": "animal-handling",
@@ -1208,7 +1294,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 3,
-      "totalCount": 4
+      "totalCount": 4,
+      "materialCount": 6
     },
     {
       "id": "forage",
@@ -1222,7 +1309,8 @@
       ],
       "abilityCount": 1,
       "spellCount": 1,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 2
     },
     {
       "id": "training",
@@ -1236,7 +1324,8 @@
       ],
       "abilityCount": 20,
       "spellCount": 1,
-      "totalCount": 21
+      "totalCount": 21,
+      "materialCount": 6
     },
     {
       "id": "study",
@@ -1250,7 +1339,8 @@
       ],
       "abilityCount": 2,
       "spellCount": 4,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 0
     },
     {
       "id": "knowledge",
@@ -1264,7 +1354,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 7,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 9
     },
     {
       "id": "craft",
@@ -1278,7 +1369,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 9,
-      "totalCount": 12
+      "totalCount": 12,
+      "materialCount": 7
     },
     {
       "id": "repair",
@@ -1292,7 +1384,8 @@
       ],
       "abilityCount": 3,
       "spellCount": 2,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 2
     },
     {
       "id": "spellcasting",
@@ -1306,7 +1399,8 @@
       ],
       "abilityCount": 8,
       "spellCount": 5,
-      "totalCount": 13
+      "totalCount": 13,
+      "materialCount": 142
     },
     {
       "id": "magical-exposure",
@@ -1320,7 +1414,8 @@
       ],
       "abilityCount": 5,
       "spellCount": 33,
-      "totalCount": 38
+      "totalCount": 38,
+      "materialCount": 1
     },
     {
       "id": "domain-affinity",
@@ -1333,7 +1428,8 @@
       ],
       "abilityCount": 11,
       "spellCount": 15,
-      "totalCount": 26
+      "totalCount": 26,
+      "materialCount": 0
     },
     {
       "id": "fear",
@@ -1347,7 +1443,8 @@
       ],
       "abilityCount": 4,
       "spellCount": 16,
-      "totalCount": 20
+      "totalCount": 20,
+      "materialCount": 5
     },
     {
       "id": "barrier",
@@ -1361,7 +1458,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 8,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 4
     },
     {
       "id": "cleanse",
@@ -1375,7 +1473,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 0
     },
     {
       "id": "climbing",
@@ -1389,7 +1488,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 2,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 6
     },
     {
       "id": "concealment",
@@ -1403,7 +1503,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 5,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 15
     },
     {
       "id": "corrosion",
@@ -1417,7 +1518,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 2
     },
     {
       "id": "counter-magic",
@@ -1431,7 +1533,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 8,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 5
     },
     {
       "id": "damage-sharing",
@@ -1445,7 +1548,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 2,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "death-magic",
@@ -1459,7 +1563,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 2,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 5
     },
     {
       "id": "divination",
@@ -1473,7 +1578,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 3,
-      "totalCount": 3
+      "totalCount": 3,
+      "materialCount": 5
     },
     {
       "id": "fire",
@@ -1487,7 +1593,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 5,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 6
     },
     {
       "id": "flight",
@@ -1501,7 +1608,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 2,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 5
     },
     {
       "id": "heal-self",
@@ -1515,7 +1623,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 3,
-      "totalCount": 3
+      "totalCount": 3,
+      "materialCount": 15
     },
     {
       "id": "ice",
@@ -1529,7 +1638,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 3
     },
     {
       "id": "illusion",
@@ -1543,7 +1653,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 3,
-      "totalCount": 3
+      "totalCount": 3,
+      "materialCount": 2
     },
     {
       "id": "life-drain",
@@ -1557,7 +1668,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 1
     },
     {
       "id": "light",
@@ -1571,7 +1683,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 2,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 5
     },
     {
       "id": "lightning",
@@ -1585,7 +1698,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 1
     },
     {
       "id": "magical-defense",
@@ -1599,7 +1713,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 5,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 5
     },
     {
       "id": "memory-manipulation",
@@ -1613,7 +1728,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 2,
-      "totalCount": 2
+      "totalCount": 2,
+      "materialCount": 0
     },
     {
       "id": "mental-link",
@@ -1627,7 +1743,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 10,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 1
     },
     {
       "id": "phasing",
@@ -1641,7 +1758,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 4,
-      "totalCount": 4
+      "totalCount": 4,
+      "materialCount": 2
     },
     {
       "id": "ranged-attack",
@@ -1655,7 +1773,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 11,
-      "totalCount": 11
+      "totalCount": 11,
+      "materialCount": 118
     },
     {
       "id": "scouting",
@@ -1669,7 +1788,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 8,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 12
     },
     {
       "id": "silence",
@@ -1683,7 +1803,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 2
     },
     {
       "id": "summoning",
@@ -1697,7 +1818,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 7,
-      "totalCount": 7
+      "totalCount": 7,
+      "materialCount": 8
     },
     {
       "id": "teleportation",
@@ -1711,7 +1833,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 9,
-      "totalCount": 9
+      "totalCount": 9,
+      "materialCount": 5
     },
     {
       "id": "terrain-manipulation",
@@ -1725,7 +1848,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 8,
-      "totalCount": 8
+      "totalCount": 8,
+      "materialCount": 12
     },
     {
       "id": "time-manipulation",
@@ -1739,7 +1863,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 4,
-      "totalCount": 4
+      "totalCount": 4,
+      "materialCount": 2
     },
     {
       "id": "transformation",
@@ -1753,7 +1878,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 6,
-      "totalCount": 6
+      "totalCount": 6,
+      "materialCount": 9
     },
     {
       "id": "warding",
@@ -1767,7 +1893,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 13,
-      "totalCount": 13
+      "totalCount": 13,
+      "materialCount": 3
     },
     {
       "id": "weaken-enemy",
@@ -1781,7 +1908,8 @@
       ],
       "abilityCount": 0,
       "spellCount": 5,
-      "totalCount": 5
+      "totalCount": 5,
+      "materialCount": 21
     },
     {
       "id": "weather",
@@ -1795,7 +1923,247 @@
       ],
       "abilityCount": 0,
       "spellCount": 1,
-      "totalCount": 1
+      "totalCount": 1,
+      "materialCount": 2
+    },
+    {
+      "id": "damage-boost",
+      "label": "Damage boost",
+      "category": "Offense",
+      "description": "Directly increases damage or damage dice.",
+      "aliases": [
+        "damage bonus",
+        "damage amplification"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 74
+    },
+    {
+      "id": "hope-management",
+      "label": "Hope management",
+      "category": "Support",
+      "description": "Generates, preserves, transfers or substitutes Hope.",
+      "aliases": [
+        "hope economy",
+        "hope gain"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 22
+    },
+    {
+      "id": "mana-management",
+      "label": "Mana management",
+      "category": "Specialized",
+      "description": "Increases Mana capacity, restores Mana or reduces its cost.",
+      "aliases": [
+        "mana pool",
+        "mana recovery",
+        "mana efficiency"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 18
+    },
+    {
+      "id": "spell-mastery",
+      "label": "Spell mastery",
+      "category": "Specialized",
+      "description": "Directly increases spell Mastery XP or its gain rate.",
+      "aliases": [
+        "mastery xp",
+        "spell proficiency progression"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 5
+    },
+    {
+      "id": "vault-access",
+      "label": "Vault access",
+      "category": "Specialized",
+      "description": "Allows use or recall of a vaulted card without its normal cost or access conditions.",
+      "aliases": [
+        "recall bypass",
+        "vault recall"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 6
+    },
+    {
+      "id": "poison",
+      "label": "Poison",
+      "category": "Offense",
+      "description": "Uses or protects against poison or venom.",
+      "aliases": [
+        "venom",
+        "toxin"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 4
+    },
+    {
+      "id": "underwater",
+      "label": "Underwater",
+      "category": "Exploration",
+      "description": "Enables or improves aquatic travel or underwater activity.",
+      "aliases": [
+        "aquatic",
+        "water breathing"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 4
+    },
+    {
+      "id": "storage",
+      "label": "Storage",
+      "category": "Survival",
+      "description": "Stores or carries objects or supplies.",
+      "aliases": [
+        "inventory capacity",
+        "carrying capacity"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 5
+    },
+    {
+      "id": "proficiency-boost",
+      "label": "Proficiency boost",
+      "category": "Offense",
+      "description": "Increases weapon Proficiency or adds equivalent attack dice.",
+      "aliases": [
+        "extra proficiency",
+        "proficiency bonus"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 12
+    },
+    {
+      "id": "nonlethal",
+      "label": "Nonlethal",
+      "category": "Control",
+      "description": "Subdues through Stress rather than Hit Point damage.",
+      "aliases": [
+        "non lethal",
+        "subdue"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 1
+    },
+    {
+      "id": "attribute-boost",
+      "label": "Attribute boost",
+      "category": "Specialized",
+      "description": "Increases or changes a character trait or its roll.",
+      "aliases": [
+        "trait bonus",
+        "stat boost"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 23
+    },
+    {
+      "id": "knowledge-retention",
+      "label": "Knowledge retention",
+      "category": "Specialized",
+      "description": "Records, preserves or transfers information or experience.",
+      "aliases": [
+        "record information",
+        "experience retention"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 9
+    },
+    {
+      "id": "fall-protection",
+      "label": "Fall protection",
+      "category": "Mobility",
+      "description": "Prevents or mitigates falling damage.",
+      "aliases": [
+        "safe landing",
+        "fall resistance"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 4
+    },
+    {
+      "id": "armor-recovery",
+      "label": "Armor recovery",
+      "category": "Defense",
+      "description": "Clears Armor Slots or restores armor durability.",
+      "aliases": [
+        "restore armor",
+        "clear armor slots"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 5
+    },
+    {
+      "id": "scar-protection",
+      "label": "Scar protection",
+      "category": "Survival",
+      "description": "Prevents, mitigates or heals scars or modifies a death move.",
+      "aliases": [
+        "scar healing",
+        "death move protection"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 6
+    },
+    {
+      "id": "fortune",
+      "label": "Fortune",
+      "category": "Specialized",
+      "description": "Changes random outcomes or die results not restricted to attack rolls.",
+      "aliases": [
+        "luck manipulation",
+        "luck bonus"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 6
+    },
+    {
+      "id": "crafting-supplies",
+      "label": "Crafting supplies",
+      "category": "Specialized",
+      "description": "Provides ingredients, recipes or material resources for crafting.",
+      "aliases": [
+        "craft materials",
+        "crafting recipe"
+      ],
+      "abilityCount": 0,
+      "spellCount": 0,
+      "totalCount": 0,
+      "materialCount": 4
     }
   ],
   "archetypeTags": [
@@ -1805,7 +2173,8 @@
       "description": "Weapon combat and martial versatility.",
       "abilityCount": 37,
       "spellCount": 8,
-      "totalCount": 45
+      "totalCount": 45,
+      "materialCount": 219
     },
     {
       "id": "bruiser",
@@ -1813,7 +2182,8 @@
       "description": "Heavy damage and physical pressure.",
       "abilityCount": 29,
       "spellCount": 16,
-      "totalCount": 45
+      "totalCount": 45,
+      "materialCount": 101
     },
     {
       "id": "tank",
@@ -1821,7 +2191,8 @@
       "description": "Personal durability and damage mitigation.",
       "abilityCount": 21,
       "spellCount": 8,
-      "totalCount": 29
+      "totalCount": 29,
+      "materialCount": 82
     },
     {
       "id": "guardian",
@@ -1829,7 +2200,8 @@
       "description": "Protect allies and hold defensive positions.",
       "abilityCount": 13,
       "spellCount": 24,
-      "totalCount": 37
+      "totalCount": 37,
+      "materialCount": 71
     },
     {
       "id": "skirmisher",
@@ -1837,7 +2209,8 @@
       "description": "Mobile combat and quick repositioning.",
       "abilityCount": 16,
       "spellCount": 5,
-      "totalCount": 21
+      "totalCount": 21,
+      "materialCount": 88
     },
     {
       "id": "scout",
@@ -1845,7 +2218,8 @@
       "description": "Reconnaissance and awareness.",
       "abilityCount": 12,
       "spellCount": 17,
-      "totalCount": 29
+      "totalCount": 29,
+      "materialCount": 44
     },
     {
       "id": "hunter",
@@ -1853,7 +2227,8 @@
       "description": "Track, study and exploit specific prey.",
       "abilityCount": 6,
       "spellCount": 3,
-      "totalCount": 9
+      "totalCount": 9,
+      "materialCount": 47
     },
     {
       "id": "assassin",
@@ -1861,7 +2236,8 @@
       "description": "Precision, surprise and decisive strikes.",
       "abilityCount": 10,
       "spellCount": 5,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 71
     },
     {
       "id": "infiltrator",
@@ -1869,7 +2245,8 @@
       "description": "Stealth, access and covert objectives.",
       "abilityCount": 6,
       "spellCount": 18,
-      "totalCount": 24
+      "totalCount": 24,
+      "materialCount": 45
     },
     {
       "id": "trickster",
@@ -1877,7 +2254,8 @@
       "description": "Misdirection and disruptive creativity.",
       "abilityCount": 7,
       "spellCount": 11,
-      "totalCount": 18
+      "totalCount": 18,
+      "materialCount": 12
     },
     {
       "id": "controller",
@@ -1885,7 +2263,8 @@
       "description": "Manipulate enemy actions or battlefield positions.",
       "abilityCount": 11,
       "spellCount": 48,
-      "totalCount": 59
+      "totalCount": 59,
+      "materialCount": 35
     },
     {
       "id": "tactician",
@@ -1893,7 +2272,8 @@
       "description": "Planning and coordinated combat.",
       "abilityCount": 13,
       "spellCount": 4,
-      "totalCount": 17
+      "totalCount": 17,
+      "materialCount": 11
     },
     {
       "id": "leader",
@@ -1901,7 +2281,8 @@
       "description": "Inspire and direct a group.",
       "abilityCount": 13,
       "spellCount": 2,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 3
     },
     {
       "id": "support",
@@ -1909,7 +2290,8 @@
       "description": "Help companions succeed and recover.",
       "abilityCount": 18,
       "spellCount": 26,
-      "totalCount": 44
+      "totalCount": 44,
+      "materialCount": 21
     },
     {
       "id": "medic",
@@ -1917,7 +2299,8 @@
       "description": "Care for injuries and restore health.",
       "abilityCount": 9,
       "spellCount": 14,
-      "totalCount": 23
+      "totalCount": 23,
+      "materialCount": 23
     },
     {
       "id": "diplomat",
@@ -1925,7 +2308,8 @@
       "description": "Resolve or influence social encounters.",
       "abilityCount": 9,
       "spellCount": 10,
-      "totalCount": 19
+      "totalCount": 19,
+      "materialCount": 8
     },
     {
       "id": "survivor",
@@ -1933,7 +2317,8 @@
       "description": "Endurance and resourcefulness under pressure.",
       "abilityCount": 10,
       "spellCount": 0,
-      "totalCount": 10
+      "totalCount": 10,
+      "materialCount": 43
     },
     {
       "id": "naturalist",
@@ -1941,7 +2326,8 @@
       "description": "Wilderness, animals and primal techniques.",
       "abilityCount": 4,
       "spellCount": 17,
-      "totalCount": 21
+      "totalCount": 21,
+      "materialCount": 20
     },
     {
       "id": "mage",
@@ -1949,7 +2335,8 @@
       "description": "Spellcasting and magical abilities.",
       "abilityCount": 11,
       "spellCount": 114,
-      "totalCount": 125
+      "totalCount": 125,
+      "materialCount": 167
     },
     {
       "id": "occultist",
@@ -1957,7 +2344,8 @@
       "description": "Fear, shadow and supernatural bargains.",
       "abilityCount": 4,
       "spellCount": 25,
-      "totalCount": 29
+      "totalCount": 29,
+      "materialCount": 28
     },
     {
       "id": "scholar",
@@ -1965,7 +2353,8 @@
       "description": "Research, knowledge and magical theory.",
       "abilityCount": 5,
       "spellCount": 18,
-      "totalCount": 23
+      "totalCount": 23,
+      "materialCount": 22
     },
     {
       "id": "specialist",
@@ -1973,7 +2362,8 @@
       "description": "Master specific practical skills or crafts.",
       "abilityCount": 3,
       "spellCount": 12,
-      "totalCount": 15
+      "totalCount": 15,
+      "materialCount": 30
     }
   ],
   "searchGroups": [
