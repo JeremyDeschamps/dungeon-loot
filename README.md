@@ -2,13 +2,14 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v1.3.4  
+**Current stable version:** v2.1.1  
 **Play / GM console:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
 
-- Weapon, Armor and Adventurer's loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
-- 612 loot entries across the three existing box types.
+- Weapon, Armor, Adventurer's and Arcane loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
+- 806 loot-pool entries across four box types (some rewards appear in multiple pools).
+- Item Compendium: searchable reference for 23 custom equipment and consumable entries, with manual character-update guidance.
 - No identical items in a single box; duplicates across boxes are allowed.
 - Loot pools are independent of crawler level and dungeon floor.
 - Arcane Codex: individual crawler profiles, Mana tracking, spellbooks and a searchable catalog of 138 spells.
@@ -21,30 +22,69 @@ The application runs in a browser without a backend. Local data does not automat
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
 
-### v1.3.4 — Arcane Codex (stable)
+### v2.1.1 — Arcane Box & Item Compendium (stable)
+
+- Added the Item Compendium tab with a gold/brass archive theme, search, rarity/category filters, exact item effects and character-update guidance.
+- Reuses the Arcane Box item data; 23 custom items are currently documented (14 equipment, 9 consumables).
+- Character and inventory updates remain manual.
+- Consolidated the approved v2.1 and v2.1.1 previews.
+- Revised the previous Arcane Codex release numbering from v1.3.x to v2.0.x to reflect the addition of a major system; historical commits are unchanged.
+
+#### v2.1 — Arcane Box (preview)
+
+- Added 194 reward entries: 138 spell scrolls, 13 grimoires, 24 equipment items and 19 consumables.
+- Shared the spell catalog with Arcane Codex; displays spell level, Mana cost and grimoire contents.
+- Introduced 23 homebrew Mana and Mastery items alongside selected SRD rewards.
+- Kept loot generation independent of crawler profiles; no automatic spell acquisition.
+- Rolls for spell or grimoire levels use the approved ten-level distribution; unavailable grimoire levels are redistributed among eligible levels.
+- Equipment and consumables use the original equipment rarity distribution.
+- Preserved the existing loot and spell management interfaces.
+
+| Box | Quantity | Scroll | Grimoire | Equipment | Consumable |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Bronze | 1 | 55% | 0% | 10% | 35% |
+| Silver | 1–2 | 60% | 5% | 10% | 25% |
+| Gold | 1–3 | 65% | 5% | 15% | 15% |
+| Platinum | 2–3 | 60% | 10% | 20% | 10% |
+| Legendary | 2–4 | 55% | 15% | 25% | 5% |
+
+| Spell level | Bronze | Silver | Gold | Platinum | Legendary |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 85% | 50% | 25% | 5% | 1% |
+| 2 | 14% | 35% | 35% | 15% | 4% |
+| 3 | 1% | 12% | 25% | 25% | 10% |
+| 4 | 0% | 2.5% | 10% | 25% | 15% |
+| 5 | 0% | 0.5% | 4% | 15% | 25% |
+| 6 | 0% | 0% | 0.8% | 10% | 20% |
+| 7 | 0% | 0% | 0.2% | 4% | 12% |
+| 8 | 0% | 0% | 0% | 0.8% | 8% |
+| 9 | 0% | 0% | 0% | 0.2% | 4% |
+| 10 | 0% | 0% | 0% | 0% | 1% |
+
+### v2.0.4 — Arcane Codex (stable; originally v1.3.4)
 [Release commit](https://github.com/JeremyDeschamps/dungeon-loot/commit/b1954647f8e266c3edbde185e864ca499e54bf58)
 
 - **UI:** Replaced the decimal Mana multiplier input with a percentage-based maximum Mana bonus (0% = normal, 50% = 1.5×, 100% = double).
 - Retained compatibility with existing crawler data and the underlying Mana calculations.
-- Consolidated v1.3 through v1.3.4 into one approved app update.
+- Consolidated v2.0 through v2.0.4 into one approved app update.
 
-#### v1.3.3 — Spell catalog (preview)
+#### v2.0.3 — Spell catalog (preview)
 - Added a centralized embedded JSON catalog of 138 individual spells, including Codex grimoire spells.
 - Added searchable spell selection and domain/level filters.
 - Automatically populated spell level and base Mana cost from the catalog.
 - Added SRD references and duplicate-spell XP handling; retained custom spell entry.
-- Established a shared catalog for a future Arcane Box.
+- Established a shared catalog for a Arcane Box introduced in v2.1.
 
-#### v1.3.2 — Arcane Codex theme (preview)
+#### v2.0.2 — Arcane Codex theme (preview)
 - Introduced a dedicated purple, wizard-inspired Spell Management theme with arcane patterns, sigil and colored progress bars.
 - Preserved the original Loot Box interface.
 - Added theme switching between the two sections.
 
-#### v1.3.1 — Crawler creation fix (preview)
+#### v2.0.1 — Crawler creation fix (preview)
 - Replaced the browser prompt for adding a crawler with an inline form.
 - Added name validation, Enter-key submission and cancellation.
 
-#### v1.3 — Spell Management (preview)
+#### v2.0 — Spell Management (preview)
 - Added a separate Spell Management tab with individual crawler profiles and unlimited spellbooks.
 - Added automatic Mana calculations using character level, Knowledge and equipment modifiers.
 - Added Mana restoration and manual adjustments.
@@ -120,7 +160,8 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Armor Box | Complete |
 | Adventurer's Box | Complete |
 | Arcane Codex / Spell Management | Complete (initial version) |
-| Arcane Box | Next up |
+| Arcane Box | Complete |
+| Item Compendium | Complete (initial custom item reference) |
 | Skill and passive ability system | Planned |
 | Medical Box | Planned |
 | Treasure Box | Planned |
