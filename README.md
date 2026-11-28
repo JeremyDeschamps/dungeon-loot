@@ -48,6 +48,13 @@ These snapshots reproduce the app's current data, including any existing inaccur
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
 
+### Maintenance — HTML readability
+
+- Reformatted the existing standalone HTML, CSS, JavaScript functions and data arrays with indentation and line breaks.
+- Kept the single-file application, embedded datasets and existing storage keys; no new dependencies or gameplay changes intended.
+- Approved preview tested against the previous version in Chromium; JavaScript and CSS syntax trees and embedded spell data matched, with pixel-identical desktop and mobile views. Native iPad/browser-storage behavior was not independently tested.
+- No application version bump; file separation and a build workflow remain future maintenance options.
+
 ### v3.0.1 — Ability reference database
 
 - Added 92 Ability cards across all ten Daggerheart SRD 2.0 domains, separate from the existing 138 spell entries.
