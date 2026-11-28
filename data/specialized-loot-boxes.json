@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "status": "V3.2 — approved classification-driven loot boxes",
+  "status": "V3.6 preview — five additional boxes and Zergit loot",
   "baseCommit": "4cce7b0e7c904692b0f0233794f4fb6ee9f33873",
   "quantity": 1,
   "rarities": [
@@ -77,7 +77,8 @@
     "Techniques use the canonical archetype and documented additional rewards; roll ability/spell within the selected level.",
     "Material primary match: exact archetype tag. Compatible match: one or more explicit category rules, excluding primary entries. Within a rolled rank, choose primary/compatible 80/20 when both exist; otherwise choose the available group. Then choose uniformly within the group.",
     "Rule conditions are ANDed across fields; anyTags and anyArchetypes are OR lists; allTags requires every tag. No name-based selection.",
-    "Empty ranks/categories are excluded and remaining positive weights normalized; the configured zero-probability ranks remain zero. No automatic inventory or learning; existing duplicate rules apply."
+    "Empty ranks/categories are excluded and remaining positive weights normalized; the configured zero-probability ranks remain zero. No automatic inventory or learning; existing duplicate rules apply.",
+    "Zergit-origin materials are primary in their named specialized box only. Their consumables also enter the Consumables Box; existing generic boxes are unchanged."
   ],
   "boxes": [
     {
@@ -1808,6 +1809,672 @@
           ]
         }
       }
+    },
+    {
+      "id": "endurance",
+      "name": "Endurance",
+      "archetypeTag": "",
+      "description": "Survival & physical resilience",
+      "primaryTags": [
+        "endurance",
+        "endure-damage",
+        "condition-resistance",
+        "scar-protection",
+        "near-death"
+      ],
+      "abilityWeight": 70,
+      "spellWeight": 30,
+      "additionalRewards": {
+        "blade-get-back-up": "Thematic classification",
+        "blade-fortified-armor": "Thematic classification",
+        "blade-vitality": "Thematic classification",
+        "blade-battle-hardened": "Thematic classification",
+        "blade-frenzy": "Thematic classification",
+        "blade-battle-monster": "Thematic classification",
+        "bone-brace": "Thematic classification",
+        "bone-recovery": "Thematic classification",
+        "bone-on-the-brink": "Thematic classification",
+        "grace-never-upstaged": "Thematic classification",
+        "splendor-second-wind": "Thematic classification",
+        "splendor-splendor-touched": "Thematic classification",
+        "valor-bare-bones": "Thematic classification",
+        "valor-i-am-your-shield": "Thematic classification",
+        "valor-bold-presence": "Thematic classification",
+        "valor-inevitable": "Thematic classification",
+        "valor-rise-up": "Thematic classification",
+        "valor-shrug-it-off": "Thematic classification",
+        "valor-valor-touched": "Thematic classification",
+        "valor-full-surge": "Thematic classification",
+        "valor-hold-the-line": "Thematic classification",
+        "valor-unbreakable": "Thematic classification",
+        "valor-unyielding-armor": "Thematic classification",
+        "arcana-arcane-reflection": "Thematic classification",
+        "codex-sigil-of-retribution": "Thematic classification",
+        "codex-magic-immunity": "Thematic classification",
+        "dread-umbral-veil": "Thematic classification",
+        "dread-eldritch-flesh": "Thematic classification",
+        "midnight-spellcharge": "Thematic classification",
+        "sage-thorn-skin": "Thematic classification",
+        "sage-force-of-nature": "Thematic classification",
+        "splendor-life-ward": "Thematic classification",
+        "splendor-restoration": "Thematic classification",
+        "splendor-shield-aura": "Thematic classification",
+        "splendor-resurrection": "Thematic classification"
+      },
+      "categoryWeights": {
+        "technique": 45,
+        "equipment": 35,
+        "item": 10,
+        "consumable": 10
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "anyTags": [
+              "block",
+              "armor-recovery",
+              "determination",
+              "comeback",
+              "heal-self",
+              "stress"
+            ],
+            "anyArchetypes": [
+              "tank",
+              "survivor"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "anyTags": [
+              "block",
+              "armor-recovery",
+              "determination",
+              "comeback",
+              "heal-self",
+              "stress"
+            ],
+            "anyArchetypes": [
+              "tank",
+              "survivor"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "anyTags": [
+              "block",
+              "armor-recovery",
+              "determination",
+              "comeback",
+              "heal-self",
+              "stress"
+            ],
+            "anyArchetypes": [
+              "tank",
+              "survivor"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sadistic",
+      "name": "Sadistic",
+      "archetypeTag": "",
+      "description": "Pain, cruelty & vicious attacks",
+      "primaryTags": [
+        "life-drain",
+        "poison",
+        "death-magic",
+        "intimidate",
+        "finisher",
+        "bleeding",
+        "execution"
+      ],
+      "abilityWeight": 55,
+      "spellWeight": 45,
+      "additionalRewards": {
+        "blade-reckless": "Thematic classification",
+        "blade-rage-up": "Thematic classification",
+        "blade-frenzy": "Thematic classification",
+        "blade-gore-and-glory": "Thematic classification",
+        "blade-reapers-strike": "Thematic classification",
+        "bone-ferocity": "Thematic classification",
+        "bone-cruel-precision": "Thematic classification",
+        "bone-breaking-blow": "Thematic classification",
+        "dread-dread-touched": "Thematic classification",
+        "dread-savor-the-anguish": "Thematic classification",
+        "dread-invoke-torment": "Thematic classification",
+        "midnight-midnight-touched": "Thematic classification",
+        "midnight-twilight-toll": "Thematic classification",
+        "valor-body-basher": "Thematic classification",
+        "valor-bold-presence": "Thematic classification",
+        "valor-goad-them-on": "Thematic classification",
+        "arcana-unleash-chaos": "Thematic classification",
+        "arcana-earthquake": "Thematic classification",
+        "codex-wild-flame": "Thematic classification",
+        "codex-disintegration-wave": "Thematic classification",
+        "codex-eternal-enervation": "Thematic classification",
+        "dread-blighting-strike": "Thematic classification",
+        "dread-umbral-veil": "Thematic classification",
+        "dread-voice-of-dread": "Thematic classification",
+        "dread-hideous-retribution": "Thematic classification",
+        "dread-siphon-essence": "Thematic classification",
+        "dread-terrify": "Thematic classification",
+        "dread-chains-of-affliction": "Thematic classification",
+        "dread-horror": "Thematic classification",
+        "dread-dire-strike": "Thematic classification",
+        "dread-darkfire": "Thematic classification",
+        "dread-jump-scare": "Thematic classification",
+        "dread-wall-of-hunger": "Thematic classification",
+        "dread-dark-army": "Thematic classification",
+        "dread-eldritch-flesh": "Thematic classification",
+        "dread-damnation": "Thematic classification",
+        "dread-avatar-of-terror": "Thematic classification",
+        "midnight-rain-of-blades": "Thematic classification",
+        "midnight-glyph-of-nightfall": "Thematic classification",
+        "midnight-dark-whispers": "Thematic classification",
+        "midnight-night-terror": "Thematic classification",
+        "splendor-final-words": "Thematic classification",
+        "splendor-smite": "Thematic classification",
+        "splendor-overwhelming-aura": "Thematic classification",
+        "splendor-resurrection": "Thematic classification"
+      },
+      "categoryWeights": {
+        "technique": 45,
+        "equipment": 30,
+        "item": 10,
+        "consumable": 15
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "anyTags": [
+              "exploit-weakness",
+              "weaken-enemy",
+              "fear",
+              "aggression"
+            ],
+            "anyArchetypes": [
+              "assassin",
+              "occultist",
+              "bruiser"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "anyTags": [
+              "exploit-weakness",
+              "weaken-enemy",
+              "fear",
+              "aggression"
+            ],
+            "anyArchetypes": [
+              "assassin",
+              "occultist",
+              "bruiser"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "anyTags": [
+              "exploit-weakness",
+              "weaken-enemy",
+              "fear",
+              "aggression"
+            ],
+            "anyArchetypes": [
+              "assassin",
+              "occultist",
+              "bruiser"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "archetypeTag": "",
+      "description": "Scrap, trickery & chaotic gadgets",
+      "primaryTags": [
+        "improvise",
+        "trap-disarm",
+        "craft",
+        "repair",
+        "crafting-supplies",
+        "goblin-engineering",
+        "explosive"
+      ],
+      "abilityWeight": 70,
+      "spellWeight": 30,
+      "additionalRewards": {
+        "blade-not-good-enough": "Thematic classification",
+        "blade-whirlwind": "Thematic classification",
+        "blade-versatile-fighter": "Thematic classification",
+        "blade-fortified-armor": "Thematic classification",
+        "blade-glancing-blow": "Thematic classification",
+        "bone-boost": "Thematic classification",
+        "bone-redirect": "Thematic classification",
+        "bone-signature-move": "Thematic classification",
+        "grace-deft-deceiver": "Thematic classification",
+        "grace-troublemaker": "Thematic classification",
+        "grace-endless-charisma": "Thematic classification",
+        "grace-master-of-the-craft": "Thematic classification",
+        "midnight-pick-and-pull": "Thematic classification",
+        "sage-forager": "Thematic classification",
+        "valor-forceful-push": "Thematic classification",
+        "valor-armorer": "Thematic classification",
+        "valor-inevitable": "Thematic classification",
+        "valor-unyielding-armor": "Thematic classification",
+        "arcana-rune-ward": "Thematic classification",
+        "arcana-cinder-grasp": "Thematic classification",
+        "arcana-telekinesis": "Thematic classification",
+        "arcana-confusing-aura": "Thematic classification",
+        "codex-ice-spike": "Thematic classification",
+        "codex-magic-hand": "Thematic classification",
+        "codex-mysterious-mist": "Thematic classification",
+        "codex-tava-s-armor": "Thematic classification",
+        "codex-adjust-appearance": "Thematic classification",
+        "codex-arcane-door": "Thematic classification",
+        "codex-illusion": "Thematic classification",
+        "codex-runic-lock": "Thematic classification",
+        "codex-levitation": "Thematic classification",
+        "codex-recant": "Thematic classification",
+        "codex-create-construct": "Thematic classification",
+        "codex-manifest-wall": "Thematic classification",
+        "codex-safe-haven": "Thematic classification",
+        "dread-spectral-mist": "Thematic classification",
+        "grace-invisibility": "Thematic classification",
+        "grace-words-of-discord": "Thematic classification",
+        "midnight-uncanny-disguise": "Thematic classification",
+        "midnight-midnight-spirit": "Thematic classification",
+        "midnight-veil-of-night": "Thematic classification",
+        "midnight-mass-disguise": "Thematic classification",
+        "midnight-eclipse": "Thematic classification",
+        "sage-towering-stalk": "Thematic classification",
+        "sage-wild-fortress": "Thematic classification",
+        "splendor-shape-material": "Thematic classification"
+      },
+      "categoryWeights": {
+        "technique": 15,
+        "equipment": 10,
+        "item": 40,
+        "consumable": 35
+      },
+      "compatibilityRules": {
+        "equipment": [
+          {
+            "anyTags": [
+              "poison",
+              "steal",
+              "deceive",
+              "concealment",
+              "lockpick",
+              "corrosion"
+            ],
+            "anyArchetypes": [
+              "trickster",
+              "specialist",
+              "infiltrator"
+            ]
+          }
+        ],
+        "item": [
+          {
+            "anyTags": [
+              "poison",
+              "steal",
+              "deceive",
+              "concealment",
+              "lockpick",
+              "corrosion"
+            ],
+            "anyArchetypes": [
+              "trickster",
+              "specialist",
+              "infiltrator"
+            ]
+          }
+        ],
+        "consumable": [
+          {
+            "anyTags": [
+              "poison",
+              "steal",
+              "deceive",
+              "concealment",
+              "lockpick",
+              "corrosion"
+            ],
+            "anyArchetypes": [
+              "trickster",
+              "specialist",
+              "infiltrator"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "medical",
+      "name": "Medical",
+      "archetypeTag": "",
+      "description": "Medical supplies",
+      "abilityWeight": 0,
+      "spellWeight": 0,
+      "additionalRewards": {},
+      "categoryWeights": {
+        "technique": 0,
+        "equipment": 0,
+        "item": 0,
+        "consumable": 100
+      },
+      "compatibilityRules": {
+        "equipment": [],
+        "item": [],
+        "consumable": []
+      },
+      "resourceGroups": [
+        {
+          "label": "HP recovery",
+          "ids": [
+            "consumable-minor-health-potion",
+            "consumable-snap-powder",
+            "consumable-health-potion",
+            "consumable-major-health-potion",
+            "consumable-feast-of-xuria",
+            "consumable-sweet-moss",
+            "consumable-yakamel-milk",
+            "consumable-godling-s-pomelo",
+            "consumable-zergit-sterile-bandage",
+            "consumable-zergit-medical-gel",
+            "consumable-zergit-trauma-dressing",
+            "consumable-zergit-regenerative-injection",
+            "consumable-zergit-nanite-regeneration-serum"
+          ],
+          "weight": 40
+        },
+        {
+          "label": "Stress recovery",
+          "ids": [
+            "consumable-minor-stamina-potion",
+            "consumable-stamina-potion",
+            "consumable-major-stamina-potion",
+            "consumable-sleeping-sap",
+            "consumable-pipeweed",
+            "consumable-ciscan-fog-bottle",
+            "consumable-zergit-calming-tablets",
+            "consumable-zergit-adrenal-stabilizer",
+            "consumable-zergit-neural-relaxant",
+            "consumable-zergit-mental-reset-serum"
+          ],
+          "weight": 20
+        },
+        {
+          "label": "Condition removal",
+          "ids": [
+            "consumable-zergit-antiseptic-spray",
+            "consumable-zergit-basic-antidote",
+            "consumable-zergit-burn-treatment-gel",
+            "consumable-zergit-muscle-restorative",
+            "consumable-zergit-universal-antidote",
+            "consumable-zergit-purification-serum"
+          ],
+          "weight": 20
+        },
+        {
+          "label": "Medical equipment",
+          "ids": [
+            "item-minor-health-potion-recipe",
+            "item-phoenix-feather",
+            "item-reliquary-of-the-sightless-saint",
+            "item-zergit-field-medic-pouch",
+            "item-zergit-zergit-bio-scanner",
+            "item-zergit-advanced-trauma-kit",
+            "item-zergit-portable-med-drone"
+          ],
+          "weight": 15
+        },
+        {
+          "label": "Emergency medical items",
+          "ids": [
+            "consumable-sun-tree-sap",
+            "consumable-sprite-bottle",
+            "consumable-snakeskin-spirit",
+            "consumable-tears-of-the-undying-hero",
+            "consumable-zergit-emergency-clotting-agent",
+            "consumable-zergit-emergency-adrenaline",
+            "consumable-zergit-life-support-injector",
+            "consumable-zergit-phoenix-protocol",
+            "consumable-zergit-zergit-resuscitation-kit"
+          ],
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "id": "consumables",
+      "name": "Consumables",
+      "archetypeTag": "",
+      "description": "Consumables supplies",
+      "abilityWeight": 0,
+      "spellWeight": 0,
+      "additionalRewards": {},
+      "categoryWeights": {
+        "technique": 0,
+        "equipment": 0,
+        "item": 0,
+        "consumable": 100
+      },
+      "compatibilityRules": {
+        "equipment": [],
+        "item": [],
+        "consumable": []
+      },
+      "resourceGroups": [
+        {
+          "label": "Combat",
+          "ids": [
+            "consumable-bolster-potion",
+            "consumable-grindletooth-venom",
+            "consumable-improved-grindletooth-venom",
+            "consumable-armor-stitcher",
+            "consumable-major-bolster-potion",
+            "consumable-homet-s-secret-potion",
+            "consumable-redthorn-saliva",
+            "consumable-circle-of-the-void",
+            "consumable-dripfang-poison",
+            "consumable-dragonbloom-tea",
+            "consumable-growing-potion",
+            "consumable-blinding-orb",
+            "consumable-death-tea",
+            "consumable-stardrop",
+            "consumable-warding-candle",
+            "consumable-iridian-dust",
+            "consumable-cupbearer-s-bezoar",
+            "consumable-slayer-s-salt",
+            "consumable-red-ooze-oil",
+            "consumable-snapthorn-seed",
+            "consumable-gravity-bomb",
+            "consumable-night-hag-s-dust",
+            "consumable-stonemason-s-fortune",
+            "consumable-salamander-salve",
+            "consumable-green-ooze-oil",
+            "consumable-berserker-s-brew",
+            "consumable-emberite-shard",
+            "consumable-arcticite-shard",
+            "consumable-fulgurite-shard",
+            "consumable-demiurge-s-draught",
+            "consumable-stake-of-abjuration",
+            "consumable-drakemantle",
+            "consumable-gambler-s-fallacy",
+            "consumable-lionheart-tonic",
+            "consumable-zergit-goblin-flashbang",
+            "consumable-zergit-goblin-glue",
+            "consumable-zergit-portable-boom-can",
+            "consumable-zergit-goblin-black-powder-bomb",
+            "consumable-zergit-serrating-oil",
+            "consumable-zergit-vial-of-agony",
+            "consumable-zergit-bloodlust-elixir",
+            "consumable-zergit-vampiric-coating",
+            "consumable-zergit-essence-of-torment",
+            "consumable-zergit-distilled-cruelty",
+            "consumable-zergit-ironblood-tonic",
+            "consumable-zergit-stonehide-elixir",
+            "consumable-zergit-titan-s-draught",
+            "consumable-zergit-undying-resolve"
+          ],
+          "weight": 25
+        },
+        {
+          "label": "Utility",
+          "ids": [
+            "consumable-stride-potion",
+            "consumable-morphing-clay",
+            "consumable-vial-of-darksmoke",
+            "consumable-jumping-root",
+            "consumable-gill-salve",
+            "consumable-major-stride-potion",
+            "consumable-blood-of-the-yorgi",
+            "consumable-acidpaste",
+            "consumable-featherbone",
+            "consumable-ogre-musk",
+            "consumable-wingsprout",
+            "consumable-bridge-seed",
+            "consumable-bonding-honey",
+            "consumable-shrinking-potion",
+            "consumable-mossmantle-potion",
+            "consumable-vial-of-featherfall",
+            "consumable-packet-of-space-dust",
+            "consumable-bundle-of-spiderlegs",
+            "consumable-displacement-token",
+            "consumable-midas-flask",
+            "consumable-cacophonous-concoction",
+            "consumable-phial-of-deep-ink",
+            "consumable-invisibility-potion",
+            "consumable-formoid-serum",
+            "consumable-necroprancer-s-bell",
+            "consumable-featherstep-potion"
+          ],
+          "weight": 25
+        },
+        {
+          "label": "Recovery",
+          "ids": [
+            "consumable-minor-health-potion",
+            "consumable-minor-stamina-potion",
+            "consumable-snap-powder",
+            "consumable-health-potion",
+            "consumable-stamina-potion",
+            "consumable-sun-tree-sap",
+            "consumable-major-health-potion",
+            "consumable-major-stamina-potion",
+            "consumable-sleeping-sap",
+            "consumable-feast-of-xuria",
+            "consumable-sweet-moss",
+            "consumable-pipeweed",
+            "consumable-yakamel-milk",
+            "consumable-ciscan-fog-bottle",
+            "consumable-sprite-bottle",
+            "consumable-self-sewing-thread",
+            "consumable-godling-s-pomelo",
+            "consumable-snakeskin-spirit",
+            "consumable-tears-of-the-undying-hero",
+            "consumable-zergit-questionable-energy-drink",
+            "consumable-zergit-emergency-repair-foam",
+            "consumable-zergit-sterile-bandage",
+            "consumable-zergit-medical-gel",
+            "consumable-zergit-trauma-dressing",
+            "consumable-zergit-regenerative-injection",
+            "consumable-zergit-nanite-regeneration-serum",
+            "consumable-zergit-calming-tablets",
+            "consumable-zergit-adrenal-stabilizer",
+            "consumable-zergit-neural-relaxant",
+            "consumable-zergit-mental-reset-serum",
+            "consumable-zergit-antiseptic-spray",
+            "consumable-zergit-basic-antidote",
+            "consumable-zergit-burn-treatment-gel",
+            "consumable-zergit-muscle-restorative",
+            "consumable-zergit-universal-antidote",
+            "consumable-zergit-purification-serum",
+            "consumable-zergit-emergency-clotting-agent",
+            "consumable-zergit-emergency-adrenaline",
+            "consumable-zergit-life-support-injector",
+            "consumable-zergit-phoenix-protocol",
+            "consumable-zergit-zergit-resuscitation-kit",
+            "consumable-zergit-last-stand-serum"
+          ],
+          "weight": 20
+        },
+        {
+          "label": "Magical",
+          "ids": [
+            "consumable-unstable-arcane-shard",
+            "consumable-improved-arcane-shard",
+            "consumable-channelstone",
+            "consumable-mythic-dust",
+            "consumable-major-arcane-shard",
+            "consumable-jar-of-lost-voices",
+            "consumable-chimeric-saliva",
+            "consumable-magic-user-s-malison",
+            "consumable-minor-mana-potion",
+            "consumable-mana-potion",
+            "consumable-major-mana-potion",
+            "consumable-superior-mana-potion",
+            "consumable-supreme-mana-potion",
+            "consumable-minor-mastery-tome",
+            "consumable-mastery-tome",
+            "consumable-greater-mastery-tome",
+            "consumable-supreme-mastery-tome",
+            "consumable-zergit-pocket-singularity"
+          ],
+          "weight": 20
+        },
+        {
+          "label": "Food & miscellaneous",
+          "ids": [
+            "consumable-control-potion",
+            "consumable-attune-potion",
+            "consumable-charm-potion",
+            "consumable-enlighten-potion",
+            "consumable-varik-leaves",
+            "consumable-vial-of-moondrip",
+            "consumable-potion-of-stability",
+            "consumable-replication-parchment",
+            "consumable-major-control-potion",
+            "consumable-major-attune-potion",
+            "consumable-major-charm-potion",
+            "consumable-major-enlighten-potion",
+            "consumable-hopehold-flare",
+            "consumable-knowledge-stone",
+            "consumable-mirror-of-marigold",
+            "consumable-verglasian-seed",
+            "consumable-lyrebird-lozenge",
+            "consumable-deathseer-s-powder",
+            "consumable-glowmoss-mushroom",
+            "consumable-instant-camp",
+            "consumable-gossip-flower",
+            "consumable-mnemonic-potion",
+            "consumable-sunlight-orb",
+            "consumable-moonlight-orb",
+            "consumable-staff-of-reversal",
+            "consumable-cockerel-claw-tea",
+            "consumable-potion-of-vigilance",
+            "consumable-nightmare-mead",
+            "consumable-psychopomp-s-shroud",
+            "consumable-mesmer-s-tonic",
+            "consumable-steelskin-salve",
+            "consumable-quintessential-severant",
+            "consumable-mask-of-the-echoed-self",
+            "consumable-zergit-endurance-ration"
+          ],
+          "weight": 10
+        }
+      ]
     }
   ],
   "equipmentTierOdds": [

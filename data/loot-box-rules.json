@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "3.2",
+  "gameVersion": "3.6",
   "notes": [
     "All weights are percentages per reward.",
     "No character level or dungeon floor scaling.",
@@ -8,7 +8,8 @@
     "Arcane category and level odds are renormalized over eligible nonempty pools.",
     "Ability Box: exactly one unlearned Ability Card; roll level then select uniformly from that level's catalog pool. No automatic profile assignment. Unlearned cards may be traded or sold manually; duplicate learning is blocked.",
     "Ability level odds are independent of spell odds and are renormalized over nonempty eligible pools.",
-    "Specialized boxes select one reward by category, then eligible level/tier/rarity. Material pools use primary archetype or explicit compatibility matches, with 80/20 weighting when both are available at the rolled rank. Full rules and pool snapshots are in specialized-loot-boxes.json."
+    "Specialized boxes select one reward by category, then eligible level/tier/rarity. Material pools use primary archetype or explicit compatibility matches, with 80/20 weighting when both are available at the rolled rank. Full rules and pool snapshots are in specialized-loot-boxes.json.",
+    "Endurance, Sadistic and Goblin use specialized single-reward rules. Medical and Consumables roll 1–2 / 2–3 / 3–4 / 4–5 / 5–6 unique rewards with category-first selection and rarity odds normalized over eligible nonempty ranks. Zergit-origin items are exclusive to their named box except consumables, which also enter the general Consumables Box."
   ],
   "equipmentTiers": [
     1,
@@ -707,7 +708,163 @@
         },
         "abilityWeight": 30,
         "spellWeight": 70
+      },
+      {
+        "id": "endurance",
+        "archetypeTag": "",
+        "primaryTags": [
+          "endurance",
+          "endure-damage",
+          "condition-resistance",
+          "scar-protection",
+          "near-death"
+        ],
+        "categoryWeights": {
+          "technique": 45,
+          "equipment": 35,
+          "item": 10,
+          "consumable": 10
+        },
+        "abilityWeight": 70,
+        "spellWeight": 30
+      },
+      {
+        "id": "sadistic",
+        "archetypeTag": "",
+        "primaryTags": [
+          "life-drain",
+          "poison",
+          "death-magic",
+          "intimidate",
+          "finisher",
+          "bleeding",
+          "execution"
+        ],
+        "categoryWeights": {
+          "technique": 45,
+          "equipment": 30,
+          "item": 10,
+          "consumable": 15
+        },
+        "abilityWeight": 55,
+        "spellWeight": 45
+      },
+      {
+        "id": "goblin",
+        "archetypeTag": "",
+        "primaryTags": [
+          "improvise",
+          "trap-disarm",
+          "craft",
+          "repair",
+          "crafting-supplies",
+          "goblin-engineering",
+          "explosive"
+        ],
+        "categoryWeights": {
+          "technique": 15,
+          "equipment": 10,
+          "item": 40,
+          "consumable": 35
+        },
+        "abilityWeight": 70,
+        "spellWeight": 30
       }
+    ]
+  },
+  "resourceLootBoxes": {
+    "reference": "specialized-loot-boxes.json",
+    "catalog": "zergit-loot.json",
+    "rarities": [
+      "Bronze",
+      "Silver",
+      "Gold",
+      "Platinum",
+      "Legendary"
+    ],
+    "quantity": [
+      {
+        "rarity": "Bronze",
+        "min": 1,
+        "max": 2
+      },
+      {
+        "rarity": "Silver",
+        "min": 2,
+        "max": 3
+      },
+      {
+        "rarity": "Gold",
+        "min": 3,
+        "max": 4
+      },
+      {
+        "rarity": "Platinum",
+        "min": 4,
+        "max": 5
+      },
+      {
+        "rarity": "Legendary",
+        "min": 5,
+        "max": 6
+      }
+    ],
+    "itemRarityOdds": [
+      [
+        98,
+        2,
+        0,
+        0
+      ],
+      [
+        85,
+        14,
+        1,
+        0
+      ],
+      [
+        60,
+        34,
+        5.5,
+        0.5
+      ],
+      [
+        35,
+        45,
+        18,
+        2
+      ],
+      [
+        10,
+        30,
+        45,
+        15
+      ]
+    ],
+    "boxes": [
+      {
+        "id": "medical",
+        "categoryWeights": {
+          "HP recovery": 40,
+          "Stress recovery": 20,
+          "Condition removal": 20,
+          "Medical equipment": 15,
+          "Emergency medical items": 5
+        }
+      },
+      {
+        "id": "consumables",
+        "categoryWeights": {
+          "Combat": 25,
+          "Utility": 25,
+          "Recovery": 20,
+          "Magical": 20,
+          "Food & miscellaneous": 10
+        }
+      }
+    ],
+    "rules": [
+      "Each draw selects an eligible group, then item rarity, then a unique reward; exclude already won IDs and renormalize remaining positive weights."
     ]
   }
 }

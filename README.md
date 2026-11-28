@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v3.5  
+**Current stable version:** v3.6  
 **Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- V3.6 adds Endurance, Sadistic, Goblin, Medical and Consumables boxes; 68 Zergit homebrew rewards (12 weapons, 17 reusable items and 39 consumables), six classification tags, a Bleeding reference, and multi-reward resource boxes with duplicate prevention.
 
 - Player-facing Pets / Companion Registry: dark rose companion sheets, independent pet levels and XP, Evasion, HP and Stress trackers, status, attacks, optional abilities, notes and growth history. Each registered pet receives 50% of positive owner XP awards without reducing the owner's reward.
 
@@ -13,8 +15,8 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 
 - DM Monster Compendium: 264 complete SRD 2.0 adversaries, 914 features, 15 homebrew monster families, provisional monster levels 1–100, full-text search, family filters and dual-handle level-range selector.
 
-- Five specialized loot boxes (Guardian, Assassin, Controller, Berserker and Healer), generated from classified techniques and material rewards with explicit compatibility rules and rarity-aware primary/compatible weighting.
-- Shared classification registry: 92 abilities, 138 spells, 635 unique material rewards, 145 canonical behaviour tags and 22 archetypes.
+- Eight single-reward specialized loot boxes (Guardian, Assassin, Controller, Berserker, Healer, Endurance, Sadistic and Goblin), generated from classified techniques and material rewards with explicit compatibility rules and rarity-aware primary/compatible weighting.
+- Shared classification registry: 92 abilities, 138 spells, 703 unique material rewards, 151 canonical behaviour tags and 22 archetypes.
 
 - DM Discovery Terminal: searchable suggestions across all 230 ability and spell discoveries; canonical behaviour tags, aliases, search groups, Any/All tag matching, advanced filters, crawler-aware learned-card and slot filtering, and copyable reward suggestions. No automatic learning.
 
@@ -31,9 +33,9 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 - Player / DM mode selector: both modes retain loot opening, spell management, crawler profiles, history and the Item Compendium. Player Mode hides loot odds and complete loot pools; DM Mode reveals them. The preference is saved locally.
 
 - Weapon, Armor, Adventurer's, Arcane and Ability loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
-- 898 original loot-pool entries across five general box types, plus five specialized box types with 508 unique eligible rewards across them (overlap is intentional).
+- 898 original loot-pool entries across five general box types, plus eight specialized and two resource box types (overlap is intentional).
 - Ability Box: exactly one card per box, weighted ability-level odds, all 92 abilities eligible, manual learning and trade/sale of unlearned cards.
-- Item Compendium: searchable reference for 23 custom equipment and consumable entries, with manual character-update guidance.
+- Item Compendium: searchable reference for 91 custom weapons, equipment and consumable entries, with manual character-update guidance.
 - No identical items in a single box; duplicates across boxes are allowed.
 - Loot pools are independent of crawler level and dungeon floor.
 - Arcane Codex: shared crawler selection, Mana tracking, spellbooks and a searchable catalog of 138 spells.
@@ -56,6 +58,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [grimoires.json](data/grimoires.json) | 13 grimoires and their spells |
 | [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
+| [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |

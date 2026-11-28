@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "weapon-zergit-scrap-cleaver",
+    "name": "Scrap Cleaver",
+    "tier": 1,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Jagged: On a critical success, the target marks 1 additional Stress.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "melee",
+      "stress",
+      "critical-hit"
+    ],
+    "archetypeTags": [
+      "fighter",
+      "bruiser"
+    ],
+    "damage": "d8+1 phy",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-goblin-nailgun",
+    "name": "Goblin Nailgun",
+    "tier": 1,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Rapid Fire: Mark a Stress to attack an additional target within Close range using the same attack roll.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "ranged-attack",
+      "multi-target",
+      "stress"
+    ],
+    "archetypeTags": [
+      "fighter",
+      "specialist"
+    ],
+    "damage": "d6+2 phy",
+    "trait": "Finesse",
+    "range": "Close",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-unstable-shock-baton",
+    "name": "Unstable Shock Baton",
+    "tier": 2,
+    "kind": "weapon",
+    "c": 1,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Malfunction: On a successful attack with Fear, the target and wielder each mark 1 Stress.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "melee",
+      "lightning",
+      "stress",
+      "risk-taking"
+    ],
+    "archetypeTags": [
+      "fighter",
+      "trickster"
+    ],
+    "damage": "d8+3 mag",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-scrapjaw-gauntlet",
+    "name": "Scrapjaw Gauntlet",
+    "tier": 2,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Clamping: Spend a Hope after a successful attack to temporarily Restrain the target.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "melee",
+      "restrain",
+      "grapple"
+    ],
+    "archetypeTags": [
+      "fighter",
+      "controller"
+    ],
+    "damage": "d10+3 phy",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-goblin-pulverizer",
+    "name": "Goblin Pulverizer",
+    "tier": 3,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Overpressure: Mark a Stress to add 1d10 damage to a successful attack.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "heavy-strike",
+      "damage-boost",
+      "stress"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "specialist"
+    ],
+    "damage": "d12+5 phy",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "Two-handed"
+  },
+  {
+    "id": "weapon-zergit-the-osha-violation",
+    "name": "The OSHA Violation",
+    "tier": 4,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Catastrophic Engineering: Once per long rest, after a successful attack, deal maximum weapon damage instead of rolling. Then mark 2 Stress.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "heavy-strike",
+      "damage-boost",
+      "risk-taking",
+      "stress"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "specialist"
+    ],
+    "damage": "d12+8 phy",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "Two-handed"
+  },
+  {
+    "id": "item-zergit-goblin-multitool",
+    "name": "Goblin Multitool",
+    "tier": 1,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Gain +1 to action rolls made to repair mechanical objects or disable mechanical traps.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "repair",
+      "trap-disarm"
+    ],
+    "archetypeTags": [
+      "specialist"
+    ]
+  },
+  {
+    "id": "item-zergit-spring-loaded-boots",
+    "name": "Spring-Loaded Boots",
+    "tier": 2,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Once per short rest, mark a Stress to leap to a location within Close range without making a movement roll, provided the destination is accessible.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "mobility",
+      "stress"
+    ],
+    "archetypeTags": [
+      "skirmisher",
+      "specialist"
+    ]
+  },
+  {
+    "id": "item-zergit-pocket-snaptrap",
+    "name": "Pocket Snaptrap",
+    "tier": 2,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Once per short rest, deploy a trap within Very Close range. The first adversary stepping into it must succeed on a Reaction Roll (14) or become temporarily Restrained.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "restrain",
+      "battlefield-control"
+    ],
+    "archetypeTags": [
+      "controller",
+      "specialist"
+    ]
+  },
+  {
+    "id": "item-zergit-goblin-utility-harness",
+    "name": "Goblin Utility Harness",
+    "tier": 3,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Gain advantage on mechanical crafting and repair rolls. Once per long rest, reroll a failed mechanical crafting or repair action roll.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "craft",
+      "repair"
+    ],
+    "archetypeTags": [
+      "specialist"
+    ]
+  },
+  {
+    "id": "item-zergit-the-problem-solver",
+    "name": "The Problem Solver™",
+    "tier": 4,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Once per long rest, activate and roll 1d6: 1 — mark 2 Stress; 2 — obscuring cloud within Close range until your next action; 3 — clear 2 Stress; 4 — restore 2 Armor Slots; 5 — advantage on your next action roll; 6 — clear 2 HP and 2 Stress.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "risk-taking",
+      "recovery",
+      "improvise"
+    ],
+    "archetypeTags": [
+      "trickster",
+      "specialist"
+    ]
+  },
+  {
+    "id": "consumable-zergit-goblin-flashbang",
+    "name": "Goblin Flashbang",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Adversaries within Very Close range of its landing point must succeed on a Reaction Roll (12) or become temporarily Vulnerable.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "explosive",
+      "weaken-enemy"
+    ],
+    "archetypeTags": [
+      "controller",
+      "trickster"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-questionable-energy-drink",
+    "name": "Questionable Energy Drink",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Clear 2 Stress, then roll 1d6. On a 1, mark 1 Stress.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "recovery",
+      "stress",
+      "risk-taking"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "trickster"
+    ],
+    "consumableGroup": "Recovery"
+  },
+  {
+    "id": "consumable-zergit-goblin-glue",
+    "name": "Goblin Glue",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Temporarily Restrain a target within Very Close range that fails a Reaction Roll (14).",
+    "behaviourTags": [
+      "goblin-engineering",
+      "restrain"
+    ],
+    "archetypeTags": [
+      "controller",
+      "specialist"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-portable-boom-can",
+    "name": "Portable Boom Can",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Deal 2d10 physical damage to creatures within Very Close range of its landing point.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "explosive",
+      "multi-target"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "specialist"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-emergency-repair-foam",
+    "name": "Emergency Repair Foam",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Restore 3 marked Armor Slots.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "repair",
+      "armor-recovery"
+    ],
+    "archetypeTags": [
+      "tank",
+      "specialist"
+    ],
+    "consumableGroup": "Recovery"
+  },
+  {
+    "id": "consumable-zergit-goblin-black-powder-bomb",
+    "name": "Goblin Black Powder Bomb",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Deal 4d10 physical damage to creatures within Very Close range of its landing point.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "explosive",
+      "multi-target"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "specialist"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-pocket-singularity",
+    "name": "Pocket Singularity",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Goblin",
+    "effect": "Creatures within Close range of its landing point must succeed on a Reaction Roll (18) or be pulled toward its center and take 5d12 magic damage.",
+    "behaviourTags": [
+      "goblin-engineering",
+      "explosive",
+      "forced-movement",
+      "multi-target"
+    ],
+    "archetypeTags": [
+      "controller",
+      "specialist"
+    ],
+    "consumableGroup": "Magical"
+  },
+  {
+    "id": "weapon-zergit-serrated-dagger",
+    "name": "Serrated Dagger",
+    "tier": 1,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Critical successes inflict Bleeding.",
+    "behaviourTags": [
+      "bleeding",
+      "critical-hit",
+      "melee"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "fighter"
+    ],
+    "damage": "d6+2 phy",
+    "trait": "Finesse",
+    "range": "Melee",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-butcher-s-cleaver",
+    "name": "Butcher's Cleaver",
+    "tier": 1,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Deal +2 damage against adversaries with at least half their HP marked.",
+    "behaviourTags": [
+      "execution",
+      "exploit-weakness",
+      "melee"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "fighter"
+    ],
+    "damage": "d10 phy",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-bloodletter",
+    "name": "Bloodletter",
+    "tier": 2,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Spend a Hope after a successful attack to inflict Bleeding.",
+    "behaviourTags": [
+      "bleeding",
+      "melee",
+      "hope-management"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "fighter"
+    ],
+    "damage": "d8+3 phy",
+    "trait": "Finesse",
+    "range": "Melee",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-agony-whip",
+    "name": "Agony Whip",
+    "tier": 2,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "When you successfully attack a Bleeding adversary, add 1d6 damage.",
+    "behaviourTags": [
+      "bleeding",
+      "damage-boost"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "fighter"
+    ],
+    "damage": "d8+3 phy",
+    "trait": "Finesse",
+    "range": "Very Close",
+    "burden": "One-handed"
+  },
+  {
+    "id": "weapon-zergit-executioner-s-axe",
+    "name": "Executioner's Axe",
+    "tier": 3,
+    "kind": "weapon",
+    "c": 0,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Add 1d10 damage against adversaries with at least half their HP marked.",
+    "behaviourTags": [
+      "execution",
+      "damage-boost",
+      "heavy-strike"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "fighter"
+    ],
+    "damage": "d12+5 phy",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "Two-handed"
+  },
+  {
+    "id": "weapon-zergit-sanguine-reaper",
+    "name": "Sanguine Reaper",
+    "tier": 4,
+    "kind": "weapon",
+    "c": 1,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Once per short rest, when you defeat an adversary, clear 1 HP.",
+    "behaviourTags": [
+      "execution",
+      "life-drain",
+      "heal-self"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "occultist"
+    ],
+    "damage": "d10+9 mag",
+    "trait": "Strength",
+    "range": "Melee",
+    "burden": "Two-handed"
+  },
+  {
+    "id": "item-zergit-ring-of-agony",
+    "name": "Ring of Agony",
+    "tier": 2,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Once per short rest, when you inflict Bleeding, gain 1 Hope.",
+    "behaviourTags": [
+      "bleeding",
+      "hope-management"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "occultist"
+    ]
+  },
+  {
+    "id": "item-zergit-executioner-s-grasp",
+    "name": "Executioner's Grasp",
+    "tier": 3,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Once per short rest, add 2d6 damage to a successful attack against a Vulnerable adversary.",
+    "behaviourTags": [
+      "execution",
+      "exploit-weakness",
+      "damage-boost"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "bruiser"
+    ]
+  },
+  {
+    "id": "item-zergit-pendant-of-the-blood-feast",
+    "name": "Pendant of the Blood Feast",
+    "tier": 3,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Once per short rest, when you defeat a Bleeding adversary, clear 2 Stress.",
+    "behaviourTags": [
+      "bleeding",
+      "execution",
+      "recovery",
+      "stress"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "occultist"
+    ]
+  },
+  {
+    "id": "item-zergit-crown-of-the-tormentor",
+    "name": "Crown of the Tormentor",
+    "tier": 4,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Once per long rest, when an adversary within Close range takes Severe damage from your attack, force it to mark 1 additional HP.",
+    "behaviourTags": [
+      "execution",
+      "heavy-strike",
+      "damage-boost"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "occultist"
+    ]
+  },
+  {
+    "id": "consumable-zergit-serrating-oil",
+    "name": "Serrating Oil",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Your next successful weapon attack inflicts Bleeding.",
+    "behaviourTags": [
+      "bleeding",
+      "weapon-mastery"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "fighter"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-vial-of-agony",
+    "name": "Vial of Agony",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Your next successful attack forces the target to mark 2 Stress.",
+    "behaviourTags": [
+      "execution",
+      "stress",
+      "weaken-enemy"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "bruiser"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-bloodlust-elixir",
+    "name": "Bloodlust Elixir",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Add 1d6 damage to your successful attacks until the end of the scene.",
+    "behaviourTags": [
+      "aggression",
+      "damage-boost"
+    ],
+    "archetypeTags": [
+      "bruiser"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-vampiric-coating",
+    "name": "Vampiric Coating",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Clear 1 HP the next time you defeat an adversary during this scene.",
+    "behaviourTags": [
+      "life-drain",
+      "execution",
+      "heal-self"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "occultist"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-essence-of-torment",
+    "name": "Essence of Torment",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Your next successful attack makes its target temporarily Vulnerable and Bleeding.",
+    "behaviourTags": [
+      "bleeding",
+      "weaken-enemy"
+    ],
+    "archetypeTags": [
+      "assassin",
+      "occultist"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-distilled-cruelty",
+    "name": "Distilled Cruelty",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Sadistic",
+    "effect": "Double the damage total of your next successful weapon attack this scene, after rolling damage normally.",
+    "behaviourTags": [
+      "execution",
+      "damage-boost"
+    ],
+    "archetypeTags": [
+      "bruiser",
+      "occultist"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-sterile-bandage",
+    "name": "Sterile Bandage",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 1 HP. Cannot be used during combat.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-self",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "HP recovery"
+  },
+  {
+    "id": "consumable-zergit-medical-gel",
+    "name": "Medical Gel",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 1 HP.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-self",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "HP recovery"
+  },
+  {
+    "id": "consumable-zergit-trauma-dressing",
+    "name": "Trauma Dressing",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 2 HP.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-self",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "HP recovery"
+  },
+  {
+    "id": "consumable-zergit-regenerative-injection",
+    "name": "Regenerative Injection",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 3 HP.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-self",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "HP recovery"
+  },
+  {
+    "id": "consumable-zergit-nanite-regeneration-serum",
+    "name": "Nanite Regeneration Serum",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear all marked HP.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-self",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "HP recovery"
+  },
+  {
+    "id": "consumable-zergit-calming-tablets",
+    "name": "Calming Tablets",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 1 Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "stress",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Stress recovery"
+  },
+  {
+    "id": "consumable-zergit-adrenal-stabilizer",
+    "name": "Adrenal Stabilizer",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 2 Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "stress",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Stress recovery"
+  },
+  {
+    "id": "consumable-zergit-neural-relaxant",
+    "name": "Neural Relaxant",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear 3 Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "stress",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Stress recovery"
+  },
+  {
+    "id": "consumable-zergit-mental-reset-serum",
+    "name": "Mental Reset Serum",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Clear all marked Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "stress",
+      "recovery"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Stress recovery"
+  },
+  {
+    "id": "consumable-zergit-antiseptic-spray",
+    "name": "Antiseptic Spray",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Remove Bleeding.",
+    "behaviourTags": [
+      "medical-treatment",
+      "cleanse",
+      "bleeding"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Condition removal"
+  },
+  {
+    "id": "consumable-zergit-basic-antidote",
+    "name": "Basic Antidote",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Remove one ordinary poison effect, unless its rules require a specific antidote.",
+    "behaviourTags": [
+      "medical-treatment",
+      "cleanse",
+      "poison"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Condition removal"
+  },
+  {
+    "id": "consumable-zergit-burn-treatment-gel",
+    "name": "Burn Treatment Gel",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Remove an ongoing burning effect.",
+    "behaviourTags": [
+      "medical-treatment",
+      "cleanse",
+      "fire"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Condition removal"
+  },
+  {
+    "id": "consumable-zergit-muscle-restorative",
+    "name": "Muscle Restorative",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Remove one temporary physical restraint caused by paralysis, muscle weakness or a similar effect.",
+    "behaviourTags": [
+      "medical-treatment",
+      "cleanse",
+      "restrain"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Condition removal"
+  },
+  {
+    "id": "consumable-zergit-universal-antidote",
+    "name": "Universal Antidote",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Remove all ordinary poison effects and clear 1 Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "cleanse",
+      "poison",
+      "stress"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Condition removal"
+  },
+  {
+    "id": "consumable-zergit-purification-serum",
+    "name": "Purification Serum",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Remove all temporary harmful conditions except those explicitly requiring specialized treatment.",
+    "behaviourTags": [
+      "medical-treatment",
+      "cleanse",
+      "condition-resistance"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Condition removal"
+  },
+  {
+    "id": "item-zergit-field-medic-pouch",
+    "name": "Field Medic Pouch",
+    "tier": 1,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Gain +1 to action rolls made to diagnose injuries or provide first aid.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-ally"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "medicalGroup": "Medical equipment"
+  },
+  {
+    "id": "item-zergit-zergit-bio-scanner",
+    "name": "ZERGIT Bio-Scanner",
+    "tier": 2,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Examine a willing creature within Melee range to identify its injuries, active poisons and physical conditions.",
+    "behaviourTags": [
+      "medical-treatment",
+      "observe",
+      "investigate"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "medicalGroup": "Medical equipment"
+  },
+  {
+    "id": "item-zergit-advanced-trauma-kit",
+    "name": "Advanced Trauma Kit",
+    "tier": 3,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Once per long rest, clear 2 HP on yourself or a willing ally within Melee range.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-self",
+      "heal-ally"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "medicalGroup": "Medical equipment"
+  },
+  {
+    "id": "item-zergit-portable-med-drone",
+    "name": "Portable Med-Drone",
+    "tier": 4,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Once per long rest, a willing target within Close range clears 3 HP, 2 Stress and one temporary harmful condition of their choice. The drone cannot attack.",
+    "behaviourTags": [
+      "medical-treatment",
+      "heal-ally",
+      "cleanse",
+      "stress"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "medicalGroup": "Medical equipment"
+  },
+  {
+    "id": "consumable-zergit-emergency-clotting-agent",
+    "name": "Emergency Clotting Agent",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "When you mark your second-to-last HP, consume this item to remove Bleeding and clear 1 Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "emergency-treatment",
+      "bleeding",
+      "stress"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Emergency medical items"
+  },
+  {
+    "id": "consumable-zergit-emergency-adrenaline",
+    "name": "Emergency Adrenaline",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "When all your Stress is marked, consume this item to immediately clear 2 Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "emergency-treatment",
+      "stress"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Emergency medical items"
+  },
+  {
+    "id": "consumable-zergit-life-support-injector",
+    "name": "Life-Support Injector",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "When you would make a death move, consume this item to instead clear 1 HP and remain conscious.",
+    "behaviourTags": [
+      "medical-treatment",
+      "emergency-treatment",
+      "near-death",
+      "heal-self"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Emergency medical items"
+  },
+  {
+    "id": "consumable-zergit-phoenix-protocol",
+    "name": "Phoenix Protocol",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "When you would make a death move, consume this item to instead clear 3 HP and all marked Stress.",
+    "behaviourTags": [
+      "medical-treatment",
+      "emergency-treatment",
+      "near-death",
+      "heal-self",
+      "stress"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Emergency medical items"
+  },
+  {
+    "id": "consumable-zergit-zergit-resuscitation-kit",
+    "name": "ZERGIT Resuscitation Kit",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Medical",
+    "effect": "Restore a creature that died within the current scene to life with 1 unmarked HP. Cannot restore destroyed bodies or creatures that died as a consequence of a voluntary Blaze of Glory death move. Requires DM adjudication.",
+    "behaviourTags": [
+      "medical-treatment",
+      "emergency-treatment",
+      "near-death",
+      "heal-ally"
+    ],
+    "archetypeTags": [
+      "medic"
+    ],
+    "consumableGroup": "Recovery",
+    "medicalGroup": "Emergency medical items"
+  },
+  {
+    "id": "item-zergit-survivor-s-belt",
+    "name": "Survivor's Belt",
+    "tier": 1,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Gain +1 to action rolls made to resist physical exhaustion or harsh environmental conditions.",
+    "behaviourTags": [
+      "endurance",
+      "condition-resistance"
+    ],
+    "archetypeTags": [
+      "survivor"
+    ]
+  },
+  {
+    "id": "item-zergit-ironhide-bracers",
+    "name": "Ironhide Bracers",
+    "tier": 2,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Once per short rest, reduce incoming physical damage by 1d6 before determining its severity.",
+    "behaviourTags": [
+      "endure-damage",
+      "block"
+    ],
+    "archetypeTags": [
+      "tank",
+      "survivor"
+    ]
+  },
+  {
+    "id": "item-zergit-heart-of-stone",
+    "name": "Heart of Stone",
+    "tier": 3,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Increase your maximum HP by 1 while equipped.",
+    "behaviourTags": [
+      "endurance",
+      "endure-damage"
+    ],
+    "archetypeTags": [
+      "tank",
+      "survivor"
+    ]
+  },
+  {
+    "id": "item-zergit-the-unyielding-heart",
+    "name": "The Unyielding Heart",
+    "tier": 4,
+    "kind": "item",
+    "c": 4,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Increase your maximum HP and Stress by 1 while equipped. Once per long rest, reduce Severe damage to Major damage without marking an Armor Slot.",
+    "behaviourTags": [
+      "endurance",
+      "endure-damage",
+      "stress"
+    ],
+    "archetypeTags": [
+      "tank",
+      "survivor"
+    ]
+  },
+  {
+    "id": "consumable-zergit-endurance-ration",
+    "name": "Endurance Ration",
+    "tier": 1,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Gain advantage on your next action roll to resist physical exhaustion.",
+    "behaviourTags": [
+      "endurance"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "tank"
+    ],
+    "consumableGroup": "Food & miscellaneous"
+  },
+  {
+    "id": "consumable-zergit-ironblood-tonic",
+    "name": "Ironblood Tonic",
+    "tier": 2,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Gain +2 to your Major and Severe thresholds until the end of the scene.",
+    "behaviourTags": [
+      "endurance",
+      "endure-damage"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "tank"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-stonehide-elixir",
+    "name": "Stonehide Elixir",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Gain +5 to your Major and Severe thresholds until the end of the scene.",
+    "behaviourTags": [
+      "endurance",
+      "endure-damage"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "tank"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-last-stand-serum",
+    "name": "Last Stand Serum",
+    "tier": 3,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Until the end of the scene, the first time you suffer Severe damage, clear 2 Stress.",
+    "behaviourTags": [
+      "endurance",
+      "recovery",
+      "stress"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "tank"
+    ],
+    "consumableGroup": "Recovery"
+  },
+  {
+    "id": "consumable-zergit-titan-s-draught",
+    "name": "Titan's Draught",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "Once during the current scene, when you would mark HP from incoming damage, mark one fewer HP, to a minimum of zero.",
+    "behaviourTags": [
+      "endure-damage",
+      "endurance"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "tank"
+    ],
+    "consumableGroup": "Combat"
+  },
+  {
+    "id": "consumable-zergit-undying-resolve",
+    "name": "Undying Resolve",
+    "tier": 4,
+    "kind": "consumable",
+    "c": 5,
+    "homebrew": true,
+    "origin": "Endurance",
+    "effect": "For the remainder of the scene, gain advantage on reaction rolls and immunity to Bleeding.",
+    "behaviourTags": [
+      "endurance",
+      "condition-resistance",
+      "bleeding"
+    ],
+    "archetypeTags": [
+      "survivor",
+      "tank"
+    ],
+    "consumableGroup": "Combat"
+  }
+]
