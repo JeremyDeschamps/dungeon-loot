@@ -51,12 +51,20 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, level-weighted slot rules, automatic Domain Affinity and permanent-benefit claim rules |
 | [ability-discovery-tags.json](data/ability-discovery-tags.json) | Canonical behaviour and archetype tags, definitions and search aliases |
 | [ability-discovery.json](data/ability-discovery.json) | Discovery classifications and triggers for all 92 abilities |
+| [spell-discovery.json](data/spell-discovery.json) | Discovery classifications and triggers for all 138 spells |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v3.1.2 — Spell Discovery metadata (data-only)
+
+- Classified all 138 spells with individual discovery triggers, difficulty, acquisition type and shared behaviour/archetype tags; 230 discoveries in total.
+- Expanded the existing canonical registry to 128 behaviour tags and 22 archetypes. Preserved original ability tag IDs and classifications. Added broader search groups such as Crowd Control.
+- Physical behaviour can inspire magical discoveries, such as grappling leading to Shadowbind. No automatic learning or changes to existing Mana, mastery or loadout rules.
+- Data-only release; standalone terminal remains v3.1 until the Discovery interface is approved.
 
 ### v3.1.1 — Ability Discovery metadata (data-only)
 

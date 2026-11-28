@@ -1,0 +1,3344 @@
+{
+  "schemaVersion": 1,
+  "status": "v3.1.2 — approved spell discovery metadata; interface not yet implemented",
+  "baseCommit": "68a43089eb80ed50e15f37e490e3a4bf1424bcd1",
+  "tagRegistry": "ability-discovery-tags.json",
+  "catalogCount": 138,
+  "classifiedCount": 138,
+  "notes": [
+    "Discovery triggers are proposed campaign homebrew, not original Daggerheart acquisition rules. Original spell effects are linked rather than reproduced.",
+    "Natural discoveries may arise from mundane actions; previous spellcasting or a particular class is not universally required. Specialized discoveries involve focused practice or a significant magical encounter. Reward-only entries are reserved for extraordinary explicit rewards, including quests and loot.",
+    "Difficulty describes narrative significance, not an action count, DC or new learning gate. The DM approves any discovery; no automatic grants, spell mastery XP, Mana or other rule changes.",
+    "High-level natural and specialized discoveries require proportionate accomplishments; existing spell acquisition and casting rules remain unchanged. Grimoire members are independently classified as in the current spell catalog."
+  ],
+  "entries": [
+    {
+      "spellId": "arcana-rune-ward",
+      "name": "Rune Ward",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "protect-ally",
+        "block",
+        "bonding",
+        "craft",
+        "warding"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Give a personally meaningful keepsake a protective purpose and use it to safeguard someone during genuine danger.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-unleash-chaos",
+      "name": "Unleash Chaos",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "heavy-strike",
+        "aggression",
+        "stress",
+        "risk-taking",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "mage",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Channel an uncontrolled surge of energy during a consequential struggle and direct it toward a threatening opponent.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-wall-walk",
+      "name": "Wall Walk",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "acrobatic",
+        "agility",
+        "mobility",
+        "climbing",
+        "exploration",
+        "escape"
+      ],
+      "archetypeTags": [
+        "scout",
+        "infiltrator",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly overcome dangerous vertical surfaces through inventive climbing or movement; awaken a magical extension of that technique.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-cinder-grasp",
+      "name": "Cinder Grasp",
+      "domain": "Arcana",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "melee",
+        "heavy-strike",
+        "fire",
+        "single-target",
+        "improvise"
+      ],
+      "archetypeTags": [
+        "mage",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Repeatedly use heat or flame to enhance close-range attacks, or improvise a decisive burning attack in combat.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-floating-eye",
+      "name": "Floating Eye",
+      "domain": "Arcana",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "observe",
+        "awareness",
+        "scouting",
+        "exploration",
+        "investigate",
+        "planning"
+      ],
+      "archetypeTags": [
+        "scout",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly gather useful intelligence from inaccessible or dangerous locations using creative observation or remote tools.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-counterspell",
+      "name": "Counterspell",
+      "domain": "Arcana",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "counter-magic",
+        "disable",
+        "anticipation",
+        "observe",
+        "spellcasting",
+        "protect-ally"
+      ],
+      "archetypeTags": [
+        "mage",
+        "guardian",
+        "scholar"
+      ],
+      "discoveryTrigger": "Study an enemy's magic and successfully disrupt a consequential casting or magical effect before it harms the party.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-flight",
+      "name": "Flight",
+      "domain": "Arcana",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "flight",
+        "acrobatic",
+        "mobility",
+        "escape",
+        "exploration",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "scout",
+        "mage",
+        "skirmisher"
+      ],
+      "discoveryTrigger": "Complete a meaningful aerial movement challenge or learn to control a magical force that can support the crawler in midair.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-blink-out",
+      "name": "Blink Out",
+      "domain": "Arcana",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "teleportation",
+        "escape",
+        "dodge",
+        "mobility",
+        "protect-ally",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "infiltrator",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly escape closing threats by finding sudden routes to safety, ideally bringing an endangered companion along.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-preservation-blast",
+      "name": "Preservation Blast",
+      "domain": "Arcana",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "knockback",
+        "forced-movement",
+        "multi-target",
+        "protect-ally",
+        "battlefield-control",
+        "strength"
+      ],
+      "archetypeTags": [
+        "controller",
+        "guardian",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Drive several enemies away when surrounded, creating enough space for the party to survive or reposition.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-chain-lightning",
+      "name": "Chain Lightning",
+      "domain": "Arcana",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "lightning",
+        "multi-target",
+        "coordination",
+        "spellcasting",
+        "precision",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Master a hazardous electrical phenomenon and demonstrate a technique that exploits connections between multiple targets.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-premonition",
+      "name": "Premonition",
+      "domain": "Arcana",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "anticipation",
+        "planning",
+        "awareness",
+        "adaptation",
+        "comeback",
+        "time-manipulation"
+      ],
+      "archetypeTags": [
+        "tactician",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Accurately anticipate a major consequence and prevent a disastrous course of action, or complete a trial of prophetic magic.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-rift-walker",
+      "name": "Rift Walker",
+      "domain": "Arcana",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "teleportation",
+        "exploration",
+        "planning",
+        "escape",
+        "positioning",
+        "warding"
+      ],
+      "archetypeTags": [
+        "scout",
+        "mage",
+        "specialist"
+      ],
+      "discoveryTrigger": "Develop a dependable marked retreat point across dangerous territory and learn to anchor a magical return route through a significant trial.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-telekinesis",
+      "name": "Telekinesis",
+      "domain": "Arcana",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "forced-movement",
+        "grapple",
+        "knockback",
+        "strength",
+        "improvise",
+        "battlefield-control"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "specialist"
+      ],
+      "discoveryTrigger": "Repeatedly manipulate heavy objects or enemy positions to solve encounters, then demonstrate exceptional control over a supernatural force at a distance.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-cloaking-blast",
+      "name": "Cloaking Blast",
+      "domain": "Arcana",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "spellcasting",
+        "stealth",
+        "darkness",
+        "ambush",
+        "positioning",
+        "escape"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "mage",
+        "assassin"
+      ],
+      "discoveryTrigger": "Combine effective magical attacks with concealment and repeatedly vanish from enemy attention before they can retaliate.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-arcane-reflection",
+      "name": "Arcane Reflection",
+      "domain": "Arcana",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "counter-magic",
+        "redirect",
+        "block",
+        "counterattack",
+        "endure-damage",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "mage",
+        "tank"
+      ],
+      "discoveryTrigger": "Survive a formidable hostile magical attack and discover a way to return its force to its source through a major magical trial.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-confusing-aura",
+      "name": "Confusing Aura",
+      "domain": "Arcana",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "illusion",
+        "dodge",
+        "deceive",
+        "positioning",
+        "adaptation",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "mage",
+        "skirmisher"
+      ],
+      "discoveryTrigger": "Use feints or false images to make a powerful enemy repeatedly strike the wrong position, mastering the magical principle behind the deception.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-earthquake",
+      "name": "Earthquake",
+      "domain": "Arcana",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "terrain-manipulation",
+        "strength",
+        "multi-target",
+        "battlefield-control",
+        "exploit-weakness",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Turn the terrain of a major encounter against a powerful enemy, then master a dangerous earth-aligned phenomenon.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-sensory-projection",
+      "name": "Sensory Projection",
+      "domain": "Arcana",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "scouting",
+        "observe",
+        "investigate",
+        "exploration",
+        "divination",
+        "planning"
+      ],
+      "archetypeTags": [
+        "scout",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Solve a major intelligence problem by reconstructing distant events or exploring through supernatural perception; complete a dedicated remote-sensing trial.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-adjust-reality",
+      "name": "Adjust Reality",
+      "domain": "Arcana",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "time-manipulation",
+        "comeback",
+        "adaptation",
+        "risk-taking",
+        "magical-exposure",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "mage",
+        "scholar",
+        "specialist"
+      ],
+      "discoveryTrigger": "Award through a major reality-altering quest or high-rarity spell reward; ordinary lucky rolls or retries do not qualify.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "arcana-falling-sky",
+      "name": "Falling Sky",
+      "domain": "Arcana",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "multi-target",
+        "ranged-attack",
+        "stress",
+        "aggression",
+        "magical-exposure",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Reserve for an extraordinary arcane catastrophe, capstone quest or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "spellId": "codex-arcane-barrage",
+      "name": "Arcane Barrage",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "ranged-attack",
+        "single-target",
+        "precision",
+        "aggression",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "mage",
+        "fighter"
+      ],
+      "discoveryTrigger": "Repeatedly concentrate multiple ranged strikes or projectiles on a dangerous foe with deliberate resource expenditure.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "spellId": "codex-ice-spike",
+      "name": "Ice Spike",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "ice",
+        "ranged-attack",
+        "terrain-manipulation",
+        "improvise",
+        "precision"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Use ice or an improvised pointed obstruction to overcome a meaningful obstacle or threaten an enemy.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "spellId": "codex-magic-hand",
+      "name": "Magic Hand",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "spontaneous",
+      "behaviourTags": [
+        "improvise",
+        "strength",
+        "assist-ally",
+        "precision",
+        "forced-movement"
+      ],
+      "archetypeTags": [
+        "mage",
+        "specialist"
+      ],
+      "discoveryTrigger": "Solve a consequential problem by creatively extending reach with a tool or manipulating an object otherwise out of reach.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "spellId": "codex-mysterious-mist",
+      "name": "Mysterious Mist",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "concealment",
+        "stealth",
+        "escape",
+        "battlefield-control",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Use smoke, fog or improvised visual cover to hide movement and protect a retreat during genuine danger.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "spellId": "codex-power-push",
+      "name": "Power Push",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "knockback",
+        "forced-movement",
+        "heavy-strike",
+        "strength",
+        "melee",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "bruiser",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly shove, launch or drive adversaries away with physical force to create meaningful tactical openings.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "spellId": "codex-slumber",
+      "name": "Slumber",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "disable",
+        "restrain",
+        "deescalate",
+        "single-target",
+        "precision"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "specialist"
+      ],
+      "discoveryTrigger": "Repeatedly end a threat without lethal force by subduing or incapacitating opponents, or use sleep-inducing magic in a meaningful encounter.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "spellId": "codex-tava-s-armor",
+      "name": "Tava’s Armor",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "armor",
+        "protect-ally",
+        "block",
+        "craft",
+        "warding",
+        "assist-ally"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Improve or reinforce another crawler's protection in a practical way that helps them withstand a real threat.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "spellId": "codex-telepathy",
+      "name": "Telepathy",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "communication",
+        "coordination",
+        "teamwork",
+        "bonding",
+        "mental-link",
+        "stealth"
+      ],
+      "archetypeTags": [
+        "support",
+        "tactician",
+        "mage"
+      ],
+      "discoveryTrigger": "Develop reliable silent communication with an ally during dangerous situations, or establish a meaningful psychic connection.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "spellId": "codex-wild-flame",
+      "name": "Wild Flame",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "fire",
+        "melee",
+        "multi-target",
+        "aggression",
+        "heavy-strike",
+        "stress"
+      ],
+      "archetypeTags": [
+        "mage",
+        "bruiser",
+        "controller"
+      ],
+      "discoveryTrigger": "Use flame creatively against several nearby enemies under genuine pressure.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "spellId": "codex-adjust-appearance",
+      "name": "Adjust Appearance",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "disguise",
+        "deceive",
+        "infiltration",
+        "stealth",
+        "social",
+        "adaptation"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "trickster",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly assume convincing alternate appearances to evade recognition in consequential situations.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "spellId": "codex-arcane-door",
+      "name": "Arcane Door",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "teleportation",
+        "escape",
+        "exploration",
+        "positioning",
+        "improvise",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "scout",
+        "mage",
+        "infiltrator"
+      ],
+      "discoveryTrigger": "Discover a magical shortcut while solving an otherwise difficult traversal or escape problem.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "spellId": "codex-illusion",
+      "name": "Illusion",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "illusion",
+        "deceive",
+        "performance",
+        "improvise",
+        "stealth",
+        "provoke"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "mage",
+        "infiltrator"
+      ],
+      "discoveryTrigger": "Construct a convincing decoy or false image that changes the outcome of an encounter.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "spellId": "codex-parallela",
+      "name": "Parallela",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "multi-target",
+        "assist-ally",
+        "coordination",
+        "teamwork",
+        "weapon-mastery",
+        "precision"
+      ],
+      "archetypeTags": [
+        "support",
+        "mage",
+        "fighter"
+      ],
+      "discoveryTrigger": "Help a companion extend a successful attack to another target through a genuinely effective coordinated technique.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "spellId": "codex-reveal",
+      "name": "Reveal",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "observe",
+        "awareness",
+        "investigate",
+        "counter-magic",
+        "scouting",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "scout",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly uncover hidden threats, concealed objects or supernatural deception by careful investigation.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "spellId": "codex-runic-lock",
+      "name": "Runic Lock",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "warding",
+        "craft",
+        "planning",
+        "protect-ally",
+        "battlefield-control",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "specialist",
+        "mage"
+      ],
+      "discoveryTrigger": "Devise a reliable way to secure a valuable container or entryway against unauthorized access under meaningful stakes.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "spellId": "codex-fireball",
+      "name": "Fireball",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "fire",
+        "multi-target",
+        "ranged-attack",
+        "battlefield-control",
+        "precision",
+        "aggression"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Use an explosive or area-spanning fire effect to deal with clustered enemies in a consequential encounter.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Norai"
+    },
+    {
+      "spellId": "codex-levitation",
+      "name": "Levitation",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "forced-movement",
+        "flight",
+        "strength",
+        "mobility",
+        "battlefield-control",
+        "improvise"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller",
+        "specialist"
+      ],
+      "discoveryTrigger": "Repeatedly lift or reposition creatures or heavy objects to overcome obstacles or control enemy positions.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "spellId": "codex-mystic-tether",
+      "name": "Mystic Tether",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "grapple",
+        "restrain",
+        "forced-movement",
+        "disable",
+        "battlefield-control",
+        "ranged-attack"
+      ],
+      "archetypeTags": [
+        "controller",
+        "hunter",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly immobilize dangerous moving targets using ropes, holds, traps or equivalent techniques, especially when preventing escape or flight.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Norai"
+    },
+    {
+      "spellId": "codex-recant",
+      "name": "Recant",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "memory-manipulation",
+        "deceive",
+        "communication",
+        "social",
+        "mental-link",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "mage",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Recover from a serious social mistake through a consequential illusion or memory-related magical encounter; learn the principle through deliberate study.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "spellId": "codex-rune-circle",
+      "name": "Rune Circle",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "warding",
+        "knockback",
+        "protect-ally",
+        "multi-target",
+        "battlefield-control",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Defend a contested position by using a marked perimeter, traps or sweeping pushes to repel encroaching enemies.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "spellId": "codex-arcane-deflection",
+      "name": "Arcane Deflection",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "block",
+        "protect-ally",
+        "intercept",
+        "counterattack",
+        "warding",
+        "anticipation"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "mage",
+        "support"
+      ],
+      "discoveryTrigger": "Stop a devastating attack aimed at yourself or a companion through a decisive defensive intervention or dedicated warding trial.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "spellId": "codex-create-construct",
+      "name": "Create Construct",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "craft",
+        "repair",
+        "improvise",
+        "summoning",
+        "assist-ally",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "specialist",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Construct a useful improvised machine or helper that solves a consequential task, then experiment with animation magic.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Exota"
+    },
+    {
+      "spellId": "codex-repudiate",
+      "name": "Repudiate",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "counter-magic",
+        "disable",
+        "anticipation",
+        "protect-ally",
+        "study",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "mage",
+        "scholar",
+        "guardian"
+      ],
+      "discoveryTrigger": "Identify an ongoing supernatural effect and deliberately interrupt it before its consequences take hold.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Exota"
+    },
+    {
+      "spellId": "codex-time-lock",
+      "name": "Time Lock",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "time-manipulation",
+        "restrain",
+        "warding",
+        "planning",
+        "battlefield-control",
+        "study"
+      ],
+      "archetypeTags": [
+        "controller",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Solve a major challenge by holding a crucial object in place against outside interference, then master stasis magic through a focused trial.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "spellId": "codex-wall-of-flame",
+      "name": "Wall of Flame",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "fire",
+        "barrier",
+        "battlefield-control",
+        "positioning",
+        "protect-ally",
+        "multi-target"
+      ],
+      "archetypeTags": [
+        "controller",
+        "guardian",
+        "mage"
+      ],
+      "discoveryTrigger": "Create or exploit a hazardous boundary that forces enemies to choose a route, protecting allies or dividing the encounter.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "spellId": "codex-manifest-wall",
+      "name": "Manifest Wall",
+      "domain": "Codex",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "barrier",
+        "craft",
+        "terrain-manipulation",
+        "battlefield-control",
+        "protect-ally",
+        "forced-movement"
+      ],
+      "archetypeTags": [
+        "controller",
+        "guardian",
+        "mage"
+      ],
+      "discoveryTrigger": "Build or improvise a decisive barricade that separates enemies, redirects movement or protects the party in a difficult encounter.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "codex-teleport",
+      "name": "Teleport",
+      "domain": "Codex",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "teleportation",
+        "exploration",
+        "escape",
+        "planning",
+        "assist-ally",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "mage",
+        "scout",
+        "support"
+      ],
+      "discoveryTrigger": "Complete a significant navigation or portal challenge, establishing a reliable magical route for transporting the group to a familiar destination.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "codex-banish",
+      "name": "Banish",
+      "domain": "Codex",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "disable",
+        "battlefield-control",
+        "single-target",
+        "counter-magic",
+        "magical-exposure",
+        "determination"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "occultist"
+      ],
+      "discoveryTrigger": "Remove an otherwise unmanageable supernatural foe from a major encounter through a seal, expulsion ritual or dimensional trial.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "codex-sigil-of-retribution",
+      "name": "Sigil of Retribution",
+      "domain": "Codex",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "counterattack",
+        "protect-ally",
+        "endure-damage",
+        "single-target",
+        "warding",
+        "determination"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "fighter",
+        "mage"
+      ],
+      "discoveryTrigger": "Focus on a foe that repeatedly harms companions and convert the party's accumulated adversity into a decisive retaliation.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "codex-pass-through",
+      "name": "Pass Through",
+      "domain": "Codex",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "escape",
+        "infiltration",
+        "exploration",
+        "mobility",
+        "teamwork",
+        "phasing"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "scout",
+        "mage"
+      ],
+      "discoveryTrigger": "Overcome a seemingly impassable barrier with the group through an extraordinary traversal or phasing-magic trial.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Homet"
+    },
+    {
+      "spellId": "codex-plane-gate",
+      "name": "Plane Gate",
+      "domain": "Codex",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "teleportation",
+        "exploration",
+        "magical-exposure",
+        "study",
+        "domain-affinity",
+        "planning"
+      ],
+      "archetypeTags": [
+        "mage",
+        "scholar",
+        "specialist"
+      ],
+      "discoveryTrigger": "Award through a major interplanar expedition, portal mastery quest or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Homet"
+    },
+    {
+      "spellId": "codex-memory-delve",
+      "name": "Memory Delve",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "memory-manipulation",
+        "investigate",
+        "observe",
+        "mental-link",
+        "empathy",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "scholar",
+        "mage",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Resolve a major mystery involving concealed memories, or successfully complete a psychic investigation trial.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vyola"
+    },
+    {
+      "spellId": "codex-safe-haven",
+      "name": "Safe Haven",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "barrier",
+        "protect-ally",
+        "rest",
+        "planning",
+        "craft",
+        "resource-management"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Establish an exceptional refuge that protects the group through a dangerous expedition, then master a magical sanctuary ritual.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "codex-shared-clarity",
+      "name": "Shared Clarity",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "stress",
+        "teamwork",
+        "bonding",
+        "empathy",
+        "comfort-ally",
+        "mental-link"
+      ],
+      "archetypeTags": [
+        "support",
+        "medic",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly help companions carry emotional strain through meaningful mutual trust and shared responsibility.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vyola"
+    },
+    {
+      "spellId": "codex-disintegration-wave",
+      "name": "Disintegration Wave",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "multi-target",
+        "finisher",
+        "aggression",
+        "counter-magic",
+        "magical-exposure",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Award only through a capstone destruction trial, extraordinary quest reward or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "codex-eternal-enervation",
+      "name": "Eternal Enervation",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "exploit-weakness",
+        "precision",
+        "disable",
+        "single-target",
+        "domain-affinity",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "occultist"
+      ],
+      "discoveryTrigger": "Award through a major curse-breaking or curse-mastery quest, or a high-rarity spell reward; ordinary debuffs are insufficient.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ronin"
+    },
+    {
+      "spellId": "codex-transform",
+      "name": "Transform",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "transformation",
+        "disguise",
+        "stealth",
+        "adaptation",
+        "escape",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "infiltrator",
+        "mage"
+      ],
+      "discoveryTrigger": "Complete an exceptional shape-altering trial or a major infiltration that hinges on becoming indistinguishable from an object.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ronin"
+    },
+    {
+      "spellId": "codex-magic-immunity",
+      "name": "Magic Immunity",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "counter-magic",
+        "magical-defense",
+        "endure-damage",
+        "condition-resistance",
+        "domain-affinity",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "mage",
+        "tank"
+      ],
+      "discoveryTrigger": "Reserve for a defining trial against overwhelming magic or a high-rarity spell reward, not repeated minor spell damage.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Yarrow"
+    },
+    {
+      "spellId": "codex-timejammer",
+      "name": "Timejammer",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "time-manipulation",
+        "disable",
+        "battlefield-control",
+        "anticipation",
+        "domain-affinity",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "mage",
+        "controller",
+        "scholar"
+      ],
+      "discoveryTrigger": "Award through a time-altering capstone quest or extraordinary spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Yarrow"
+    },
+    {
+      "spellId": "codex-transcendent-union",
+      "name": "Transcendent Union",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "damage-sharing",
+        "bonding",
+        "teamwork",
+        "protect-ally",
+        "stress",
+        "heal-ally"
+      ],
+      "archetypeTags": [
+        "support",
+        "guardian",
+        "medic"
+      ],
+      "discoveryTrigger": "Award after a defining group sacrifice or a capstone unity ritual, or through a high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "spellId": "dread-blighting-strike",
+      "name": "Blighting Strike",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "ranged-attack",
+        "weaken-enemy",
+        "protect-ally",
+        "single-target",
+        "precision",
+        "fear"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly target threatening enemies in ways that reduce their ability to harm companions, rather than simply maximize damage.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-umbral-veil",
+      "name": "Umbral Veil",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "darkness",
+        "dodge",
+        "block",
+        "fear",
+        "stress",
+        "magical-defense"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "tank",
+        "mage"
+      ],
+      "discoveryTrigger": "Use darkness and composure under frightening conditions to avoid substantial incoming threats.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-voice-of-dread",
+      "name": "Voice of Dread",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "intimidate",
+        "fear",
+        "restrain",
+        "disable",
+        "communication",
+        "mental-link"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Intimidate a dangerous opponent so effectively that they hesitate or freeze, especially through a pattern of meaningful encounters.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-hideous-retribution",
+      "name": "Hideous Retribution",
+      "domain": "Dread",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "counterattack",
+        "protect-ally",
+        "intercept",
+        "stress",
+        "fear",
+        "single-target"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "guardian",
+        "mage"
+      ],
+      "discoveryTrigger": "Retaliate immediately and decisively when a companion is injured in a genuine encounter.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-siphon-essence",
+      "name": "Siphon Essence",
+      "domain": "Dread",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "life-drain",
+        "heal-self",
+        "recovery",
+        "aggression",
+        "fear",
+        "single-target"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "bruiser",
+        "mage"
+      ],
+      "discoveryTrigger": "Survive a dangerous encounter by studying or harnessing a supernatural exchange of vitality between attacker and victim.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-shared-trauma",
+      "name": "Shared Trauma",
+      "domain": "Dread",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "damage-sharing",
+        "heal-ally",
+        "risk-taking",
+        "empathy",
+        "teamwork",
+        "bonding"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "medic",
+        "support"
+      ],
+      "discoveryTrigger": "Voluntarily assume a meaningful burden to save a willing companion, then explore a magical means of transferring injury.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-terrify",
+      "name": "Terrify",
+      "domain": "Dread",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "intimidate",
+        "fear",
+        "forced-movement",
+        "disable",
+        "battlefield-control",
+        "provoke"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Repeatedly drive enemies back or break their resolve with threatening displays that affect the encounter.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-chains-of-affliction",
+      "name": "Chains of Affliction",
+      "domain": "Dread",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "weaken-enemy",
+        "protect-ally",
+        "single-target",
+        "disable",
+        "stress",
+        "battlefield-control"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "guardian"
+      ],
+      "discoveryTrigger": "Repeatedly suppress a dangerous opponent's offensive effectiveness so companions take less harm.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-horror",
+      "name": "Horror",
+      "domain": "Dread",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "summoning",
+        "fear",
+        "intimidate",
+        "stress",
+        "ranged-attack",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Confront or control a terrifying supernatural creature and learn to invoke a frightening manifestation against a threat.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-dire-strike",
+      "name": "Dire Strike",
+      "domain": "Dread",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "aggression",
+        "heavy-strike",
+        "fear",
+        "momentum",
+        "resource-management",
+        "weaken-enemy"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "fighter",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly land decisive attacks that break enemy morale or drain their advantage, turning pressure in the party's favour.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-spectral-mist",
+      "name": "Spectral Mist",
+      "domain": "Dread",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "phasing",
+        "concealment",
+        "escape",
+        "protect-ally",
+        "teamwork",
+        "magical-defense"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "infiltrator",
+        "guardian"
+      ],
+      "discoveryTrigger": "Guide companions through an otherwise impassable or lethal obstacle using a significant spectral-magic discovery.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-darkfire",
+      "name": "Darkfire",
+      "domain": "Dread",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "fire",
+        "fear",
+        "multi-target",
+        "aggression",
+        "spellcasting",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Master an unnatural flame during a dangerous magical trial and demonstrate control across several enemies.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-jump-scare",
+      "name": "Jump Scare",
+      "domain": "Dread",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "ambush",
+        "teleportation",
+        "charge",
+        "positioning",
+        "exploit-weakness",
+        "intimidate"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "assassin",
+        "skirmisher"
+      ],
+      "discoveryTrigger": "Repeatedly close distance unexpectedly after striking a foe, creating a moment of vulnerability through surprise.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-wall-of-hunger",
+      "name": "Wall of Hunger",
+      "domain": "Dread",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "barrier",
+        "battlefield-control",
+        "fear",
+        "stress",
+        "weaken-enemy",
+        "positioning"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Create a decisive boundary that exhausts or deters hostile creatures, then master a necrotic warding phenomenon.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-dark-army",
+      "name": "Dark Army",
+      "domain": "Dread",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "summoning",
+        "fear",
+        "counterattack",
+        "block",
+        "multi-target",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Award through a major fiend-binding quest, dangerous pact or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-eldritch-flesh",
+      "name": "Eldritch Flesh",
+      "domain": "Dread",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "transformation",
+        "endure-damage",
+        "stress",
+        "armor",
+        "condition-resistance",
+        "fear"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Survive an extraordinary supernatural transformation or trial in which mounting strain is turned into defensive resilience.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-damnation",
+      "name": "Damnation",
+      "domain": "Dread",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heavy-strike",
+        "finisher",
+        "fear",
+        "stress",
+        "multi-target",
+        "risk-taking"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "mage",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Award through a defining dread-aligned capstone trial or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "dread-avatar-of-terror",
+      "name": "Avatar of Terror",
+      "domain": "Dread",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "transformation",
+        "fear",
+        "intimidate",
+        "aggression",
+        "domain-affinity",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "bruiser",
+        "mage"
+      ],
+      "discoveryTrigger": "Reserve for a capstone encounter mastering a terrifying supernatural transformation or an exceptional spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "spellId": "grace-enrapture",
+      "name": "Enrapture",
+      "domain": "Grace",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "performance",
+        "persuade",
+        "communication",
+        "social",
+        "provoke",
+        "disable"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "trickster",
+        "controller"
+      ],
+      "discoveryTrigger": "Hold a dangerous creature's attention through a compelling performance or conversation long enough to create a meaningful opening.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-tell-no-lies",
+      "name": "Tell No Lies",
+      "domain": "Grace",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "investigate",
+        "persuade",
+        "communication",
+        "observe",
+        "empathy",
+        "mental-link"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly uncover important lies through careful questioning, insight or negotiation during high-stakes interactions.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-hypnotic-shimmer",
+      "name": "Hypnotic Shimmer",
+      "domain": "Grace",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "illusion",
+        "performance",
+        "multi-target",
+        "disable",
+        "battlefield-control",
+        "provoke"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Use visual distractions or a startling display to interrupt several threats at once, allowing companions to act.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-invisibility",
+      "name": "Invisibility",
+      "domain": "Grace",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "stealth",
+        "concealment",
+        "infiltration",
+        "escape",
+        "dodge",
+        "protect-ally"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "scout",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly pass unnoticed through genuine danger, or conceal a vulnerable companion through exceptional stealth.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-through-your-eyes",
+      "name": "Through Your Eyes",
+      "domain": "Grace",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "scouting",
+        "observe",
+        "awareness",
+        "mental-link",
+        "bonding",
+        "investigate"
+      ],
+      "archetypeTags": [
+        "scout",
+        "mage",
+        "scholar"
+      ],
+      "discoveryTrigger": "Develop a trusted observation partnership or complete a psychic trial that allows the crawler to perceive events from another viewpoint.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-thought-delver",
+      "name": "Thought Delver",
+      "domain": "Grace",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "mental-link",
+        "empathy",
+        "investigate",
+        "observe",
+        "social",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "scholar",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly uncover hidden motives through insight, then undertake a meaningful mind-reading experiment or psychic encounter.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-words-of-discord",
+      "name": "Words of Discord",
+      "domain": "Grace",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "deceive",
+        "provoke",
+        "redirect",
+        "communication",
+        "battlefield-control",
+        "persuade"
+      ],
+      "archetypeTags": [
+        "trickster",
+        "controller",
+        "diplomat"
+      ],
+      "discoveryTrigger": "Turn adversaries against one another using clever words or feints during a consequential confrontation.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-share-the-burden",
+      "name": "Share the Burden",
+      "domain": "Grace",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "stress",
+        "comfort-ally",
+        "empathy",
+        "bonding",
+        "risk-taking",
+        "teamwork"
+      ],
+      "archetypeTags": [
+        "support",
+        "medic",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly help an overwhelmed companion by taking on meaningful responsibilities or sharing their hardship at personal cost.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-astral-projection",
+      "name": "Astral Projection",
+      "domain": "Grace",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "scouting",
+        "exploration",
+        "mental-link",
+        "phasing",
+        "teleportation",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "scout",
+        "mage",
+        "scholar"
+      ],
+      "discoveryTrigger": "Complete a major out-of-body or spirit-world trial that solves a consequential remote mission.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-mass-enrapture",
+      "name": "Mass Enrapture",
+      "domain": "Grace",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "performance",
+        "multi-target",
+        "leadership",
+        "persuade",
+        "disable",
+        "battlefield-control"
+      ],
+      "archetypeTags": [
+        "diplomat",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Command the attention of a hostile crowd through an extraordinary performance, speech or deception that changes a major encounter.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-copycat",
+      "name": "Copycat",
+      "domain": "Grace",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "adaptation",
+        "observe",
+        "training",
+        "signature-technique",
+        "teamwork",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "specialist",
+        "trickster",
+        "mage"
+      ],
+      "discoveryTrigger": "Demonstrate extraordinary skill at reproducing several companions' distinctive techniques through sustained practice and a defining imitation trial.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "grace-encore",
+      "name": "Encore",
+      "domain": "Grace",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "coordination",
+        "teamwork",
+        "assist-ally",
+        "signature-technique",
+        "heavy-strike",
+        "momentum"
+      ],
+      "archetypeTags": [
+        "support",
+        "mage",
+        "fighter"
+      ],
+      "discoveryTrigger": "Award through a capstone partnership achievement or high-rarity spell reward, after demonstrating mastery of coordinated attacks.",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "spellId": "midnight-rain-of-blades",
+      "name": "Rain of Blades",
+      "domain": "Midnight",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "multi-target",
+        "ranged-attack",
+        "weapon-mastery",
+        "precision",
+        "exploit-weakness",
+        "ambush"
+      ],
+      "archetypeTags": [
+        "assassin",
+        "fighter",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly use a burst of thrown weapons or sweeping projectiles to threaten several enemies at once.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-uncanny-disguise",
+      "name": "Uncanny Disguise",
+      "domain": "Midnight",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "disguise",
+        "deceive",
+        "infiltration",
+        "social",
+        "stealth",
+        "adaptation"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "trickster",
+        "mage"
+      ],
+      "discoveryTrigger": "Successfully maintain a convincing disguise through meaningful scrutiny during an infiltration or social encounter.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-midnight-spirit",
+      "name": "Midnight Spirit",
+      "domain": "Midnight",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "summoning",
+        "assist-ally",
+        "scouting",
+        "craft",
+        "improvise",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "mage",
+        "specialist"
+      ],
+      "discoveryTrigger": "Use an independent helper or creative proxy to accomplish a difficult task, then establish a supernatural spirit partnership.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-shadowbind",
+      "name": "Shadowbind",
+      "domain": "Midnight",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "grapple",
+        "restrain",
+        "disable",
+        "battlefield-control",
+        "multi-target",
+        "darkness"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "hunter"
+      ],
+      "discoveryTrigger": "Repeatedly hold, grapple, pin or otherwise immobilize dangerous enemies to deny their movement and protect companions; prior spellcasting is not required.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-veil-of-night",
+      "name": "Veil of Night",
+      "domain": "Midnight",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "darkness",
+        "concealment",
+        "stealth",
+        "battlefield-control",
+        "positioning",
+        "ambush"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly exploit darkness or visual cover to split enemy attention, create ambushes or deny sight across a battlefield.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-glyph-of-nightfall",
+      "name": "Glyph of Nightfall",
+      "domain": "Midnight",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "exploit-weakness",
+        "observe",
+        "precision",
+        "investigate",
+        "teamwork",
+        "warding"
+      ],
+      "archetypeTags": [
+        "assassin",
+        "tactician",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly identify and expose a formidable opponent's weakness so the group can capitalize on it.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-hush",
+      "name": "Hush",
+      "domain": "Midnight",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "silence",
+        "disable",
+        "counter-magic",
+        "stealth",
+        "restrain",
+        "battlefield-control"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly prevent enemies from sounding alarms, communicating or casting by decisive and meaningful interruption.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-phantom-retreat",
+      "name": "Phantom Retreat",
+      "domain": "Midnight",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "escape",
+        "teleportation",
+        "planning",
+        "positioning",
+        "stealth",
+        "infiltration"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "scout",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly prepare a fallback point before dangerous operations and execute a successful retreat when the plan goes wrong.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-dark-whispers",
+      "name": "Dark Whispers",
+      "domain": "Midnight",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "mental-link",
+        "communication",
+        "investigate",
+        "scouting",
+        "fear",
+        "bonding"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "scout",
+        "mage"
+      ],
+      "discoveryTrigger": "Build a meaningful information network through trusted contacts, then develop supernatural communication or sensing through a significant psychic trial.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-mass-disguise",
+      "name": "Mass Disguise",
+      "domain": "Midnight",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "disguise",
+        "deceive",
+        "teamwork",
+        "infiltration",
+        "planning",
+        "coordination"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "trickster",
+        "leader"
+      ],
+      "discoveryTrigger": "Orchestrate a high-stakes group infiltration in which multiple companions maintain convincing false identities under scrutiny.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-vanishing-dodge",
+      "name": "Vanishing Dodge",
+      "domain": "Midnight",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "dodge",
+        "stealth",
+        "darkness",
+        "escape",
+        "positioning",
+        "teleportation"
+      ],
+      "archetypeTags": [
+        "skirmisher",
+        "assassin",
+        "mage"
+      ],
+      "discoveryTrigger": "Evade a formidable opponent's attacks repeatedly and turn a near-certain hit into an extraordinary disappearing maneuver.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-spellcharge",
+      "name": "Spellcharge",
+      "domain": "Midnight",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "magical-defense",
+        "endure-damage",
+        "counterattack",
+        "spellcasting",
+        "momentum",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "mage",
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Survive a major magical assault and learn through a dedicated trial to redirect absorbed arcane energy into a decisive counterattack.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-night-terror",
+      "name": "Night Terror",
+      "domain": "Midnight",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "fear",
+        "intimidate",
+        "multi-target",
+        "disable",
+        "exploit-weakness",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Confront a major nightmare phenomenon and use a terrifying manifestation to break the resolve of multiple dangerous adversaries.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-eclipse",
+      "name": "Eclipse",
+      "domain": "Midnight",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "darkness",
+        "concealment",
+        "battlefield-control",
+        "protect-ally",
+        "multi-target",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "infiltrator",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Award through a defining shadow-magic quest or high-rarity spell reward; ordinary hiding in darkness does not suffice.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "midnight-specter-of-the-dark",
+      "name": "Specter of the Dark",
+      "domain": "Midnight",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "phasing",
+        "magical-defense",
+        "escape",
+        "infiltration",
+        "transformation",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "occultist",
+        "infiltrator",
+        "mage"
+      ],
+      "discoveryTrigger": "Reserve for a major spectral-transformation quest, impossible escape or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "spellId": "sage-vicious-entangle",
+      "name": "Vicious Entangle",
+      "domain": "Sage",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "grapple",
+        "restrain",
+        "nature",
+        "battlefield-control",
+        "multi-target",
+        "terrain-manipulation"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Use vines, roots, nets or natural obstacles to repeatedly immobilize foes, turning the environment into a control tool.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-conjure-swarm",
+      "name": "Conjure Swarm",
+      "domain": "Sage",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "animal-handling",
+        "nature",
+        "summoning",
+        "multi-target",
+        "block",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "mage",
+        "controller"
+      ],
+      "discoveryTrigger": "Learn to coexist with or direct a swarm in a consequential encounter, then complete a focused trial of nature magic.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-natural-familiar",
+      "name": "Natural Familiar",
+      "domain": "Sage",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "animal-handling",
+        "bonding",
+        "nature",
+        "communication",
+        "scouting",
+        "assist-ally"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "scout",
+        "mage"
+      ],
+      "discoveryTrigger": "Develop a genuine bond with a creature that helps with meaningful exploration, warning or simple tasks; awaken a magical companion connection.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-corrosive-projectile",
+      "name": "Corrosive Projectile",
+      "domain": "Sage",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "corrosion",
+        "ranged-attack",
+        "exploit-weakness",
+        "precision",
+        "weaken-enemy",
+        "nature"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Use a corrosive substance or an environmental reaction to weaken a dangerous foe's defenses through deliberate experimentation.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-towering-stalk",
+      "name": "Towering Stalk",
+      "domain": "Sage",
+      "level": 3,
+      "baseMana": 30,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "climbing",
+        "terrain-manipulation",
+        "nature",
+        "acrobatic",
+        "forced-movement",
+        "improvise"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "scout",
+        "controller"
+      ],
+      "discoveryTrigger": "Use vertical terrain or rapid growth to create an escape route, gain height or displace enemies during a significant encounter.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-death-grip",
+      "name": "Death Grip",
+      "domain": "Sage",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "grapple",
+        "restrain",
+        "forced-movement",
+        "nature",
+        "battlefield-control",
+        "stress"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "controller",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Repeatedly pull, hold or constrict enemies with improvised bindings or natural terrain, using those holds to control a difficult encounter.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-healing-field",
+      "name": "Healing Field",
+      "domain": "Sage",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "heal-ally",
+        "heal-self",
+        "nature",
+        "forage",
+        "multi-target",
+        "recovery"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "medic",
+        "support"
+      ],
+      "discoveryTrigger": "Use natural remedies or a safe natural refuge to meaningfully tend several injured companions after a dangerous encounter.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-thorn-skin",
+      "name": "Thorn Skin",
+      "domain": "Sage",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "nature",
+        "block",
+        "counterattack",
+        "endure-damage",
+        "armor",
+        "warding"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "tank",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Turn a thorny or otherwise hazardous defensive surface against attackers, repeatedly punishing aggression while protecting yourself.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-wild-fortress",
+      "name": "Wild Fortress",
+      "domain": "Sage",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "nature",
+        "barrier",
+        "craft",
+        "protect-ally",
+        "terrain-manipulation",
+        "battlefield-control"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "guardian",
+        "controller"
+      ],
+      "discoveryTrigger": "Construct or exploit a natural shelter that holds against substantial danger and protects a companion.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-conjured-steeds",
+      "name": "Conjured Steeds",
+      "domain": "Sage",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "animal-handling",
+        "mobility",
+        "exploration",
+        "teamwork",
+        "summoning",
+        "sprint"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "scout",
+        "support"
+      ],
+      "discoveryTrigger": "Guide companions across a dangerous journey through exceptional animal handling or mounted travel, then complete a magical mount trial.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-wild-surge",
+      "name": "Wild Surge",
+      "domain": "Sage",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "nature",
+        "transformation",
+        "stress",
+        "determination",
+        "adaptation",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "mage",
+        "bruiser"
+      ],
+      "discoveryTrigger": "Draw on the surrounding natural world to overcome a defining challenge, mastering a temporary supernatural transformation.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-forest-sprites",
+      "name": "Forest Sprites",
+      "domain": "Sage",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "summoning",
+        "nature",
+        "assist-ally",
+        "coordination",
+        "armor",
+        "protect-ally"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Establish an extraordinary alliance with natural spirits or creatures whose coordinated aid saves the group in a major encounter.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-rejuvenation-barrier",
+      "name": "Rejuvenation Barrier",
+      "domain": "Sage",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "barrier",
+        "heal-ally",
+        "protect-ally",
+        "heal-self",
+        "nature",
+        "block"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "medic",
+        "guardian"
+      ],
+      "discoveryTrigger": "Protect and restore several companions simultaneously during a defining crisis, then master a powerful nature-aligned ward.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-plant-dominion",
+      "name": "Plant Dominion",
+      "domain": "Sage",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "nature",
+        "terrain-manipulation",
+        "barrier",
+        "exploration",
+        "battlefield-control",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Resolve a major environmental challenge through sustained knowledge of plants and a trial of large-scale nature magic.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-force-of-nature",
+      "name": "Force of Nature",
+      "domain": "Sage",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "transformation",
+        "nature",
+        "strength",
+        "endurance",
+        "domain-affinity",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "bruiser",
+        "tank"
+      ],
+      "discoveryTrigger": "Award through a defining nature-spirit transformation quest or high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "sage-tempest",
+      "name": "Tempest",
+      "domain": "Sage",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "weather",
+        "multi-target",
+        "battlefield-control",
+        "nature",
+        "forced-movement",
+        "domain-affinity"
+      ],
+      "archetypeTags": [
+        "naturalist",
+        "controller",
+        "mage"
+      ],
+      "discoveryTrigger": "Reserve for mastering a major elemental storm or a capstone nature quest, or a high-rarity spell reward.",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "spellId": "splendor-bolt-beacon",
+      "name": "Bolt Beacon",
+      "domain": "Splendor",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "ranged-attack",
+        "light",
+        "exploit-weakness",
+        "precision",
+        "assist-ally",
+        "observe"
+      ],
+      "archetypeTags": [
+        "support",
+        "mage",
+        "hunter"
+      ],
+      "discoveryTrigger": "Use light, a visible mark or precise attacks to expose a threatening foe so companions can target it effectively.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-mending-touch",
+      "name": "Mending Touch",
+      "domain": "Splendor",
+      "level": 1,
+      "baseMana": 8,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "heal-ally",
+        "comfort-ally",
+        "empathy",
+        "bonding",
+        "recovery",
+        "rest"
+      ],
+      "archetypeTags": [
+        "medic",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly provide meaningful first aid or emotional care to injured companions; awaken healing magic through that practice.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-final-words",
+      "name": "Final Words",
+      "domain": "Splendor",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "investigate",
+        "communication",
+        "divination",
+        "empathy",
+        "death-magic",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "scholar",
+        "occultist",
+        "mage"
+      ],
+      "discoveryTrigger": "Pursue an important unanswered question about the dead through compassionate investigation or a significant supernatural encounter with the departed.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-healing-hands",
+      "name": "Healing Hands",
+      "domain": "Splendor",
+      "level": 2,
+      "baseMana": 15,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "heal-ally",
+        "stress",
+        "recovery",
+        "risk-taking",
+        "empathy",
+        "assist-ally"
+      ],
+      "archetypeTags": [
+        "medic",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Treat serious injuries under pressure and accept a meaningful personal burden to stabilize another creature.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-divination",
+      "name": "Divination",
+      "domain": "Splendor",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "divination",
+        "anticipation",
+        "investigate",
+        "planning",
+        "observe",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "scholar",
+        "tactician",
+        "mage"
+      ],
+      "discoveryTrigger": "Solve a high-stakes question through exceptional foresight, then complete a dedicated prophetic or divine trial.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-life-ward",
+      "name": "Life Ward",
+      "domain": "Splendor",
+      "level": 4,
+      "baseMana": 60,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "protect-ally",
+        "near-death",
+        "heal-ally",
+        "warding",
+        "intercept",
+        "risk-taking"
+      ],
+      "archetypeTags": [
+        "medic",
+        "guardian",
+        "support"
+      ],
+      "discoveryTrigger": "Prevent an imminent death through a decisive intervention, demonstrating exceptional commitment to safeguarding a companion.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-shape-material",
+      "name": "Shape Material",
+      "domain": "Splendor",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "craft",
+        "terrain-manipulation",
+        "repair",
+        "improvise",
+        "nature",
+        "knowledge"
+      ],
+      "archetypeTags": [
+        "specialist",
+        "naturalist",
+        "mage"
+      ],
+      "discoveryTrigger": "Repeatedly reshape natural materials into tools, passages or useful structures to solve consequential dungeon obstacles.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-smite",
+      "name": "Smite",
+      "domain": "Splendor",
+      "level": 5,
+      "baseMana": 100,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "heavy-strike",
+        "weapon-mastery",
+        "precision",
+        "single-target",
+        "finisher",
+        "strength"
+      ],
+      "archetypeTags": [
+        "fighter",
+        "bruiser",
+        "mage"
+      ],
+      "discoveryTrigger": "Deliver an exceptionally powerful prepared weapon strike that changes a difficult battle, or develop a recurring charged-strike technique.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-restoration",
+      "name": "Restoration",
+      "domain": "Splendor",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heal-ally",
+        "cleanse",
+        "condition-resistance",
+        "recovery",
+        "study",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "medic",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Treat a serious physical or magical affliction through sustained care and a meaningful curative-magic trial.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-zone-of-protection",
+      "name": "Zone of Protection",
+      "domain": "Splendor",
+      "level": 6,
+      "baseMana": 150,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "behavioural",
+      "behaviourTags": [
+        "warding",
+        "barrier",
+        "protect-ally",
+        "positioning",
+        "battlefield-control",
+        "teamwork"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "support",
+        "controller"
+      ],
+      "discoveryTrigger": "Establish and maintain a defensible position that protects several allies through a dangerous encounter.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-healing-strike",
+      "name": "Healing Strike",
+      "domain": "Splendor",
+      "level": 7,
+      "baseMana": 220,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heal-ally",
+        "counterattack",
+        "protect-ally",
+        "teamwork",
+        "melee",
+        "momentum"
+      ],
+      "archetypeTags": [
+        "medic",
+        "fighter",
+        "support"
+      ],
+      "discoveryTrigger": "Demonstrate an exceptional combat pattern of striking enemies while creating meaningful opportunities for companions to recover.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-shield-aura",
+      "name": "Shield Aura",
+      "domain": "Splendor",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "armor",
+        "warding",
+        "block",
+        "protect-ally",
+        "intercept",
+        "endurance"
+      ],
+      "archetypeTags": [
+        "guardian",
+        "tank",
+        "support"
+      ],
+      "discoveryTrigger": "Consistently strengthen another crawler's defense and prevent devastating injury through a defining protective achievement.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-stunning-sunlight",
+      "name": "Stunning Sunlight",
+      "domain": "Splendor",
+      "level": 8,
+      "baseMana": 300,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "light",
+        "multi-target",
+        "disable",
+        "ranged-attack",
+        "battlefield-control",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "controller",
+        "mage",
+        "guardian"
+      ],
+      "discoveryTrigger": "Master intense light through a major supernatural trial and use it to stop several threats from acting during a consequential encounter.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-overwhelming-aura",
+      "name": "Overwhelming Aura",
+      "domain": "Splendor",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "natural",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "intimidate",
+        "social",
+        "reputation",
+        "leadership",
+        "provoke",
+        "stress"
+      ],
+      "archetypeTags": [
+        "leader",
+        "diplomat",
+        "mage"
+      ],
+      "discoveryTrigger": "Establish an extraordinary presence that makes formidable opponents hesitate and reshapes a major social or combat encounter.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-salvation-beam",
+      "name": "Salvation Beam",
+      "domain": "Splendor",
+      "level": 9,
+      "baseMana": 400,
+      "discoveryType": "specialized",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "heal-ally",
+        "multi-target",
+        "risk-taking",
+        "stress",
+        "protect-ally",
+        "coordination"
+      ],
+      "archetypeTags": [
+        "medic",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Save multiple critically endangered allies through a defining act of self-sacrifice and a powerful healing-magic trial.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-invigoration",
+      "name": "Invigoration",
+      "domain": "Splendor",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "recovery",
+        "encourage-ally",
+        "assist-ally",
+        "resource-management",
+        "stress",
+        "determination"
+      ],
+      "archetypeTags": [
+        "support",
+        "medic",
+        "mage"
+      ],
+      "discoveryTrigger": "Award through a major renewal quest or high-rarity spell reward after a defining achievement restoring exhausted companions.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "spellId": "splendor-resurrection",
+      "name": "Resurrection",
+      "domain": "Splendor",
+      "level": 10,
+      "baseMana": 500,
+      "discoveryType": "reward-only",
+      "discoveryDifficulty": "exceptional",
+      "behaviourTags": [
+        "death-magic",
+        "heal-ally",
+        "near-death",
+        "bonding",
+        "determination",
+        "magical-exposure"
+      ],
+      "archetypeTags": [
+        "medic",
+        "support",
+        "mage"
+      ],
+      "discoveryTrigger": "Reserve for an extraordinary life-restoring quest or high-rarity spell reward; repeated ordinary healing is insufficient.",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    }
+  ]
+}

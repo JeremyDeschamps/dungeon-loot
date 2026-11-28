@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
-  "status": "v3.1.1 — approved canonical discovery tag registry",
-  "baseCommit": "72357d3ff9a560b863303ad4ff219a1c7586a505",
+  "status": "v3.1.2 — approved shared ability and spell discovery tag registry",
+  "baseCommit": "68a43089eb80ed50e15f37e490e3a4bf1424bcd1",
   "notes": [
     "Stable lowercase kebab-case IDs are the only values stored in ability classifications. Labels and aliases are for search and display.",
     "Reuse an existing ID whenever its definition fits. Add a new ID only for a distinct observable concept. Aliases are not tags. Categories are UI groupings, not exclusive classifications.",
     "Related but distinct tags can coexist (e.g. knockback is a specific form of forced movement; protect-ally is a goal, intercept is a method).",
-    "Behaviour tags describe discovery actions; archetype tags describe likely playstyles, not classes or restrictions. Counts include reward-only cards."
+    "Behaviour tags describe discovery actions; archetype tags describe likely playstyles, not classes or restrictions. Counts include reward-only cards.",
+    "The same canonical behaviour and archetype IDs are shared by abilities and spells. Spell behaviour may be mundane, magical, or a meaningful combination.",
+    "Search groups expand umbrella terms to any member tag; they are not stored as classifications. The crowd control alias was moved from battlefield-control to the crowd-control search group.",
+    "abilityCount and spellCount count tagged catalog entries separately; totalCount is their sum."
   ],
   "behaviourTags": [
     {
@@ -21,7 +24,9 @@
         "forceful blow",
         "heavy attack"
       ],
-      "abilityCount": 16
+      "abilityCount": 16,
+      "spellCount": 8,
+      "totalCount": 24
     },
     {
       "id": "melee",
@@ -33,7 +38,9 @@
         "hand-to-hand",
         "close range"
       ],
-      "abilityCount": 21
+      "abilityCount": 21,
+      "spellCount": 4,
+      "totalCount": 25
     },
     {
       "id": "weapon-mastery",
@@ -45,7 +52,9 @@
         "swordsmanship",
         "martial mastery"
       ],
-      "abilityCount": 16
+      "abilityCount": 16,
+      "spellCount": 3,
+      "totalCount": 19
     },
     {
       "id": "precision",
@@ -57,7 +66,9 @@
         "precise attack",
         "accuracy"
       ],
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 14,
+      "totalCount": 27
     },
     {
       "id": "critical-hit",
@@ -69,7 +80,9 @@
         "critical strike",
         "critical success"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 0,
+      "totalCount": 4
     },
     {
       "id": "multi-target",
@@ -82,7 +95,9 @@
         "sweeping attack",
         "multiple targets"
       ],
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 25,
+      "totalCount": 31
     },
     {
       "id": "single-target",
@@ -93,7 +108,9 @@
         "focused attack",
         "focus fire"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 11,
+      "totalCount": 15
     },
     {
       "id": "finisher",
@@ -105,7 +122,9 @@
         "final strike",
         "execution"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 3,
+      "totalCount": 7
     },
     {
       "id": "aggression",
@@ -116,7 +135,9 @@
         "aggressive attack",
         "relentless offense"
       ],
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 10,
+      "totalCount": 16
     },
     {
       "id": "counterattack",
@@ -128,7 +149,9 @@
         "retaliation",
         "counterstrike"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 8,
+      "totalCount": 10
     },
     {
       "id": "momentum",
@@ -139,7 +162,9 @@
         "combat flow",
         "follow through"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 4,
+      "totalCount": 7
     },
     {
       "id": "signature-technique",
@@ -150,7 +175,9 @@
         "signature move",
         "special move"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 2,
+      "totalCount": 4
     },
     {
       "id": "protect-ally",
@@ -163,7 +190,9 @@
         "guard ally",
         "bodyguard"
       ],
-      "abilityCount": 7
+      "abilityCount": 7,
+      "spellCount": 28,
+      "totalCount": 35
     },
     {
       "id": "intercept",
@@ -175,7 +204,9 @@
         "body block",
         "shield ally"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 4,
+      "totalCount": 5
     },
     {
       "id": "block",
@@ -187,7 +218,9 @@
         "guard",
         "brace"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 10,
+      "totalCount": 18
     },
     {
       "id": "armor",
@@ -199,7 +232,9 @@
         "armor use",
         "armored defense"
       ],
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 5,
+      "totalCount": 11
     },
     {
       "id": "unarmored",
@@ -211,7 +246,9 @@
         "no armor",
         "unarmoured"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 0,
+      "totalCount": 1
     },
     {
       "id": "endure-damage",
@@ -223,7 +260,9 @@
         "absorb hit",
         "take damage"
       ],
-      "abilityCount": 14
+      "abilityCount": 14,
+      "spellCount": 6,
+      "totalCount": 20
     },
     {
       "id": "dodge",
@@ -235,7 +274,9 @@
         "sidestep",
         "avoid hit"
       ],
-      "abilityCount": 9
+      "abilityCount": 9,
+      "spellCount": 5,
+      "totalCount": 14
     },
     {
       "id": "ranged-defense",
@@ -246,7 +287,9 @@
         "projectile defense",
         "arrow dodge"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 0,
+      "totalCount": 2
     },
     {
       "id": "condition-resistance",
@@ -258,7 +301,9 @@
         "shake off",
         "break condition"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 3,
+      "totalCount": 5
     },
     {
       "id": "redirect",
@@ -269,7 +314,9 @@
         "deflect",
         "turn attack back"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 2,
+      "totalCount": 3
     },
     {
       "id": "mobility",
@@ -280,7 +327,9 @@
         "movement",
         "maneuverability"
       ],
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 6,
+      "totalCount": 12
     },
     {
       "id": "sprint",
@@ -292,7 +341,9 @@
         "run",
         "rapid movement"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 1,
+      "totalCount": 3
     },
     {
       "id": "charge",
@@ -303,7 +354,9 @@
         "rush enemy",
         "charging attack"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 1,
+      "totalCount": 6
     },
     {
       "id": "agility",
@@ -315,7 +368,9 @@
         "quick feet",
         "physical dexterity"
       ],
-      "abilityCount": 7
+      "abilityCount": 7,
+      "spellCount": 1,
+      "totalCount": 8
     },
     {
       "id": "acrobatic",
@@ -328,7 +383,9 @@
         "vault",
         "leap"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 3,
+      "totalCount": 4
     },
     {
       "id": "escape",
@@ -340,7 +397,9 @@
         "disengage",
         "break away"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 15,
+      "totalCount": 16
     },
     {
       "id": "positioning",
@@ -352,7 +411,9 @@
         "flanking",
         "reposition"
       ],
-      "abilityCount": 15
+      "abilityCount": 15,
+      "spellCount": 15,
+      "totalCount": 30
     },
     {
       "id": "knockback",
@@ -365,7 +426,9 @@
         "knock back",
         "launch enemy"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 4,
+      "totalCount": 6
     },
     {
       "id": "forced-movement",
@@ -378,7 +441,9 @@
         "displace",
         "forced reposition"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 11,
+      "totalCount": 15
     },
     {
       "id": "grapple",
@@ -390,7 +455,9 @@
         "wrestle",
         "grappling"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 5,
+      "totalCount": 7
     },
     {
       "id": "restrain",
@@ -402,7 +469,9 @@
         "immobilize",
         "hold in place"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 8,
+      "totalCount": 10
     },
     {
       "id": "disable",
@@ -414,7 +483,9 @@
         "neutralize",
         "interrupt"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 17,
+      "totalCount": 19
     },
     {
       "id": "battlefield-control",
@@ -423,10 +494,11 @@
       "description": "Shape enemy movement, access, or engagement across a battlefield.",
       "aliases": [
         "zone control",
-        "area denial",
-        "crowd control"
+        "area denial"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 31,
+      "totalCount": 36
     },
     {
       "id": "taunt",
@@ -438,7 +510,9 @@
         "draw aggro",
         "challenge enemy"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 0,
+      "totalCount": 2
     },
     {
       "id": "provoke",
@@ -450,7 +524,9 @@
         "incite",
         "antagonize"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 6,
+      "totalCount": 8
     },
     {
       "id": "planning",
@@ -462,7 +538,9 @@
         "prepare",
         "plan"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 12,
+      "totalCount": 17
     },
     {
       "id": "anticipation",
@@ -474,7 +552,9 @@
         "foresight",
         "predict"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 6,
+      "totalCount": 14
     },
     {
       "id": "exploit-weakness",
@@ -486,7 +566,9 @@
         "exploit opening",
         "weakness"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 8,
+      "totalCount": 16
     },
     {
       "id": "observe",
@@ -498,7 +580,9 @@
         "watch",
         "analyze"
       ],
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 12,
+      "totalCount": 18
     },
     {
       "id": "awareness",
@@ -510,7 +594,9 @@
         "alertness",
         "spot threat"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 4,
+      "totalCount": 8
     },
     {
       "id": "investigate",
@@ -522,7 +608,9 @@
         "clues",
         "search evidence"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 11,
+      "totalCount": 13
     },
     {
       "id": "improvise",
@@ -534,7 +622,9 @@
         "ingenuity",
         "improvisation"
       ],
-      "abilityCount": 11
+      "abilityCount": 11,
+      "spellCount": 11,
+      "totalCount": 22
     },
     {
       "id": "adaptation",
@@ -546,7 +636,9 @@
         "adjust",
         "change tactics"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 8,
+      "totalCount": 12
     },
     {
       "id": "teamwork",
@@ -558,7 +650,9 @@
         "collaboration",
         "team play"
       ],
-      "abilityCount": 14
+      "abilityCount": 14,
+      "spellCount": 15,
+      "totalCount": 29
     },
     {
       "id": "coordination",
@@ -570,7 +664,9 @@
         "tag team",
         "coordinated attack"
       ],
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 7,
+      "totalCount": 13
     },
     {
       "id": "assist-ally",
@@ -582,7 +678,9 @@
         "aid teammate",
         "assist companion"
       ],
-      "abilityCount": 11
+      "abilityCount": 11,
+      "spellCount": 12,
+      "totalCount": 23
     },
     {
       "id": "near-death",
@@ -594,7 +692,9 @@
         "critical injury",
         "death's door"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 2,
+      "totalCount": 7
     },
     {
       "id": "endurance",
@@ -606,7 +706,9 @@
         "conditioning",
         "physical resilience"
       ],
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 2,
+      "totalCount": 15
     },
     {
       "id": "determination",
@@ -618,7 +720,9 @@
         "perseverance",
         "resolve"
       ],
-      "abilityCount": 19
+      "abilityCount": 19,
+      "spellCount": 5,
+      "totalCount": 24
     },
     {
       "id": "comeback",
@@ -630,7 +734,9 @@
         "turnaround",
         "second chance"
       ],
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 2,
+      "totalCount": 15
     },
     {
       "id": "recovery",
@@ -642,7 +748,9 @@
         "recuperate",
         "restore stamina"
       ],
-      "abilityCount": 12
+      "abilityCount": 12,
+      "spellCount": 6,
+      "totalCount": 18
     },
     {
       "id": "rest",
@@ -655,7 +763,9 @@
         "short rest",
         "long rest"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 2,
+      "totalCount": 6
     },
     {
       "id": "risk-taking",
@@ -667,7 +777,9 @@
         "sacrifice",
         "daring"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 8,
+      "totalCount": 16
     },
     {
       "id": "resource-management",
@@ -679,7 +791,9 @@
         "conserve",
         "resource tradeoff"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 4,
+      "totalCount": 12
     },
     {
       "id": "stress",
@@ -691,7 +805,9 @@
         "stress management",
         "pressure"
       ],
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 19,
+      "totalCount": 32
     },
     {
       "id": "strength",
@@ -703,7 +819,9 @@
         "brute strength",
         "raw power"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 8,
+      "totalCount": 13
     },
     {
       "id": "social",
@@ -715,7 +833,9 @@
         "conversation",
         "social encounter"
       ],
-      "abilityCount": 7
+      "abilityCount": 7,
+      "spellCount": 6,
+      "totalCount": 13
     },
     {
       "id": "persuade",
@@ -727,7 +847,9 @@
         "convince",
         "sway"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 4,
+      "totalCount": 9
     },
     {
       "id": "deceive",
@@ -740,7 +862,9 @@
         "deception",
         "trick"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 7,
+      "totalCount": 10
     },
     {
       "id": "intimidate",
@@ -752,7 +876,9 @@
         "menace",
         "scare"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 7,
+      "totalCount": 9
     },
     {
       "id": "negotiate",
@@ -764,7 +890,9 @@
         "diplomacy",
         "deal"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 0,
+      "totalCount": 2
     },
     {
       "id": "deescalate",
@@ -776,7 +904,9 @@
         "calm conflict",
         "peaceful resolution"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 1,
+      "totalCount": 2
     },
     {
       "id": "encourage-ally",
@@ -789,7 +919,9 @@
         "encourage",
         "pep talk"
       ],
-      "abilityCount": 10
+      "abilityCount": 10,
+      "spellCount": 1,
+      "totalCount": 11
     },
     {
       "id": "comfort-ally",
@@ -802,7 +934,9 @@
         "soothe",
         "reassure"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 3,
+      "totalCount": 6
     },
     {
       "id": "morale",
@@ -813,7 +947,9 @@
         "boost morale",
         "team spirit"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 0,
+      "totalCount": 8
     },
     {
       "id": "leadership",
@@ -825,7 +961,9 @@
         "command",
         "lead by example"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 2,
+      "totalCount": 10
     },
     {
       "id": "bonding",
@@ -837,7 +975,9 @@
         "friendship",
         "trust"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 11,
+      "totalCount": 14
     },
     {
       "id": "performance",
@@ -849,7 +989,9 @@
         "showmanship",
         "entertain"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 4,
+      "totalCount": 6
     },
     {
       "id": "reputation",
@@ -861,7 +1003,9 @@
         "notoriety",
         "renown"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 1,
+      "totalCount": 2
     },
     {
       "id": "communication",
@@ -872,7 +1016,9 @@
         "communicate",
         "dialogue"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 9,
+      "totalCount": 10
     },
     {
       "id": "empathy",
@@ -883,7 +1029,9 @@
         "compassion",
         "emotional insight"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 9,
+      "totalCount": 10
     },
     {
       "id": "heal-ally",
@@ -896,7 +1044,9 @@
         "first aid",
         "medical care"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 11,
+      "totalCount": 14
     },
     {
       "id": "stealth",
@@ -908,7 +1058,9 @@
         "hide",
         "move unseen"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 12,
+      "totalCount": 17
     },
     {
       "id": "infiltration",
@@ -919,7 +1071,9 @@
         "sneak in",
         "penetrate defenses"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 7,
+      "totalCount": 8
     },
     {
       "id": "ambush",
@@ -930,7 +1084,9 @@
         "surprise attack",
         "catch off guard"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 4,
+      "totalCount": 5
     },
     {
       "id": "darkness",
@@ -942,7 +1098,9 @@
         "low light",
         "night"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 6,
+      "totalCount": 7
     },
     {
       "id": "disguise",
@@ -953,7 +1111,9 @@
         "impersonate",
         "masquerade"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 4,
+      "totalCount": 5
     },
     {
       "id": "lockpick",
@@ -964,7 +1124,9 @@
         "pick lock",
         "lockpicking"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 0,
+      "totalCount": 1
     },
     {
       "id": "trap-disarm",
@@ -975,7 +1137,9 @@
         "disarm trap",
         "trap handling"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 0,
+      "totalCount": 1
     },
     {
       "id": "steal",
@@ -987,7 +1151,9 @@
         "theft",
         "sleight of hand"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 0,
+      "totalCount": 1
     },
     {
       "id": "tracking",
@@ -999,7 +1165,9 @@
         "trail",
         "footprints"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 0,
+      "totalCount": 1
     },
     {
       "id": "exploration",
@@ -1010,7 +1178,9 @@
         "explore",
         "discover area"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 12,
+      "totalCount": 14
     },
     {
       "id": "nature",
@@ -1022,7 +1192,9 @@
         "plants",
         "natural world"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 16,
+      "totalCount": 21
     },
     {
       "id": "animal-handling",
@@ -1034,7 +1206,9 @@
         "tame",
         "animal empathy"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 3,
+      "totalCount": 4
     },
     {
       "id": "forage",
@@ -1046,7 +1220,9 @@
         "scavenge",
         "foraging"
       ],
-      "abilityCount": 1
+      "abilityCount": 1,
+      "spellCount": 1,
+      "totalCount": 2
     },
     {
       "id": "training",
@@ -1058,7 +1234,9 @@
         "mentor",
         "drill"
       ],
-      "abilityCount": 20
+      "abilityCount": 20,
+      "spellCount": 1,
+      "totalCount": 21
     },
     {
       "id": "study",
@@ -1070,7 +1248,9 @@
         "read",
         "learning"
       ],
-      "abilityCount": 2
+      "abilityCount": 2,
+      "spellCount": 4,
+      "totalCount": 6
     },
     {
       "id": "knowledge",
@@ -1082,7 +1262,9 @@
         "lore",
         "know-how"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 7,
+      "totalCount": 10
     },
     {
       "id": "craft",
@@ -1094,7 +1276,9 @@
         "build",
         "make item"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 9,
+      "totalCount": 12
     },
     {
       "id": "repair",
@@ -1106,7 +1290,9 @@
         "maintain",
         "mend equipment"
       ],
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 2,
+      "totalCount": 5
     },
     {
       "id": "spellcasting",
@@ -1118,7 +1304,9 @@
         "magic use",
         "spell cast"
       ],
-      "abilityCount": 8
+      "abilityCount": 8,
+      "spellCount": 5,
+      "totalCount": 13
     },
     {
       "id": "magical-exposure",
@@ -1130,7 +1318,9 @@
         "arcane event",
         "supernatural trial"
       ],
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 33,
+      "totalCount": 38
     },
     {
       "id": "domain-affinity",
@@ -1141,7 +1331,9 @@
         "domain mastery",
         "domain resonance"
       ],
-      "abilityCount": 11
+      "abilityCount": 11,
+      "spellCount": 15,
+      "totalCount": 26
     },
     {
       "id": "fear",
@@ -1153,7 +1345,457 @@
         "terror",
         "fear magic"
       ],
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 16,
+      "totalCount": 20
+    },
+    {
+      "id": "barrier",
+      "label": "Barrier",
+      "category": "Defense",
+      "description": "Create or use a physical or magical partition to shelter creatures or divide an encounter.",
+      "aliases": [
+        "barricade",
+        "protective wall",
+        "fortification"
+      ],
+      "abilityCount": 0,
+      "spellCount": 8,
+      "totalCount": 8
+    },
+    {
+      "id": "cleanse",
+      "label": "Cleanse",
+      "category": "Support",
+      "description": "Remove an existing harmful condition or affliction from a creature.",
+      "aliases": [
+        "cure ailment",
+        "remove curse",
+        "purify"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
+    },
+    {
+      "id": "climbing",
+      "label": "Climbing",
+      "category": "Mobility",
+      "description": "Ascend or traverse a steep or vertical surface.",
+      "aliases": [
+        "scale wall",
+        "vertical traversal",
+        "climb"
+      ],
+      "abilityCount": 0,
+      "spellCount": 2,
+      "totalCount": 2
+    },
+    {
+      "id": "concealment",
+      "label": "Concealment",
+      "category": "Exploration",
+      "description": "Create or exploit obscuring cover to obstruct observation.",
+      "aliases": [
+        "visual cover",
+        "smoke screen",
+        "obscure vision"
+      ],
+      "abilityCount": 0,
+      "spellCount": 5,
+      "totalCount": 5
+    },
+    {
+      "id": "corrosion",
+      "label": "Corrosion",
+      "category": "Specialized",
+      "description": "Use or study a substance that degrades a material or defense.",
+      "aliases": [
+        "acid",
+        "corrode",
+        "chemical erosion"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
+    },
+    {
+      "id": "counter-magic",
+      "label": "Counter-magic",
+      "category": "Specialized",
+      "description": "Actively interrupt, cancel or uncover a supernatural effect.",
+      "aliases": [
+        "counterspell",
+        "dispel",
+        "magic suppression"
+      ],
+      "abilityCount": 0,
+      "spellCount": 8,
+      "totalCount": 8
+    },
+    {
+      "id": "damage-sharing",
+      "label": "Damage sharing",
+      "category": "Support",
+      "description": "Transfer or distribute physical injury among willing creatures to protect or heal them.",
+      "aliases": [
+        "share injury",
+        "transfer wounds",
+        "split damage"
+      ],
+      "abilityCount": 0,
+      "spellCount": 2,
+      "totalCount": 2
+    },
+    {
+      "id": "death-magic",
+      "label": "Death magic",
+      "category": "Specialized",
+      "description": "Interact with the dead or supernatural forces governing death and return to life.",
+      "aliases": [
+        "necromancy",
+        "speak with dead",
+        "raise dead"
+      ],
+      "abilityCount": 0,
+      "spellCount": 2,
+      "totalCount": 2
+    },
+    {
+      "id": "divination",
+      "label": "Divination",
+      "category": "Specialized",
+      "description": "Seek information through supernatural foresight, revelation or prophecy.",
+      "aliases": [
+        "prophecy",
+        "oracle",
+        "clairvoyance"
+      ],
+      "abilityCount": 0,
+      "spellCount": 3,
+      "totalCount": 3
+    },
+    {
+      "id": "fire",
+      "label": "Fire",
+      "category": "Specialized",
+      "description": "Use or study flame and heat in a consequential situation.",
+      "aliases": [
+        "flames",
+        "burning",
+        "heat"
+      ],
+      "abilityCount": 0,
+      "spellCount": 5,
+      "totalCount": 5
+    },
+    {
+      "id": "flight",
+      "label": "Flight",
+      "category": "Mobility",
+      "description": "Move, maneuver or overcome obstacles while airborne.",
+      "aliases": [
+        "flying",
+        "aerial movement",
+        "airborne"
+      ],
+      "abilityCount": 0,
+      "spellCount": 2,
+      "totalCount": 2
+    },
+    {
+      "id": "heal-self",
+      "label": "Heal self",
+      "category": "Support",
+      "description": "Restore one's own health or treat one's own injuries.",
+      "aliases": [
+        "self healing",
+        "self treatment",
+        "regain health"
+      ],
+      "abilityCount": 0,
+      "spellCount": 3,
+      "totalCount": 3
+    },
+    {
+      "id": "ice",
+      "label": "Ice",
+      "category": "Specialized",
+      "description": "Use or study ice, freezing or extreme cold.",
+      "aliases": [
+        "frost",
+        "freeze",
+        "cold magic"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
+    },
+    {
+      "id": "illusion",
+      "label": "Illusion",
+      "category": "Specialized",
+      "description": "Create or exploit a false sensory impression or decoy.",
+      "aliases": [
+        "false image",
+        "visual decoy",
+        "phantasm"
+      ],
+      "abilityCount": 0,
+      "spellCount": 3,
+      "totalCount": 3
+    },
+    {
+      "id": "life-drain",
+      "label": "Life drain",
+      "category": "Specialized",
+      "description": "Take vitality from a hostile creature to replenish oneself.",
+      "aliases": [
+        "lifesteal",
+        "vampiric drain",
+        "siphon vitality"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
+    },
+    {
+      "id": "light",
+      "label": "Light",
+      "category": "Specialized",
+      "description": "Use illumination or radiant energy to reveal, distract or threaten.",
+      "aliases": [
+        "illumination",
+        "radiance",
+        "bright light"
+      ],
+      "abilityCount": 0,
+      "spellCount": 2,
+      "totalCount": 2
+    },
+    {
+      "id": "lightning",
+      "label": "Lightning",
+      "category": "Specialized",
+      "description": "Use or study electricity and electrical phenomena.",
+      "aliases": [
+        "electricity",
+        "electric shock",
+        "thunderbolt"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
+    },
+    {
+      "id": "magical-defense",
+      "label": "Magical defense",
+      "category": "Defense",
+      "description": "Withstand, absorb or resist hostile magical effects or damage.",
+      "aliases": [
+        "spell resistance",
+        "magic damage resistance",
+        "arcane protection"
+      ],
+      "abilityCount": 0,
+      "spellCount": 5,
+      "totalCount": 5
+    },
+    {
+      "id": "memory-manipulation",
+      "label": "Memory manipulation",
+      "category": "Specialized",
+      "description": "Recover, alter or conceal memories through psychic or supernatural means.",
+      "aliases": [
+        "memory magic",
+        "alter memory",
+        "recall memories"
+      ],
+      "abilityCount": 0,
+      "spellCount": 2,
+      "totalCount": 2
+    },
+    {
+      "id": "mental-link",
+      "label": "Mental link",
+      "category": "Specialized",
+      "description": "Connect minds or perceive thoughts, emotions or senses through psychic means.",
+      "aliases": [
+        "telepathy",
+        "mind reading",
+        "psychic connection"
+      ],
+      "abilityCount": 0,
+      "spellCount": 10,
+      "totalCount": 10
+    },
+    {
+      "id": "phasing",
+      "label": "Phasing",
+      "category": "Mobility",
+      "description": "Become incorporeal or traverse solid matter through supernatural means.",
+      "aliases": [
+        "incorporeal",
+        "intangibility",
+        "walk through walls"
+      ],
+      "abilityCount": 0,
+      "spellCount": 4,
+      "totalCount": 4
+    },
+    {
+      "id": "ranged-attack",
+      "label": "Ranged attack",
+      "category": "Offense",
+      "description": "Attack from a distance using projectiles or equivalent effects.",
+      "aliases": [
+        "projectile attack",
+        "distance attack",
+        "throwing attack"
+      ],
+      "abilityCount": 0,
+      "spellCount": 11,
+      "totalCount": 11
+    },
+    {
+      "id": "scouting",
+      "label": "Scouting",
+      "category": "Exploration",
+      "description": "Gather advance intelligence about locations, routes or threats while avoiding unnecessary exposure.",
+      "aliases": [
+        "recon",
+        "reconnaissance",
+        "remote observation"
+      ],
+      "abilityCount": 0,
+      "spellCount": 8,
+      "totalCount": 8
+    },
+    {
+      "id": "silence",
+      "label": "Silence",
+      "category": "Control",
+      "description": "Prevent a creature or area from producing meaningful sound or verbal communication.",
+      "aliases": [
+        "mute",
+        "stop alarm",
+        "sound suppression"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
+    },
+    {
+      "id": "summoning",
+      "label": "Summoning",
+      "category": "Specialized",
+      "description": "Call forth or animate an independent magical helper or entity.",
+      "aliases": [
+        "conjuration",
+        "call spirit",
+        "animate construct"
+      ],
+      "abilityCount": 0,
+      "spellCount": 7,
+      "totalCount": 7
+    },
+    {
+      "id": "teleportation",
+      "label": "Teleportation",
+      "category": "Mobility",
+      "description": "Instantly relocate or create a supernatural shortcut between separated places.",
+      "aliases": [
+        "teleport",
+        "blink",
+        "portal travel"
+      ],
+      "abilityCount": 0,
+      "spellCount": 9,
+      "totalCount": 9
+    },
+    {
+      "id": "terrain-manipulation",
+      "label": "Terrain manipulation",
+      "category": "Control",
+      "description": "Change or exploit the shape, structure or accessibility of surrounding terrain.",
+      "aliases": [
+        "reshape terrain",
+        "environmental manipulation",
+        "alter landscape"
+      ],
+      "abilityCount": 0,
+      "spellCount": 8,
+      "totalCount": 8
+    },
+    {
+      "id": "time-manipulation",
+      "label": "Time manipulation",
+      "category": "Specialized",
+      "description": "Alter or study the flow of time, stasis or supernatural reversals of events.",
+      "aliases": [
+        "time magic",
+        "stasis",
+        "rewind time"
+      ],
+      "abilityCount": 0,
+      "spellCount": 4,
+      "totalCount": 4
+    },
+    {
+      "id": "transformation",
+      "label": "Transformation",
+      "category": "Specialized",
+      "description": "Change the fundamental physical form or nature of a creature or object.",
+      "aliases": [
+        "shapeshift",
+        "polymorph",
+        "metamorphosis"
+      ],
+      "abilityCount": 0,
+      "spellCount": 6,
+      "totalCount": 6
+    },
+    {
+      "id": "warding",
+      "label": "Warding",
+      "category": "Defense",
+      "description": "Place or maintain a protective sign, enchantment or object against threats.",
+      "aliases": [
+        "protective rune",
+        "ward",
+        "protective sigil"
+      ],
+      "abilityCount": 0,
+      "spellCount": 13,
+      "totalCount": 13
+    },
+    {
+      "id": "weaken-enemy",
+      "label": "Weaken enemy",
+      "category": "Control",
+      "description": "Reduce an opponent's effectiveness rather than simply immobilizing or defeating them.",
+      "aliases": [
+        "debuff",
+        "enfeeble",
+        "reduce damage"
+      ],
+      "abilityCount": 0,
+      "spellCount": 5,
+      "totalCount": 5
+    },
+    {
+      "id": "weather",
+      "label": "Weather",
+      "category": "Nature",
+      "description": "Use, endure or study large-scale atmospheric phenomena.",
+      "aliases": [
+        "storm",
+        "wind",
+        "weather magic"
+      ],
+      "abilityCount": 0,
+      "spellCount": 1,
+      "totalCount": 1
     }
   ],
   "archetypeTags": [
@@ -1161,133 +1803,204 @@
       "id": "fighter",
       "label": "Fighter",
       "description": "Weapon combat and martial versatility.",
-      "abilityCount": 37
+      "abilityCount": 37,
+      "spellCount": 8,
+      "totalCount": 45
     },
     {
       "id": "bruiser",
       "label": "Bruiser",
       "description": "Heavy damage and physical pressure.",
-      "abilityCount": 29
+      "abilityCount": 29,
+      "spellCount": 16,
+      "totalCount": 45
     },
     {
       "id": "tank",
       "label": "Tank",
       "description": "Personal durability and damage mitigation.",
-      "abilityCount": 21
+      "abilityCount": 21,
+      "spellCount": 8,
+      "totalCount": 29
     },
     {
       "id": "guardian",
       "label": "Guardian",
       "description": "Protect allies and hold defensive positions.",
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 24,
+      "totalCount": 37
     },
     {
       "id": "skirmisher",
       "label": "Skirmisher",
       "description": "Mobile combat and quick repositioning.",
-      "abilityCount": 16
+      "abilityCount": 16,
+      "spellCount": 5,
+      "totalCount": 21
     },
     {
       "id": "scout",
       "label": "Scout",
       "description": "Reconnaissance and awareness.",
-      "abilityCount": 12
+      "abilityCount": 12,
+      "spellCount": 17,
+      "totalCount": 29
     },
     {
       "id": "hunter",
       "label": "Hunter",
       "description": "Track, study and exploit specific prey.",
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 3,
+      "totalCount": 9
     },
     {
       "id": "assassin",
       "label": "Assassin",
       "description": "Precision, surprise and decisive strikes.",
-      "abilityCount": 10
+      "abilityCount": 10,
+      "spellCount": 5,
+      "totalCount": 15
     },
     {
       "id": "infiltrator",
       "label": "Infiltrator",
       "description": "Stealth, access and covert objectives.",
-      "abilityCount": 6
+      "abilityCount": 6,
+      "spellCount": 18,
+      "totalCount": 24
     },
     {
       "id": "trickster",
       "label": "Trickster",
       "description": "Misdirection and disruptive creativity.",
-      "abilityCount": 7
+      "abilityCount": 7,
+      "spellCount": 11,
+      "totalCount": 18
     },
     {
       "id": "controller",
       "label": "Controller",
       "description": "Manipulate enemy actions or battlefield positions.",
-      "abilityCount": 11
+      "abilityCount": 11,
+      "spellCount": 48,
+      "totalCount": 59
     },
     {
       "id": "tactician",
       "label": "Tactician",
       "description": "Planning and coordinated combat.",
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 4,
+      "totalCount": 17
     },
     {
       "id": "leader",
       "label": "Leader",
       "description": "Inspire and direct a group.",
-      "abilityCount": 13
+      "abilityCount": 13,
+      "spellCount": 2,
+      "totalCount": 15
     },
     {
       "id": "support",
       "label": "Support",
       "description": "Help companions succeed and recover.",
-      "abilityCount": 18
+      "abilityCount": 18,
+      "spellCount": 26,
+      "totalCount": 44
     },
     {
       "id": "medic",
       "label": "Medic",
       "description": "Care for injuries and restore health.",
-      "abilityCount": 9
+      "abilityCount": 9,
+      "spellCount": 14,
+      "totalCount": 23
     },
     {
       "id": "diplomat",
       "label": "Diplomat",
       "description": "Resolve or influence social encounters.",
-      "abilityCount": 9
+      "abilityCount": 9,
+      "spellCount": 10,
+      "totalCount": 19
     },
     {
       "id": "survivor",
       "label": "Survivor",
       "description": "Endurance and resourcefulness under pressure.",
-      "abilityCount": 10
+      "abilityCount": 10,
+      "spellCount": 0,
+      "totalCount": 10
     },
     {
       "id": "naturalist",
       "label": "Naturalist",
       "description": "Wilderness, animals and primal techniques.",
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 17,
+      "totalCount": 21
     },
     {
       "id": "mage",
       "label": "Mage",
       "description": "Spellcasting and magical abilities.",
-      "abilityCount": 11
+      "abilityCount": 11,
+      "spellCount": 114,
+      "totalCount": 125
     },
     {
       "id": "occultist",
       "label": "Occultist",
       "description": "Fear, shadow and supernatural bargains.",
-      "abilityCount": 4
+      "abilityCount": 4,
+      "spellCount": 25,
+      "totalCount": 29
     },
     {
       "id": "scholar",
       "label": "Scholar",
       "description": "Research, knowledge and magical theory.",
-      "abilityCount": 5
+      "abilityCount": 5,
+      "spellCount": 18,
+      "totalCount": 23
     },
     {
       "id": "specialist",
       "label": "Specialist",
       "description": "Master specific practical skills or crafts.",
-      "abilityCount": 3
+      "abilityCount": 3,
+      "spellCount": 12,
+      "totalCount": 15
+    }
+  ],
+  "searchGroups": [
+    {
+      "id": "crowd-control",
+      "label": "Crowd control",
+      "description": "Broad discovery search across movement restriction, disruption, debuffs, and battlefield control. This is a search group, not a tag.",
+      "aliases": [
+        "cc",
+        "crowdcontrole",
+        "crowdcontrol",
+        "crowd-control abilities"
+      ],
+      "behaviourTagIds": [
+        "knockback",
+        "forced-movement",
+        "grapple",
+        "restrain",
+        "disable",
+        "battlefield-control",
+        "taunt",
+        "provoke",
+        "silence",
+        "weaken-enemy",
+        "barrier",
+        "terrain-manipulation"
+      ]
     }
   ]
 }
