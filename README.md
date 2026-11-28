@@ -2,10 +2,12 @@
 
 A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
 
-**Current stable version:** v2.1.1  
-**Play / GM console:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
+**Current stable version:** v2.2  
+**Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
+
+- Player / DM mode selector: both modes retain loot opening, spell management, crawler profiles, history and the Item Compendium. Player Mode hides loot odds and complete loot pools; DM Mode reveals them. The preference is saved locally.
 
 - Weapon, Armor, Adventurer's and Arcane loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
 - 806 loot-pool entries across four box types (some rewards appear in multiple pools).
@@ -16,7 +18,7 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 - Spell Mastery progression from 1 to 100, with five mechanical brackets.
 - Local browser storage, loot history and JSON backup/import for crawler data.
 
-The application runs in a browser without a backend. Local data does not automatically synchronize between devices. SRD reference links require internet access. iPad/Safari compatibility has not yet been fully tested.
+The application runs in a browser without a backend. The mode selector is a presentation preference, not an authorization boundary: all data remains public and anyone may switch modes. Local data does not automatically synchronize between devices. SRD reference links require internet access. iPad/Safari compatibility has not yet been fully tested.
 
 ## Data reference files
 
@@ -40,6 +42,17 @@ These snapshots reproduce the app's current data, including any existing inaccur
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
+
+### v2.2 — Player / DM Mode (stable)
+
+- Added a Player / DM selector to the existing terminal header.
+- Player Mode is the default on first visit; the selected mode is remembered in local browser storage.
+- Player Mode hides loot probability tables, inline reward odds and full loot pool browsing to avoid accidental spoilers.
+- DM Mode restores those details.
+- Both modes retain all four loot boxes, loot history, Arcane Codex, crawler profiles and the Item Compendium.
+- Preserved existing gameplay rules, data catalogs and saved character information.
+- No authentication, backend or digital dice roller: the mode selector is trust-based.
+- Approved preview promoted to the stable version; no JSON reference datasets changed.
 
 ### v2.1.1 — Arcane Box & Item Compendium (stable)
 
@@ -183,7 +196,12 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Arcane Codex / Spell Management | Complete (initial version) |
 | Arcane Box | Complete |
 | Item Compendium | Complete (initial custom item reference) |
-| Skill and passive ability system | Planned |
+| Player / DM mode | Complete (v2.2) |
+| Crawler Management, character XP and Ability System | Next (v3.0; planned) |
+| Ability Box | Planned (v3.1) |
+| Archetype-specific loot boxes | Planned (v3.2) |
+| Monster Compendium (DM mode) | Planned (v3.3) |
+| Encounter Builder and XP calculator (DM mode) | Planned (v3.4) |
 | Medical Box | Planned |
 | Treasure Box | Planned |
 | Consumables Box | Planned |
@@ -199,7 +217,7 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 4. Commit the approved version to GitHub in one consolidated update, including its patch notes.
 5. GitHub Pages deploys the updated application.
 
-If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=1.3.4`).
+If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=2.2`).
 
 ## References
 
