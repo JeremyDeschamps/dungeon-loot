@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2.1.1",
+  "notes": [
+    "All weights are percentages per reward.",
+    "No character level or dungeon floor scaling.",
+    "No identical rewards within a box; duplicates across boxes allowed.",
+    "Arcane category and level odds are renormalized over eligible nonempty pools."
+  ],
+  "equipmentTiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "itemRarities": [
+    "Common",
+    "Uncommon",
+    "Rare",
+    "Legendary"
+  ],
+  "spellLevels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "arcaneCategories": [
+    "Spell scroll",
+    "Grimoire",
+    "Arcane equipment",
+    "Arcane consumable"
+  ],
+  "boxes": [
+    {
+      "rarity": "Bronze",
+      "weapon": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "tierOdds": [
+          95,
+          5,
+          0,
+          0
+        ]
+      },
+      "armor": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "tierOdds": [
+          95,
+          5,
+          0,
+          0
+        ]
+      },
+      "adventurer": {
+        "quantity": {
+          "min": 1,
+          "max": 2
+        },
+        "rarityOdds": [
+          98,
+          2,
+          0,
+          0
+        ],
+        "categoryOdds": {
+          "reusable": 30,
+          "consumable": 70
+        }
+      },
+      "arcane": {
+        "quantity": {
+          "min": 1,
+          "max": 1
+        },
+        "categoryOdds": [
+          55,
+          0,
+          10,
+          35
+        ],
+        "spellLevelOdds": [
+          85,
+          14,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "itemRarityOdds": [
+          95,
+          5,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "rarity": "Silver",
+      "weapon": {
+        "quantity": {
+          "min": 1,
+          "max": 2
+        },
+        "tierOdds": [
+          65,
+          30,
+          5,
+          0
+        ]
+      },
+      "armor": {
+        "quantity": {
+          "min": 1,
+          "max": 2
+        },
+        "tierOdds": [
+          65,
+          30,
+          5,
+          0
+        ]
+      },
+      "adventurer": {
+        "quantity": {
+          "min": 2,
+          "max": 3
+        },
+        "rarityOdds": [
+          85,
+          14,
+          1,
+          0
+        ],
+        "categoryOdds": {
+          "reusable": 40,
+          "consumable": 60
+        }
+      },
+      "arcane": {
+        "quantity": {
+          "min": 1,
+          "max": 2
+        },
+        "categoryOdds": [
+          60,
+          5,
+          10,
+          25
+        ],
+        "spellLevelOdds": [
+          50,
+          35,
+          12,
+          2.5,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "itemRarityOdds": [
+          65,
+          30,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "rarity": "Gold",
+      "weapon": {
+        "quantity": {
+          "min": 1,
+          "max": 3
+        },
+        "tierOdds": [
+          20,
+          65,
+          14,
+          1
+        ]
+      },
+      "armor": {
+        "quantity": {
+          "min": 1,
+          "max": 3
+        },
+        "tierOdds": [
+          20,
+          65,
+          14,
+          1
+        ]
+      },
+      "adventurer": {
+        "quantity": {
+          "min": 2,
+          "max": 4
+        },
+        "rarityOdds": [
+          60,
+          34,
+          5.5,
+          0.5
+        ],
+        "categoryOdds": {
+          "reusable": 50,
+          "consumable": 50
+        }
+      },
+      "arcane": {
+        "quantity": {
+          "min": 1,
+          "max": 3
+        },
+        "categoryOdds": [
+          65,
+          5,
+          15,
+          15
+        ],
+        "spellLevelOdds": [
+          25,
+          35,
+          25,
+          10,
+          4,
+          0.8,
+          0.2,
+          0,
+          0,
+          0
+        ],
+        "itemRarityOdds": [
+          20,
+          65,
+          14,
+          1
+        ]
+      }
+    },
+    {
+      "rarity": "Platinum",
+      "weapon": {
+        "quantity": {
+          "min": 2,
+          "max": 3
+        },
+        "tierOdds": [
+          0,
+          30,
+          60,
+          10
+        ]
+      },
+      "armor": {
+        "quantity": {
+          "min": 2,
+          "max": 3
+        },
+        "tierOdds": [
+          0,
+          30,
+          60,
+          10
+        ]
+      },
+      "adventurer": {
+        "quantity": {
+          "min": 3,
+          "max": 5
+        },
+        "rarityOdds": [
+          35,
+          45,
+          18,
+          2
+        ],
+        "categoryOdds": {
+          "reusable": 65,
+          "consumable": 35
+        }
+      },
+      "arcane": {
+        "quantity": {
+          "min": 2,
+          "max": 3
+        },
+        "categoryOdds": [
+          60,
+          10,
+          20,
+          10
+        ],
+        "spellLevelOdds": [
+          5,
+          15,
+          25,
+          25,
+          15,
+          10,
+          4,
+          0.8,
+          0.2,
+          0
+        ],
+        "itemRarityOdds": [
+          0,
+          30,
+          60,
+          10
+        ]
+      }
+    },
+    {
+      "rarity": "Legendary",
+      "weapon": {
+        "quantity": {
+          "min": 2,
+          "max": 4
+        },
+        "tierOdds": [
+          0,
+          0,
+          25,
+          75
+        ]
+      },
+      "armor": {
+        "quantity": {
+          "min": 2,
+          "max": 4
+        },
+        "tierOdds": [
+          0,
+          0,
+          25,
+          75
+        ]
+      },
+      "adventurer": {
+        "quantity": {
+          "min": 4,
+          "max": 6
+        },
+        "rarityOdds": [
+          10,
+          30,
+          45,
+          15
+        ],
+        "categoryOdds": {
+          "reusable": 80,
+          "consumable": 20
+        }
+      },
+      "arcane": {
+        "quantity": {
+          "min": 2,
+          "max": 4
+        },
+        "categoryOdds": [
+          55,
+          15,
+          25,
+          5
+        ],
+        "spellLevelOdds": [
+          1,
+          4,
+          10,
+          15,
+          25,
+          20,
+          12,
+          8,
+          4,
+          1
+        ],
+        "itemRarityOdds": [
+          0,
+          0,
+          25,
+          75
+        ]
+      }
+    }
+  ]
+}

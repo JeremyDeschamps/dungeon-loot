@@ -1,0 +1,485 @@
+[
+  {
+    "name": "Mage Robes",
+    "tier": 1,
+    "baseDamageThresholds": "4 / 10",
+    "baseArmorScore": 2,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Gambeson Armor",
+    "tier": 1,
+    "baseDamageThresholds": "5 / 11",
+    "baseArmorScore": 3,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Brigandine Armor",
+    "tier": 1,
+    "baseDamageThresholds": "6 / 12",
+    "baseArmorScore": 3,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Leather Armor",
+    "tier": 1,
+    "baseDamageThresholds": "6 / 13",
+    "baseArmorScore": 3,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Scale Mail Armor",
+    "tier": 1,
+    "baseDamageThresholds": "7 / 14",
+    "baseArmorScore": 3,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Chainmail Armor",
+    "tier": 1,
+    "baseDamageThresholds": "7 / 15",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Banded Armor",
+    "tier": 1,
+    "baseDamageThresholds": "8 / 16",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Full Plate Armor",
+    "tier": 1,
+    "baseDamageThresholds": "8 / 17",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Mage Robes",
+    "tier": 2,
+    "baseDamageThresholds": "6 / 15",
+    "baseArmorScore": 3,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Gambeson Armor",
+    "tier": 2,
+    "baseDamageThresholds": "7 / 16",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Brigandine Armor",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 19",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Leather Armor",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Scale Mail Armor",
+    "tier": 2,
+    "baseDamageThresholds": "11 / 23",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Chainmail Armor",
+    "tier": 2,
+    "baseDamageThresholds": "11 / 24",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Banded Armor",
+    "tier": 2,
+    "baseDamageThresholds": "13 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Improved Full Plate Armor",
+    "tier": 2,
+    "baseDamageThresholds": "13 / 28",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Enchanter's Robes",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Hawkguard's Mantle",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Spidersilk Tunic",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Stormthread Habit",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Elundrian Chain Armor",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 21",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Harrowbone Armor",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 21",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Irontree Breastplate Armor",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Runetan Floating Armor",
+    "tier": 2,
+    "baseDamageThresholds": "9 / 20",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Tyris Soft Armor",
+    "tier": 2,
+    "baseDamageThresholds": "8 / 18",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Wyrdwood Splint Armor",
+    "tier": 2,
+    "baseDamageThresholds": "10 / 21",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Rosewild Armor",
+    "tier": 2,
+    "baseDamageThresholds": "11 / 23",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Trollhide Cuirass",
+    "tier": 2,
+    "baseDamageThresholds": "11 / 23",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Gilded Sunplate",
+    "tier": 2,
+    "baseDamageThresholds": "12 / 26",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Mage Robes",
+    "tier": 3,
+    "baseDamageThresholds": "8 / 22",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Gambeson Armor",
+    "tier": 3,
+    "baseDamageThresholds": "9 / 23",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Brigandine Armor",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 26",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Leather Armor",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Scale Mail Armor",
+    "tier": 3,
+    "baseDamageThresholds": "13 / 30",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Chainmail Armor",
+    "tier": 3,
+    "baseDamageThresholds": "13 / 31",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Banded Armor",
+    "tier": 3,
+    "baseDamageThresholds": "15 / 34",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Advanced Full Plate Armor",
+    "tier": 3,
+    "baseDamageThresholds": "15 / 35",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Granminster's Finery",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 2,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Spiked Plate Armor",
+    "tier": 3,
+    "baseDamageThresholds": "10 / 25",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Astral Raiment",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Bellamoi Fine Armor",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Cloverweave Cloak",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Dragonscale Armor",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Skywarden's Lamellar",
+    "tier": 3,
+    "baseDamageThresholds": "11 / 27",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Bloodstone Plate Armor",
+    "tier": 3,
+    "baseDamageThresholds": "13 / 35",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Deep-Forged Coral Armor",
+    "tier": 3,
+    "baseDamageThresholds": "13 / 35",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Bladefare Armor",
+    "tier": 3,
+    "baseDamageThresholds": "16 / 39",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Monett's Cloak",
+    "tier": 3,
+    "baseDamageThresholds": "16 / 39",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Runes of Fortification",
+    "tier": 3,
+    "baseDamageThresholds": "17 / 43",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Mage Robes",
+    "tier": 4,
+    "baseDamageThresholds": "10 / 31",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Gambeson Armor",
+    "tier": 4,
+    "baseDamageThresholds": "11 / 32",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Brigandine Armor",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 35",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Leather Armor",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Scale Mail Armor",
+    "tier": 4,
+    "baseDamageThresholds": "15 / 39",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Chainmail Armor",
+    "tier": 4,
+    "baseDamageThresholds": "15 / 40",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Banded Armor",
+    "tier": 4,
+    "baseDamageThresholds": "17 / 43",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Legendary Full Plate Armor",
+    "tier": 4,
+    "baseDamageThresholds": "17 / 44",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Full Fortified Armor",
+    "tier": 4,
+    "baseDamageThresholds": "15 / 40",
+    "baseArmorScore": 4,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Channeling Armor",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Darkweave Shroud",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 5,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Emberwoven Armor",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Godbound Laminar",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Veritas Opal Armor",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Circle-Forged Dreadplate",
+    "tier": 4,
+    "baseDamageThresholds": "14 / 38",
+    "baseArmorScore": 6,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Rune-Forged Exosuit",
+    "tier": 4,
+    "baseDamageThresholds": "12 / 39",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Dunamis Silkchain",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 36",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Hallowed Heroplate",
+    "tier": 4,
+    "baseDamageThresholds": "13 / 35",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Resonant Harness",
+    "tier": 4,
+    "baseDamageThresholds": "15 / 40",
+    "baseArmorScore": 7,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  },
+  {
+    "name": "Savior Chainmail",
+    "tier": 4,
+    "baseDamageThresholds": "18 / 48",
+    "baseArmorScore": 8,
+    "source": "https://daggerheartsrd.com/rules/armor-tables/"
+  }
+]

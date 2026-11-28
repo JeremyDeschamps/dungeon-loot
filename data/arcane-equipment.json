@@ -1,0 +1,242 @@
+[
+  {
+    "id": "arcane:8:Arcane Cloak",
+    "name": "Arcane Cloak",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Equipment",
+    "effect": "A spellcaster wearing it can change its size, texture and color at will.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Glamour Stone",
+    "name": "Glamour Stone",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Equipment",
+    "effect": "Record a visible person’s appearance; spend 1 Hope to adopt it as an illusion.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Arcane Prism",
+    "name": "Arcane Prism",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Equipment",
+    "effect": "While stationary and active, allies within Close range get +1 to Spellcast Rolls. Reactivates after a long rest.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Enchanter’s Loupe",
+    "name": "Enchanter’s Loupe",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Equipment",
+    "effect": "Reveals illusions and enchantments.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Calming Pendant",
+    "name": "Calming Pendant",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Equipment",
+    "effect": "When marking your last Stress, a d6 result of 5–6 prevents it.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Ring of Resistance",
+    "name": "Ring of Resistance",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Equipment",
+    "effect": "Halve damage from a successful attack against you, once per long rest.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Soul-Twin Circlets",
+    "name": "Soul-Twin Circlets",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Equipment",
+    "effect": "Spend 1 Hope to swap locations with the other wearer.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Enlighten Relic",
+    "name": "Enlighten Relic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "+1 Knowledge; only one relic can be carried.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Warp Pendant",
+    "name": "Warp Pendant",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "Once per rest, mark 1 Stress to teleport to a visible location.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Ring of Unbreakable Resolve",
+    "name": "Ring of Unbreakable Resolve",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "Once per session, spend 4 Hope to negate the effects of a Fear spent by the GM.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "id": "arcane:8:Minor Mana Ring",
+    "name": "Minor Mana Ring",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Equipment",
+    "effect": "+10 maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Apprentice’s Pendant",
+    "name": "Apprentice’s Pendant",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Equipment",
+    "effect": "+10% maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Lesser Arcane Focus",
+    "name": "Lesser Arcane Focus",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Equipment",
+    "effect": "5% reduced spell Mana cost.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Greater Mana Ring",
+    "name": "Greater Mana Ring",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Equipment",
+    "effect": "+30 maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Channeler’s Pendant",
+    "name": "Channeler’s Pendant",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Equipment",
+    "effect": "+25% maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Arcane Focus",
+    "name": "Arcane Focus",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Equipment",
+    "effect": "10% reduced spell Mana cost.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Scholar’s Circlet",
+    "name": "Scholar’s Circlet",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Equipment",
+    "effect": "+1 Knowledge while equipped; counts toward Mana calculation.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Arcane Battery",
+    "name": "Arcane Battery",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Equipment",
+    "effect": "+100 maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Mana Amplifier",
+    "name": "Mana Amplifier",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Equipment",
+    "effect": "+50% maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Greater Arcane Focus",
+    "name": "Greater Arcane Focus",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Equipment",
+    "effect": "20% reduced spell Mana cost.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Archmage’s Crown",
+    "name": "Archmage’s Crown",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "+100% maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Heart of the Arcane",
+    "name": "Heart of the Arcane",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "+250 maximum Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Staff of the Archmage",
+    "name": "Staff of the Archmage",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "30% reduced spell Mana cost. Casting accessory, not a weapon.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:8:Pendant of Enlightenment",
+    "name": "Pendant of Enlightenment",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Equipment",
+    "effect": "Double Mastery XP from meaningful spell casts.",
+    "homebrew": true,
+    "source": null
+  }
+]

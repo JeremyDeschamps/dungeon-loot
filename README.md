@@ -18,11 +18,32 @@ A game master web app for a **Dungeon Crawler Carl-inspired campaign using Dagge
 
 The application runs in a browser without a backend. Local data does not automatically synchronize between devices. SRD reference links require internet access. iPad/Safari compatibility has not yet been fully tested.
 
+## Data reference files
+
+The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the v2.1.1 application. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
+
+| File | Contents |
+| --- | --- |
+| [weapons.json](data/weapons.json) | 303 weapons: name, equipment tier, category and SRD reference |
+| [armor.json](data/armor.json) | 69 armor sets with thresholds and armor scores |
+| [loot-items.json](data/loot-items.json) | 120 reusable Adventurer's Box items |
+| [consumables.json](data/consumables.json) | 120 Adventurer's Box consumables |
+| [spells.json](data/spells.json) | 138 spells, domain, level, Mana cost and references |
+| [grimoires.json](data/grimoires.json) | 13 grimoires and their spells |
+| [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
+| [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
+| [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
+| [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
+
+These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
+
 ## Release history / patch notes
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
 
 ### v2.1.1 — Arcane Box & Item Compendium (stable)
+
+**Repository maintenance:** Added readable JSON reference datasets without changing the application version or runtime behavior.
 
 - Added the Item Compendium tab with a gold/brass archive theme, search, rarity/category filters, exact item effects and character-update guidance.
 - Reuses the Arcane Box item data; 23 custom items are currently documented (14 equipment, 9 consumables).

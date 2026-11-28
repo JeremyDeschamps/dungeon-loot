@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2.1.1",
+  "baseManaCosts": [
+    8,
+    15,
+    30,
+    60,
+    100,
+    150,
+    220,
+    300,
+    400,
+    500
+  ],
+  "maximumMana": {
+    "baseFormula": "floor((20 + 5 * characterLevel^2) * (100 + 15 * knowledge) / 100)",
+    "equipmentFormula": "floor(baseMana * (1 + equipmentManaBonusPercent / 100) + flatManaBonus)",
+    "minimum": 0
+  },
+  "mastery": {
+    "maxLevel": 100,
+    "xpPerCast": 1,
+    "xpPerDuplicate": 10,
+    "xpToNextFormula": "ceil(1.045^(masteryLevel-1))",
+    "levels": [
+      {
+        "level": 1,
+        "totalXp": 0,
+        "xpToNext": 1
+      },
+      {
+        "level": 2,
+        "totalXp": 1,
+        "xpToNext": 2
+      },
+      {
+        "level": 3,
+        "totalXp": 3,
+        "xpToNext": 2
+      },
+      {
+        "level": 4,
+        "totalXp": 5,
+        "xpToNext": 2
+      },
+      {
+        "level": 5,
+        "totalXp": 7,
+        "xpToNext": 2
+      },
+      {
+        "level": 6,
+        "totalXp": 9,
+        "xpToNext": 2
+      },
+      {
+        "level": 7,
+        "totalXp": 11,
+        "xpToNext": 2
+      },
+      {
+        "level": 8,
+        "totalXp": 13,
+        "xpToNext": 2
+      },
+      {
+        "level": 9,
+        "totalXp": 15,
+        "xpToNext": 2
+      },
+      {
+        "level": 10,
+        "totalXp": 17,
+        "xpToNext": 2
+      },
+      {
+        "level": 11,
+        "totalXp": 19,
+        "xpToNext": 2
+      },
+      {
+        "level": 12,
+        "totalXp": 21,
+        "xpToNext": 2
+      },
+      {
+        "level": 13,
+        "totalXp": 23,
+        "xpToNext": 2
+      },
+      {
+        "level": 14,
+        "totalXp": 25,
+        "xpToNext": 2
+      },
+      {
+        "level": 15,
+        "totalXp": 27,
+        "xpToNext": 2
+      },
+      {
+        "level": 16,
+        "totalXp": 29,
+        "xpToNext": 2
+      },
+      {
+        "level": 17,
+        "totalXp": 31,
+        "xpToNext": 3
+      },
+      {
+        "level": 18,
+        "totalXp": 34,
+        "xpToNext": 3
+      },
+      {
+        "level": 19,
+        "totalXp": 37,
+        "xpToNext": 3
+      },
+      {
+        "level": 20,
+        "totalXp": 40,
+        "xpToNext": 3
+      },
+      {
+        "level": 21,
+        "totalXp": 43,
+        "xpToNext": 3
+      },
+      {
+        "level": 22,
+        "totalXp": 46,
+        "xpToNext": 3
+      },
+      {
+        "level": 23,
+        "totalXp": 49,
+        "xpToNext": 3
+      },
+      {
+        "level": 24,
+        "totalXp": 52,
+        "xpToNext": 3
+      },
+      {
+        "level": 25,
+        "totalXp": 55,
+        "xpToNext": 3
+      },
+      {
+        "level": 26,
+        "totalXp": 58,
+        "xpToNext": 4
+      },
+      {
+        "level": 27,
+        "totalXp": 62,
+        "xpToNext": 4
+      },
+      {
+        "level": 28,
+        "totalXp": 66,
+        "xpToNext": 4
+      },
+      {
+        "level": 29,
+        "totalXp": 70,
+        "xpToNext": 4
+      },
+      {
+        "level": 30,
+        "totalXp": 74,
+        "xpToNext": 4
+      },
+      {
+        "level": 31,
+        "totalXp": 78,
+        "xpToNext": 4
+      },
+      {
+        "level": 32,
+        "totalXp": 82,
+        "xpToNext": 4
+      },
+      {
+        "level": 33,
+        "totalXp": 86,
+        "xpToNext": 5
+      },
+      {
+        "level": 34,
+        "totalXp": 91,
+        "xpToNext": 5
+      },
+      {
+        "level": 35,
+        "totalXp": 96,
+        "xpToNext": 5
+      },
+      {
+        "level": 36,
+        "totalXp": 101,
+        "xpToNext": 5
+      },
+      {
+        "level": 37,
+        "totalXp": 106,
+        "xpToNext": 5
+      },
+      {
+        "level": 38,
+        "totalXp": 111,
+        "xpToNext": 6
+      },
+      {
+        "level": 39,
+        "totalXp": 117,
+        "xpToNext": 6
+      },
+      {
+        "level": 40,
+        "totalXp": 123,
+        "xpToNext": 6
+      },
+      {
+        "level": 41,
+        "totalXp": 129,
+        "xpToNext": 6
+      },
+      {
+        "level": 42,
+        "totalXp": 135,
+        "xpToNext": 7
+      },
+      {
+        "level": 43,
+        "totalXp": 142,
+        "xpToNext": 7
+      },
+      {
+        "level": 44,
+        "totalXp": 149,
+        "xpToNext": 7
+      },
+      {
+        "level": 45,
+        "totalXp": 156,
+        "xpToNext": 7
+      },
+      {
+        "level": 46,
+        "totalXp": 163,
+        "xpToNext": 8
+      },
+      {
+        "level": 47,
+        "totalXp": 171,
+        "xpToNext": 8
+      },
+      {
+        "level": 48,
+        "totalXp": 179,
+        "xpToNext": 8
+      },
+      {
+        "level": 49,
+        "totalXp": 187,
+        "xpToNext": 9
+      },
+      {
+        "level": 50,
+        "totalXp": 196,
+        "xpToNext": 9
+      },
+      {
+        "level": 51,
+        "totalXp": 205,
+        "xpToNext": 10
+      },
+      {
+        "level": 52,
+        "totalXp": 215,
+        "xpToNext": 10
+      },
+      {
+        "level": 53,
+        "totalXp": 225,
+        "xpToNext": 10
+      },
+      {
+        "level": 54,
+        "totalXp": 235,
+        "xpToNext": 11
+      },
+      {
+        "level": 55,
+        "totalXp": 246,
+        "xpToNext": 11
+      },
+      {
+        "level": 56,
+        "totalXp": 257,
+        "xpToNext": 12
+      },
+      {
+        "level": 57,
+        "totalXp": 269,
+        "xpToNext": 12
+      },
+      {
+        "level": 58,
+        "totalXp": 281,
+        "xpToNext": 13
+      },
+      {
+        "level": 59,
+        "totalXp": 294,
+        "xpToNext": 13
+      },
+      {
+        "level": 60,
+        "totalXp": 307,
+        "xpToNext": 14
+      },
+      {
+        "level": 61,
+        "totalXp": 321,
+        "xpToNext": 15
+      },
+      {
+        "level": 62,
+        "totalXp": 336,
+        "xpToNext": 15
+      },
+      {
+        "level": 63,
+        "totalXp": 351,
+        "xpToNext": 16
+      },
+      {
+        "level": 64,
+        "totalXp": 367,
+        "xpToNext": 17
+      },
+      {
+        "level": 65,
+        "totalXp": 384,
+        "xpToNext": 17
+      },
+      {
+        "level": 66,
+        "totalXp": 401,
+        "xpToNext": 18
+      },
+      {
+        "level": 67,
+        "totalXp": 419,
+        "xpToNext": 19
+      },
+      {
+        "level": 68,
+        "totalXp": 438,
+        "xpToNext": 20
+      },
+      {
+        "level": 69,
+        "totalXp": 458,
+        "xpToNext": 20
+      },
+      {
+        "level": 70,
+        "totalXp": 478,
+        "xpToNext": 21
+      },
+      {
+        "level": 71,
+        "totalXp": 499,
+        "xpToNext": 22
+      },
+      {
+        "level": 72,
+        "totalXp": 521,
+        "xpToNext": 23
+      },
+      {
+        "level": 73,
+        "totalXp": 544,
+        "xpToNext": 24
+      },
+      {
+        "level": 74,
+        "totalXp": 568,
+        "xpToNext": 25
+      },
+      {
+        "level": 75,
+        "totalXp": 593,
+        "xpToNext": 26
+      },
+      {
+        "level": 76,
+        "totalXp": 619,
+        "xpToNext": 28
+      },
+      {
+        "level": 77,
+        "totalXp": 647,
+        "xpToNext": 29
+      },
+      {
+        "level": 78,
+        "totalXp": 676,
+        "xpToNext": 30
+      },
+      {
+        "level": 79,
+        "totalXp": 706,
+        "xpToNext": 31
+      },
+      {
+        "level": 80,
+        "totalXp": 737,
+        "xpToNext": 33
+      },
+      {
+        "level": 81,
+        "totalXp": 770,
+        "xpToNext": 34
+      },
+      {
+        "level": 82,
+        "totalXp": 804,
+        "xpToNext": 36
+      },
+      {
+        "level": 83,
+        "totalXp": 840,
+        "xpToNext": 37
+      },
+      {
+        "level": 84,
+        "totalXp": 877,
+        "xpToNext": 39
+      },
+      {
+        "level": 85,
+        "totalXp": 916,
+        "xpToNext": 41
+      },
+      {
+        "level": 86,
+        "totalXp": 957,
+        "xpToNext": 43
+      },
+      {
+        "level": 87,
+        "totalXp": 1000,
+        "xpToNext": 45
+      },
+      {
+        "level": 88,
+        "totalXp": 1045,
+        "xpToNext": 47
+      },
+      {
+        "level": 89,
+        "totalXp": 1092,
+        "xpToNext": 49
+      },
+      {
+        "level": 90,
+        "totalXp": 1141,
+        "xpToNext": 51
+      },
+      {
+        "level": 91,
+        "totalXp": 1192,
+        "xpToNext": 53
+      },
+      {
+        "level": 92,
+        "totalXp": 1245,
+        "xpToNext": 55
+      },
+      {
+        "level": 93,
+        "totalXp": 1300,
+        "xpToNext": 58
+      },
+      {
+        "level": 94,
+        "totalXp": 1358,
+        "xpToNext": 60
+      },
+      {
+        "level": 95,
+        "totalXp": 1418,
+        "xpToNext": 63
+      },
+      {
+        "level": 96,
+        "totalXp": 1481,
+        "xpToNext": 66
+      },
+      {
+        "level": 97,
+        "totalXp": 1547,
+        "xpToNext": 69
+      },
+      {
+        "level": 98,
+        "totalXp": 1616,
+        "xpToNext": 72
+      },
+      {
+        "level": 99,
+        "totalXp": 1688,
+        "xpToNext": 75
+      },
+      {
+        "level": 100,
+        "totalXp": 1763,
+        "xpToNext": null
+      }
+    ],
+    "brackets": [
+      {
+        "name": "Novice",
+        "minLevel": 1,
+        "maxLevel": 19,
+        "manaReductionPercent": 0
+      },
+      {
+        "name": "Apprentice",
+        "minLevel": 20,
+        "maxLevel": 39,
+        "manaReductionPercent": 10
+      },
+      {
+        "name": "Adept",
+        "minLevel": 40,
+        "maxLevel": 59,
+        "manaReductionPercent": 20
+      },
+      {
+        "name": "Expert",
+        "minLevel": 60,
+        "maxLevel": 79,
+        "manaReductionPercent": 30
+      },
+      {
+        "name": "Master",
+        "minLevel": 80,
+        "maxLevel": 100,
+        "manaReductionPercent": 40
+      }
+    ],
+    "castingCostFormula": "max(1, ceil(baseManaCost * (100 - masteryReductionPercent) * (100 - equipmentCostReductionPercent) / 10000))"
+  }
+}

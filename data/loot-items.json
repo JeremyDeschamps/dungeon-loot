@@ -1,0 +1,962 @@
+[
+  {
+    "name": "Premium Bedroll",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 1,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Piper Whistle",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 2,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Charging Quiver",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 3,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Alistair's Torch",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 4,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Speaking Orbs",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 5,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Manacles",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 6,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Arcane Cloak",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 7,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Woven Net",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 8,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Fire Jar",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 9,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Suspended Rod",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 10,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Glamour Stone",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 11,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Empty Chest",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 12,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Companion Case",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 13,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Piercing Arrows",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 14,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Valorstone",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 15,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Skeleton Key",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 16,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Arcane Prism",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 17,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Minor Stamina Potion Recipe",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 18,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Minor Health Potion Recipe",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 19,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Homing Compasses",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 20,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Corrector Sprite",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 21,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gecko Gloves",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 22,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Lorekeeper",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 23,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Vial of Darksmoke Recipe",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 24,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Bloodstone",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 25,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Greatstone",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 26,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Glider",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 27,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Ring of Silence",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 28,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Calming Pendant",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 29,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Dual Flask",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 30,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Bag of Ficklesand",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 31,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Ring of Resistance",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 32,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Phoenix Feather",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 33,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Box of Many Goods",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 34,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Airblade Charm",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 35,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Portal Seed",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 36,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Paragon's Chain",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 37,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Elusive Amulet",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 38,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Hopekeeper Locket",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 39,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Infinite Bag",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 40,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Stride Relic",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 41,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Bolster Relic",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 42,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Control Relic",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 43,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Attune Relic",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 44,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Charm Relic",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 45,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Enlighten Relic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 46,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Honing Relic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 47,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Flickerfly Pendant",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 48,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Lakestrider Boots",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 49,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Clay Companion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 50,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Mythic Dust Recipe",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 51,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Shard of Memory",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 52,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gem of Alacrity",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 53,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gem of Might",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 54,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gem of Precision",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 55,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gem of Insight",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 56,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gem of Audacity",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 57,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gem of Sagacity",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 58,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Ring of Unbreakable Resolve",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 59,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Belt of Unity",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 60,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Caltrops",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 1,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Grapnel",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 2,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Ball Bearings",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 3,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Box of Dragon Dust",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 4,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Nighthawker's Ring",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 5,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Elven Spyglass",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 6,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gourmet Granules",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 7,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Collapsible Pole",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 8,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Blackwing Quill",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 9,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Silee's Folding Knife",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 10,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Windup Toy",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 11,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Loaded Dice",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 12,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Hollowbark Horn",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 13,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Self-Tying Rope",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 14,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Thief's Compass",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 15,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Traveler's Bell",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 16,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Mandragorian Torch",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 17,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Boots of Supple Mystique",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 18,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Zephyr's Jar",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 19,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Returning Ring",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 20,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Kingfisher's Net",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 21,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Titan's Girdle",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 22,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Iron Veil",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 23,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Furball Bag",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 24,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Whisperstep Anklet",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 25,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Enchanter's Loupe",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 26,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Escher's Mirrorball",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 27,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Cheater's Coin",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 28,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gravewarden's Bell",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 29,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Reliquary of the Sightless Saint",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 30,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Map of Revelation",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 31,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Dagginae's Obsidian Slate",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 32,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gadiman's Backpack",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 33,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Eclipse Coin",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 34,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Sorcerer's Hat",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 35,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Ghoulskin Gloves",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 36,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Gloves of Alacrity",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 37,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Insomniac's Periapt",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 38,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Wildrider's Saddle",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 39,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Soul-Twin Circlets",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 40,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Namer's Oracle",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 41,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Crucible Frames",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 42,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Two-Faced Aegis Brooch",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 43,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Knockback Bracelets",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 44,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Force Disc",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 45,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Molepaw Mittens",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 46,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Timekeeper's Pendant",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 47,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Iron Dagger Pendant",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 48,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Collar of Ascendancy",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 49,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Temporal Sanctuary",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 50,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Hero's Helm",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 51,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Rings of Friendship",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 52,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Rings of Camaraderie",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 53,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Rings of Alliance",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 54,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Phobophage's Circlet",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 55,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Quillshawl",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 56,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Warp Pendant",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 57,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Portal Frames",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 58,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Communion Relic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 59,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  },
+  {
+    "name": "Augur's Relic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 60,
+    "source": "https://daggerheartsrd.com/rules/loot/"
+  }
+]

@@ -1,0 +1,1293 @@
+{
+  "schemaVersion": 1,
+  "source": "Daggerheart SRD 2.0",
+  "manaCosts": [
+    8,
+    15,
+    30,
+    60,
+    100,
+    150,
+    220,
+    300,
+    400,
+    500
+  ],
+  "spells": [
+    {
+      "id": "arcana-rune-ward",
+      "name": "Rune Ward",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-unleash-chaos",
+      "name": "Unleash Chaos",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-wall-walk",
+      "name": "Wall Walk",
+      "domain": "Arcana",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-cinder-grasp",
+      "name": "Cinder Grasp",
+      "domain": "Arcana",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-floating-eye",
+      "name": "Floating Eye",
+      "domain": "Arcana",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-counterspell",
+      "name": "Counterspell",
+      "domain": "Arcana",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-flight",
+      "name": "Flight",
+      "domain": "Arcana",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-blink-out",
+      "name": "Blink Out",
+      "domain": "Arcana",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-preservation-blast",
+      "name": "Preservation Blast",
+      "domain": "Arcana",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-chain-lightning",
+      "name": "Chain Lightning",
+      "domain": "Arcana",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-premonition",
+      "name": "Premonition",
+      "domain": "Arcana",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-rift-walker",
+      "name": "Rift Walker",
+      "domain": "Arcana",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-telekinesis",
+      "name": "Telekinesis",
+      "domain": "Arcana",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-cloaking-blast",
+      "name": "Cloaking Blast",
+      "domain": "Arcana",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-arcane-reflection",
+      "name": "Arcane Reflection",
+      "domain": "Arcana",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-confusing-aura",
+      "name": "Confusing Aura",
+      "domain": "Arcana",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-earthquake",
+      "name": "Earthquake",
+      "domain": "Arcana",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-sensory-projection",
+      "name": "Sensory Projection",
+      "domain": "Arcana",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-adjust-reality",
+      "name": "Adjust Reality",
+      "domain": "Arcana",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "arcana-falling-sky",
+      "name": "Falling Sky",
+      "domain": "Arcana",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/arcana/"
+    },
+    {
+      "id": "codex-arcane-barrage",
+      "name": "Arcane Barrage",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "id": "codex-ice-spike",
+      "name": "Ice Spike",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "id": "codex-magic-hand",
+      "name": "Magic Hand",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "id": "codex-mysterious-mist",
+      "name": "Mysterious Mist",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "id": "codex-power-push",
+      "name": "Power Push",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "id": "codex-slumber",
+      "name": "Slumber",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "id": "codex-tava-s-armor",
+      "name": "Tava’s Armor",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ava"
+    },
+    {
+      "id": "codex-telepathy",
+      "name": "Telepathy",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Illiat"
+    },
+    {
+      "id": "codex-wild-flame",
+      "name": "Wild Flame",
+      "domain": "Codex",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Tyfar"
+    },
+    {
+      "id": "codex-adjust-appearance",
+      "name": "Adjust Appearance",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "id": "codex-arcane-door",
+      "name": "Arcane Door",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "id": "codex-illusion",
+      "name": "Illusion",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "id": "codex-parallela",
+      "name": "Parallela",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Sitil"
+    },
+    {
+      "id": "codex-reveal",
+      "name": "Reveal",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "id": "codex-runic-lock",
+      "name": "Runic Lock",
+      "domain": "Codex",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vagras"
+    },
+    {
+      "id": "codex-fireball",
+      "name": "Fireball",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Norai"
+    },
+    {
+      "id": "codex-levitation",
+      "name": "Levitation",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "id": "codex-mystic-tether",
+      "name": "Mystic Tether",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Norai"
+    },
+    {
+      "id": "codex-recant",
+      "name": "Recant",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "id": "codex-rune-circle",
+      "name": "Rune Circle",
+      "domain": "Codex",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Korvax"
+    },
+    {
+      "id": "codex-arcane-deflection",
+      "name": "Arcane Deflection",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "id": "codex-create-construct",
+      "name": "Create Construct",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Exota"
+    },
+    {
+      "id": "codex-repudiate",
+      "name": "Repudiate",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Exota"
+    },
+    {
+      "id": "codex-time-lock",
+      "name": "Time Lock",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "id": "codex-wall-of-flame",
+      "name": "Wall of Flame",
+      "domain": "Codex",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Grynn"
+    },
+    {
+      "id": "codex-manifest-wall",
+      "name": "Manifest Wall",
+      "domain": "Codex",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-teleport",
+      "name": "Teleport",
+      "domain": "Codex",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-banish",
+      "name": "Banish",
+      "domain": "Codex",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-sigil-of-retribution",
+      "name": "Sigil of Retribution",
+      "domain": "Codex",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-pass-through",
+      "name": "Pass Through",
+      "domain": "Codex",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Homet"
+    },
+    {
+      "id": "codex-plane-gate",
+      "name": "Plane Gate",
+      "domain": "Codex",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Homet"
+    },
+    {
+      "id": "codex-memory-delve",
+      "name": "Memory Delve",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vyola"
+    },
+    {
+      "id": "codex-safe-haven",
+      "name": "Safe Haven",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-shared-clarity",
+      "name": "Shared Clarity",
+      "domain": "Codex",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Vyola"
+    },
+    {
+      "id": "codex-disintegration-wave",
+      "name": "Disintegration Wave",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "codex-eternal-enervation",
+      "name": "Eternal Enervation",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ronin"
+    },
+    {
+      "id": "codex-transform",
+      "name": "Transform",
+      "domain": "Codex",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Ronin"
+    },
+    {
+      "id": "codex-magic-immunity",
+      "name": "Magic Immunity",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Yarrow"
+    },
+    {
+      "id": "codex-timejammer",
+      "name": "Timejammer",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/",
+      "grimoire": "Book of Yarrow"
+    },
+    {
+      "id": "codex-transcendent-union",
+      "name": "Transcendent Union",
+      "domain": "Codex",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/codex/"
+    },
+    {
+      "id": "dread-blighting-strike",
+      "name": "Blighting Strike",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-umbral-veil",
+      "name": "Umbral Veil",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-voice-of-dread",
+      "name": "Voice of Dread",
+      "domain": "Dread",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-hideous-retribution",
+      "name": "Hideous Retribution",
+      "domain": "Dread",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-siphon-essence",
+      "name": "Siphon Essence",
+      "domain": "Dread",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-shared-trauma",
+      "name": "Shared Trauma",
+      "domain": "Dread",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-terrify",
+      "name": "Terrify",
+      "domain": "Dread",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-chains-of-affliction",
+      "name": "Chains of Affliction",
+      "domain": "Dread",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-horror",
+      "name": "Horror",
+      "domain": "Dread",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-dire-strike",
+      "name": "Dire Strike",
+      "domain": "Dread",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-spectral-mist",
+      "name": "Spectral Mist",
+      "domain": "Dread",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-darkfire",
+      "name": "Darkfire",
+      "domain": "Dread",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-jump-scare",
+      "name": "Jump Scare",
+      "domain": "Dread",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-wall-of-hunger",
+      "name": "Wall of Hunger",
+      "domain": "Dread",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-dark-army",
+      "name": "Dark Army",
+      "domain": "Dread",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-eldritch-flesh",
+      "name": "Eldritch Flesh",
+      "domain": "Dread",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-damnation",
+      "name": "Damnation",
+      "domain": "Dread",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "dread-avatar-of-terror",
+      "name": "Avatar of Terror",
+      "domain": "Dread",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/dread/"
+    },
+    {
+      "id": "grace-enrapture",
+      "name": "Enrapture",
+      "domain": "Grace",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-tell-no-lies",
+      "name": "Tell No Lies",
+      "domain": "Grace",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-hypnotic-shimmer",
+      "name": "Hypnotic Shimmer",
+      "domain": "Grace",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-invisibility",
+      "name": "Invisibility",
+      "domain": "Grace",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-through-your-eyes",
+      "name": "Through Your Eyes",
+      "domain": "Grace",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-thought-delver",
+      "name": "Thought Delver",
+      "domain": "Grace",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-words-of-discord",
+      "name": "Words of Discord",
+      "domain": "Grace",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-share-the-burden",
+      "name": "Share the Burden",
+      "domain": "Grace",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-astral-projection",
+      "name": "Astral Projection",
+      "domain": "Grace",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-mass-enrapture",
+      "name": "Mass Enrapture",
+      "domain": "Grace",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-copycat",
+      "name": "Copycat",
+      "domain": "Grace",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "grace-encore",
+      "name": "Encore",
+      "domain": "Grace",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/grace/"
+    },
+    {
+      "id": "midnight-rain-of-blades",
+      "name": "Rain of Blades",
+      "domain": "Midnight",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-uncanny-disguise",
+      "name": "Uncanny Disguise",
+      "domain": "Midnight",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-midnight-spirit",
+      "name": "Midnight Spirit",
+      "domain": "Midnight",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-shadowbind",
+      "name": "Shadowbind",
+      "domain": "Midnight",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-veil-of-night",
+      "name": "Veil of Night",
+      "domain": "Midnight",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-glyph-of-nightfall",
+      "name": "Glyph of Nightfall",
+      "domain": "Midnight",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-hush",
+      "name": "Hush",
+      "domain": "Midnight",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-phantom-retreat",
+      "name": "Phantom Retreat",
+      "domain": "Midnight",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-dark-whispers",
+      "name": "Dark Whispers",
+      "domain": "Midnight",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-mass-disguise",
+      "name": "Mass Disguise",
+      "domain": "Midnight",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-vanishing-dodge",
+      "name": "Vanishing Dodge",
+      "domain": "Midnight",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-spellcharge",
+      "name": "Spellcharge",
+      "domain": "Midnight",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-night-terror",
+      "name": "Night Terror",
+      "domain": "Midnight",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-eclipse",
+      "name": "Eclipse",
+      "domain": "Midnight",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "midnight-specter-of-the-dark",
+      "name": "Specter of the Dark",
+      "domain": "Midnight",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/midnight/"
+    },
+    {
+      "id": "sage-vicious-entangle",
+      "name": "Vicious Entangle",
+      "domain": "Sage",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-conjure-swarm",
+      "name": "Conjure Swarm",
+      "domain": "Sage",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-natural-familiar",
+      "name": "Natural Familiar",
+      "domain": "Sage",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-corrosive-projectile",
+      "name": "Corrosive Projectile",
+      "domain": "Sage",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-towering-stalk",
+      "name": "Towering Stalk",
+      "domain": "Sage",
+      "level": 3,
+      "baseMana": 30,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-death-grip",
+      "name": "Death Grip",
+      "domain": "Sage",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-healing-field",
+      "name": "Healing Field",
+      "domain": "Sage",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-thorn-skin",
+      "name": "Thorn Skin",
+      "domain": "Sage",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-wild-fortress",
+      "name": "Wild Fortress",
+      "domain": "Sage",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-conjured-steeds",
+      "name": "Conjured Steeds",
+      "domain": "Sage",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-wild-surge",
+      "name": "Wild Surge",
+      "domain": "Sage",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-forest-sprites",
+      "name": "Forest Sprites",
+      "domain": "Sage",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-rejuvenation-barrier",
+      "name": "Rejuvenation Barrier",
+      "domain": "Sage",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-plant-dominion",
+      "name": "Plant Dominion",
+      "domain": "Sage",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-force-of-nature",
+      "name": "Force of Nature",
+      "domain": "Sage",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "sage-tempest",
+      "name": "Tempest",
+      "domain": "Sage",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/sage/"
+    },
+    {
+      "id": "splendor-bolt-beacon",
+      "name": "Bolt Beacon",
+      "domain": "Splendor",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-mending-touch",
+      "name": "Mending Touch",
+      "domain": "Splendor",
+      "level": 1,
+      "baseMana": 8,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-final-words",
+      "name": "Final Words",
+      "domain": "Splendor",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-healing-hands",
+      "name": "Healing Hands",
+      "domain": "Splendor",
+      "level": 2,
+      "baseMana": 15,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-divination",
+      "name": "Divination",
+      "domain": "Splendor",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-life-ward",
+      "name": "Life Ward",
+      "domain": "Splendor",
+      "level": 4,
+      "baseMana": 60,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-shape-material",
+      "name": "Shape Material",
+      "domain": "Splendor",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-smite",
+      "name": "Smite",
+      "domain": "Splendor",
+      "level": 5,
+      "baseMana": 100,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-restoration",
+      "name": "Restoration",
+      "domain": "Splendor",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-zone-of-protection",
+      "name": "Zone of Protection",
+      "domain": "Splendor",
+      "level": 6,
+      "baseMana": 150,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-healing-strike",
+      "name": "Healing Strike",
+      "domain": "Splendor",
+      "level": 7,
+      "baseMana": 220,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-shield-aura",
+      "name": "Shield Aura",
+      "domain": "Splendor",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-stunning-sunlight",
+      "name": "Stunning Sunlight",
+      "domain": "Splendor",
+      "level": 8,
+      "baseMana": 300,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-overwhelming-aura",
+      "name": "Overwhelming Aura",
+      "domain": "Splendor",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-salvation-beam",
+      "name": "Salvation Beam",
+      "domain": "Splendor",
+      "level": 9,
+      "baseMana": 400,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-invigoration",
+      "name": "Invigoration",
+      "domain": "Splendor",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    },
+    {
+      "id": "splendor-resurrection",
+      "name": "Resurrection",
+      "domain": "Splendor",
+      "level": 10,
+      "baseMana": 500,
+      "type": "spell",
+      "source": "https://daggerheartsrd.com/abilities/splendor/"
+    }
+  ]
+}

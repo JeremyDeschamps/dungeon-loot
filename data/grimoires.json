@@ -1,0 +1,304 @@
+[
+  {
+    "id": "grimoire:Book of Illiat",
+    "name": "Book of Illiat",
+    "level": 1,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-arcane-barrage",
+        "name": "Arcane Barrage",
+        "level": 1,
+        "baseMana": 8
+      },
+      {
+        "id": "codex-slumber",
+        "name": "Slumber",
+        "level": 1,
+        "baseMana": 8
+      },
+      {
+        "id": "codex-telepathy",
+        "name": "Telepathy",
+        "level": 1,
+        "baseMana": 8
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Ava",
+    "name": "Book of Ava",
+    "level": 1,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-ice-spike",
+        "name": "Ice Spike",
+        "level": 1,
+        "baseMana": 8
+      },
+      {
+        "id": "codex-power-push",
+        "name": "Power Push",
+        "level": 1,
+        "baseMana": 8
+      },
+      {
+        "id": "codex-tava-s-armor",
+        "name": "Tava’s Armor",
+        "level": 1,
+        "baseMana": 8
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Tyfar",
+    "name": "Book of Tyfar",
+    "level": 1,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-magic-hand",
+        "name": "Magic Hand",
+        "level": 1,
+        "baseMana": 8
+      },
+      {
+        "id": "codex-mysterious-mist",
+        "name": "Mysterious Mist",
+        "level": 1,
+        "baseMana": 8
+      },
+      {
+        "id": "codex-wild-flame",
+        "name": "Wild Flame",
+        "level": 1,
+        "baseMana": 8
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Sitil",
+    "name": "Book of Sitil",
+    "level": 2,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-adjust-appearance",
+        "name": "Adjust Appearance",
+        "level": 2,
+        "baseMana": 15
+      },
+      {
+        "id": "codex-illusion",
+        "name": "Illusion",
+        "level": 2,
+        "baseMana": 15
+      },
+      {
+        "id": "codex-parallela",
+        "name": "Parallela",
+        "level": 2,
+        "baseMana": 15
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Vagras",
+    "name": "Book of Vagras",
+    "level": 2,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-arcane-door",
+        "name": "Arcane Door",
+        "level": 2,
+        "baseMana": 15
+      },
+      {
+        "id": "codex-reveal",
+        "name": "Reveal",
+        "level": 2,
+        "baseMana": 15
+      },
+      {
+        "id": "codex-runic-lock",
+        "name": "Runic Lock",
+        "level": 2,
+        "baseMana": 15
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Norai",
+    "name": "Book of Norai",
+    "level": 3,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-fireball",
+        "name": "Fireball",
+        "level": 3,
+        "baseMana": 30
+      },
+      {
+        "id": "codex-mystic-tether",
+        "name": "Mystic Tether",
+        "level": 3,
+        "baseMana": 30
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Korvax",
+    "name": "Book of Korvax",
+    "level": 3,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-levitation",
+        "name": "Levitation",
+        "level": 3,
+        "baseMana": 30
+      },
+      {
+        "id": "codex-recant",
+        "name": "Recant",
+        "level": 3,
+        "baseMana": 30
+      },
+      {
+        "id": "codex-rune-circle",
+        "name": "Rune Circle",
+        "level": 3,
+        "baseMana": 30
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Grynn",
+    "name": "Book of Grynn",
+    "level": 4,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-arcane-deflection",
+        "name": "Arcane Deflection",
+        "level": 4,
+        "baseMana": 60
+      },
+      {
+        "id": "codex-time-lock",
+        "name": "Time Lock",
+        "level": 4,
+        "baseMana": 60
+      },
+      {
+        "id": "codex-wall-of-flame",
+        "name": "Wall of Flame",
+        "level": 4,
+        "baseMana": 60
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Exota",
+    "name": "Book of Exota",
+    "level": 4,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-create-construct",
+        "name": "Create Construct",
+        "level": 4,
+        "baseMana": 60
+      },
+      {
+        "id": "codex-repudiate",
+        "name": "Repudiate",
+        "level": 4,
+        "baseMana": 60
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Homet",
+    "name": "Book of Homet",
+    "level": 7,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-pass-through",
+        "name": "Pass Through",
+        "level": 7,
+        "baseMana": 220
+      },
+      {
+        "id": "codex-plane-gate",
+        "name": "Plane Gate",
+        "level": 7,
+        "baseMana": 220
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Vyola",
+    "name": "Book of Vyola",
+    "level": 8,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-memory-delve",
+        "name": "Memory Delve",
+        "level": 8,
+        "baseMana": 300
+      },
+      {
+        "id": "codex-shared-clarity",
+        "name": "Shared Clarity",
+        "level": 8,
+        "baseMana": 300
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Ronin",
+    "name": "Book of Ronin",
+    "level": 9,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-eternal-enervation",
+        "name": "Eternal Enervation",
+        "level": 9,
+        "baseMana": 400
+      },
+      {
+        "id": "codex-transform",
+        "name": "Transform",
+        "level": 9,
+        "baseMana": 400
+      }
+    ]
+  },
+  {
+    "id": "grimoire:Book of Yarrow",
+    "name": "Book of Yarrow",
+    "level": 10,
+    "source": "https://daggerheartsrd.com/abilities/codex/",
+    "spells": [
+      {
+        "id": "codex-magic-immunity",
+        "name": "Magic Immunity",
+        "level": 10,
+        "baseMana": 500
+      },
+      {
+        "id": "codex-timejammer",
+        "name": "Timejammer",
+        "level": 10,
+        "baseMana": 500
+      }
+    ]
+  }
+]

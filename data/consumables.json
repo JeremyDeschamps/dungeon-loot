@@ -1,0 +1,962 @@
+[
+  {
+    "name": "Stride Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 1,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Bolster Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 2,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Control Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 3,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Attune Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 4,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Charm Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 5,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Enlighten Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 6,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Minor Health Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 7,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Minor Stamina Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 8,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Grindletooth Venom",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 9,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Varik Leaves",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 10,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Vial of Moondrip",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 11,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Unstable Arcane Shard",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 12,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Potion of Stability",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 13,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Improved Grindletooth Venom",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 14,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Morphing Clay",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Core Set",
+    "tableRow": 15,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Vial of Darksmoke",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 16,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Jumping Root",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 17,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Snap Powder",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 18,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Health Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 19,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Stamina Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 20,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Armor Stitcher",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 21,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Gill Salve",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 22,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Replication Parchment",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 23,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Improved Arcane Shard",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 24,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Stride Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 25,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Bolster Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 26,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Control Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 27,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Attune Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 28,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Charm Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 29,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Enlighten Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Core Set",
+    "tableRow": 30,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Blood of the Yorgi",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 31,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Homet's Secret Potion",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 32,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Redthorn Saliva",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 33,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Channelstone",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 34,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Mythic Dust",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 35,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Acidpaste",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 36,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Hopehold Flare",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 37,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Arcane Shard",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 38,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Featherbone",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 39,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Circle of the Void",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 40,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Sun Tree Sap",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 41,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Dripfang Poison",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 42,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Health Potion",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 43,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Major Stamina Potion",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 44,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Ogre Musk",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Core Set",
+    "tableRow": 45,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Wingsprout",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 46,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Jar of Lost Voices",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 47,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Dragonbloom Tea",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 48,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Bridge Seed",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 49,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Sleeping Sap",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 50,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Feast of Xuria",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 51,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Bonding Honey",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 52,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Shrinking Potion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 53,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Growing Potion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 54,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Knowledge Stone",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 55,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Sweet Moss",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 56,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Blinding Orb",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 57,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Death Tea",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 58,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Mirror of Marigold",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 59,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Stardrop",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Core Set",
+    "tableRow": 60,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Warding Candle",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 1,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Iridian Dust",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 2,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Verglasian Seed",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 3,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Cupbearer's Bezoar",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 4,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Mossmantle Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 5,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Lyrebird Lozenge",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 6,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Vial of Featherfall",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 7,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Chimeric Saliva",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 8,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Packet of Space Dust",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 9,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Pipeweed",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 10,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Deathseer's Powder",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 11,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Slayer's Salt",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 12,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Yakamel Milk",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 13,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Glowmoss Mushroom",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 14,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Red Ooze Oil",
+    "tier": 1,
+    "rarity": "Common",
+    "set": "Hope & Fear",
+    "tableRow": 15,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Instant Camp",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 16,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Bundle of Spiderlegs",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 17,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Ciscan Fog Bottle",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 18,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Snapthorn Seed",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 19,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Sprite Bottle",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 20,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Gravity Bomb",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 21,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Gossip Flower",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 22,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Displacement Token",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 23,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Night Hag's Dust",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 24,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Self-Sewing Thread",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 25,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Stonemason's Fortune",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 26,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Mnemonic Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 27,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Salamander Salve",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 28,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Green Ooze Oil",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 29,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Sunlight Orb",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "set": "Hope & Fear",
+    "tableRow": 30,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Moonlight Orb",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 31,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Midas Flask",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 32,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Staff of Reversal",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 33,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Berserker's Brew",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 34,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Emberite Shard",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 35,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Arcticite Shard",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 36,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Fulgurite Shard",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 37,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Demiurge's Draught",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 38,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Cockerel Claw Tea",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 39,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Potion of Vigilance",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 40,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Cacophonous Concoction",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 41,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Nightmare Mead",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 42,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Stake of Abjuration",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 43,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Psychopomp's Shroud",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 44,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Phial of Deep Ink",
+    "tier": 3,
+    "rarity": "Rare",
+    "set": "Hope & Fear",
+    "tableRow": 45,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Mesmer's Tonic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 46,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Invisibility Potion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 47,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Formoid Serum",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 48,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Steelskin Salve",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 49,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Godling's Pomelo",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 50,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Snakeskin Spirit",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 51,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Magic-User's Malison",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 52,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Quintessential Severant",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 53,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Mask of the Echoed Self",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 54,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Necroprancer's Bell",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 55,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Drakemantle",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 56,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Gambler's Fallacy",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 57,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Lionheart Tonic",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 58,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Tears of the Undying Hero",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 59,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "name": "Featherstep Potion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "set": "Hope & Fear",
+    "tableRow": 60,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  }
+]

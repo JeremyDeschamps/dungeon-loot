@@ -1,0 +1,192 @@
+[
+  {
+    "id": "arcane:9:Minor Mana Potion",
+    "name": "Minor Mana Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Consumable",
+    "effect": "Restore 15 Mana, up to maximum.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Mana Potion",
+    "name": "Mana Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Consumable",
+    "effect": "Restore 50 Mana, up to maximum.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Major Mana Potion",
+    "name": "Major Mana Potion",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Consumable",
+    "effect": "Restore 150 Mana, up to maximum.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Superior Mana Potion",
+    "name": "Superior Mana Potion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Consumable",
+    "effect": "Restore 400 Mana, up to maximum.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Supreme Mana Potion",
+    "name": "Supreme Mana Potion",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Consumable",
+    "effect": "Restore all Mana.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Minor Mastery Tome",
+    "name": "Minor Mastery Tome",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Consumable",
+    "effect": "Grant 10 Mastery XP to one known spell.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Mastery Tome",
+    "name": "Mastery Tome",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Consumable",
+    "effect": "Grant 50 Mastery XP to one known spell.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Greater Mastery Tome",
+    "name": "Greater Mastery Tome",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Consumable",
+    "effect": "Grant 100 Mastery XP to one known spell.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Supreme Mastery Tome",
+    "name": "Supreme Mastery Tome",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Consumable",
+    "effect": "Grant 500 Mastery XP to one known spell.",
+    "homebrew": true,
+    "source": null
+  },
+  {
+    "id": "arcane:9:Enlighten Potion",
+    "name": "Enlighten Potion",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Consumable",
+    "effect": "+1 to the next Knowledge Roll.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Unstable Arcane Shard",
+    "name": "Unstable Arcane Shard",
+    "tier": 1,
+    "rarity": "Common",
+    "category": "Consumable",
+    "effect": "Finesse Roll against enemies within Far range; 1d20 magic damage on success.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Improved Arcane Shard",
+    "name": "Improved Arcane Shard",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Consumable",
+    "effect": "Finesse Roll against enemies within Far range; 2d20 magic damage on success.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Major Enlighten Potion",
+    "name": "Major Enlighten Potion",
+    "tier": 2,
+    "rarity": "Uncommon",
+    "category": "Consumable",
+    "effect": "+1 Knowledge until the next rest (temporary, not a maximum Mana bonus).",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Mythic Dust",
+    "name": "Mythic Dust",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Consumable",
+    "effect": "Add 1d12 to the next damage roll with a magic-damage weapon.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Major Arcane Shard",
+    "name": "Major Arcane Shard",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Consumable",
+    "effect": "Finesse Roll against enemies within Far range; 4d20 magic damage on success.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Circle of the Void",
+    "name": "Circle of the Void",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Consumable",
+    "effect": "Mark 1 Stress to create a magic-nullifying zone out to Far range; creatures inside cannot take magic damage.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Staff of Reversal",
+    "name": "Staff of Reversal",
+    "tier": 3,
+    "rarity": "Rare",
+    "category": "Consumable",
+    "effect": "Break it to undo one magical effect or transformation within Far range.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Mirror of Marigold",
+    "name": "Mirror of Marigold",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Consumable",
+    "effect": "Spend 1 Hope to negate damage taken; the mirror then breaks.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  },
+  {
+    "id": "arcane:9:Stardrop",
+    "name": "Stardrop",
+    "tier": 4,
+    "rarity": "Legendary",
+    "category": "Consumable",
+    "effect": "Comet shower: 8d20 physical damage to every target within Very Far range.",
+    "homebrew": false,
+    "source": "https://daggerheartsrd.com/rules/consumables/"
+  }
+]
