@@ -678,7 +678,7 @@
     "c": 5,
     "homebrew": true,
     "origin": "Sadistic",
-    "effect": "Your next successful attack makes its target temporarily Vulnerable and Bleeding.",
+    "effect": "Your next successful attack makes its target temporarily Vulnerable and inflicts Bleeding.",
     "behaviourTags": [
       "bleeding",
       "weaken-enemy"

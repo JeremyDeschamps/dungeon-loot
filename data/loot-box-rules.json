@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "3.6",
+  "gameVersion": "3.8",
   "notes": [
     "All weights are percentages per reward.",
     "No character level or dungeon floor scaling.",
@@ -866,5 +866,250 @@
     "rules": [
       "Each draw selects an eligible group, then item rarity, then a unique reward; exclude already won IDs and renormalize remaining positive weights."
     ]
+  },
+  "bossBox": {
+    "tiers": [
+      {
+        "name": "Bronze",
+        "grades": [
+          "Silver",
+          "Gold"
+        ]
+      },
+      {
+        "name": "Silver",
+        "grades": [
+          "Gold"
+        ]
+      },
+      {
+        "name": "Gold",
+        "grades": [
+          "Gold",
+          "Platinum"
+        ]
+      },
+      {
+        "name": "Platinum",
+        "grades": [
+          "Platinum"
+        ]
+      },
+      {
+        "name": "Legendary",
+        "grades": [
+          "Platinum",
+          "Legendary"
+        ]
+      }
+    ],
+    "rewardCountOdds": [
+      80,
+      15,
+      5
+    ],
+    "slotOrder": [
+      "main",
+      "bonus",
+      "main"
+    ],
+    "catalog": [
+      {
+        "name": "Gravewalker Boots",
+        "type": "Boots",
+        "effect": "While equipped, gain +1 Evasion.",
+        "grade": "Silver",
+        "slot": "main",
+        "flavor": "A heel starts to skid on loose stone. The seams flash white, and the sole finds its grip just in time to get you out of the way."
+      },
+      {
+        "name": "Ironroot Torque",
+        "type": "Amulet",
+        "effect": "While equipped, gain +1 maximum HP.",
+        "grade": "Silver",
+        "slot": "main",
+        "flavor": "Fine bronze roots unfurl against your collarbones. On a hard hit, they pull taut and hold your chest steady through the impact."
+      },
+      {
+        "name": "Warhound Band",
+        "type": "Ring",
+        "effect": "While equipped, add +1 to each damage roll for an attack you make.",
+        "grade": "Silver",
+        "slot": "main",
+        "flavor": "The little hound carved into the band bares its teeth whenever you strike. You feel its jaw clamp down at the point of impact."
+      },
+      {
+        "name": "Ashheart Brooch",
+        "type": "Brooch",
+        "effect": "While equipped, gain +1 maximum Stress.",
+        "grade": "Silver",
+        "slot": "main",
+        "flavor": "A coal glows inside the brooch. When your hands start to shake, it takes on that tremor and rattles against its pin."
+      },
+      {
+        "name": "Redleaf Tonic",
+        "type": "Consumable",
+        "effect": "Drink to clear up to 2 HP.",
+        "grade": "Silver",
+        "slot": "bonus",
+        "flavor": "It tastes like crushed berries and pennies. Bright red threads race toward your wounds and draw their edges together."
+      },
+      {
+        "name": "Boar’s Blood Salts",
+        "type": "Consumable",
+        "effect": "Until the end of the scene, add +2 to each damage roll for an attack you make.",
+        "grade": "Silver",
+        "slot": "bonus",
+        "flavor": "The crystals fizz on your tongue. Each blow lands with the crack of tusks hitting a tree trunk."
+      },
+      {
+        "name": "Galeskin Mantle",
+        "type": "Cloak",
+        "effect": "While equipped, gain +1 Evasion and +1 maximum Stress.",
+        "grade": "Gold",
+        "slot": "main",
+        "flavor": "Air gathers under the hem just before you move, tugging your hips aside. The draft steadies your breathing even when you are running on fumes."
+      },
+      {
+        "name": "Heartforge Rivet",
+        "type": "Armor fitting",
+        "effect": "While fitted to your armor, gain +1 Armor Score and +2 to your Major damage threshold.",
+        "grade": "Gold",
+        "slot": "main",
+        "flavor": "Seat this rivet in your armor and a thin blue field hums a finger’s width from your skin. When a blow lands, it vibrates from the point of impact in bright concentric rings."
+      },
+      {
+        "name": "Rubyfang Gauntlet",
+        "type": "Glove",
+        "effect": "While equipped, add +2 to each damage roll for an attack you make.",
+        "grade": "Gold",
+        "slot": "main",
+        "flavor": "Rubies shaped like fangs light up along your knuckles. When your attack lands, a second set of jaws snaps shut in the red flash."
+      },
+      {
+        "name": "Crownshard Ring",
+        "type": "Ring",
+        "effect": "Choose one trait when you first equip the ring. Gain +1 to that trait while wearing it.",
+        "grade": "Gold",
+        "slot": "main",
+        "flavor": "A sliver of a broken crown settles into the band. When you first put it on, a single rune forms and takes the shape of the gift you ask of it."
+      },
+      {
+        "name": "Brightblood Draught",
+        "type": "Consumable",
+        "effect": "Drink to clear 1d8 HP, up to your maximum.",
+        "grade": "Gold",
+        "slot": "bonus",
+        "flavor": "The liquid glows gold through the glass. It goes down hot, and the same light briefly traces the edges of your wounds as they close."
+      },
+      {
+        "name": "Silverhide Oil",
+        "type": "Consumable",
+        "effect": "Gain +2 Evasion until the end of the scene.",
+        "grade": "Gold",
+        "slot": "bonus",
+        "flavor": "It beads on your skin like liquid silver. When a strike comes close, the silver pulls sideways a heartbeat before you do."
+      },
+      {
+        "name": "Stormrunner’s Boots",
+        "type": "Boots",
+        "effect": "While equipped, gain +2 Evasion and +1 maximum Stress.",
+        "grade": "Platinum",
+        "slot": "main",
+        "flavor": "Tiny arcs crawl between the buckles. When danger comes, the soles kick like a crack of thunder, and your feet move before you finish drawing breath."
+      },
+      {
+        "name": "Dawnsteel Emblem",
+        "type": "Armor fitting",
+        "effect": "While fitted to your armor, gain +1 Armor Score and +2 to both your Major and Severe damage thresholds.",
+        "grade": "Platinum",
+        "slot": "main",
+        "flavor": "The emblem casts overlapping plates of warm light across your armor. Heavy impacts buckle the light into glowing creases, like a shield worked on a forge."
+      },
+      {
+        "name": "Sunstreak Seal",
+        "type": "Signet",
+        "effect": "Choose one trait when you first equip the seal. While equipped, gain +1 to that trait and add +2 to each damage roll for an attack you make.",
+        "grade": "Platinum",
+        "slot": "main",
+        "flavor": "A line of sunlight burns the mark of your chosen trait into the seal. On a hit, that line flares through the strike and leaves a streak in your vision."
+      },
+      {
+        "name": "Wyrmheart Pendant",
+        "type": "Amulet",
+        "effect": "While equipped, gain +2 maximum HP and +1 maximum Stress.",
+        "grade": "Platinum",
+        "slot": "main",
+        "flavor": "A pulse starts inside the stone a fraction behind your own. When your breath turns ragged, the second heartbeat keeps its rhythm until you find yours."
+      },
+      {
+        "name": "Iron Saint’s Salve",
+        "type": "Consumable",
+        "effect": "Restore up to 3 marked Armor Slots and clear up to 2 Stress.",
+        "grade": "Platinum",
+        "slot": "bonus",
+        "flavor": "Rub the paste into a dent and it climbs into the seam in silver threads. The plates click back into place as the smell of hot iron fades."
+      },
+      {
+        "name": "Giant’s Marrow",
+        "type": "Consumable",
+        "effect": "Until the end of the scene, add +4 to each damage roll for an attack you make.",
+        "grade": "Platinum",
+        "slot": "bonus",
+        "flavor": "For a moment the vial feels too heavy to lift. After the first swallow, that weight moves into your shoulders and comes down with every blow."
+      },
+      {
+        "name": "Ghostwind Mantle",
+        "type": "Cloak",
+        "effect": "While equipped, gain +3 Evasion.",
+        "grade": "Legendary",
+        "slot": "main",
+        "flavor": "The inside of the cloak is lined with funeral silk. Every sudden step leaves a pale outline hanging where you stood."
+      },
+      {
+        "name": "Titan’s Heartplate",
+        "type": "Armor fitting",
+        "effect": "While fitted to your armor, gain +2 Armor Score and +3 to both your Major and Severe damage thresholds.",
+        "grade": "Legendary",
+        "slot": "main",
+        "flavor": "Each impact sends a deep toll through the fitting. Dark bands of force roll out around your armor, widening as they carry the shock away from the point of impact."
+      },
+      {
+        "name": "Dreadstar Signet",
+        "type": "Ring",
+        "effect": "Choose two different traits when you first equip the signet. While equipped, gain +1 to each chosen trait and add +3 to each damage roll for an attack you make.",
+        "grade": "Legendary",
+        "slot": "main",
+        "flavor": "Two stars ignite inside the black stone when you put it on. At the instant of a hit they flare together, and a second thud follows the first."
+      },
+      {
+        "name": "Bloodstone Heart",
+        "type": "Amulet",
+        "effect": "While equipped, gain +3 maximum HP and +2 maximum Stress.",
+        "grade": "Legendary",
+        "slot": "main",
+        "flavor": "The stone warms in your palm and starts to beat. Through the chain you feel it steady your breathing and pound harder when your own pulse falters."
+      },
+      {
+        "name": "King’s Ichor",
+        "type": "Consumable",
+        "effect": "Drink to clear all marked HP and up to 3 Stress.",
+        "grade": "Legendary",
+        "slot": "bonus",
+        "flavor": "The gold sediment rises when the cork comes out. Warmth spreads out from your ribs, and for a moment your newest scars shine like gilded seams."
+      },
+      {
+        "name": "Sunscale Elixir",
+        "type": "Consumable",
+        "effect": "Gain +2 Evasion and +4 to both your Major and Severe damage thresholds until the end of the scene.",
+        "grade": "Legendary",
+        "slot": "bonus",
+        "flavor": "Gold scales of light rise along your arms as you drink. They flex with each dodge and flash white where a blow catches you."
+      }
+    ],
+    "gradeSelection": "Roll quality separately for each slot. Each listed quality has equal weight.",
+    "itemSelection": "Each entry in the chosen quality and slot table has equal weight. Count entries from the top when rolling by hand.",
+    "duplicates": "Reroll duplicate items within the same box.",
+    "equipmentRule": "Apply gear bonuses while the item is equipped. Track HP, Stress and Armor marks against the adjusted totals. Each named item grants its bonus once."
   }
 }

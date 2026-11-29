@@ -17879,7 +17879,7 @@
         "occultist"
       ],
       "origin": "Sadistic",
-      "classificationNote": "Your next successful attack makes its target temporarily Vulnerable and Bleeding.",
+      "classificationNote": "Your next successful attack makes its target temporarily Vulnerable and inflicts Bleeding.",
       "source": "Zergit homebrew",
       "catalogReferences": [
         {

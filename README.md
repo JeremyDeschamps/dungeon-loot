@@ -1,52 +1,76 @@
 # Dungeon Loot Terminal
 
-A game master web app for a **Dungeon Crawler Carl-inspired campaign using Daggerheart**, featuring randomized loot boxes, crawler spellbooks, Mana management and spell mastery.
+A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers and companions, and preparing encounters for Zergit Dungeon.
 
-**Current stable version:** v3.7  
-**Player / DM terminal:** [Open Dungeon Loot Terminal](https://jeremydeschamps.github.io/dungeon-loot/)
+**Current stable release:** v3.8 · Boss Box Survival Gear [Open the terminal](https://jeremydeschamps.github.io/dungeon-loot/)
 
 ## Features
 
-- DM-only emerald XP Reward Terminal: combat, accomplishment and manual rewards; multi-crawler awards, individual overlevel penalties, level-cap-aware previews and existing pet XP sharing. Monster base XP boosted from 25 to 75 in both combat calculators. Player profile XP entry remains manual.
+- **Loot Boxes** offer Weapon, Armor, Adventurer’s, Arcane and Ability boxes, eight specialized boxes (Guardian, Assassin, Controller, Berserker, Healer, Endurance, Sadistic and Goblin), and Medical and Consumables boxes. Boss Boxes award stat-boosting gear and survival consumables. The Item Compendium has searchable custom gear and consumables.
+- **Crawler Profiles** track XP, progression across 100 crawler levels, and major Daggerheart milestones. Players manage Mana, spells, mastery, weighted ability loadouts, and Domain Affinity. Companion profiles track independent levels, combat stats, and growth. Each companion receives 50% of positive XP its owner earns.
+- **DM encounter tools** search 302 monster templates across 16 families and generate encounters from 47 curated groups. Filter by family, group or level, hide 1-HP minions, customize the roster, and estimate per-crawler XP. The DM XP Reward Terminal awards combat, accomplishment and manual XP to selected crawlers.
+- **DM Discovery Terminal** suggests rewards across 92 abilities and 138 spells using behavior tags and the selected crawler’s learned rewards and slot capacity.
+- **Player and DM views** share the loot, crawler, companion, and spell tools. DM view exposes odds, loot pools, and encounter and reward controls. Browser storage keeps progress on the current device, and JSON backup/import transfers crawler data.
 
-- Character XP reward-type selector with shared Encounter Builder rank multipliers, calculated XP preview, retained input and rank, and automatic pet XP sharing.
+## Boss Box loot tables
 
-- V3.6 adds Endurance, Sadistic, Goblin, Medical and Consumables boxes; 68 Zergit homebrew rewards (12 weapons, 17 reusable items and 39 consumables), six classification tags, a Bleeding reference, and multi-reward resource boxes with duplicate prevention.
+Roll a d100 for the reward count. **01–80** gives one main reward, **81–95** gives one main and one bonus, and **96–100** gives one main, one bonus and another main.
 
-- Player-facing Pets / Companion Registry: dark rose companion sheets, independent pet levels and XP, Evasion, HP and Stress trackers, status, attacks, optional abilities, notes and growth history. Each registered pet receives 50% of positive owner XP awards without reducing the owner's reward.
+| Box rarity | Quality per reward |
+| --- | --- |
+| Bronze | 50% Silver / 50% Gold |
+| Silver | 100% Gold |
+| Gold | 50% Gold / 50% Platinum |
+| Platinum | 100% Platinum |
+| Legendary | 50% Platinum / 50% Legendary |
 
-- DM Encounter Builder and faction-aware Encounter Generator: 302 reusable monster templates, boss reskins, automatic battle-point or exact-count generation, explicit pack template selection, separate boss level ranges, 47 curated encounter groups and 26 standalone groups, individual crawler XP estimates, and a crimson interface.
+Roll quality independently for each slot. On a split, use a d6. Results 1–3 give the lower quality and 4–6 give the higher quality. Then roll a d4 for a main reward or use odd/even on a d6 for a bonus (odd is 1, even is 2). Reroll duplicate items within the same box.
 
-- DM Monster Compendium: 264 SRD 2.0 adversaries and 38 campaign adversaries, 977 features, 16 monster families, provisional monster levels 1–100, full-text search, family and encounter group filters, a shared option to hide 1-HP minions, and a dual-handle level-range selector.
+Apply gear bonuses while the item is equipped. Track HP, Stress and Armor marks against the adjusted totals. Each named item grants its bonus once.
 
-- Eight single-reward specialized loot boxes (Guardian, Assassin, Controller, Berserker, Healer, Endurance, Sadistic and Goblin), generated from classified techniques and material rewards with explicit compatibility rules and rarity-aware primary/compatible weighting.
-- Shared classification registry: 92 abilities, 138 spells, 703 unique material rewards, 151 canonical behaviour tags and 22 archetypes.
+### Silver quality
 
-- DM Discovery Terminal: searchable suggestions across all 230 ability and spell discoveries; canonical behaviour tags, aliases, search groups, Any/All tag matching, advanced filters, crawler-aware learned-card and slot filtering, and copyable reward suggestions. No automatic learning.
+| Slot | Roll | Item | Effect | Description |
+| --- | ---: | --- | --- | --- |
+| Main | 1 | **Gravewalker Boots** · Boots | While equipped, gain +1 Evasion. | A heel starts to skid on loose stone. The seams flash white, and the sole finds its grip just in time to get you out of the way. |
+| Main | 2 | **Ironroot Torque** · Amulet | While equipped, gain +1 maximum HP. | Fine bronze roots unfurl against your collarbones. On a hard hit, they pull taut and hold your chest steady through the impact. |
+| Main | 3 | **Warhound Band** · Ring | While equipped, add +1 to each damage roll for an attack you make. | The little hound carved into the band bares its teeth whenever you strike. You feel its jaw clamp down at the point of impact. |
+| Main | 4 | **Ashheart Brooch** · Brooch | While equipped, gain +1 maximum Stress. | A coal glows inside the brooch. When your hands start to shake, it takes on that tremor and rattles against its pin. |
+| Bonus | 1 | **Redleaf Tonic** · Consumable | Drink to clear up to 2 HP. | It tastes like crushed berries and pennies. Bright red threads race toward your wounds and draw their edges together. |
+| Bonus | 2 | **Boar’s Blood Salts** · Consumable | Until the end of the scene, add +2 to each damage roll for an attack you make. | The crystals fizz on your tongue. Each blow lands with the crack of tusks hitting a tree trunk. |
 
-- Arcane Codex affinity integration: per-spell contributions, upcoming mastery milestones, shared domain colors and Domain-Touched activation/deactivation notifications.
-- Separate spell acquisition and owned spellbook panels, with independent searches and an obsidian/deep-violet interface.
+### Gold quality
 
-- Live Domain Affinity ledger across ten domains, with individual domain colors and automatic Domain-Touched eligibility indicators.
+| Slot | Roll | Item | Effect | Description |
+| --- | ---: | --- | --- | --- |
+| Main | 1 | **Galeskin Mantle** · Cloak | While equipped, gain +1 Evasion and +1 maximum Stress. | Air gathers under the hem just before you move, tugging your hips aside. The draft steadies your breathing even when you are running on fumes. |
+| Main | 2 | **Heartforge Rivet** · Armor fitting | While fitted to your armor, gain +1 Armor Score and +2 to your Major damage threshold. | Seat this rivet in your armor and a thin blue field hums a finger’s width from your skin. When a blow lands, it vibrates from the point of impact in bright concentric rings. |
+| Main | 3 | **Rubyfang Gauntlet** · Glove | While equipped, add +2 to each damage roll for an attack you make. | Rubies shaped like fangs light up along your knuckles. When your attack lands, a second set of jaws snaps shut in the red flash. |
+| Main | 4 | **Crownshard Ring** · Ring | Choose one trait when you first equip the ring. Gain +1 to that trait while wearing it. | A sliver of a broken crown settles into the band. When you first put it on, a single rune forms and takes the shape of the gift you ask of it. |
+| Bonus | 1 | **Brightblood Draught** · Consumable | Drink to clear 1d8 HP, up to your maximum. | The liquid glows gold through the glass. It goes down hot, and the same light briefly traces the edges of your wounds as they close. |
+| Bonus | 2 | **Silverhide Oil** · Consumable | Gain +2 Evasion until the end of the scene. | It beads on your skin like liquid silver. When a strike comes close, the silver pulls sideways a heartbeat before you do. |
 
-- Ability Management: 92 searchable abilities, unlimited vault, level-weighted loadout slots, Recall Cost guidance, permanent-benefit claims, shared crawler backups and a warm wood/brass theme.
+### Platinum quality
 
-- Dedicated Crawler Profiles: 100 player-facing levels, character XP, progression history, tier, base Proficiency, profile editing and shared backups.
-- Responsive navigation sidebar on desktop and compact navigation grid on smaller screens; separate loot category cards and rarity selectors.
+| Slot | Roll | Item | Effect | Description |
+| --- | ---: | --- | --- | --- |
+| Main | 1 | **Stormrunner’s Boots** · Boots | While equipped, gain +2 Evasion and +1 maximum Stress. | Tiny arcs crawl between the buckles. When danger comes, the soles kick like a crack of thunder, and your feet move before you finish drawing breath. |
+| Main | 2 | **Dawnsteel Emblem** · Armor fitting | While fitted to your armor, gain +1 Armor Score and +2 to both your Major and Severe damage thresholds. | The emblem casts overlapping plates of warm light across your armor. Heavy impacts buckle the light into glowing creases, like a shield worked on a forge. |
+| Main | 3 | **Sunstreak Seal** · Signet | Choose one trait when you first equip the seal. While equipped, gain +1 to that trait and add +2 to each damage roll for an attack you make. | A line of sunlight burns the mark of your chosen trait into the seal. On a hit, that line flares through the strike and leaves a streak in your vision. |
+| Main | 4 | **Wyrmheart Pendant** · Amulet | While equipped, gain +2 maximum HP and +1 maximum Stress. | A pulse starts inside the stone a fraction behind your own. When your breath turns ragged, the second heartbeat keeps its rhythm until you find yours. |
+| Bonus | 1 | **Iron Saint’s Salve** · Consumable | Restore up to 3 marked Armor Slots and clear up to 2 Stress. | Rub the paste into a dent and it climbs into the seam in silver threads. The plates click back into place as the smell of hot iron fades. |
+| Bonus | 2 | **Giant’s Marrow** · Consumable | Until the end of the scene, add +4 to each damage roll for an attack you make. | For a moment the vial feels too heavy to lift. After the first swallow, that weight moves into your shoulders and comes down with every blow. |
 
-- Player / DM mode selector: both modes retain loot opening, spell management, crawler profiles, history and the Item Compendium. Player Mode hides loot odds and complete loot pools; DM Mode reveals them. The preference is saved locally.
+### Legendary quality
 
-- Weapon, Armor, Adventurer's, Arcane and Ability loot boxes, with Bronze, Silver, Gold, Platinum and Legendary rarities.
-- 898 original loot-pool entries across five general box types, plus eight specialized and two resource box types (overlap is intentional).
-- Ability Box: exactly one card per box, weighted ability-level odds, all 92 abilities eligible, manual learning and trade/sale of unlearned cards.
-- Item Compendium: searchable reference for 92 custom weapons, equipment and consumable entries, with manual character-update guidance.
-- No identical items in a single box; duplicates across boxes are allowed.
-- Loot pools are independent of crawler level and dungeon floor.
-- Arcane Codex: shared crawler selection, Mana tracking, spellbooks and a searchable catalog of 138 spells.
-- Spell Mastery progression from 1 to 100, with five mechanical brackets.
-- Local browser storage, loot history and JSON backup/import for crawler data.
-
-The application runs in a browser without a backend. The mode selector is a presentation preference, not an authorization boundary: all data remains public and anyone may switch modes. Local data does not automatically synchronize between devices. SRD reference links require internet access. iPad/Safari compatibility has not yet been fully tested.
+| Slot | Roll | Item | Effect | Description |
+| --- | ---: | --- | --- | --- |
+| Main | 1 | **Ghostwind Mantle** · Cloak | While equipped, gain +3 Evasion. | The inside of the cloak is lined with funeral silk. Every sudden step leaves a pale outline hanging where you stood. |
+| Main | 2 | **Titan’s Heartplate** · Armor fitting | While fitted to your armor, gain +2 Armor Score and +3 to both your Major and Severe damage thresholds. | Each impact sends a deep toll through the fitting. Dark bands of force roll out around your armor, widening as they carry the shock away from the point of impact. |
+| Main | 3 | **Dreadstar Signet** · Ring | Choose two different traits when you first equip the signet. While equipped, gain +1 to each chosen trait and add +3 to each damage roll for an attack you make. | Two stars ignite inside the black stone when you put it on. At the instant of a hit they flare together, and a second thud follows the first. |
+| Main | 4 | **Bloodstone Heart** · Amulet | While equipped, gain +3 maximum HP and +2 maximum Stress. | The stone warms in your palm and starts to beat. Through the chain you feel it steady your breathing and pound harder when your own pulse falters. |
+| Bonus | 1 | **King’s Ichor** · Consumable | Drink to clear all marked HP and up to 3 Stress. | The gold sediment rises when the cork comes out. Warmth spreads out from your ribs, and for a moment your newest scars shine like gilded seams. |
+| Bonus | 2 | **Sunscale Elixir** · Consumable | Gain +2 Evasion and +4 to both your Major and Severe damage thresholds until the end of the scene. | Gold scales of light rise along your arms as you drink. They flex with each dodge and flash white where a blow catches you. |
 
 ## Data reference files
 
@@ -64,7 +88,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data e
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
 | [special-rewards.json](data/special-rewards.json) | Compendium-only, manually awarded homebrew equipment (not eligible for randomized boxes) |
-| [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities and probability distributions |
+| [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities, probability distributions and the Boss Box catalog |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
 | [character-progression.json](data/character-progression.json) | Crawler level brackets and all 100 character XP thresholds |
 | [abilities.json](data/abilities.json) | 92 SRD 2.0 Ability cards, level-weighted slot rules, automatic Domain Affinity and permanent-benefit claim rules |
@@ -83,7 +107,15 @@ These snapshots reproduce the app's current data, including any existing inaccur
 
 Versions are listed newest first. Preview iterations are included for development history; they were not necessarily separate GitHub commits or deployed releases.
 
-### Encounter and progression update
+### v3.8 — Boss Box Survival Gear
+
+- Added Boss Boxes from Bronze through Legendary, with 24 rewards across four quality tiers. The gear grants bonuses to Evasion, HP, Stress, Armor, traits or attack damage. Bonus items offer recovery or scene-long buffs. Brightblood Draught clears 1d8 HP.
+- Each box gives one main reward 80% of the time, a main reward and bonus 15% of the time, or two main rewards and a bonus 5% of the time. Roll quality independently for each reward and reroll duplicates within the same box.
+- The loot browser and [manual tables](#boss-box-loot-tables) show each reward’s description and mechanical effect.
+- Bleeding now lasts until removed. Crawlers mark 1 Stress after each action roll with Fear. Adversaries mark 1 Stress after each attack. The GM can spend 1 Fear to clear Bleeding from one adversary, and medical items can remove it. Repeated applications count as one condition.
+- Updated Essence of Torment to list its temporary Vulnerable effect and Bleeding separately.
+
+### v3.7 — Encounter and progression update
 
 - Select **Goblin** as the monster family or **Embercap Goblin Camp** as the encounter group in Monster Search and the Encounter Generator. The camp has eight members, including Chief Rikka Nine-Sparks, a level-15 Borough Boss.
 - Major advancements now unlock at crawler levels 7, 15, 24, 34, 45, 57, 70, 84 and 99. The same brackets determine internal Daggerheart level for Mana and ability loadouts.
@@ -112,6 +144,11 @@ Versions are listed newest first. Preview iterations are included for developmen
 - Added an Uncommon prosthetic equipment item to the Item Compendium: fully functional replacement hand and +1 Presence while equipped.
 - The bonus is tracked manually on the character sheet and removed when unequipped or replaced.
 - Added a separate special-reward reference dataset; the prosthesis is not eligible for random loot boxes. Existing loot probabilities and catalogs are unchanged.
+
+### v3.6 — Loot expansion
+
+- Added the Endurance, Sadistic, Goblin, Medical and Consumables boxes, plus 68 original Zergit rewards.
+- Medical and Consumables can grant several distinct rewards per opening. Endurance, Sadistic and Goblin use specialized single-reward pools.
 
 ### v3.5 — Dark Rose Companion Registry (stable)
 
@@ -411,41 +448,25 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 
 ## Roadmap
 
-| Feature | Status |
+| Work | Status |
 | --- | --- |
-| Weapon Box | Complete |
-| Armor Box | Complete |
-| Adventurer's Box | Complete |
-| Arcane Codex / Spell Management | Complete (initial version) |
-| Arcane Box | Complete |
-| Item Compendium | Complete (initial custom item reference) |
-| Player / DM mode | Complete (v2.2) |
-| Crawler Profiles and character XP | Complete (v3.0) |
-| Complete Ability JSON database | Complete (v3.0.1) |
-| Ability loadout and vault | Complete (v3.0.2) |
-| Domain Affinity | Complete (v3.0.3) |
-| Ability / Arcane Codex integration | Complete (v3.0.4) |
-| Ability Box | Implemented (v3.1) |
-| Archetype-specific loot boxes | Implemented (v3.2) |
-| Monster Compendium (DM mode) | Implemented (v3.3) |
-| Encounter Builder and XP calculator (DM mode) | Implemented (v3.4) |
-| Pet Management / Companion Registry | Implemented (v3.5) |
-| Medical Box | Planned |
-| Treasure Box | Planned |
-| Consumables Box | Planned |
-| Custom items and spells | Planned |
-| Celestial Boxes | Reserved for later |
-| Offline installation / cross-device synchronization | Potential future work |
+| Base loot boxes, Ability Box and specialized boxes | Released |
+| Medical and Consumables boxes | Released in v3.6 |
+| Crawler, spell, ability, companion and discovery tools | Released |
+| DM Monster Compendium, Encounter Generator and XP Rewards | Released through v3.7 |
+| Boss Box, Bronze through Legendary | Released in v3.8. Refine balance after playtesting. |
+| Monster levels and encounter balance | Revisit after Boss Box tuning. |
+| Celestial Boxes | Reserved for a later pass with custom endgame rewards. |
+| Treasure Box | Future design |
+| Spell-specific adjustments and mastery capstone effects | Future design |
+| Offline installation and cross-device sync | Future consideration |
 
 ## Development workflow
 
-1. Discuss rules and feature designs.
-2. Build a local HTML preview and iterate without pushing experimental changes.
-3. Test and obtain GM approval.
-4. Commit the approved version to GitHub in one consolidated update, including its patch notes.
-5. GitHub Pages deploys the updated application.
-
-If the deployed UI looks outdated after an update, refresh the browser or open the URL with a new version query parameter (for example, `?v=3.0.4`).
+1. Discuss rules and open questions.
+2. Publish changes to the private preview and iterate there with the GM.
+3. Verify the approved feature and update its HTML, data snapshots and README together.
+4. Commit to GitHub’s `main` branch after explicit GM approval. GitHub Pages serves the stable release.
 
 ## References
 
