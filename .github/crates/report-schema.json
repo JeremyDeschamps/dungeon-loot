@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["crates", "checks", "inspiration"],
+  "properties": {
+    "crates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "buttonId", "items"],
+        "properties": {
+          "name": { "type": "string" },
+          "buttonId": { "type": "string" },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "searchTag"],
+              "properties": {
+                "name": { "type": "string" },
+                "searchTag": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "checks": { "type": "array", "items": { "type": "string" } },
+    "inspiration": { "type": "array", "items": { "type": "string" } }
+  }
+}
