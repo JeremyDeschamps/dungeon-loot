@@ -487,6 +487,21 @@ Script tags load in dependency order and stylesheet links follow the CSS cascade
 3. Verify the approved feature and update the relevant source files, data snapshots, and README.
 4. Commit to GitHub’s `main` branch after explicit GM approval. GitHub Pages serves the stable release.
 
+## Daily crate proposals
+
+[Daily crates](.github/workflows/daily-crates.yml) runs at 14:17 UTC each day
+(9:17 a.m. in Toronto in standard time and 10:17 a.m. in daylight time). It uses
+[the crate design prompt](.github/crates/prompt.md) to create five playable crates
+and add their items to the Item Compendium. A run that passes validation opens a
+draft pull request for review.
+
+To activate it, merge the workflow into the default branch, add a GitHub Actions
+repository secret named `OPENAI_API_KEY`, and enable **Allow GitHub Actions to
+create and approve pull requests** under **Settings → Actions → General**. The
+workflow uses your OpenAI API account and incurs API usage. Use **Actions →
+Daily crates → Run workflow** for the first run. You can pause it from the
+workflow's menu.
+
 ## References
 
 Unofficial homebrew tool, not affiliated with Darrington Press or Dungeon Crawler Carl. Game rules and item/spell references: [Daggerheart SRD](https://daggerheartsrd.com/).

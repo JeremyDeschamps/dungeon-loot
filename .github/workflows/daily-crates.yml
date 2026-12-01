@@ -1,0 +1,159 @@
+name: Daily crates
+
+on:
+  schedule:
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: daily-crates
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Check API key configuration
+        env:
+          HAS_API_KEY: ${{ secrets.OPENAI_API_KEY != '' }}
+        run: |
+          if [[ "$HAS_API_KEY" != true ]]; then
+            echo "::error::Add OPENAI_API_KEY as a repository Actions secret before running Daily crates."
+            exit 1
+          fi
+
+      - name: Read pending proposals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 \
+            --json headRefName,title,body \
+            --jq '[.[] | select(.headRefName | startswith("codex/crates-")) | {title,body}]' \
+            > "$RUNNER_TEMP/pending-crates.json"
+
+      - name: Install Chromium for smoke checks
+        run: |
+          npm install --prefix "$RUNNER_TEMP/crates-browser" --no-audit --no-fund playwright@1.62.1
+          node "$RUNNER_TEMP/crates-browser/node_modules/playwright/cli.js" install --with-deps chromium
+          mkdir -p "$RUNNER_TEMP/proposal"
+          echo "NODE_PATH=$RUNNER_TEMP/crates-browser/node_modules" >> "$GITHUB_ENV"
+
+      - name: Design and implement five crates
+        uses: openai/codex-action@306c6a196a99dcc6582530c396a19d2672d5e9ec # v1.14
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          permission-profile: ':workspace'
+          codex-args: '["--search"]'
+          prompt-file: .github/crates/prompt.md
+          output-schema-file: .github/crates/report-schema.json
+          output-file: ${{ runner.temp }}/proposal/report.json
+
+      - name: Validate the crates and package the patch
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git add -A -- index.html assets/css assets/js data README.md
+          git diff --cached --check
+          git diff --cached --binary --no-ext-diff > "$RUNNER_TEMP/proposal/crates.patch"
+          test -s "$RUNNER_TEMP/proposal/crates.patch"
+
+          while IFS= read -r -d '' file; do
+            node --check "$file"
+          done < <(find assets/js -type f -name '*.js' -print0)
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          for path in Path('data').rglob('*.json'):
+              json.loads(path.read_text(encoding='utf-8'))
+          PY
+
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/crates-server.log" 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          curl -fsS --retry 5 --retry-connrefused -o /dev/null http://127.0.0.1:8765/
+          git show "$GITHUB_SHA:.github/crates/check.cjs" > "$RUNNER_TEMP/crates-check.cjs"
+          node "$RUNNER_TEMP/crates-check.cjs" "$RUNNER_TEMP/proposal/report.json" http://127.0.0.1:8765/
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: daily-crates
+          path: |
+            ${{ runner.temp }}/proposal/crates.patch
+            ${{ runner.temp }}/proposal/report.json
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 7
+
+  propose:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: daily-crates
+          path: ${{ runner.temp }}/proposal
+
+      - name: Apply the validated patch and open a draft PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          proposal="$RUNNER_TEMP/proposal"
+          git apply --index \
+            --include=index.html --include=README.md \
+            --include='assets/css/*.css' --include='assets/js/*.js' \
+            --include='data/*.json' "$proposal/crates.patch"
+          git diff --cached --check
+          git diff --cached --binary --no-ext-diff | cmp - "$proposal/crates.patch"
+          python3 - "$proposal" <<'PY'
+          import json
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          # Permit regular project files only. Generated changes are never executed here.
+          entries = subprocess.check_output(['git', 'ls-files', '--stage', '-z'])
+          for entry in entries.split(b'\0'):
+              if entry and entry.split(b' ', 1)[0] not in {b'100644', b'100755'}:
+                  sys.exit('Refusing to publish a staged tree with symlinks or submodules.')
+
+          proposal = Path(sys.argv[1])
+          report = json.loads((proposal / 'report.json').read_text(encoding='utf-8'))
+          lines = ['## Five new crates', '']
+          for crate in report['crates']:
+              lines.extend([f"### {crate['name']}", ''])
+              lines.extend(f"- {item['name']} (search: {item['searchTag']})" for item in crate['items'])
+              lines.append('')
+          lines.extend(['## Verification', '', '- GitHub Actions opened all five crates in Chromium, '
+                        'checked every listed item by tag, parsed reference JSON, and checked JavaScript syntax.'])
+          lines.extend(f'- {check}' for check in report['checks'])
+          if report['inspiration']:
+              lines.extend(['', '## Inspiration', ''])
+              lines.extend(f'- {source}' for source in report['inspiration'])
+          (proposal / 'body.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+          PY
+          branch="codex/crates-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          date_label=$(date -u +%F)
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Add five homebrew crates ($date_label)"
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --repo "$GITHUB_REPOSITORY" --draft --base "$BASE_BRANCH" --head "$branch" \
+            --title "Add five homebrew crates ($date_label)" --body-file "$proposal/body.md"
