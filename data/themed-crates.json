@@ -1117,6 +1117,1022 @@
           }
         ]
       ]
+    },
+    {
+      "id": "greenhouse-keeper",
+      "name": "Greenhouse Keeper Crate",
+      "summary": "Seeds, grafts, and emergency horticulture",
+      "color": "#95c887",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Varik Leaves"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Verglasian Seed"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Glowmoss Mushroom"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Mossmantle Potion"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-vicious-entangle"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-natures-tongue"
+          },
+          {
+            "id": "greenhouse-keeper-seedling-nightlight",
+            "name": "Seedling Nightlight",
+            "type": "Stake",
+            "tags": [
+              "scouting",
+              "illumination"
+            ],
+            "effect": "Once per scene, plant the stake in soil. For ten minutes its leaves light up in sequence toward the nearest source of daylight within Close range, including covered windows.",
+            "description": "It wilts theatrically under a perfectly good lamp."
+          },
+          {
+            "id": "greenhouse-keeper-potbound-pea",
+            "name": "Potbound Pea",
+            "type": "Consumable",
+            "tags": [
+              "control",
+              "containment"
+            ],
+            "effect": "Crush this pea against a mundane vine or root you can touch. For one minute its nearest arm-length section curls into a tight coil, freeing anything tangled in that section.",
+            "description": "The label depicts a trellis giving up."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Snapthorn Seed"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Gossip Flower"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Jumping Root"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-towering-stalk"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-death-grip"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Mandragorian Torch"
+          },
+          {
+            "id": "greenhouse-keeper-grafting-thumb",
+            "name": "Grafting Thumb",
+            "type": "Glove",
+            "tags": [
+              "utility",
+              "repair"
+            ],
+            "effect": "Once per short rest, pinch two broken ends of the same living plant together. They knit immediately and bear their former weight. Each end must fit in your grip.",
+            "description": "A green thumbnail clicks shut like pruning shears."
+          },
+          {
+            "id": "greenhouse-keeper-pollinator-apron",
+            "name": "Pollinator Apron",
+            "type": "Apron",
+            "tags": [
+              "tracking",
+              "scouting"
+            ],
+            "effect": "Once per short rest, shake pollen onto a plant within Melee range. Until the scene ends you can see luminous tracks for the first Close distance traveled by the next creature that brushes it.",
+            "description": "The pockets hum at sunrise."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Sun Tree Sap"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Redthorn Saliva"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-thorn-skin"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-wild-fortress"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-forager"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-healing-field"
+          },
+          {
+            "id": "greenhouse-keeper-widow-fig-cutting",
+            "name": "Widow Fig Cutting",
+            "type": "Consumable",
+            "tags": [
+              "control",
+              "stress"
+            ],
+            "effect": "Snap the cutting and mark 1 Stress to grow a forked trunk under one loose object up to wagon size within Close range. It lifts the object one person's height for a minute, then slowly lowers it.",
+            "description": "The price sticker charges by the inch."
+          },
+          {
+            "id": "greenhouse-keeper-transplanting-fork",
+            "name": "Transplanting Fork",
+            "type": "Tool",
+            "tags": [
+              "mobility",
+              "support"
+            ],
+            "effect": "Once per long rest, spend 1 Hope to exchange the positions of two willing grounded creatures within Close range of you. Both must stand on soil with room for the other. Roots carry them instantly.",
+            "description": "A pair of muddy footprints is stamped on each tine."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Bridge Seed"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Sleeping Sap"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-plant-dominion"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Wingsprout"
+          },
+          {
+            "id": "greenhouse-keeper-glasshouse-deed",
+            "name": "Glasshouse Deed",
+            "type": "Consumable",
+            "tags": [
+              "shelter",
+              "defense"
+            ],
+            "effect": "Bury the deed in soil and spend 2 Hope. A greenhouse surrounds you and up to five willing creatures within Very Close range for ten minutes. Its glass blocks smoke, water and projectiles from either side. Opening the door ends the effect.",
+            "description": "The mortgage matures in ten minutes."
+          },
+          {
+            "id": "greenhouse-keeper-orchard-in-escrow",
+            "name": "Orchard in Escrow",
+            "type": "Charm",
+            "tags": [
+              "recovery",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and mark 1 Stress to plant the charm. Three pears ripen instantly. Before the scene ends three different creatures may each eat one to clear 2 HP. Uneaten pears drop as wooden receipts.",
+            "description": "An accountant has initialed each pip."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "vault-burglar",
+      "name": "Vault Burglar Crate",
+      "summary": "Locks, entry tools, and quiet getaways",
+      "color": "#cbac81",
+      "pools": [
+        [
+          {
+            "catalog": "ability",
+            "ref": "midnight-pick-and-pull"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Thief's Compass"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ball Bearings"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Grapnel"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-magic-hand"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Morphing Clay"
+          },
+          {
+            "id": "vault-burglar-pin-choir",
+            "name": "Pin Choir",
+            "type": "Tool",
+            "tags": [
+              "scouting",
+              "locks"
+            ],
+            "effect": "Once per scene, press the fork against a mechanical lock. It plays one note per keyhole the same mechanism requires turned simultaneously. The notes are audible within Very Close range.",
+            "description": "Most play solos. The locksmith fears a chord."
+          },
+          {
+            "id": "vault-burglar-telltale-felt",
+            "name": "Telltale Felt",
+            "type": "Consumable",
+            "tags": [
+              "detection",
+              "security"
+            ],
+            "effect": "Press this square across a door seam. Until the next rest its nap stands on end if the door opens, even if it closes again. Peel it away to read it by touch.",
+            "description": "It always feels like stroking a cat backward."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Skeleton Key"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ring of Silence"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Whisperstep Anklet"
+          },
+          {
+            "catalog": "ability",
+            "ref": "midnight-stealth-expertise"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-runic-lock"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Vial of Darksmoke"
+          },
+          {
+            "id": "vault-burglar-hinge-tick",
+            "name": "Hinge Tick",
+            "type": "Brooch",
+            "tags": [
+              "stealth",
+              "entry"
+            ],
+            "effect": "Once per short rest, clip it to a hinge you can reach. For a minute it eats all sound made by that hinge when the door moves.",
+            "description": "Its belly swells at the first squeak."
+          },
+          {
+            "id": "vault-burglar-borrowed-tumbler",
+            "name": "Borrowed Tumbler",
+            "type": "Consumable",
+            "tags": [
+              "access",
+              "utility"
+            ],
+            "effect": "As you watch a mechanical lock being opened within Melee range, press this wax tooth to it. Before the scene ends, break the tooth in that same lock to unlock it once.",
+            "description": "A surprisingly convincing temporary employee."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Acidpaste"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Infinite Bag"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-hush"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-pass-through"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "grace-invisibility"
+          },
+          {
+            "id": "vault-burglar-listening-wedge",
+            "name": "Listening Wedge",
+            "type": "Tool",
+            "tags": [
+              "detection",
+              "security"
+            ],
+            "effect": "Once per long rest, press the wedge into a closed vault seam and spend 1 Hope. For a minute each working alarm on the far side within Very Close range makes a separate tooth vibrate. Touch a tooth to learn that alarm's trigger.",
+            "description": "There is always room for one more tooth."
+          },
+          {
+            "id": "vault-burglar-dust-dividend",
+            "name": "Dust Dividend",
+            "type": "Pouch",
+            "tags": [
+              "stealth",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 1 Hope before crossing a dusty floor. Until you reach Close distance or stop, your footprints form on the ceiling directly above you instead.",
+            "description": "Vault inspectors seldom look up."
+          },
+          {
+            "id": "vault-burglar-pressure-clerk",
+            "name": "Pressure Clerk",
+            "type": "Tool",
+            "tags": [
+              "defense",
+              "traps"
+            ],
+            "effect": "Once per short rest, mark 1 Stress as you lift an object from a pressure plate you can touch. The clerk supplies the exact missing weight for one minute. Its bell rings one turn before release.",
+            "description": "The dial reads OCCUPIED in careful script."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Invisibility Potion"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Portal Frames"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Molepaw Mittens"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Featherstep Potion"
+          },
+          {
+            "id": "vault-burglar-overdraft-exit",
+            "name": "Overdraft Exit",
+            "type": "Consumable",
+            "tags": [
+              "escape",
+              "mobility"
+            ],
+            "effect": "Break this brass handle and spend 2 Hope against a wall at most an arm thick. For one round a person-sized exit opens to an unoccupied space on the far side. If there is no space the handle remains intact and the Hope is kept.",
+            "description": "A plaque bills the masonry department."
+          },
+          {
+            "id": "vault-burglar-quiet-title",
+            "name": "Quiet Title",
+            "type": "Seal",
+            "tags": [
+              "stealth",
+              "security"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to stamp one unattended chest you touch. For ten minutes opening it or removing contents cannot trigger alarms linked to that chest. Locks and harmful traps still function.",
+            "description": "Even the alarm bell respects the paperwork."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "undertaker",
+      "name": "Undertaker Crate",
+      "summary": "Funeral rites, burial gear, and restless dead",
+      "color": "#b0a4ce",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Warding Candle"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Deathseer's Powder"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Slayer's Salt"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-final-words"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "dread-umbral-veil"
+          },
+          {
+            "catalog": "ability",
+            "ref": "splendor-reassurance"
+          },
+          {
+            "id": "undertaker-pallbearer-s-level",
+            "name": "Pallbearer's Level",
+            "type": "Tool",
+            "tags": [
+              "transport",
+              "support"
+            ],
+            "effect": "Once per scene, set the level on a stretcher or coffin. For ten minutes its contents stay level while the bearers climb or descend, provided someone holds each end.",
+            "description": "The bubble wears a little black hat."
+          },
+          {
+            "id": "undertaker-mortuary-thimble",
+            "name": "Mortuary Thimble",
+            "type": "Thimble",
+            "tags": [
+              "identification",
+              "scouting"
+            ],
+            "effect": "Once per scene, touch the thimble to a corpse. It goes cold if that body was moved after death and stays warm otherwise.",
+            "description": "It never comments on the workmanship."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gravewarden's Bell"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Reliquary of the Sightless Saint"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-midnight-spirit"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-life-ward"
+          },
+          {
+            "id": "undertaker-viewing-glass",
+            "name": "Viewing Glass",
+            "type": "Lens",
+            "tags": [
+              "investigation",
+              "burial"
+            ],
+            "effect": "Once per short rest, hold this lens over a corpse. For one minute its last set of burial clothes appears over its body, including any crest or name sewn into them. Unburied bodies appear as they are.",
+            "description": "Funeral tailors are very particular about hems."
+          },
+          {
+            "catalog": "ability",
+            "ref": "grace-soothing-speech"
+          },
+          {
+            "id": "undertaker-wake-wick",
+            "name": "Wake Wick",
+            "type": "Consumable",
+            "tags": [
+              "detection",
+              "spirits"
+            ],
+            "effect": "Light the wick beside a corpse. For one minute its flame leans toward any incorporeal creature within Very Close range, pointing at the nearest if several are present.",
+            "description": "It burns sideways at certain family reunions."
+          },
+          {
+            "id": "undertaker-last-address-label",
+            "name": "Last Address Label",
+            "type": "Consumable",
+            "tags": [
+              "tracking",
+              "burial"
+            ],
+            "effect": "Stick this label to a corpse or its container. Until the next dawn you know the direction to it while on the same floor. Removing the label ends the effect.",
+            "description": "The forwarding fee is one black stamp."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Psychopomp's Shroud"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ghoulskin Gloves"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Phoenix Feather"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "grace-share-the-burden"
+          },
+          {
+            "id": "undertaker-unfinished-eulogy",
+            "name": "Unfinished Eulogy",
+            "type": "Book",
+            "tags": [
+              "spirits",
+              "support"
+            ],
+            "effect": "Once per long rest, spend 1 Hope to read a truthful kindness aloud beside someone's remains. For one minute their willing spirit can move a fingertip-sized object within Melee range of the remains to point out a clue or give a sign.",
+            "description": "The final line waits for an audience."
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-dark-whispers"
+          },
+          {
+            "id": "undertaker-mourner-s-screen",
+            "name": "Mourner's Screen",
+            "type": "Veil",
+            "tags": [
+              "defense",
+              "rescue"
+            ],
+            "effect": "Once per short rest, spend 1 Hope when an ally within Close range falls unconscious. A black curtain hides the ally from sight until they move, someone touches them, or the scene ends.",
+            "description": "The velvet draws itself without a whisper."
+          },
+          {
+            "id": "undertaker-casket-brake",
+            "name": "Casket Brake",
+            "type": "Fitting",
+            "tags": [
+              "control",
+              "spirits"
+            ],
+            "effect": "Once per long rest, mark 1 Stress to bar a closed, occupied coffin you touch. For one minute its occupant cannot leave by phasing or teleportation. The lid can still be broken or opened from outside.",
+            "description": "Toothed wheels bite into empty air."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Necroprancer's Bell"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Death Tea"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Tears of the Undying Hero"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-resurrection"
+          },
+          {
+            "id": "undertaker-sixth-bearer-s-glove",
+            "name": "Sixth Bearer's Glove",
+            "type": "Glove",
+            "tags": [
+              "rescue",
+              "mobility"
+            ],
+            "effect": "Once per long rest, spend 2 Hope beside an unconscious willing ally. Six spectral bearers carry them and you to safe footing you can see within Far range, crossing gaps but passing through no barriers. The procession then disperses.",
+            "description": "There are six shadows and only five sets of shoes."
+          },
+          {
+            "id": "undertaker-black-ribbon-reprieve",
+            "name": "Black Ribbon Reprieve",
+            "type": "Consumable",
+            "tags": [
+              "defense",
+              "hope"
+            ],
+            "effect": "Tie this ribbon to a willing living creature within Melee range and spend 2 Hope. Before the next rest, the first time they would mark their last HP, the ribbon frays and leaves that HP clear. The ribbon then dissolves.",
+            "description": "The inscription leaves the date unfinished."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "beast-handler",
+      "name": "Beast Handler Crate",
+      "summary": "Calls, harnesses, and creature care",
+      "color": "#dba579",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Companion Case"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Piper Whistle"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Woven Net"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-gifted-tracker"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-natures-tongue"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-natural-familiar"
+          },
+          {
+            "id": "beast-handler-kennel-tuning-fork",
+            "name": "Kennel Tuning Fork",
+            "type": "Tool",
+            "tags": [
+              "communication",
+              "companions"
+            ],
+            "effect": "Once per scene, strike the fork beside a willing beast. Choose hungry, hurting or frightened. It nudges your thumb if that condition applies now.",
+            "description": "Veterinarians wipe the slobber off after each reading."
+          },
+          {
+            "id": "beast-handler-pawprint-blotter",
+            "name": "Pawprint Blotter",
+            "type": "Consumable",
+            "tags": [
+              "tracking",
+              "scouting"
+            ],
+            "effect": "Press this paper into one fresh animal track. A sketch immediately shows which of its feet left the track and whether it was favoring that limb.",
+            "description": "The illustration always includes immaculate toenails."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Furball Bag"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Kingfisher's Net"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Bundle of Spiderlegs"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-conjure-swarm"
+          },
+          {
+            "id": "beast-handler-scritch-counter",
+            "name": "Scritch Counter",
+            "type": "Glove",
+            "tags": [
+              "recovery",
+              "companions"
+            ],
+            "effect": "Once per short rest, spend a quiet minute grooming a willing animal companion within Melee range. Mark 1 Stress to let that companion clear 1 Stress.",
+            "description": "The last finger keeps scratching after you stop."
+          },
+          {
+            "id": "beast-handler-first-foot-halter",
+            "name": "First-Foot Halter",
+            "type": "Harness",
+            "tags": [
+              "training",
+              "mobility"
+            ],
+            "effect": "Once per short rest, buckle it on a willing beast and walk a safe path up to Close distance. For a minute the beast sees your glowing footsteps and can follow them unaided, even in darkness.",
+            "description": "The footprints always have hooves, regardless of the trainer."
+          },
+          {
+            "id": "beast-handler-fetch-spool",
+            "name": "Fetch Spool",
+            "type": "Harness",
+            "tags": [
+              "retrieval",
+              "support"
+            ],
+            "effect": "Once per short rest, clip the spool to a willing companion. For one minute it can send one unattended handheld item it picks up straight along the thread into your empty hand within Close range. An intervening barrier stops the transfer.",
+            "description": "The thread winds to the sound of a wagging tail."
+          },
+          {
+            "id": "beast-handler-shedding-brush",
+            "name": "Shedding Brush",
+            "type": "Tool",
+            "tags": [
+              "concealment",
+              "scent"
+            ],
+            "effect": "Once per short rest, brush a willing beast and one willing crawler. For ten minutes the crawler smells like that beast to ordinary noses. Water washes the scent away.",
+            "description": "Every handle eventually smells like wet dog."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Wildrider's Saddle"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Ogre Musk"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-conjured-steeds"
+          },
+          {
+            "catalog": "ability",
+            "ref": "bone-wrangle"
+          },
+          {
+            "id": "beast-handler-hatchery-sling",
+            "name": "Hatchery Sling",
+            "type": "Sling",
+            "tags": [
+              "defense",
+              "companions"
+            ],
+            "effect": "Once per short rest, catch a falling beast small enough to carry within Melee range. The sling inflates instantly, preventing falling damage to you both for that landing.",
+            "description": "Its lining is printed with little cracked shells."
+          },
+          {
+            "id": "beast-handler-flock-marshal-s-pennant",
+            "name": "Flock Marshal's Pennant",
+            "type": "Flag",
+            "tags": [
+              "control",
+              "herding"
+            ],
+            "effect": "Once per long rest, plant this flag and spend 1 Hope. For a minute willing beasts within Close range see an illuminated lane leading to you. They can pass through each other's spaces along that lane without slowing.",
+            "description": "The arrows are perfectly legible to geese."
+          },
+          {
+            "id": "beast-handler-burrow-blanket",
+            "name": "Burrow Blanket",
+            "type": "Blanket",
+            "tags": [
+              "shelter",
+              "companions"
+            ],
+            "effect": "Once per long rest, spend 1 Hope to tuck a willing companion under this blanket on soil. It rests in an air-filled pocket below the surface for up to ten minutes, emerging immediately if it chooses or the blanket is lifted.",
+            "description": "A lump turns three circles underground."
+          },
+          {
+            "id": "beast-handler-lead-of-equal-stride",
+            "name": "Lead of Equal Stride",
+            "type": "Leash",
+            "tags": [
+              "mobility",
+              "teamwork"
+            ],
+            "effect": "Once per short rest, mark 1 Stress when a leashed willing beast within Melee range jumps a gap. If it lands safely, you follow instantly into a free space beside it. Release the lead to stay behind.",
+            "description": "Its brass clasp has no patience for second thoughts."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Collar of Ascendancy"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Clay Companion"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Bonding Honey"
+          },
+          {
+            "id": "beast-handler-keeper-s-night-ladder",
+            "name": "Keeper's Night Ladder",
+            "type": "Ladder",
+            "tags": [
+              "rescue",
+              "companions"
+            ],
+            "effect": "Once per long rest, mark 2 Stress to unroll this ladder toward a willing stranded beast you see within Far range. For one minute it bridges the gap and provides footing shaped for that beast and one handler. It vanishes after both reach the near end.",
+            "description": "The rungs have accommodated everything except a centipede on overtime."
+          },
+          {
+            "id": "beast-handler-menagerie-muster-bell",
+            "name": "Menagerie Muster Bell",
+            "type": "Bell",
+            "tags": [
+              "rescue",
+              "companions"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and ring for up to three willing animal companions you can see within Far range. Each immediately appears in an empty space beside you with its worn gear.",
+            "description": "The bell sounds like three different dinner bowls."
+          },
+          {
+            "id": "beast-handler-borrowed-hide-blanket",
+            "name": "Borrowed Hide Blanket",
+            "type": "Consumable",
+            "tags": [
+              "defense",
+              "companions"
+            ],
+            "effect": "Wrap a willing animal companion within Melee range and spend 1 Hope. Until the scene ends the first hit against it sheds a full-sized hollow pelt and deals no damage. Other effects of the hit still apply.",
+            "description": "The empty coat trots three steps and sits."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dungeon-courier",
+      "name": "Dungeon Courier Crate",
+      "summary": "Parcel seals, dispatch riders, and express delivery",
+      "color": "#80bddd",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Speaking Orbs"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Blackwing Quill"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Empty Chest"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Self-Tying Rope"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Stride Potion"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-telepathy"
+          },
+          {
+            "id": "dungeon-courier-return-slip",
+            "name": "Return Slip",
+            "type": "Consumable",
+            "tags": [
+              "retrieval",
+              "delivery"
+            ],
+            "effect": "As you hand a willing creature a nonmagical handheld parcel, stick this slip to it. Within one minute that creature can tear the slip to return the parcel instantly to your empty hand within Close range.",
+            "description": "The adhesive tastes faintly of regret."
+          },
+          {
+            "id": "dungeon-courier-signature-beetle",
+            "name": "Signature Beetle",
+            "type": "Brooch",
+            "tags": [
+              "verification",
+              "delivery"
+            ],
+            "effect": "Once per scene, show the beetle to a willing recipient. It records one spoken sentence in their voice and plays it once when you next tap its shell, then forgets it.",
+            "description": "It insists on a middle initial."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Homing Compasses"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Returning Ring"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Replication Parchment"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Major Stride Potion"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Glider"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Displacement Token"
+          },
+          {
+            "id": "dungeon-courier-postman-s-elbow",
+            "name": "Postman's Elbow",
+            "type": "Brace",
+            "tags": [
+              "utility",
+              "transport"
+            ],
+            "effect": "Once per short rest, tap the brace while carrying a parcel in both hands. For one minute an invisible elbow operates ordinary unlocked latches within your Melee range while your hands remain full.",
+            "description": "The hinge is polished from nudging doors marked PULL."
+          },
+          {
+            "id": "dungeon-courier-fragile-stamp",
+            "name": "Fragile Stamp",
+            "type": "Consumable",
+            "tags": [
+              "protection",
+              "transport"
+            ],
+            "effect": "Stamp one handheld container. Until the next rest, the first time it falls up to Far distance, it and its contents land gently. The stamp peels off on landing.",
+            "description": "The letters bruise purple on impact."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Infinite Bag"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gadiman's Backpack"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Stride Relic"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Portal Seed"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-teleport"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-conjured-steeds"
+          },
+          {
+            "id": "dungeon-courier-misroute-pigeon",
+            "name": "Misroute Pigeon",
+            "type": "Figurine",
+            "tags": [
+              "decoy",
+              "stealth"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and whisper a destination within Far range you can see. A paper pigeon carries an illusory copy of your parcel there, visibly, then bursts into packing straw.",
+            "description": "Its tiny cap reads TEMPORARY STAFF."
+          },
+          {
+            "id": "dungeon-courier-pneumatic-dispatch-cuff",
+            "name": "Pneumatic Dispatch Cuff",
+            "type": "Bracer",
+            "tags": [
+              "delivery",
+              "support"
+            ],
+            "effect": "Once per short rest, spend 1 Hope to send one handheld object through clear air to a willing creature you can see within Far range. They catch it immediately in an empty hand.",
+            "description": "A soft thump is followed by the smell of hot envelopes."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Warp Pendant"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Portal Frames"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gem of Alacrity"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Featherstep Potion"
+          },
+          {
+            "id": "dungeon-courier-dead-letter-window",
+            "name": "Dead Letter Window",
+            "type": "Badge",
+            "tags": [
+              "delivery",
+              "rescue"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and name a willing creature on the same floor who previously accepted a parcel from you. For one minute a palm-sized window joins your hands. You may exchange one handheld object each, then it closes.",
+            "description": "The clerk on the far side has your handwriting."
+          },
+          {
+            "id": "dungeon-courier-priority-overnight",
+            "name": "Priority Overnight",
+            "type": "Consumable",
+            "tags": [
+              "preservation",
+              "transport"
+            ],
+            "effect": "Seal one unattended nonliving object up to human size in this mail sack and spend 2 Hope. Until you open the sack or finish a long rest, the object weighs as much as a letter and time does not pass for it. The sack cannot hold another container with contents.",
+            "description": "The delivery date is yesterday, crossed out."
+          }
+        ]
+      ]
     }
   ]
 }

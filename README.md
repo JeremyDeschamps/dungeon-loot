@@ -21,6 +21,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Mess Hall Crate | Dungeon food, shared meals, and enchanted cookware |
 | Mirror Magic Crate | Reflections, doubles, and false appearances |
 | Weather Witch Crate | Wind, fog, thunder, and frost |
+| Greenhouse Keeper Crate | Seeds, grafts, and emergency horticulture |
+| Vault Burglar Crate | Locks, entry tools, and quiet getaways |
+| Undertaker Crate | Funeral rites, burial gear, and restless dead |
+| Beast Handler Crate | Calls, harnesses, and creature care |
+| Dungeon Courier Crate | Parcel seals, dispatch riders, and express delivery |
 
 Each crate has 30 possible rewards across Common (8), Uncommon (8), Rare (8), and Legendary (6). Pools combine original items with thematic rewards already in the terminal, including Ability Cards and Spell Scrolls. A reward can appear in multiple crates. Its effect and learning rules stay the same.
 
@@ -111,7 +116,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data u
 | [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
-| [themed-crates.json](data/themed-crates.json) | Five 30-entry themed pools, 49 original items, existing reward references, and draw odds |
+| [themed-crates.json](data/themed-crates.json) | Ten 30-entry themed pools, 97 original items, existing reward references, and draw odds |
 | [special-rewards.json](data/special-rewards.json) | Compendium-only, manually awarded homebrew equipment (not eligible for randomized boxes) |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities, probability distributions and the Boss Box catalog |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
