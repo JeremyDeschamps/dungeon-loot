@@ -886,7 +886,334 @@ function renderBossPools() {
         }
     }
 }
+// Runtime copy of data/themed-crates.json for the build-free terminal.
+const themedCrateData = {
+    "rewardCountOdds": [80, 15, 5],
+    "rarityOdds": {
+        "Bronze": [85, 15, 0, 0],
+        "Silver": [60, 35, 5, 0],
+        "Gold": [20, 55, 23, 2],
+        "Platinum": [0, 25, 60, 15],
+        "Legendary": [0, 0, 40, 60]
+    },
+    "crates": [
+        {
+            "id": "arena-stunt",
+            "name": "Arena Stunt Crate",
+            "summary": "Ring tricks, crowd work & showpiece moves",
+            "color": "#e2a486",
+            "pools": [
+                [
+                    {"catalog": "ability", "ref": "bone-deft-maneuvers"},
+                    {"catalog": "ability", "ref": "bone-untouchable"},
+                    {"catalog": "ability", "ref": "bone-i-see-it-coming"},
+                    {"catalog": "ability", "ref": "valor-forceful-push"},
+                    {"catalog": "adventurerItem", "ref": "Woven Net"},
+                    {"catalog": "adventurerConsumable", "ref": "Vial of Featherfall"},
+                    {"id": "arena-stunt-heel-spark-cleats", "name": "Heel-Spark Cleats", "type": "Boots", "tags": ["footwork", "showmanship", "mobility"], "effect": "Once per short rest, when you succeed on an Agility roll to cross a moving obstacle in an arena, slide to an unoccupied point within Very Close range that you can reach along the same surface. Resolve the slide immediately.", "description": "Brass studs leave red stars on the boards. The stars fade before the sweepers can complain."},
+                    {"id": "arena-stunt-chalk-of-the-called-shot", "name": "Chalk of the Called Shot", "type": "Consumable", "tags": ["showmanship", "precision", "hope"], "effect": "Before rolling an attack in front of spectators, spend 1 Hope and crumble a stick of this single-use chalk. Name a visible part of your target and add +1 to the attack roll. The bonus applies to that roll only.", "description": "The powder floats into an arrow and points at whatever you just promised to hit."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "blade-scramble"},
+                    {"catalog": "ability", "ref": "bone-boost"},
+                    {"catalog": "ability", "ref": "bone-redirect"},
+                    {"catalog": "ability", "ref": "valor-goad-them-on"},
+                    {"catalog": "zergit", "ref": "item-zergit-spring-loaded-boots"},
+                    {"catalog": "adventurerConsumable", "ref": "Jumping Root"},
+                    {"id": "arena-stunt-rebound-corset", "name": "Rebound Corset", "type": "Equipment", "tags": ["positioning", "defense", "stress"], "effect": "Once per short rest, when a collision forcibly moves you into a solid surface, mark 1 Stress to rebound to a point within Very Close range that you can physically reach. Resolve the collision’s other effects normally.", "description": "A row of copper ribs folds flat on impact and springs back with a bicycle-bell ring."},
+                    {"id": "arena-stunt-bleacher-tambourine", "name": "Bleacher Tambourine", "type": "Equipment", "tags": ["showmanship", "support", "hope"], "effect": "Once per short rest, when a willing ally within Close range completes a risky stunt in front of an audience, spend 1 Hope. They gain +2 on their next Presence roll directed at that audience before the scene ends.", "description": "The jingles somehow make a handful of spectators sound like a sold-out lower bowl."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "bone-signature-move"},
+                    {"catalog": "ability", "ref": "bone-rapid-riposte"},
+                    {"catalog": "ability", "ref": "blade-glancing-blow"},
+                    {"catalog": "adventurerItem", "ref": "Knockback Bracelets"},
+                    {"catalog": "adventurerItem", "ref": "Force Disc"},
+                    {"catalog": "adventurerItem", "ref": "Airblade Charm"},
+                    {"id": "arena-stunt-breakaway-throne", "name": "Breakaway Throne", "type": "Consumable", "tags": ["props", "defense", "stress"], "effect": "When an adversary within Melee range hits you, mark 1 Stress to shatter this single-use folding chair. Move to an unoccupied point you can reach within Very Close range after the attack resolves. The adversary has disadvantage on its next attack against you this scene as loose wooden slats orbit your old position, then dissolve.", "description": "The seat snaps like a dry branch. The varnished splinters turn under the lights like falling confetti."},
+                    {"id": "arena-stunt-two-performer-rig", "name": "Two-Performer Rig", "type": "Equipment", "tags": ["teamwork", "aerial", "mobility", "hope"], "effect": "Once per long rest, before you jump, spend 1 Hope and name a willing ally within Melee range. If you succeed on the jump’s Agility roll, they travel with you to the same destination or a free space within Melee range of it. If you fail, the ally stays at the starting point.", "description": "Two braided loops feel slack right up to the moment both your feet leave the floor."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "bone-deathrun"},
+                    {"catalog": "ability", "ref": "bone-swift-step"},
+                    {"catalog": "ability", "ref": "valor-ground-pound"},
+                    {"catalog": "ability", "ref": "grace-notorious"},
+                    {"id": "arena-stunt-grandstand-pull-line", "name": "Grandstand Pull-Line", "type": "Equipment", "tags": ["rescue", "mobility", "hope"], "effect": "Once per long rest, when a willing ally you can see within Far range would be knocked off a platform, spend 2 Hope. Catch them as they leave the edge and pull them to an unoccupied point you can see within Very Close range of the edge that has firm footing. Damage and other effects still apply.", "description": "A gold cord races out as the crowd draws one collective breath. The reel pays out to a drumroll."},
+                    {"id": "arena-stunt-finale-cue", "name": "Finale Cue", "type": "Consumable", "tags": ["showmanship", "teamwork", "hope"], "effect": "Spend 2 Hope and break this single-use baton in front of spectators. Until the scene ends, the first two different allies within Close range who each succeed on an action roll to perform a distinct risky stunt may each give one willing ally within Close range of them +2 to that ally’s next non-attack action roll this scene. Each crawler can receive this bonus once.", "description": "Two luminous X marks appear on the floor. The orchestra knows where to look."}
+                ]
+            ]
+        },
+        {
+            "id": "cartographer",
+            "name": "Cartographer Crate",
+            "summary": "Survey tools, routes & reconnaissance",
+            "color": "#8ccfc3",
+            "pools": [
+                [
+                    {"catalog": "adventurerItem", "ref": "Collapsible Pole"},
+                    {"catalog": "adventurerItem", "ref": "Self-Tying Rope"},
+                    {"catalog": "adventurerItem", "ref": "Elven Spyglass"},
+                    {"catalog": "adventurerItem", "ref": "Thief's Compass"},
+                    {"catalog": "ability", "ref": "sage-gifted-tracker"},
+                    {"catalog": "scroll", "ref": "arcana-wall-walk"},
+                    {"id": "cartographer-copper-datum-pin", "name": "Copper Datum Pin", "type": "Equipment", "tags": ["surveying", "navigation", "tracking"], "effect": "Once per short rest, press the pin against a solid surface within Melee range to record a landmark. For the rest of the scene, the pin points in the direction of that landmark while you are within Far range of it. A new imprint replaces the earlier one.", "description": "A bead of green metal slides to the rim and stays there even if you turn the pin upside down."},
+                    {"id": "cartographer-stepcount-hem", "name": "Stepcount Hem", "type": "Equipment", "tags": ["surveying", "investigation", "exploration"], "effect": "Once per short rest, after you travel a continuous route at walking pace, pinch this seam to produce a rough length reading. The reading covers the route you actually walked during this scene, including detours.", "description": "Tiny brass teeth tick inside the lining. The seam will count every stair twice if you pace on it."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Homing Compasses"},
+                    {"catalog": "adventurerItem", "ref": "Glider"},
+                    {"catalog": "scroll", "ref": "arcana-floating-eye"},
+                    {"catalog": "scroll", "ref": "arcana-flight"},
+                    {"catalog": "scroll", "ref": "grace-through-your-eyes"},
+                    {"catalog": "scroll", "ref": "codex-reveal"},
+                    {"id": "cartographer-contour-wax-tablet", "name": "Contour-Wax Tablet", "type": "Equipment", "tags": ["surveying", "navigation", "hope"], "effect": "Once per short rest, spend 1 Hope and trace a visible hillside or staircase within Far range. The wax shows its surface slopes and height changes as they are now. One crawler who studies the tablet gains advantage on their next navigation roll across that feature before the scene ends.", "description": "Warm wax rises in careful terraces. The top of a very steep slope feels sharp enough to cut."},
+                    {"id": "cartographer-forkfinder-fuse", "name": "Forkfinder Fuse", "type": "Consumable", "tags": ["routing", "exploration", "stress"], "effect": "At a junction you can see within Close range, mark 1 Stress and light this single-use fuse. Ask the GM which open path drops fastest over the first Far range of travel, or whether they are tied. The answer describes elevation only.", "description": "The little flame skids downhill along the wall before going out."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Map of Revelation"},
+                    {"catalog": "adventurerItem", "ref": "Portal Seed"},
+                    {"catalog": "scroll", "ref": "sage-conjured-steeds"},
+                    {"catalog": "scroll", "ref": "codex-pass-through"},
+                    {"catalog": "scroll", "ref": "codex-teleport"},
+                    {"catalog": "scroll", "ref": "codex-plane-gate"},
+                    {"id": "cartographer-hollow-plate-survey", "name": "Hollow Plate Survey", "type": "Equipment", "tags": ["surveying", "detection", "hope"], "effect": "Once per long rest, spend 1 Hope and press the plate to a continuous stone wall or floor within Melee range. It shows the approximate size and position of any hollow spaces within Very Close range of that point for the rest of the scene. It reveals shapes and distance only.", "description": "Silver grit rattles across the face of the plate until it settles into a map of the empty rock."},
+                    {"id": "cartographer-switchback-ribbon", "name": "Switchback Ribbon", "type": "Consumable", "tags": ["routing", "mobility", "teamwork"], "effect": "Tie this single-use ribbon at the start of a route you have personally traversed this scene. Until the scene ends, up to three willing crawlers can each follow it once to retrace the route without a navigation roll. Traversal time, movement rolls, and hazards still apply.", "description": "As soon as you knot it, the loose end stretches around the correct corner."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Warp Pendant"},
+                    {"catalog": "adventurerItem", "ref": "Portal Frames"},
+                    {"catalog": "scroll", "ref": "grace-astral-projection"},
+                    {"catalog": "scroll", "ref": "arcana-sensory-projection"},
+                    {"id": "cartographer-rendezvous-meridian", "name": "Rendezvous Meridian", "type": "Equipment", "tags": ["routing", "teamwork", "hope"], "effect": "Once per long rest, spend 2 Hope and choose up to three willing allies within Close range. Name the landmark you are touching. Until the next rest, you and those allies know its direction and approximate distance while on the same floor. Each can end their link at any time.", "description": "The brass circle folds into quarters. Each segment has the same small scratch."},
+                    {"id": "cartographer-surveyors-missing-hour", "name": "Surveyor’s Missing Hour", "type": "Consumable", "tags": ["surveying", "navigation", "stress"], "effect": "After spending at least ten minutes walking around an accessible underground structure, mark 2 Stress and tear this single-use page. The GM draws a rough map of connected passages inside the surveyed perimeter, including up to two hidden openings. Areas already collapsed or protected against divination appear blank. The map stays readable until the next long rest.", "description": "The page prints your footsteps around the edge. A second set, still wet, runs through the middle."}
+                ]
+            ]
+        },
+        {
+            "id": "mess-hall",
+            "name": "Mess Hall Crate",
+            "summary": "Crawl food, shared meals & enchanted cookware",
+            "color": "#e2bf76",
+            "pools": [
+                [
+                    {"catalog": "adventurerItem", "ref": "Gourmet Granules"},
+                    {"catalog": "adventurerConsumable", "ref": "Cupbearer's Bezoar"},
+                    {"catalog": "adventurerConsumable", "ref": "Yakamel Milk"},
+                    {"catalog": "adventurerConsumable", "ref": "Glowmoss Mushroom"},
+                    {"catalog": "zergit", "ref": "consumable-zergit-endurance-ration"},
+                    {"catalog": "zergit", "ref": "consumable-zergit-questionable-energy-drink"},
+                    {"id": "mess-hall-thirty-second-croutons", "name": "Thirty-Second Croutons", "type": "Consumable", "tags": ["food", "recovery", "stress"], "effect": "At the start of a rest, eat this single-use serving to clear 1 Stress if you have not already eaten a serving of it during that rest.", "description": "The crust stays pleasantly warm for exactly thirty seconds. You have been warned."},
+                    {"id": "mess-hall-trusty-tasting-spoon", "name": "Trusty Tasting Spoon", "type": "Equipment", "tags": ["food", "detection", "poison"], "effect": "Once per short rest, before a willing crawler consumes a prepared serving of food or drink, stir it with the spoon. The spoon shows whether the serving is spoiled or physically poisoned. Its verdict applies to that serving only.", "description": "The handle blushes green and curls away from an unsafe serving."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Dual Flask"},
+                    {"catalog": "adventurerConsumable", "ref": "Jumping Root"},
+                    {"catalog": "adventurerConsumable", "ref": "Mnemonic Potion"},
+                    {"id": "mess-hall-queue-cutters-ladle", "name": "Queue-Cutter’s Ladle", "type": "Equipment", "tags": ["cookware", "support", "hope"], "effect": "Once per short rest, when you serve an actual meal to a willing crawler within Melee range, spend 1 Hope. That crawler gains +2 to their next Presence roll to bargain for food, shelter, or hospitality before the next rest.", "description": "The ladle is dented where someone once tried to serve a table of twelve with one scoop."},
+                    {"id": "mess-hall-hungerproof-dumpling", "name": "Hungerproof Dumpling", "type": "Consumable", "tags": ["food", "fortitude", "stress"], "effect": "Before marching through an area that causes ordinary exertion, eat this single-use dumpling. Until the scene ends, the first time the environment would make you mark Stress solely from hunger or exertion, mark 1 less Stress.", "description": "The filling is hot enough to warm your fingers through your gloves."},
+                    {"id": "mess-hall-borrowed-burner", "name": "Borrowed Burner", "type": "Equipment", "tags": ["cookware", "exploration", "stress"], "effect": "Once per short rest, mark 1 Stress to ignite a hand-sized, smokeless cooking flame on a stable solid surface within Melee range. It can heat one pot or pan and lasts until the meal is finished or the scene ends, whichever comes first.", "description": "The only ignition switch is a bell that calls somebody to dinner."},
+                    {"id": "mess-hall-salt-of-second-servings", "name": "Salt of Second Servings", "type": "Consumable", "tags": ["food", "support", "recovery"], "effect": "Use this single-use pinch when a willing crawler within Melee range is already eating a mundane meal during a rest. They can share it with another willing crawler within Very Close range. Both clear 1 Stress once as they finish eating.", "description": "One pinch tastes like the first helping was always meant to feed two."},
+                    {"id": "mess-hall-peelback-apron", "name": "Peelback Apron", "type": "Equipment", "tags": ["cookware", "defense", "hazards"], "effect": "Once per short rest, before rolling a reaction against a splash of boiling liquid, steam, or hot cooking oil, turn the apron over to gain advantage on that roll.", "description": "The dark side feels like oven cloth. The white side is always cool and slightly damp."}
+                ],
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Cockerel Claw Tea"},
+                    {"catalog": "adventurerConsumable", "ref": "Nightmare Mead"},
+                    {"catalog": "adventurerConsumable", "ref": "Berserker's Brew"},
+                    {"catalog": "adventurerConsumable", "ref": "Demiurge's Draught"},
+                    {"catalog": "adventurerConsumable", "ref": "Sun Tree Sap"},
+                    {"catalog": "ability", "ref": "sage-forager"},
+                    {"id": "mess-hall-simmering-breadbox", "name": "Simmering Breadbox", "type": "Equipment", "tags": ["food", "support", "preparation", "hope"], "effect": "Once per long rest, spend 1 Hope while packing a mundane meal. Before your next long rest, one crawler who finishes the meal during a short rest can gain +2 to their next roll to resist an environmental hazard before their following rest.", "description": "Every hinge clicks at a different cooking temperature. The scent that comes out belongs to someone’s home."},
+                    {"id": "mess-hall-cold-side-sorbet", "name": "Cold-Side Sorbet", "type": "Consumable", "tags": ["food", "defense", "heat"], "effect": "When a willing crawler in Melee range eats this single-use serving, they gain advantage on reaction rolls against extreme ambient heat and steam until the scene ends.", "description": "Melting frost trickles upward against the glass, too stubborn to drip."}
+                ],
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Feast of Xuria"},
+                    {"catalog": "adventurerConsumable", "ref": "Bonding Honey"},
+                    {"catalog": "adventurerConsumable", "ref": "Dragonbloom Tea"},
+                    {"catalog": "adventurerConsumable", "ref": "Godling's Pomelo"},
+                    {"id": "mess-hall-communal-cauldron", "name": "Communal Cauldron", "type": "Equipment", "tags": ["cookware", "support", "recovery", "hope"], "effect": "Once per long rest, while preparing a meal during a rest, spend 2 Hope. At the end of the rest, up to three willing crawlers who finish a serving each clear up to 2 Stress. You need ordinary ingredients and time to cook.", "description": "The broth settles into three separate pools when the portions are equal. One always gets the crispy onions."},
+                    {"id": "mess-hall-blackout-banquet-tart", "name": "Blackout Banquet Tart", "type": "Consumable", "tags": ["food", "rescue", "support", "stress"], "effect": "Divide this single-use tart among up to three willing crawlers during a rest. Until the next rest, the first time each diner would mark their last Stress from an adversary’s effect, they can delay marking that one Stress until the end of the scene. Each diner can defer only one mark, and any unused benefit expires at their next rest.", "description": "Its paper sleeve is printed with a little diagram of the lights that are supposed to stay on."}
+                ]
+            ]
+        },
+        {
+            "id": "mirror-magic",
+            "name": "Mirror Magic Crate",
+            "summary": "Reflections, doubles & false appearances",
+            "color": "#d9a9ec",
+            "pools": [
+                [
+                    {"catalog": "adventurerItem", "ref": "Arcane Cloak"},
+                    {"catalog": "adventurerItem", "ref": "Glamour Stone"},
+                    {"catalog": "scroll", "ref": "midnight-uncanny-disguise"},
+                    {"catalog": "ability", "ref": "grace-deft-deceiver"},
+                    {"catalog": "adventurerConsumable", "ref": "Morphing Clay"},
+                    {"catalog": "adventurerConsumable", "ref": "Lyrebird Lozenge"},
+                    {"id": "mirror-magic-wrong-hand-powder", "name": "Wrong-Hand Powder", "type": "Consumable", "tags": ["disguise", "illusion", "performance"], "effect": "Rub this single-use dust into a glove to make one willing crawler’s movements appear left- or right-handed, as you choose, until the scene ends. It changes the visible gestures, while keeping the crawler’s physical movement and actions normal.", "description": "Your fingerprints appear on the wrong side of the packet."},
+                    {"id": "mirror-magic-persuaders-handglass", "name": "Persuader’s Handglass", "type": "Equipment", "tags": ["reflections", "investigation", "illusion"], "effect": "Once per short rest, inspect your reflection in a shiny surface within Melee range. The glass shows whether your current visible appearance is being altered by an active illusion. It shows your own appearance only.", "description": "Some days the reflection fixes its collar before you do."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "codex-adjust-appearance"},
+                    {"catalog": "scroll", "ref": "codex-illusion"},
+                    {"catalog": "scroll", "ref": "grace-hypnotic-shimmer"},
+                    {"catalog": "adventurerItem", "ref": "Escher's Mirrorball"},
+                    {"catalog": "adventurerItem", "ref": "Enchanter's Loupe"},
+                    {"catalog": "adventurerConsumable", "ref": "Replication Parchment"},
+                    {"id": "mirror-magic-silverback-sleeve", "name": "Silverback Sleeve", "type": "Equipment", "tags": ["deception", "concealment", "hope"], "effect": "Once per short rest, spend 1 Hope to tuck a mundane object no larger than your palm into the sleeve. The object looks like an empty patch of cloth until you draw it or the scene ends. Touch still reveals it.", "description": "The inside of the cuff reflects the garment on the other side so neatly the seam seems to disappear."},
+                    {"id": "mirror-magic-choral-looking-glass", "name": "Choral Looking Glass", "type": "Equipment", "tags": ["voice", "illusion", "stress"], "effect": "Once per short rest, mark 1 Stress while speaking into a mirror within Melee range. For one sentence, your voice seems to come from a second reflective surface you can see within Close range. Anyone at that surface hears the sentence clearly.", "description": "You can see the last word fog the far surface like breath, then peel away."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Soul-Twin Circlets"},
+                    {"catalog": "scroll", "ref": "midnight-mass-disguise"},
+                    {"catalog": "scroll", "ref": "midnight-vanishing-dodge"},
+                    {"catalog": "scroll", "ref": "arcana-cloaking-blast"},
+                    {"id": "mirror-magic-silver-wardrobe-ticket", "name": "Silver Wardrobe Ticket", "type": "Consumable", "tags": ["disguise", "infiltration", "hope"], "effect": "Spend 1 Hope and tear this single-use ticket while you and a willing ally within Melee range can see each other. Until the scene ends, each of you appears to wear the other’s outfit and visible gear. Your features and physical equipment remain your own, and touch can expose the illusion.", "description": "The ticket prints two coat numbers. You might want to check whose trousers you are wearing."},
+                    {"id": "mirror-magic-misdirected-glint", "name": "Misdirected Glint", "type": "Equipment", "tags": ["illusion", "defense", "evasion", "stress"], "effect": "Once per long rest, when an adversary that can see your reflection targets you with an attack, mark 1 Stress before its roll to give the attack disadvantage. If it misses, the reflection cracks for the rest of the scene, leaving the surface intact.", "description": "Your grin stays in the glass for a heartbeat after you duck."},
+                    {"id": "mirror-magic-opposite-side-tracing", "name": "Opposite-Side Tracing", "type": "Equipment", "tags": ["investigation", "reflections", "hope"], "effect": "Once per long rest, spend 1 Hope while touching a mundane mirror. For one minute, you can see the area within Very Close range on the other side of its backing if there is an open space there. The image stays anchored to the mirror and carries no sound.", "description": "Charcoal dust gathers on the back of the mirror as the picture comes in."},
+                    {"id": "mirror-magic-dressing-room-splinter", "name": "Dressing-Room Splinter", "type": "Consumable", "tags": ["disguise", "support", "hope"], "effect": "Spend 1 Hope and snap this single-use splinter to give up to two willing crawlers within Very Close range the uniform of a visible NPC. The illusion changes clothing and equipment appearance until the scene ends or a crawler dismisses their own effect. The uniform supplies no credentials or functional equipment.", "description": "Two uniforms turn with nobody inside them, waiting for the wearers to step forward."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "arcana-arcane-reflection"},
+                    {"catalog": "scroll", "ref": "grace-copycat"},
+                    {"catalog": "adventurerConsumable", "ref": "Mirror of Marigold"},
+                    {"catalog": "adventurerConsumable", "ref": "Mask of the Echoed Self"},
+                    {"id": "mirror-magic-window-of-the-other-witness", "name": "Window of the Other Witness", "type": "Equipment", "tags": ["reflections", "infiltration", "hope"], "effect": "Once per long rest, spend 2 Hope while looking into a mirror you can touch. Until the end of the scene, you can look and listen through one other reflective surface on the same floor that you touched since your last long rest, as though standing at that surface. Either mirror breaking ends the effect.", "description": "It is the only mirror in the building where both rooms need dusting."},
+                    {"id": "mirror-magic-a-doubles-last-bow", "name": "A Double’s Last Bow", "type": "Consumable", "tags": ["illusion", "decoy", "defense", "stress"], "effect": "When an adversary that relies on sight targets you with a single-target attack, mark 2 Stress and break this single-use mirror sliver before it rolls. Move up to Very Close range to a reachable point and leave a reflection at the original point. If the adversary can still see that point, its attack hits and shatters the reflection instead. Area effects resolve normally.", "description": "The double stays behind and straightens its jacket, apparently determined to get the last word."}
+                ]
+            ]
+        },
+        {
+            "id": "weather-witch",
+            "name": "Weather Witch Crate",
+            "summary": "Wind, thunder, frost & atmospheric magic",
+            "color": "#a2bff0",
+            "pools": [
+                [
+                    {"catalog": "scroll", "ref": "codex-ice-spike"},
+                    {"catalog": "scroll", "ref": "codex-mysterious-mist"},
+                    {"catalog": "adventurerConsumable", "ref": "Vial of Featherfall"},
+                    {"catalog": "adventurerConsumable", "ref": "Verglasian Seed"},
+                    {"id": "weather-witch-barometers-copper-tongue", "name": "Barometer’s Copper Tongue", "type": "Equipment", "tags": ["forecasting", "exploration", "air"], "effect": "Once per short rest, hold the tongue up to open air. The GM tells you whether local pressure is rising, steady, or falling and whether a natural storm is imminent here within the next hour.", "description": "The tongue tastes like a penny when a storm is coming. Wait for it to taste like two."},
+                    {"id": "weather-witch-frost-stitch-collar", "name": "Frost-Stitch Collar", "type": "Equipment", "tags": ["cold", "defense", "weather"], "effect": "Once per short rest, when ambient cold would make you mark Stress, mark 1 less Stress. The collar protects against that single instance of exposure.", "description": "White thread crawls out to embroider the frost the collar just kept from your neck."},
+                    {"id": "weather-witch-rainwick-match", "name": "Rainwick Match", "type": "Consumable", "tags": ["weather", "survival", "fire"], "effect": "Strike this single-use wick to produce a cooking-sized flame at a point within Melee range. The flame lasts for up to ten minutes and withstands rain. Immersion or smothering extinguishes it.", "description": "It flares brighter when a raindrop hits, with the smell of wet cedar."},
+                    {"id": "weather-witch-fog-breath-flag", "name": "Fog-Breath Flag", "type": "Equipment", "tags": ["visibility", "scouting", "weather"], "effect": "Once per short rest, hold the flag in natural fog for a moment. For the rest of the scene it shows the strongest local air current as a pale twisting strand within Close range. The strand does not clear the fog.", "description": "The fabric hangs slack. The fog, apparently, has been carrying a flag of its own."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Zephyr's Jar"},
+                    {"catalog": "adventurerConsumable", "ref": "Ciscan Fog Bottle"},
+                    {"catalog": "scroll", "ref": "arcana-flight"},
+                    {"catalog": "adventurerItem", "ref": "Glider"},
+                    {"id": "weather-witch-crosswind-thimble", "name": "Crosswind Thimble", "type": "Equipment", "tags": ["wind", "positioning", "stress"], "effect": "Once per short rest, when strong wind would move one willing crawler within Very Close range, mark 1 Stress. They move half as far, rounded down to the nearest point where they can stand safely along the original path.", "description": "The thimble whistles whenever the weather has a better idea than you do."},
+                    {"id": "weather-witch-hail-pocket", "name": "Hail Pocket", "type": "Consumable", "tags": ["cold", "terrain", "control"], "effect": "Crush this single-use pocketstone at a point within Melee range to spread slick hail across one area no larger than Very Close range. The loose hail makes movement difficult for all creatures until the scene ends or the ice is melted.", "description": "The whole hailstorm sounds like somebody dropping a drawer of cutlery."},
+                    {"id": "weather-witch-static-feather-gauge", "name": "Static Feather Gauge", "type": "Equipment", "tags": ["forecasting", "lightning", "hope"], "effect": "Once per short rest, before a reaction roll against environmental lightning, spend 1 Hope. Choose yourself or one willing ally within Very Close range to gain advantage on that reaction roll.", "description": "The feathers stand on end. One keeps tugging toward trouble."},
+                    {"id": "weather-witch-raincatch-spindle", "name": "Raincatch Spindle", "type": "Equipment", "tags": ["weather", "support", "exploration"], "effect": "Once per short rest, spin this tool for a minute in falling rain. It collects and purifies enough water for up to four crawlers to drink. Powder, fog, and conjured water cannot feed it.", "description": "The spindle twists the rain into a clear thread and winds it into a bottle."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "arcana-chain-lightning"},
+                    {"catalog": "adventurerConsumable", "ref": "Arcticite Shard"},
+                    {"catalog": "adventurerConsumable", "ref": "Fulgurite Shard"},
+                    {"catalog": "adventurerItem", "ref": "Airblade Charm"},
+                    {"catalog": "adventurerConsumable", "ref": "Featherbone"},
+                    {"catalog": "scroll", "ref": "dread-spectral-mist"},
+                    {"id": "weather-witch-leeward-shroud", "name": "Leeward Shroud", "type": "Equipment", "tags": ["wind", "visibility", "hope"], "effect": "Once per long rest, spend 1 Hope and root the hem within Melee range. For the rest of the scene, a Very Close area on the other side of the fabric is sheltered from existing environmental wind, rain, or blowing grit. The shroud stays anchored to that point.", "description": "The bad weather stays visible through the weave, but the air behind it goes still."},
+                    {"id": "weather-witch-pocket-of-blue-ice", "name": "Pocket of Blue Ice", "type": "Consumable", "tags": ["cold", "water", "mobility", "stress"], "effect": "Mark 1 Stress and cast this single-use ice into shallow water at a point within Close range. It creates a floating slab large enough to support two crawlers within Very Close range of the point for one minute. It melts or breaks under more than two crawlers’ weight.", "description": "Blue cracks swim out from the seed and pause to see what will step on them."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "sage-tempest"},
+                    {"catalog": "scroll", "ref": "arcana-falling-sky"},
+                    {"catalog": "scroll", "ref": "midnight-eclipse"},
+                    {"catalog": "adventurerConsumable", "ref": "Featherstep Potion"},
+                    {"id": "weather-witch-thunderwrights-ground-wire", "name": "Thunderwright’s Ground Wire", "type": "Equipment", "tags": ["lightning", "defense", "support", "hope"], "effect": "Once per long rest, when environmental lightning would hit you or a willing ally within Close range, spend 2 Hope before damage resolves. The wire shunts the lightning from that one crawler into an unoccupied patch of earth within Very Close range of them. Other targets take the usual effects.", "description": "A white seam zips down the copper wire. For a moment the smell of summer rain fills the floor."},
+                    {"id": "weather-witch-borrowed-weather-front", "name": "Borrowed Weather Front", "type": "Consumable", "tags": ["weather", "wind", "terrain", "hope"], "effect": "Spend 2 Hope and open this single-use flask at a point you can reach. Choose driving rain, heavy fog, or a strong wind blowing in one named direction. The weather fills a stationary area within Close range of that point until the scene ends or you dismiss it. It creates the ordinary visibility and movement effects of that weather, without dealing damage itself.", "description": "A miniature weather map on the glass sheds its first cloud when you turn the stopper."}
+                ]
+            ]
+        }
+    ]
+};
+const crateCatalogs = {
+    ability: new Map(rewardAbilityCatalog.map(reward => [reward.id, { ...reward, rewardType: 'ability' }])),
+    scroll: new Map(arcaneSpells.map(reward => [reward.id, { ...reward, rewardType: 'spell' }])),
+    adventurerItem: new Map(adventurerItems.filter(reward => reward.c === 4).map(reward => [reward.name, reward])),
+    adventurerConsumable: new Map(adventurerItems.filter(reward => reward.c === 5).map(reward => [reward.name, reward])),
+    zergit: new Map(zergitLoot.map(reward => [reward.id, reward]))
+};
+const themedCrates = new Map(themedCrateData.crates.map(crate => {
+    const pools = crate.pools.map((pool, index) => pool.map(reward => {
+        if (reward.catalog) {
+            const entry = crateCatalogs[reward.catalog].get(reward.ref);
+            if (!entry) throw new Error('Missing crate reward: ' + reward.ref);
+            return entry;
+        }
+        return { ...reward, tier: index + 1, c: reward.type === 'Consumable' ? 9 : 8,
+            homebrew: true, crateSource: crate.name };
+    }));
+    return [crate.id, { ...crate, pools }];
+}));
+const themedCrateItems = [...themedCrates.values()].flatMap(crate => crate.pools.flat())
+    .filter(reward => reward.crateSource);
+function drawThemedReward(crate, odds, won) {
+    const remaining = crate.pools.map(pool => pool.filter(reward => !won.includes(reward)));
+    const eligible = odds.map((chance, index) => remaining[index].length ? chance : 0);
+    const pool = remaining[weightedIndex(eligible)];
+    return pool[roll(pool.length) - 1];
+}
+function themedRewardCard(reward) {
+    if (!reward.crateSource) return spReward(reward);
+    const card = arcaneReward(reward);
+    card.querySelector('.muted').textContent = [
+        lootRanks[reward.tier - 1], reward.type, reward.crateSource
+    ].join(' • ');
+    const flavor = document.createElement('p');
+    flavor.className = 'muted';
+    flavor.textContent = reward.description;
+    card.append(flavor);
+    return card;
+}
+function renderThemedPools(crate) {
+    const root = $('pool');
+    root.replaceChildren();
+    crate.pools.forEach((pool, index) => {
+        const group = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = lootRanks[index] + ' — ' + pool.length + ' rewards';
+        const contents = document.createElement('ol');
+        for (const reward of pool) {
+            const row = document.createElement('li');
+            row.textContent = reward.name + (reward.rewardType === 'ability' ? ' (Ability Card)'
+                : reward.rewardType === 'spell' ? ' (Spell Scroll)' : '');
+            contents.append(row);
+        }
+        group.append(summary, contents);
+        root.append(group);
+    });
+    $('pooltitle').textContent = 'Browse ' + crate.name + ' rewards';
+}
+function buildThemedPicker() {
+    const heading = document.createElement('div');
+    heading.className = 'picker-label rarity-heading';
+    const title = document.createElement('h3');
+    title.textContent = 'Themed crates';
+    heading.append(title);
+    const group = document.createElement('div');
+    group.className = 'box-categories specialized-categories';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', title.textContent);
+    for (const crate of themedCrates.values()) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.id = crate.id + 'Type';
+        button.className = 'category-card';
+        button.style.setProperty('--category', crate.color);
+        button.innerHTML = '<span aria-hidden="true">⬡</span><span><strong></strong><small></small></span><span class="category-check" aria-hidden="true">✓</span>';
+        button.querySelector('strong').textContent = crate.name;
+        button.querySelector('small').textContent = crate.summary;
+        button.addEventListener('click', () => chooseType(crate.id));
+        group.append(button);
+    }
+    document.querySelector('.specialized-categories').after(heading, group);
+}
+
 let kind = "Weapon";
+const activeCrate = () => themedCrates.get(kind);
 const activePools = () => kind === "Adventurer" ? adventurerPools : kind === "Armor" ? armorPools : pools;
 const boxes = [
     ['Bronze', '#c58e60', 1, 1, [95, 5, 0, 0]],
@@ -899,9 +1226,11 @@ const bossRarities = bossBoxData.tiers.map((tier, index) => {
     return [tier.name, boxes[index][1], 1, bossBoxData.rewardCountOdds.length, []];
 });
 const adventurerQty = [[1, 2], [2, 3], [2, 4], [3, 5], [4, 6]], adventurerOdds = [[98, 2, 0, 0], [85, 14, 1, 0], [60, 34, 5.5, 0.5], [35, 45, 18, 2], [10, 30, 45, 15]], reusableOdds = [30, 40, 50, 65, 80], lootRanks = ['Common', 'Uncommon', 'Rare', 'Legendary'];
-const activeBox = (i) => kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
+const themedRarities = boxes.map(([name, color]) =>
+    [name, color, 1, themedCrateData.rewardCountOdds.length, themedCrateData.rarityOdds[name]]);
+const activeBox = (i) => activeCrate() ? themedRarities[i] : kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
 const tierLabel = w => w.c >= 4 ? lootRanks[w.tier - 1] : 'Tier ' + w.tier;
-const boxKind = () => kind === 'Adventurer' ? 'Adventurer’s' : kind;
+const boxLabel = () => activeCrate()?.name || (kind === 'Adventurer' ? 'Adventurer’s' : kind) + ' Box';
 const types = ['Physical primary', 'Magical primary', 'Secondary', 'Armor', 'Reusable item', 'Consumable'], colors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
 const $ = id => document.getElementById(id);
 let selected = 2, last = '', history = [];
@@ -931,15 +1260,19 @@ function choose(i) {
     selected = i;
     let [n, col, min, max, p] = activeBox(i);
     $('hero').style.setProperty('--accent', col);
-    $('boxname').textContent = n + ' ' + boxKind() + ' Box';
+    $('boxname').textContent = n + ' ' + boxLabel();
     $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + ' reward(s)';
     $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (isSpecialized() && specializedBoxes.get(kind).resourceGroups ? resourceOdds(i,specializedBoxes.get(kind)).map((v,j)=>specializedBoxes.get(kind).resourceGroups[j].label+': '+spPercent(v)).join(' / ') : isSpecialized() ? spCategoryOdds(i,specializedBoxes.get(kind)).map((v,j)=>spCategoryLabels[j]+': '+spPercent(v)).join(' / ') : kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
     if (kind === 'Boss') $('odds').textContent = '1–3 rewards · ' + bossSummary(bossBoxData.tiers[i]) + ' · Guaranteed boss exclusive';
+    if (activeCrate()) {
+        const odds = p.flatMap((chance, index) => chance ? [lootRanks[index] + ' ' + chance + '%'] : []);
+        $('odds').textContent = min + '–' + max + ' rewards · ' + odds.join(' / ');
+    }
     [...$('choices').children].forEach((b, j) => {
         b.classList.toggle('active', j === i);
         b.setAttribute('aria-pressed', j === i);
     });
-    $('open').textContent = 'OPEN ' + boxKind().toUpperCase() + ' BOX';
+    $('open').textContent = 'OPEN ' + boxLabel().toUpperCase();
     $('results').hidden = true;
 }
 boxes.forEach(([n, col], i) => {
@@ -973,9 +1306,14 @@ function renderRules() {
         root.append(equipment);;
         return;
     }
+    const crate = activeCrate();
     $('rules').parentElement.hidden = kind === 'Ability' || isSpecialized();
-    $('specializedRules').hidden = !isSpecialized();
+    $('specializedRules').hidden = !isSpecialized() && !crate;
     if(isSpecialized()){ $('abilityRules').hidden=true; $('arcaneRules').hidden=true; $('adventurerRules').hidden=true; $('mixTable').hidden=true; renderSpecializedRules(); return; }
+    if (crate) {
+        const count = themedCrateData.rewardCountOdds.map((chance, index) => (index + 1) + ' reward(s) ' + chance + '%').join(' · ');
+        $('specializedRules').textContent = count + '. Roll a rarity, then draw uniformly from its remaining rewards. Redistribute the odds if a rarity runs out. Learn cards and scrolls in their usual tabs and track original items at the table.';
+    }
     $('abilityRules').hidden = kind !== 'Ability';
     if(kind === 'Ability'){
         $('arcaneRules').hidden=true;
@@ -989,7 +1327,7 @@ function renderRules() {
     const header = $('rules').parentElement.querySelector('thead tr');
     [...header.children].forEach((th, i) => {
         if (i >= 2)
-            th.textContent = kind === 'Arcane' || kind === 'Adventurer' ? lootRanks[i - 2] : 'T' + (i - 1);
+            th.textContent = kind === 'Arcane' || kind === 'Adventurer' || crate ? lootRanks[i - 2] : 'T' + (i - 1);
     });
     if (kind === 'Arcane')
         header.children[0].textContent = 'Item rarity';
@@ -1035,12 +1373,13 @@ function url(w) {
 }
 $('open').onclick = () => {
     const [n, col, min, max, p] = activeBox(selected);
-    let count = kind === 'Boss'
-        ? weightedIndex(bossBoxData.rewardCountOdds) + 1
-        : min + roll(max - min + 1) - 1;
+    const crate = activeCrate();
+    const countOdds = crate ? themedCrateData.rewardCountOdds : kind === 'Boss' ? bossBoxData.rewardCountOdds : null;
+    let count = countOdds ? weightedIndex(countOdds) + 1 : min + roll(max - min + 1) - 1;
     const won = [];
     for (let i = 0; i < count; i++) {
         if (kind === 'Boss') { won.push(drawBossReward(bossBoxData.tiers[selected], won)); continue; }
+        if (crate) { won.push(drawThemedReward(crate, p, won)); continue; }
         if (isSpecialized()) { const reward=specializedDraw(selected,won);if(!reward)break;won.push(reward); continue; }
         if (kind === 'Ability') { won.push(abilityDraw(selected, won)); continue; }
         if (kind === 'Arcane') {
@@ -1056,6 +1395,7 @@ $('open').onclick = () => {
     $('rewards').replaceChildren();
     won.forEach(w => {
         if (kind === 'Boss') { $('rewards').append(bossRewardCard(w)); return; }
+        if (crate) { $('rewards').append(themedRewardCard(w)); return; }
         if (isSpecialized()) { $('rewards').append(spReward(w)); return; }
         if (kind === 'Ability') { $('rewards').append(abilityReward(w)); return; }
         if (kind === 'Arcane') {
@@ -1084,7 +1424,7 @@ $('open').onclick = () => {
         d.append(a);
         $('rewards').append(d);
     });
-    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => kind === 'Boss' ? bossRewardText(w) : isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
+    last = n + ' ' + boxLabel() + ': ' + won.map(w => kind === 'Boss' ? bossRewardText(w) : crate || isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
     history.unshift(new Date().toLocaleString() + ' — ' + last);
     history = history.slice(0, 100);
     save();
@@ -1113,6 +1453,7 @@ $('clear').onclick = () => {
 };
 function renderPools() {
     if (kind === 'Boss') { renderBossPools(); return; }
+    if (activeCrate()) { renderThemedPools(activeCrate()); return; }
     if(isSpecialized()){renderSpecializedPools();return;}
     if (kind === 'Ability') { renderAbilityPools(); return; }
     if (kind === 'Arcane') {
@@ -1131,7 +1472,7 @@ function renderPools() {
 }
 function chooseType(k) {
     kind = k;
-    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys()]) {
+    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys(), ...themedCrates.keys()]) {
         let b = $(v.toLowerCase() + 'Type');
         b.classList.toggle('active', v === k);
         b.setAttribute('aria-pressed', v === k);
@@ -1147,5 +1488,6 @@ $('adventurerType').onclick = () => chooseType('Adventurer');
 $('abilityType').onclick = () => chooseType('Ability');
 $('arcaneType').onclick = () => chooseType('Arcane');
 for(const name of specializedBoxes.keys()) $(name.toLowerCase()+'Type').onclick=()=>chooseType(name);
+buildThemedPicker();
 chooseType('Weapon');
 showHistory();
