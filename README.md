@@ -74,7 +74,7 @@ Apply gear bonuses while the item is equipped. Track HP, Stress and Armor marks 
 
 ## Data reference files
 
-The [data/](data/) directory contains readable JSON snapshots of the game data embedded in the application. These files are for browsing and reference; the standalone HTML currently uses its own embedded datasets, so editing a JSON file alone does not change the running application. Update both together until a data-driven build workflow is introduced.
+The [data/](data/) directory contains readable JSON snapshots of the game data used by the application. The browser reads the runtime catalogs embedded in `index.html` and the JavaScript in `assets/js/`. When changing a catalog, update its runtime copy and the corresponding reference snapshot together.
 
 | File | Contents |
 | --- | --- |
@@ -461,11 +461,30 @@ Rest recovery details, class specialization bonuses, passive ability rules and i
 | Spell-specific adjustments and mastery capstone effects | Future design |
 | Offline installation and cross-device sync | Future consideration |
 
+## Local development
+
+Run this from the repository root with Python 3, then open `http://localhost:8000/` in your browser.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+The terminal runs directly from static files. GitHub Pages serves `index.html` from the repository root using relative asset paths.
+
+| Path | Purpose |
+| --- | --- |
+| [`index.html`](index.html) | Entry point, view markup, and embedded runtime catalogs |
+| [`assets/css/`](assets/css/) | Shared styles and view-specific layout and themes |
+| [`assets/js/`](assets/js/) | Feature scripts for loot, crawlers, compendiums, encounters, and mode switching |
+| [`data/`](data/) | Readable JSON reference snapshots |
+
+Script tags load in dependency order and stylesheet links follow the CSS cascade. After editing a feature, open its view in the browser and exercise the affected controls.
+
 ## Development workflow
 
 1. Discuss rules and open questions.
 2. Publish changes to the private preview and iterate there with the GM.
-3. Verify the approved feature and update its HTML, data snapshots and README together.
+3. Verify the approved feature and update the relevant source files, data snapshots, and README.
 4. Commit to GitHub’s `main` branch after explicit GM approval. GitHub Pages serves the stable release.
 
 ## References

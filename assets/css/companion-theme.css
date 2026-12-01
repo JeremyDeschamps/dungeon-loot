@@ -1,0 +1,23 @@
+/* V3.5 dark rose companion registry — scoped presentation only. */
+#petView{--pet:#d798b3;--petborder:#694351;color:#f4e1e7}
+#petView .pet-banner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;background:radial-gradient(ellipse at right top,#774b62 0,transparent 68%),linear-gradient(120deg,#422b3b,#2c202c);border:1px solid #8a5971;border-radius:17px;padding:26px 28px;overflow:hidden}
+#petView .pet-banner h2{font-size:30px;letter-spacing:-.8px;margin:7px 0 8px;color:#fff0e7}
+#petView .pet-banner p{margin:0;max-width:520px;color:#e3bfcf}
+#petView .pet-banner-seal{width:76px;height:76px;flex:0 0 76px;border:1px solid #c895aa;border-radius:50%;display:grid;place-items:center;color:#efd4d9;background:#b17a9422;box-shadow:0 0 0 5px #edced911}
+#petView .pet-banner-seal svg{width:38px;height:38px;opacity:.85}
+#petView h2,#petView h3{color:#f1cedf}#petView .eyebrow{color:#d8a3bd}#petView .panel{background:#251d29;border:1px solid #674552;border-radius:15px}
+#petView label{color:#e0b9cd}#petView input,#petView select,#petView textarea{background:#201820;color:#f8e9ed;border:1px solid #82576e;border-radius:9px;color-scheme:dark}
+#petView input:focus,#petView select:focus,#petView textarea:focus{outline:2px solid #e6a1bd;outline-offset:2px}
+#petView button{background:#503448;border:1px solid #99657e;color:#ffe5ed;border-radius:9px}#petView button:hover{background:#71425d}#petView button.pet-primary{background:#b96591;color:#fff2f8;border-color:#d28aad}#petView button.pet-primary:hover{background:#c879a3}
+#petView .pet-muted{color:#d7b4c6}#petView .pet-text{color:#f2dce5}#petView .pet-status{color:#ecc0d3}#petView summary{color:#edc4d6}#petView .pet-history{border-color:#a47690}#petView .pet-history p{color:#dfc1cf}
+#petView .pet-sheet{background:radial-gradient(ellipse at 95% 0%,#513047,transparent 53%),#241c27;border:1px solid #85566e;color:#f3dce7;padding:25px;box-shadow:0 8px 24px #120d1326}
+#petView .pet-sheet h2,#petView .pet-sheet h3{color:#f0c7da}#petView .pet-sheet .eyebrow{color:#d395b2}#petView .pet-sheet .pet-muted{color:#c5a6b8}#petView .pet-sheet .pet-text{color:#e2c8d5}
+#petView .pet-icon{background:#493044;border:1px solid #91617d;color:#e5a9c6;border-radius:16px}#petView .pet-icon svg{width:31px;height:31px}
+#petView .pet-level{background:#503048;border:1px solid #8d5770;color:#f8dce8;border-radius:12px}#petView .pet-level strong{color:#fff2e7}#petView .pet-level small{color:#f2c7da;letter-spacing:.12em;font-size:11px}
+#petView .pet-rate{color:#dfa1be}#petView .pet-track{background:#18131d;border:1px solid #634158;height:10px}#petView .pet-track>div{background:linear-gradient(90deg,#a45a7e,#d78eac)}
+#petView .pet-stat,#petView .pet-resource-card,#petView .pet-attack-row{background:#2d2230;border:1px solid #5b3c52;border-radius:11px;color:#e9cfdd}#petView .pet-stat strong{color:#f1cde0}
+#petView .pet-pip{background:#493246;border-color:#91617d}#petView .pet-pip.marked{background:#c65b79;border-color:#dd7895}#petView .pet-resource-card.stress .pet-pip.marked{background:#bf9665;border-color:#d3ab7c}
+#petView .pet-sheet button{background:#422b3e;border:1px solid #80546f;color:#f1c8dc}#petView .pet-sheet button:hover{background:#5d3650}#petView .pet-sheet #petEditToggle{background:#70425f;color:#fff0f7;border-color:#70425f}#petView .pet-sheet #petEditToggle:hover{background:#895477}
+#petView .pet-combat-block{border-color:#69465e}#petView .dangerbutton{background:#63313f;border-color:#a66b7d;color:#ffe3e9}#petView button:focus-visible{outline:2px solid #bb6a91;outline-offset:2px}
+#terminal>.spellnav #petTab.active{background:#513446!important;color:#f6d7e7!important;border-color:#b27b99!important;border-left-color:#e4a8c4!important}#terminal>.spellnav #petTab.active svg{color:#e5abc7!important}#terminal>.spellnav #petTab.active small{color:#dbb5cc}
+@media(max-width:650px){#petView .pet-banner{padding:19px;gap:12px}#petView .pet-banner h2{font-size:24px}#petView .pet-banner-seal{width:52px;height:52px;flex-basis:52px}#petView .pet-banner-seal svg{width:26px;height:26px}#petView .pet-sheet{padding:15px}}@media(max-width:370px){#petView .pet-banner-seal{display:none}}

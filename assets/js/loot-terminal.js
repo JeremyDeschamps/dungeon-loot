@@ -1,0 +1,1151 @@
+const base = ['Broadsword|Katana|Longsword|Battleaxe|Brass Knuckles|Greatsword|Mace|Warhammer|Dagger|Quarterstaff|Cutlass|Rapier|Scimitar|Twisted Dagger|Halberd|Spear|Whipsword|Rope Dart|Shortbow|Crossbow|Longbow', 'Arcane Gauntlets|Brightsword|Hallowed Axe|Shadowblade|Glowing Rings|Hand Runes|Enchanted Chakram|Returning Blade|Casting Dagger|Shortstaff|Dualstaff|Scepter|Runelock Pistol|Wand|Arcane Rifle|Greatstaff', 'Hatchet|Shortsword|Offhand Brass Knuckles|Round Shield|Tower Shield|Small Dagger|Throwing Knives|Fighting Cloak|Rune Shield|Focus Runes|Whip|Grappler|Hand Crossbow'];
+const extras = [
+    ['', '', ''],
+    ['Gilded Falchion|Knuckle Blades|War Pick|Cane Sword|Urok Broadsword|Bladed Fan|Cyrurgien’s Scalpel|Bladed Whip|Javelins|Steelforged Halberd|War Scythe|Lance|Blunderbuss|Greatbow|Finehair Bow', 'Ego Blade|Casting Sword|Enchanted Shillelagh|Devouring Dagger|Displacement Razor|Hammer of Exota|Spellbound Bangles|Fury Gem|Enchanted Lute|Splintershaft Bow|Yutari Bloodbow|Elder Bow|Scepter of Elias|Wand of Enthrallment|Keeper’s Staff', 'Collapsible Baton|Spiked Shield|Parrying Dagger|Eldritch Vambrace|Segmented Staff|Razor Wire|Returning Axe'],
+    ['Flickerfly Blade|Blitz Hammer|Bravesword|Hammer of Wrath|Labrys Axe|Platinum Estoc|Meridian Cutlass|Retractable Saber|Double Flail|Soldier’s Pike|Chained Scythe|Singing Sword|Talon Blades|Bladed Star|Black Powder Revolver|Spiked Bow', 'Rocket Maul|Crystal Spear|Arc Wand|Rime Scepter|Gunblade|Staff of Augma', 'Buckler|Tinker’s Hammer|Vorpal Shard|Soul Chain|Powered Gauntlet|War Dart|Hand Sling'],
+    ['Dual-Ended Sword|Impact Gauntlet|Sledge Axe|Curved Dagger|Severed Dragon Claw|Infinite Staff|Bec De Corbin|Extended Polearm|Swinging Ropeblade|Black Powder Serpentine|Ricochet Axes|Aantari Bow|Clockwork Crossbow|Arquebus|Hand Cannon', 'Starmetal Blade|Sword of Light & Flame|Adder’s Fang|Demon’s Edge|Siphoning Gauntlets|Midas Scythe|Storm God’s Greataxe|Ethereal Zweihänder|Floating Bladeshards|Bloodstaff|Thistlebow|Gravity Arbalest|Wand of Essek|Magus Revolver|Fusion Gloves', 'Braveshield|Knuckle Claws|Void Needle|Echo Blade|Möbius Orb|Primer Shard|Blackblood Tendril']
+];
+const pools = ['', 'Improved ', 'Advanced ', 'Legendary '].map((prefix, t) => base.flatMap((s, c) => [...s.split('|').map(n => prefix + n), ...extras[t][c].split('|').filter(Boolean)].map(name => ({ name, tier: t + 1, c }))));
+const armorPools = [
+    [
+        { "name": "Mage Robes", "tier": 1, "c": 3, "thresholds": "4 / 10", "score": 2 },
+        { "name": "Gambeson Armor", "tier": 1, "c": 3, "thresholds": "5 / 11", "score": 3 },
+        { "name": "Brigandine Armor", "tier": 1, "c": 3, "thresholds": "6 / 12", "score": 3 },
+        { "name": "Leather Armor", "tier": 1, "c": 3, "thresholds": "6 / 13", "score": 3 },
+        { "name": "Scale Mail Armor", "tier": 1, "c": 3, "thresholds": "7 / 14", "score": 3 },
+        { "name": "Chainmail Armor", "tier": 1, "c": 3, "thresholds": "7 / 15", "score": 4 },
+        { "name": "Banded Armor", "tier": 1, "c": 3, "thresholds": "8 / 16", "score": 4 },
+        { "name": "Full Plate Armor", "tier": 1, "c": 3, "thresholds": "8 / 17", "score": 4 }
+    ],
+    [
+        { "name": "Improved Mage Robes", "tier": 2, "c": 3, "thresholds": "6 / 15", "score": 3 },
+        { "name": "Improved Gambeson Armor", "tier": 2, "c": 3, "thresholds": "7 / 16", "score": 4 },
+        { "name": "Improved Brigandine Armor", "tier": 2, "c": 3, "thresholds": "9 / 19", "score": 4 },
+        { "name": "Improved Leather Armor", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Improved Scale Mail Armor", "tier": 2, "c": 3, "thresholds": "11 / 23", "score": 4 },
+        { "name": "Improved Chainmail Armor", "tier": 2, "c": 3, "thresholds": "11 / 24", "score": 5 },
+        { "name": "Improved Banded Armor", "tier": 2, "c": 3, "thresholds": "13 / 27", "score": 5 },
+        { "name": "Improved Full Plate Armor", "tier": 2, "c": 3, "thresholds": "13 / 28", "score": 5 },
+        { "name": "Enchanter's Robes", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Hawkguard's Mantle", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Spidersilk Tunic", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Stormthread Habit", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Elundrian Chain Armor", "tier": 2, "c": 3, "thresholds": "9 / 21", "score": 4 },
+        { "name": "Harrowbone Armor", "tier": 2, "c": 3, "thresholds": "9 / 21", "score": 4 },
+        { "name": "Irontree Breastplate Armor", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Runetan Floating Armor", "tier": 2, "c": 3, "thresholds": "9 / 20", "score": 4 },
+        { "name": "Tyris Soft Armor", "tier": 2, "c": 3, "thresholds": "8 / 18", "score": 5 },
+        { "name": "Wyrdwood Splint Armor", "tier": 2, "c": 3, "thresholds": "10 / 21", "score": 5 },
+        { "name": "Rosewild Armor", "tier": 2, "c": 3, "thresholds": "11 / 23", "score": 5 },
+        { "name": "Trollhide Cuirass", "tier": 2, "c": 3, "thresholds": "11 / 23", "score": 5 },
+        { "name": "Gilded Sunplate", "tier": 2, "c": 3, "thresholds": "12 / 26", "score": 5 }
+    ],
+    [
+        { "name": "Advanced Mage Robes", "tier": 3, "c": 3, "thresholds": "8 / 22", "score": 4 },
+        { "name": "Advanced Gambeson Armor", "tier": 3, "c": 3, "thresholds": "9 / 23", "score": 5 },
+        { "name": "Advanced Brigandine Armor", "tier": 3, "c": 3, "thresholds": "11 / 26", "score": 5 },
+        { "name": "Advanced Leather Armor", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5 },
+        { "name": "Advanced Scale Mail Armor", "tier": 3, "c": 3, "thresholds": "13 / 30", "score": 5 },
+        { "name": "Advanced Chainmail Armor", "tier": 3, "c": 3, "thresholds": "13 / 31", "score": 6 },
+        { "name": "Advanced Banded Armor", "tier": 3, "c": 3, "thresholds": "15 / 34", "score": 6 },
+        { "name": "Advanced Full Plate Armor", "tier": 3, "c": 3, "thresholds": "15 / 35", "score": 6 },
+        { "name": "Granminster's Finery", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 2 },
+        { "name": "Spiked Plate Armor", "tier": 3, "c": 3, "thresholds": "10 / 25", "score": 5 },
+        { "name": "Astral Raiment", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5 },
+        { "name": "Bellamoi Fine Armor", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5 },
+        { "name": "Cloverweave Cloak", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5 },
+        { "name": "Dragonscale Armor", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5 },
+        { "name": "Skywarden's Lamellar", "tier": 3, "c": 3, "thresholds": "11 / 27", "score": 5 },
+        { "name": "Bloodstone Plate Armor", "tier": 3, "c": 3, "thresholds": "13 / 35", "score": 6 },
+        { "name": "Deep-Forged Coral Armor", "tier": 3, "c": 3, "thresholds": "13 / 35", "score": 6 },
+        { "name": "Bladefare Armor", "tier": 3, "c": 3, "thresholds": "16 / 39", "score": 6 },
+        { "name": "Monett's Cloak", "tier": 3, "c": 3, "thresholds": "16 / 39", "score": 6 },
+        { "name": "Runes of Fortification", "tier": 3, "c": 3, "thresholds": "17 / 43", "score": 6 }
+    ],
+    [
+        { "name": "Legendary Mage Robes", "tier": 4, "c": 3, "thresholds": "10 / 31", "score": 5 },
+        { "name": "Legendary Gambeson Armor", "tier": 4, "c": 3, "thresholds": "11 / 32", "score": 6 },
+        { "name": "Legendary Brigandine Armor", "tier": 4, "c": 3, "thresholds": "13 / 35", "score": 6 },
+        { "name": "Legendary Leather Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6 },
+        { "name": "Legendary Scale Mail Armor", "tier": 4, "c": 3, "thresholds": "15 / 39", "score": 6 },
+        { "name": "Legendary Chainmail Armor", "tier": 4, "c": 3, "thresholds": "15 / 40", "score": 7 },
+        { "name": "Legendary Banded Armor", "tier": 4, "c": 3, "thresholds": "17 / 43", "score": 7 },
+        { "name": "Legendary Full Plate Armor", "tier": 4, "c": 3, "thresholds": "17 / 44", "score": 7 },
+        { "name": "Full Fortified Armor", "tier": 4, "c": 3, "thresholds": "15 / 40", "score": 4 },
+        { "name": "Channeling Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 5 },
+        { "name": "Darkweave Shroud", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 5 },
+        { "name": "Emberwoven Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6 },
+        { "name": "Godbound Laminar", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6 },
+        { "name": "Veritas Opal Armor", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 6 },
+        { "name": "Circle-Forged Dreadplate", "tier": 4, "c": 3, "thresholds": "14 / 38", "score": 6 },
+        { "name": "Rune-Forged Exosuit", "tier": 4, "c": 3, "thresholds": "12 / 39", "score": 7 },
+        { "name": "Dunamis Silkchain", "tier": 4, "c": 3, "thresholds": "13 / 36", "score": 7 },
+        { "name": "Hallowed Heroplate", "tier": 4, "c": 3, "thresholds": "13 / 35", "score": 7 },
+        { "name": "Resonant Harness", "tier": 4, "c": 3, "thresholds": "15 / 40", "score": 7 },
+        { "name": "Savior Chainmail", "tier": 4, "c": 3, "thresholds": "18 / 48", "score": 8 }
+    ]
+];
+const adventurerItems = [
+    { "name": "Premium Bedroll", "tier": 1, "c": 4, "source": "Core Set", "row": 1 },
+    { "name": "Piper Whistle", "tier": 1, "c": 4, "source": "Core Set", "row": 2 },
+    { "name": "Charging Quiver", "tier": 1, "c": 4, "source": "Core Set", "row": 3 },
+    { "name": "Alistair's Torch", "tier": 1, "c": 4, "source": "Core Set", "row": 4 },
+    { "name": "Speaking Orbs", "tier": 1, "c": 4, "source": "Core Set", "row": 5 },
+    { "name": "Manacles", "tier": 1, "c": 4, "source": "Core Set", "row": 6 },
+    { "name": "Arcane Cloak", "tier": 1, "c": 4, "source": "Core Set", "row": 7 },
+    { "name": "Woven Net", "tier": 1, "c": 4, "source": "Core Set", "row": 8 },
+    { "name": "Fire Jar", "tier": 1, "c": 4, "source": "Core Set", "row": 9 },
+    { "name": "Suspended Rod", "tier": 1, "c": 4, "source": "Core Set", "row": 10 },
+    { "name": "Glamour Stone", "tier": 1, "c": 4, "source": "Core Set", "row": 11 },
+    { "name": "Empty Chest", "tier": 1, "c": 4, "source": "Core Set", "row": 12 },
+    { "name": "Companion Case", "tier": 1, "c": 4, "source": "Core Set", "row": 13 },
+    { "name": "Piercing Arrows", "tier": 1, "c": 4, "source": "Core Set", "row": 14 },
+    { "name": "Valorstone", "tier": 1, "c": 4, "source": "Core Set", "row": 15 },
+    { "name": "Skeleton Key", "tier": 2, "c": 4, "source": "Core Set", "row": 16 },
+    { "name": "Arcane Prism", "tier": 2, "c": 4, "source": "Core Set", "row": 17 },
+    { "name": "Minor Stamina Potion Recipe", "tier": 2, "c": 4, "source": "Core Set", "row": 18 },
+    { "name": "Minor Health Potion Recipe", "tier": 2, "c": 4, "source": "Core Set", "row": 19 },
+    { "name": "Homing Compasses", "tier": 2, "c": 4, "source": "Core Set", "row": 20 },
+    { "name": "Corrector Sprite", "tier": 2, "c": 4, "source": "Core Set", "row": 21 },
+    { "name": "Gecko Gloves", "tier": 2, "c": 4, "source": "Core Set", "row": 22 },
+    { "name": "Lorekeeper", "tier": 2, "c": 4, "source": "Core Set", "row": 23 },
+    { "name": "Vial of Darksmoke Recipe", "tier": 2, "c": 4, "source": "Core Set", "row": 24 },
+    { "name": "Bloodstone", "tier": 2, "c": 4, "source": "Core Set", "row": 25 },
+    { "name": "Greatstone", "tier": 2, "c": 4, "source": "Core Set", "row": 26 },
+    { "name": "Glider", "tier": 2, "c": 4, "source": "Core Set", "row": 27 },
+    { "name": "Ring of Silence", "tier": 2, "c": 4, "source": "Core Set", "row": 28 },
+    { "name": "Calming Pendant", "tier": 2, "c": 4, "source": "Core Set", "row": 29 },
+    { "name": "Dual Flask", "tier": 2, "c": 4, "source": "Core Set", "row": 30 },
+    { "name": "Bag of Ficklesand", "tier": 3, "c": 4, "source": "Core Set", "row": 31 },
+    { "name": "Ring of Resistance", "tier": 3, "c": 4, "source": "Core Set", "row": 32 },
+    { "name": "Phoenix Feather", "tier": 3, "c": 4, "source": "Core Set", "row": 33 },
+    { "name": "Box of Many Goods", "tier": 3, "c": 4, "source": "Core Set", "row": 34 },
+    { "name": "Airblade Charm", "tier": 3, "c": 4, "source": "Core Set", "row": 35 },
+    { "name": "Portal Seed", "tier": 3, "c": 4, "source": "Core Set", "row": 36 },
+    { "name": "Paragon's Chain", "tier": 3, "c": 4, "source": "Core Set", "row": 37 },
+    { "name": "Elusive Amulet", "tier": 3, "c": 4, "source": "Core Set", "row": 38 },
+    { "name": "Hopekeeper Locket", "tier": 3, "c": 4, "source": "Core Set", "row": 39 },
+    { "name": "Infinite Bag", "tier": 3, "c": 4, "source": "Core Set", "row": 40 },
+    { "name": "Stride Relic", "tier": 3, "c": 4, "source": "Core Set", "row": 41 },
+    { "name": "Bolster Relic", "tier": 3, "c": 4, "source": "Core Set", "row": 42 },
+    { "name": "Control Relic", "tier": 3, "c": 4, "source": "Core Set", "row": 43 },
+    { "name": "Attune Relic", "tier": 3, "c": 4, "source": "Core Set", "row": 44 },
+    { "name": "Charm Relic", "tier": 3, "c": 4, "source": "Core Set", "row": 45 },
+    { "name": "Enlighten Relic", "tier": 4, "c": 4, "source": "Core Set", "row": 46 },
+    { "name": "Honing Relic", "tier": 4, "c": 4, "source": "Core Set", "row": 47 },
+    { "name": "Flickerfly Pendant", "tier": 4, "c": 4, "source": "Core Set", "row": 48 },
+    { "name": "Lakestrider Boots", "tier": 4, "c": 4, "source": "Core Set", "row": 49 },
+    { "name": "Clay Companion", "tier": 4, "c": 4, "source": "Core Set", "row": 50 },
+    { "name": "Mythic Dust Recipe", "tier": 4, "c": 4, "source": "Core Set", "row": 51 },
+    { "name": "Shard of Memory", "tier": 4, "c": 4, "source": "Core Set", "row": 52 },
+    { "name": "Gem of Alacrity", "tier": 4, "c": 4, "source": "Core Set", "row": 53 },
+    { "name": "Gem of Might", "tier": 4, "c": 4, "source": "Core Set", "row": 54 },
+    { "name": "Gem of Precision", "tier": 4, "c": 4, "source": "Core Set", "row": 55 },
+    { "name": "Gem of Insight", "tier": 4, "c": 4, "source": "Core Set", "row": 56 },
+    { "name": "Gem of Audacity", "tier": 4, "c": 4, "source": "Core Set", "row": 57 },
+    { "name": "Gem of Sagacity", "tier": 4, "c": 4, "source": "Core Set", "row": 58 },
+    { "name": "Ring of Unbreakable Resolve", "tier": 4, "c": 4, "source": "Core Set", "row": 59 },
+    { "name": "Belt of Unity", "tier": 4, "c": 4, "source": "Core Set", "row": 60 },
+    { "name": "Caltrops", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 1 },
+    { "name": "Grapnel", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 2 },
+    { "name": "Ball Bearings", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 3 },
+    { "name": "Box of Dragon Dust", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 4 },
+    { "name": "Nighthawker's Ring", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 5 },
+    { "name": "Elven Spyglass", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 6 },
+    { "name": "Gourmet Granules", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 7 },
+    { "name": "Collapsible Pole", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 8 },
+    { "name": "Blackwing Quill", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 9 },
+    { "name": "Silee's Folding Knife", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 10 },
+    { "name": "Windup Toy", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 11 },
+    { "name": "Loaded Dice", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 12 },
+    { "name": "Hollowbark Horn", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 13 },
+    { "name": "Self-Tying Rope", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 14 },
+    { "name": "Thief's Compass", "tier": 1, "c": 4, "source": "Hope & Fear", "row": 15 },
+    { "name": "Traveler's Bell", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 16 },
+    { "name": "Mandragorian Torch", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 17 },
+    { "name": "Boots of Supple Mystique", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 18 },
+    { "name": "Zephyr's Jar", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 19 },
+    { "name": "Returning Ring", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 20 },
+    { "name": "Kingfisher's Net", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 21 },
+    { "name": "Titan's Girdle", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 22 },
+    { "name": "Iron Veil", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 23 },
+    { "name": "Furball Bag", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 24 },
+    { "name": "Whisperstep Anklet", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 25 },
+    { "name": "Enchanter's Loupe", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 26 },
+    { "name": "Escher's Mirrorball", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 27 },
+    { "name": "Cheater's Coin", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 28 },
+    { "name": "Gravewarden's Bell", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 29 },
+    { "name": "Reliquary of the Sightless Saint", "tier": 2, "c": 4, "source": "Hope & Fear", "row": 30 },
+    { "name": "Map of Revelation", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 31 },
+    { "name": "Dagginae's Obsidian Slate", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 32 },
+    { "name": "Gadiman's Backpack", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 33 },
+    { "name": "Eclipse Coin", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 34 },
+    { "name": "Sorcerer's Hat", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 35 },
+    { "name": "Ghoulskin Gloves", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 36 },
+    { "name": "Gloves of Alacrity", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 37 },
+    { "name": "Insomniac's Periapt", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 38 },
+    { "name": "Wildrider's Saddle", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 39 },
+    { "name": "Soul-Twin Circlets", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 40 },
+    { "name": "Namer's Oracle", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 41 },
+    { "name": "Crucible Frames", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 42 },
+    { "name": "Two-Faced Aegis Brooch", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 43 },
+    { "name": "Knockback Bracelets", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 44 },
+    { "name": "Force Disc", "tier": 3, "c": 4, "source": "Hope & Fear", "row": 45 },
+    { "name": "Molepaw Mittens", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 46 },
+    { "name": "Timekeeper's Pendant", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 47 },
+    { "name": "Iron Dagger Pendant", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 48 },
+    { "name": "Collar of Ascendancy", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 49 },
+    { "name": "Temporal Sanctuary", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 50 },
+    { "name": "Hero's Helm", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 51 },
+    { "name": "Rings of Friendship", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 52 },
+    { "name": "Rings of Camaraderie", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 53 },
+    { "name": "Rings of Alliance", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 54 },
+    { "name": "Phobophage's Circlet", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 55 },
+    { "name": "Quillshawl", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 56 },
+    { "name": "Warp Pendant", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 57 },
+    { "name": "Portal Frames", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 58 },
+    { "name": "Communion Relic", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 59 },
+    { "name": "Augur's Relic", "tier": 4, "c": 4, "source": "Hope & Fear", "row": 60 },
+    { "name": "Stride Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 1 },
+    { "name": "Bolster Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 2 },
+    { "name": "Control Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 3 },
+    { "name": "Attune Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 4 },
+    { "name": "Charm Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 5 },
+    { "name": "Enlighten Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 6 },
+    { "name": "Minor Health Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 7 },
+    { "name": "Minor Stamina Potion", "tier": 1, "c": 5, "source": "Core Set", "row": 8 },
+    { "name": "Grindletooth Venom", "tier": 1, "c": 5, "source": "Core Set", "row": 9 },
+    { "name": "Varik Leaves", "tier": 1, "c": 5, "source": "Core Set", "row": 10 },
+    { "name": "Vial of Moondrip", "tier": 1, "c": 5, "source": "Core Set", "row": 11 },
+    { "name": "Unstable Arcane Shard", "tier": 1, "c": 5, "source": "Core Set", "row": 12 },
+    { "name": "Potion of Stability", "tier": 1, "c": 5, "source": "Core Set", "row": 13 },
+    { "name": "Improved Grindletooth Venom", "tier": 1, "c": 5, "source": "Core Set", "row": 14 },
+    { "name": "Morphing Clay", "tier": 1, "c": 5, "source": "Core Set", "row": 15 },
+    { "name": "Vial of Darksmoke", "tier": 2, "c": 5, "source": "Core Set", "row": 16 },
+    { "name": "Jumping Root", "tier": 2, "c": 5, "source": "Core Set", "row": 17 },
+    { "name": "Snap Powder", "tier": 2, "c": 5, "source": "Core Set", "row": 18 },
+    { "name": "Health Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 19 },
+    { "name": "Stamina Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 20 },
+    { "name": "Armor Stitcher", "tier": 2, "c": 5, "source": "Core Set", "row": 21 },
+    { "name": "Gill Salve", "tier": 2, "c": 5, "source": "Core Set", "row": 22 },
+    { "name": "Replication Parchment", "tier": 2, "c": 5, "source": "Core Set", "row": 23 },
+    { "name": "Improved Arcane Shard", "tier": 2, "c": 5, "source": "Core Set", "row": 24 },
+    { "name": "Major Stride Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 25 },
+    { "name": "Major Bolster Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 26 },
+    { "name": "Major Control Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 27 },
+    { "name": "Major Attune Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 28 },
+    { "name": "Major Charm Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 29 },
+    { "name": "Major Enlighten Potion", "tier": 2, "c": 5, "source": "Core Set", "row": 30 },
+    { "name": "Blood of the Yorgi", "tier": 3, "c": 5, "source": "Core Set", "row": 31 },
+    { "name": "Homet's Secret Potion", "tier": 3, "c": 5, "source": "Core Set", "row": 32 },
+    { "name": "Redthorn Saliva", "tier": 3, "c": 5, "source": "Core Set", "row": 33 },
+    { "name": "Channelstone", "tier": 3, "c": 5, "source": "Core Set", "row": 34 },
+    { "name": "Mythic Dust", "tier": 3, "c": 5, "source": "Core Set", "row": 35 },
+    { "name": "Acidpaste", "tier": 3, "c": 5, "source": "Core Set", "row": 36 },
+    { "name": "Hopehold Flare", "tier": 3, "c": 5, "source": "Core Set", "row": 37 },
+    { "name": "Major Arcane Shard", "tier": 3, "c": 5, "source": "Core Set", "row": 38 },
+    { "name": "Featherbone", "tier": 3, "c": 5, "source": "Core Set", "row": 39 },
+    { "name": "Circle of the Void", "tier": 3, "c": 5, "source": "Core Set", "row": 40 },
+    { "name": "Sun Tree Sap", "tier": 3, "c": 5, "source": "Core Set", "row": 41 },
+    { "name": "Dripfang Poison", "tier": 3, "c": 5, "source": "Core Set", "row": 42 },
+    { "name": "Major Health Potion", "tier": 3, "c": 5, "source": "Core Set", "row": 43 },
+    { "name": "Major Stamina Potion", "tier": 3, "c": 5, "source": "Core Set", "row": 44 },
+    { "name": "Ogre Musk", "tier": 3, "c": 5, "source": "Core Set", "row": 45 },
+    { "name": "Wingsprout", "tier": 4, "c": 5, "source": "Core Set", "row": 46 },
+    { "name": "Jar of Lost Voices", "tier": 4, "c": 5, "source": "Core Set", "row": 47 },
+    { "name": "Dragonbloom Tea", "tier": 4, "c": 5, "source": "Core Set", "row": 48 },
+    { "name": "Bridge Seed", "tier": 4, "c": 5, "source": "Core Set", "row": 49 },
+    { "name": "Sleeping Sap", "tier": 4, "c": 5, "source": "Core Set", "row": 50 },
+    { "name": "Feast of Xuria", "tier": 4, "c": 5, "source": "Core Set", "row": 51 },
+    { "name": "Bonding Honey", "tier": 4, "c": 5, "source": "Core Set", "row": 52 },
+    { "name": "Shrinking Potion", "tier": 4, "c": 5, "source": "Core Set", "row": 53 },
+    { "name": "Growing Potion", "tier": 4, "c": 5, "source": "Core Set", "row": 54 },
+    { "name": "Knowledge Stone", "tier": 4, "c": 5, "source": "Core Set", "row": 55 },
+    { "name": "Sweet Moss", "tier": 4, "c": 5, "source": "Core Set", "row": 56 },
+    { "name": "Blinding Orb", "tier": 4, "c": 5, "source": "Core Set", "row": 57 },
+    { "name": "Death Tea", "tier": 4, "c": 5, "source": "Core Set", "row": 58 },
+    { "name": "Mirror of Marigold", "tier": 4, "c": 5, "source": "Core Set", "row": 59 },
+    { "name": "Stardrop", "tier": 4, "c": 5, "source": "Core Set", "row": 60 },
+    { "name": "Warding Candle", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 1 },
+    { "name": "Iridian Dust", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 2 },
+    { "name": "Verglasian Seed", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 3 },
+    { "name": "Cupbearer's Bezoar", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 4 },
+    { "name": "Mossmantle Potion", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 5 },
+    { "name": "Lyrebird Lozenge", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 6 },
+    { "name": "Vial of Featherfall", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 7 },
+    { "name": "Chimeric Saliva", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 8 },
+    { "name": "Packet of Space Dust", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 9 },
+    { "name": "Pipeweed", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 10 },
+    { "name": "Deathseer's Powder", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 11 },
+    { "name": "Slayer's Salt", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 12 },
+    { "name": "Yakamel Milk", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 13 },
+    { "name": "Glowmoss Mushroom", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 14 },
+    { "name": "Red Ooze Oil", "tier": 1, "c": 5, "source": "Hope & Fear", "row": 15 },
+    { "name": "Instant Camp", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 16 },
+    { "name": "Bundle of Spiderlegs", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 17 },
+    { "name": "Ciscan Fog Bottle", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 18 },
+    { "name": "Snapthorn Seed", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 19 },
+    { "name": "Sprite Bottle", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 20 },
+    { "name": "Gravity Bomb", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 21 },
+    { "name": "Gossip Flower", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 22 },
+    { "name": "Displacement Token", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 23 },
+    { "name": "Night Hag's Dust", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 24 },
+    { "name": "Self-Sewing Thread", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 25 },
+    { "name": "Stonemason's Fortune", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 26 },
+    { "name": "Mnemonic Potion", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 27 },
+    { "name": "Salamander Salve", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 28 },
+    { "name": "Green Ooze Oil", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 29 },
+    { "name": "Sunlight Orb", "tier": 2, "c": 5, "source": "Hope & Fear", "row": 30 },
+    { "name": "Moonlight Orb", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 31 },
+    { "name": "Midas Flask", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 32 },
+    { "name": "Staff of Reversal", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 33 },
+    { "name": "Berserker's Brew", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 34 },
+    { "name": "Emberite Shard", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 35 },
+    { "name": "Arcticite Shard", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 36 },
+    { "name": "Fulgurite Shard", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 37 },
+    { "name": "Demiurge's Draught", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 38 },
+    { "name": "Cockerel Claw Tea", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 39 },
+    { "name": "Potion of Vigilance", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 40 },
+    { "name": "Cacophonous Concoction", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 41 },
+    { "name": "Nightmare Mead", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 42 },
+    { "name": "Stake of Abjuration", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 43 },
+    { "name": "Psychopomp's Shroud", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 44 },
+    { "name": "Phial of Deep Ink", "tier": 3, "c": 5, "source": "Hope & Fear", "row": 45 },
+    { "name": "Mesmer's Tonic", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 46 },
+    { "name": "Invisibility Potion", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 47 },
+    { "name": "Formoid Serum", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 48 },
+    { "name": "Steelskin Salve", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 49 },
+    { "name": "Godling's Pomelo", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 50 },
+    { "name": "Snakeskin Spirit", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 51 },
+    { "name": "Magic-User's Malison", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 52 },
+    { "name": "Quintessential Severant", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 53 },
+    { "name": "Mask of the Echoed Self", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 54 },
+    { "name": "Necroprancer's Bell", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 55 },
+    { "name": "Drakemantle", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 56 },
+    { "name": "Gambler's Fallacy", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 57 },
+    { "name": "Lionheart Tonic", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 58 },
+    { "name": "Tears of the Undying Hero", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 59 },
+    { "name": "Featherstep Potion", "tier": 4, "c": 5, "source": "Hope & Fear", "row": 60 }
+];
+const adventurerPools = [1, 2, 3, 4].map(t => adventurerItems.filter(w => w.tier === t));
+// Arcane Box: uses the same embedded catalog as the Arcane Codex.
+const arcaneCategories = ['Spell scroll', 'Grimoire', 'Arcane equipment', 'Arcane consumable'];
+const arcaneMix = [[55, 0, 10, 35], [60, 5, 10, 25], [65, 5, 15, 15], [60, 10, 20, 10], [55, 15, 25, 5]];
+const spellOdds = [
+    [85, 14, 1, 0, 0, 0, 0, 0, 0, 0],
+    [50, 35, 12, 2.5, .5, 0, 0, 0, 0, 0],
+    [25, 35, 25, 10, 4, .8, .2, 0, 0, 0],
+    [5, 15, 25, 25, 15, 10, 4, .8, .2, 0],
+    [1, 4, 10, 15, 25, 20, 12, 8, 4, 1]
+];
+const arcaneCatalog = JSON.parse(document.getElementById('spellCatalogData').textContent).spells;
+const arcaneSpells = arcaneCatalog.map(s => ({ ...s, name: s.name, c: 6, tier: s.level }));
+const grimoireMap = new Map();
+for (const s of arcaneCatalog) {
+    if (s.grimoire) {
+        if (!grimoireMap.has(s.grimoire))
+            grimoireMap.set(s.grimoire, { name: s.grimoire, id: 'grimoire:' + s.grimoire, c: 7, tier: s.level, level: s.level, source: s.source, spells: [] });
+        grimoireMap.get(s.grimoire).spells.push(s);
+    }
+}
+const arcaneGrimoires = [...grimoireMap.values()];
+const arcaneItem = (c, tier, name, effect, homebrew = false) => ({ c, tier, name, effect, homebrew, id: 'arcane:' + c + ':' + name, source: homebrew ? null : 'https://daggerheartsrd.com/rules/' + (c === 8 ? 'loot' : 'consumables') + '/' });
+const arcaneEquipment = [
+    [1, 'Arcane Cloak', 'A spellcaster wearing it can change its size, texture and color at will.'],
+    [1, 'Glamour Stone', 'Record a visible person’s appearance; spend 1 Hope to adopt it as an illusion.'],
+    [2, 'Arcane Prism', 'While stationary and active, allies within Close range get +1 to Spellcast Rolls. Reactivates after a long rest.'],
+    [2, "Enchanter’s Loupe", 'Reveals illusions and enchantments.'],
+    [2, 'Calming Pendant', 'When marking your last Stress, a d6 result of 5–6 prevents it.'],
+    [3, 'Ring of Resistance', 'Halve damage from a successful attack against you, once per long rest.'],
+    [3, 'Soul-Twin Circlets', 'Spend 1 Hope to swap locations with the other wearer.'],
+    [4, 'Enlighten Relic', '+1 Knowledge; only one relic can be carried.'],
+    [4, 'Warp Pendant', 'Once per rest, mark 1 Stress to teleport to a visible location.'],
+    [4, 'Ring of Unbreakable Resolve', 'Once per session, spend 4 Hope to negate the effects of a Fear spent by the GM.'],
+    [1, 'Minor Mana Ring', '+10 maximum Mana.', true],
+    [1, "Apprentice’s Pendant", '+10% maximum Mana.', true],
+    [1, 'Lesser Arcane Focus', '5% reduced spell Mana cost.', true],
+    [2, 'Greater Mana Ring', '+30 maximum Mana.', true],
+    [2, "Channeler’s Pendant", '+25% maximum Mana.', true],
+    [2, 'Arcane Focus', '10% reduced spell Mana cost.', true],
+    [3, "Scholar’s Circlet", '+1 Knowledge while equipped; counts toward Mana calculation.', true],
+    [3, 'Arcane Battery', '+100 maximum Mana.', true],
+    [3, 'Mana Amplifier', '+50% maximum Mana.', true],
+    [3, 'Greater Arcane Focus', '20% reduced spell Mana cost.', true],
+    [4, "Archmage’s Crown", '+100% maximum Mana.', true],
+    [4, 'Heart of the Arcane', '+250 maximum Mana.', true],
+    [4, 'Staff of the Archmage', '30% reduced spell Mana cost. Casting accessory, not a weapon.', true],
+    [4, 'Pendant of Enlightenment', 'Double Mastery XP from meaningful spell casts.', true]
+].map(a => arcaneItem(8, ...a));
+const arcaneConsumables = [
+    [1, 'Minor Mana Potion', 'Restore 15 Mana, up to maximum.', true],
+    [2, 'Mana Potion', 'Restore 50 Mana, up to maximum.', true],
+    [3, 'Major Mana Potion', 'Restore 150 Mana, up to maximum.', true],
+    [4, 'Superior Mana Potion', 'Restore 400 Mana, up to maximum.', true],
+    [4, 'Supreme Mana Potion', 'Restore all Mana.', true],
+    [1, 'Minor Mastery Tome', 'Grant 10 Mastery XP to one known spell.', true],
+    [2, 'Mastery Tome', 'Grant 50 Mastery XP to one known spell.', true],
+    [3, 'Greater Mastery Tome', 'Grant 100 Mastery XP to one known spell.', true],
+    [4, 'Supreme Mastery Tome', 'Grant 500 Mastery XP to one known spell.', true],
+    [1, 'Enlighten Potion', '+1 to the next Knowledge Roll.'],
+    [1, 'Unstable Arcane Shard', 'Finesse Roll against enemies within Far range; 1d20 magic damage on success.'],
+    [2, 'Improved Arcane Shard', 'Finesse Roll against enemies within Far range; 2d20 magic damage on success.'],
+    [2, 'Major Enlighten Potion', '+1 Knowledge until the next rest (temporary, not a maximum Mana bonus).'],
+    [3, 'Mythic Dust', 'Add 1d12 to the next damage roll with a magic-damage weapon.'],
+    [3, 'Major Arcane Shard', 'Finesse Roll against enemies within Far range; 4d20 magic damage on success.'],
+    [3, 'Circle of the Void', 'Mark 1 Stress to create a magic-nullifying zone out to Far range; creatures inside cannot take magic damage.'],
+    [3, 'Staff of Reversal', 'Break it to undo one magical effect or transformation within Far range.'],
+    [4, 'Mirror of Marigold', 'Spend 1 Hope to negate damage taken; the mirror then breaks.'],
+    [4, 'Stardrop', 'Comet shower: 8d20 physical damage to every target within Very Far range.']
+].map(a => arcaneItem(9, ...a));
+const arcanePools = [arcaneSpells, arcaneGrimoires, arcaneEquipment, arcaneConsumables];
+const arcaneCount = arcanePools.flat().length;
+function weightedIndex(weights) {
+    const sum = weights.reduce((a, b) => a + b, 0);
+    if (sum <= 0)
+        return -1;
+    let r = Math.random() * sum;
+    for (let i = 0; i < weights.length; i++) {
+        r -= weights[i];
+        if (r < 0 && weights[i] > 0)
+            return i;
+    }
+    return weights.findLastIndex(x => x > 0);
+}
+function arcaneDraw(index, won) {
+    const odds = arcanePools.map((_, c) => c < 2 ? spellOdds[index] : boxes[index][4]);
+    const remaining = arcanePools.map((pool, c) => odds[c].map((_, t) => pool.filter(w => w.tier === t + 1 && !won.some(v => v.id === w.id))));
+    const eligible = odds.map((arr, c) => arr.map((p, t) => remaining[c][t].length ? p : 0));
+    const category = weightedIndex(arcaneMix[index].map((p, c) => eligible[c].some(x => x > 0) ? p : 0));
+    if (category < 0)
+        throw Error('No eligible arcane rewards');
+    const tier = weightedIndex(eligible[category]), pool = remaining[category][tier];
+    return pool[roll(pool.length) - 1];
+}
+function arcaneName(w) {
+    return w.c === 6 ? 'Spell Scroll — ' + w.name : w.name;
+}
+function arcaneDescription(w) {
+    if (w.c === 6)
+        return `${w.domain} · Level ${w.level} · ${w.baseMana} base Mana`;
+    if (w.c === 7)
+        return `Codex · Level ${w.level} · Teaches ${w.spells.map(s => s.name + ' (' + s.baseMana + ' Mana)').join(', ')}`;
+    return w.effect;
+}
+function arcaneReward(w) {
+    const d = document.createElement('div');
+    d.className = 'reward';
+    d.style.setProperty('--tier', w.c <= 7 ? '#c49aff' : colors[w.tier - 1]);
+    const title = document.createElement('strong');
+    title.textContent = arcaneName(w);
+    const meta = document.createElement('p');
+    meta.className = 'muted';
+    meta.textContent = (w.c <= 7 ? 'Spell level ' + w.level : lootRanks[w.tier - 1]) + ' • ' + arcaneCategories[w.c - 6] + (w.homebrew ? ' • Homebrew' : '');
+    const desc = document.createElement('p');
+    desc.textContent = arcaneDescription(w);
+    d.append(title, meta, desc);
+    if (w.c === 6) {
+        const note = document.createElement('small');
+        note.textContent = 'Learn manually in Arcane Codex; known spell grants +10 Mastery XP.';
+        d.append(note);
+    }
+    if (w.source) {
+        const p = document.createElement('p'), a = document.createElement('a');
+        a.href = w.source;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = 'View original rules ↗';
+        p.append(a);
+        d.append(p);
+    }
+    return d;
+}
+function arcaneTable(title, headers, rows) {
+    const wrap = document.createElement('div');
+    wrap.style.overflowX = 'auto';
+    const heading = document.createElement('h3');
+    heading.textContent = title;
+    const table = document.createElement('table');
+    [headers, ...rows].forEach((row, i) => {
+        const tr = document.createElement('tr');
+        row.forEach(v => {
+            const cell = document.createElement(i ? 'td' : 'th');
+            cell.textContent = v;
+            tr.append(cell);
+        });
+        table.append(tr);
+    });
+    wrap.append(heading, table);
+    return wrap;
+}
+function renderArcaneRules() {
+    const section = $('arcaneRules');
+    section.hidden = kind !== 'Arcane';
+    section.replaceChildren();
+    if (section.hidden)
+        return;
+    const p = document.createElement('p');
+    p.textContent = 'Arcane Box: first roll reward category, then spell level or item rarity. Spell and grimoire odds are conditional on that category. Grimoires only exist at certain levels; unavailable levels are removed and remaining weights normalized. Exact reward duplicates are excluded. If a pool is exhausted, remaining eligible weights are normalized. Scrolls and grimoires may overlap in spells taught. Rewards are not automatically assigned.';
+    section.append(p, arcaneTable('Reward category odds', ['Box', 'Scroll', 'Grimoire', 'Equipment', 'Consumable'], boxes.map((b, i) => [b[0], ...arcaneMix[i].map(v => v + '%')])), arcaneTable('Spell level odds', ['Level', ...boxes.map(b => b[0])], Array.from({ length: 10 }, (_, t) => [t + 1, ...spellOdds.map(p => p[t] + '%')])));
+}
+function renderArcanePools() {
+    const root = $('pool');
+    root.replaceChildren();
+    arcanePools.forEach((pool, c) => {
+        const outer = document.createElement('details'), summary = document.createElement('summary');
+        summary.textContent = arcaneCategories[c] + ' — ' + pool.length + ' entries';
+        outer.append(summary);
+        for (let t = 1; t <= (c < 2 ? 10 : 4); t++) {
+            const subset = pool.filter(w => w.tier === t);
+            if (!subset.length)
+                continue;
+            const d = document.createElement('details'), head = document.createElement('summary'), p = document.createElement('p');
+            head.textContent = (c < 2 ? 'Level ' + t : lootRanks[t - 1]) + ' — ' + subset.length + ' entries';
+            p.textContent = subset.map(w => c === 1 ? w.name + ' (' + w.spells.map(s => s.name).join(', ') + ')' : w.name).join(' • ');
+            d.append(head, p);
+            outer.append(d);
+        }
+        root.append(outer);
+    });
+    $('pooltitle').textContent = 'Browse ' + arcaneCount + ' arcane entries';
+}
+const rewardAbilityCatalog = JSON.parse(document.getElementById('abilityCatalogData').textContent);
+const abilityLevelOdds = [
+    [85, 14, 1, 0, 0, 0, 0, 0, 0, 0],
+    [50, 35, 12, 2.5, .5, 0, 0, 0, 0, 0],
+    [25, 35, 25, 10, 4, .8, .2, 0, 0, 0],
+    [5, 15, 25, 25, 15, 10, 4, .8, .2, 0],
+    [1, 4, 10, 15, 25, 20, 12, 8, 4, 1]
+];
+const abilityRewardPools = Array.from({length:10}, (_,i) => rewardAbilityCatalog.filter(a => a.level === i+1));
+const abilityRewardColors = {Arcana:'#c39aff',Blade:'#f08b84',Bone:'#bfc7d3',Codex:'#83bafa',Dread:'#d193b9',Grace:'#f3bd78',Midnight:'#929cf4',Sage:'#91d29a',Splendor:'#f5dc7b',Valor:'#64c9ca'};
+function abilityDraw(index, won) {
+    const remaining = abilityRewardPools.map(pool => pool.filter(a => !won.some(w => w.id === a.id)));
+    const level = weightedIndex(abilityLevelOdds[index].map((p,i) => remaining[i].length ? p : 0));
+    if (level < 0) throw Error('No eligible ability rewards');
+    return remaining[level][roll(remaining[level].length)-1];
+}
+function abilityRewardDescription(a) {
+    return a.domain + ' · Level ' + a.level + ' · Tier ' + a.tier + ' · Recall ' + a.recallCost + ' Stress';
+}
+function abilityReward(a) {
+    const d = document.createElement('div'); d.className='reward ability-reward';
+    d.style.setProperty('--tier', abilityRewardColors[a.domain] || '#c6a16e');
+    const meta=document.createElement('p'); meta.className='ability-meta'; meta.textContent=a.domain.toUpperCase()+' · ABILITY CARD · LEVEL '+a.level;
+    const title=document.createElement('strong'); title.textContent=a.name;
+    const info=document.createElement('p'); info.textContent='Tier '+a.tier+' · Recall cost: '+a.recallCost+' Stress';
+    d.append(meta,title,info);
+    if(a.domainAffinityRequirement){const p=document.createElement('p');p.textContent='Effect requires '+a.domainAffinityRequirement+' '+a.domain+' affinity while equipped.';d.append(p);}
+    const note=document.createElement('p'); note.className='ability-note'; note.textContent='Learn manually in Ability Management. Unlearned cards may be traded or sold at the table. Known abilities cannot be learned twice.';
+    d.append(note);
+    if(a.source){const link=document.createElement('a');link.href=a.source;link.target='_blank';link.rel='noopener';link.textContent='View original ability rules ↗';d.append(link);}
+    return d;
+}
+function renderAbilityRules(){
+    const root=$('abilityRules');root.replaceChildren();
+    const p=document.createElement('p');p.textContent='Exactly one Ability Card. Roll original ability level, then uniformly choose an ability at that level. All domains are eligible. No crawler-level scaling. Duplicate cards across boxes may be traded or sold; learning remains manual.';
+    root.append(p,arcaneTable('Ability level odds — one card per box',['Level',...boxes.map(b=>b[0])],abilityRewardPools.map((_,i)=>[i+1,...abilityLevelOdds.map(row=>row[i]+'%')])));
+}
+function renderAbilityPools(){
+    const root=$('pool');root.replaceChildren();
+    abilityRewardPools.forEach((pool,i)=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent='Level '+(i+1)+' — '+pool.length+' abilities';p.textContent=pool.map(a=>a.name+' ('+a.domain+')').join(' • ');d.append(s,p);root.append(d);});
+    $('pooltitle').textContent='Browse '+rewardAbilityCatalog.length+' ability cards';
+}
+const specializedData = JSON.parse(document.getElementById('specializedBoxData').textContent);
+const specializedCatalog = [...rewardAbilityCatalog.map(a=>({...a,rewardType:'ability'})),...arcaneSpells.map(a=>({...a,rewardType:'spell'}))];
+const spNorm=s=>s.replace(/[’‘]/g,"'").toLowerCase();
+const spCategories=['technique','equipment','item','consumable'];
+const spCategoryLabels=['Technique','Equipment','Reusable item','Consumable'];
+const spPhysical=[...pools.flat(),...armorPools.flat()];
+const spItems=adventurerItems.filter(w=>w.c===4), spConsumables=[...adventurerItems.filter(w=>w.c===5),...arcaneConsumables.filter(w=>w.homebrew)];
+const spGear=[...spPhysical,...arcaneEquipment.filter(w=>w.homebrew)];
+const materialRegistry=JSON.parse(document.getElementById('materialClassificationData').textContent);
+const zergitLoot=JSON.parse(document.getElementById('zergitLootData').textContent);
+const spRawByKind={weapon:[...pools.flat(),...zergitLoot.filter(w=>w.kind==='weapon')],armor:armorPools.flat(),item:[...spItems,...zergitLoot.filter(w=>w.kind==='item')],consumable:[...spConsumables,...zergitLoot.filter(w=>w.kind==='consumable')],'arcane-equipment':arcaneEquipment.filter(w=>w.homebrew)};
+const spKindCategory={weapon:'equipment',armor:'equipment','arcane-equipment':'equipment',item:'item',consumable:'consumable'};
+const spMaterialCatalog=materialRegistry.entries.map(m=>{const candidates=spRawByKind[m.kind].filter(w=>spNorm(w.name)===spNorm(m.name)&&w.tier===m.tier);if(candidates.length!==1)throw Error('Material catalog mismatch: '+m.id);return {...candidates[0],id:m.id,rewardType:spKindCategory[m.kind],classification:m};});
+function spMatches(m,r){return (!r.anyTags||r.anyTags.some(t=>m.behaviourTags.includes(t)))&&(!r.allTags||r.allTags.every(t=>m.behaviourTags.includes(t)))&&(!r.anyArchetypes||r.anyArchetypes.some(t=>m.archetypeTags.includes(t)))&&(!r.kinds||r.kinds.includes(m.kind));}
+function spMatch(w,b,c){if(w.origin)return w.origin===b.name?'primary':null;if(b.primaryTags?b.primaryTags.some(t=>w.classification.behaviourTags.includes(t)):w.classification.archetypeTags.includes(b.archetypeTag))return 'primary';if(b.compatibilityRules[c].some(r=>spMatches(w.classification,r)))return 'compatible';return null;}
+const spTechniqueClassifications=[...JSON.parse(document.getElementById('abilityDiscoveryData').textContent).entries.map(x=>({...x,id:x.abilityId})),...JSON.parse(document.getElementById('spellDiscoveryData').textContent).entries.map(x=>({...x,id:x.spellId}))];
+for(const b of specializedData.boxes){if(b.name==='Consumables'){for(const w of zergitLoot.filter(w=>w.kind==='consumable')){const g=b.resourceGroups.find(g=>g.label===w.consumableGroup)||b.resourceGroups.find(g=>g.label==='Food & miscellaneous');if(!b.resourceGroups.some(g=>g.ids.includes(w.id)))g.ids.push(w.id);}}}
+const specializedBoxes=new Map(specializedData.boxes.map(b=>{const ids=new Set(spTechniqueClassifications.filter(x=>x.archetypeTags.includes(b.archetypeTag)||Object.hasOwn(b.additionalRewards,x.id)).map(x=>x.id));const materials=spCategories.slice(1).map(c=>spMaterialCatalog.filter(w=>w.rewardType===c).map(w=>({...w,match:spMatch(w,b,c)})).filter(w=>w.match));return [b.name,{...b,rewardIds:[...ids],pools:Array.from({length:10},(_,i)=>['ability','spell'].map(t=>specializedCatalog.filter(a=>ids.has(a.id)&&a.level===i+1&&a.rewardType===t))),materials:materials.map(pool=>Array.from({length:4},(_,i)=>pool.filter(w=>w.tier===i+1)))}]}));
+const isSpecialized=()=>specializedBoxes.has(kind);
+function spNormalize(weights,eligible){let w=weights.map((v,i)=>eligible[i]?v:0),total=w.reduce((a,b)=>a+b,0);return total?w.map(v=>100*v/total):w;}
+function specializedOdds(index,b){return spNormalize(specializedData.levelOdds[index],b.pools.map(p=>p.some(x=>x.length)));}
+function spMaterialOdds(index,b,c){return spNormalize((c===1?specializedData.equipmentTierOdds:specializedData.itemRarityOdds)[index],b.materials[c-1].map(x=>x.length));}
+function spCategoryOdds(index,b){return spNormalize(spCategories.map(c=>b.categoryWeights[c]),[specializedOdds(index,b).some(Boolean),...b.materials.map((_,i)=>spMaterialOdds(index,b,i+1).some(Boolean))]);}
+function resourceOptions(index,b,won=[]){const used=new Set(won.map(w=>w.id));return b.resourceGroups.map(g=>{const ids=new Set(g.ids),pool=spMaterialCatalog.filter(w=>ids.has(w.id)&&!used.has(w.id));const ranks=Array.from({length:4},(_,i)=>pool.filter(w=>w.tier===i+1));const odds=spNormalize(specializedData.itemRarityOdds[index],ranks.map(r=>r.length));return {...g,ranks,odds};});}
+function resourceOdds(index,b,won=[]){const groups=resourceOptions(index,b,won);return spNormalize(groups.map(g=>g.weight),groups.map(g=>g.odds.some(Boolean)));}
+function resourceDraw(index,b,won){const groups=resourceOptions(index,b,won),i=weightedIndex(resourceOdds(index,b,won));if(i<0)return null;const g=groups[i],pool=g.ranks[weightedIndex(g.odds)];return pool[roll(pool.length)-1];}
+function specializedDraw(index,won=[]){const b=specializedBoxes.get(kind);if(b.resourceGroups)return resourceDraw(index,b,won);const c=weightedIndex(spCategoryOdds(index,b));if(c<0)throw Error('No eligible specialized reward');if(c===0){const level=weightedIndex(specializedOdds(index,b)),pools=b.pools[level],type=weightedIndex([b.abilityWeight,b.spellWeight].map((w,i)=>pools[i].length?w:0));return pools[type][roll(pools[type].length)-1];}const tier=weightedIndex(spMaterialOdds(index,b,c)),pool=b.materials[c-1][tier],groups=['primary','compatible'].map(m=>pool.filter(w=>w.match===m)),weights=['primary','compatible'].map((m,i)=>groups[i].length?specializedData.materialMatchWeights[m]:0),match=weightedIndex(weights),group=groups[match];return group[roll(group.length)-1];}
+function specializedEffective(index,b){return specializedOdds(index,b).reduce((sum,v,i)=>{const [a,s]=b.pools[i];return sum+v*(a.length&&s.length?b.abilityWeight/100:a.length?1:0)},0);}
+function spPrimaryPercent(index,b,c){return spMaterialOdds(index,b,c).reduce((sum,v,i)=>{const pool=b.materials[c-1][i],p=pool.some(w=>w.match==='primary'),q=pool.some(w=>w.match==='compatible');return sum+v*(p&&q?specializedData.materialMatchWeights.primary/100:p?1:0)},0);}
+function spPercent(v){return Number(v.toFixed(2))+'%';}
+function zergitMeta(w){return (w.kind==='weapon'?'Tier '+w.tier+' • '+w.trait+' • '+w.range+' • '+w.damage+' • '+w.burden:lootRanks[w.tier-1]+' • '+(w.kind==='item'?'Reusable / equipment':'Consumable'))+' • '+w.origin+' Box';}
+function spRewardText(w){if(w.origin)return w.name+' ('+zergitMeta(w)+') — '+w.effect;if(w.rewardType==='ability')return w.name+' ('+abilityRewardDescription(w)+')';if(w.rewardType==='spell'||w.c>=8)return arcaneName(w)+' — '+arcaneDescription(w);return w.name+' ('+tierLabel(w)+' · '+types[w.c]+')';}
+function spReward(w){if(w.origin){const d=document.createElement('div');d.className='reward';d.style.setProperty('--tier',colors[w.tier-1]);for(const [tag,value,cls] of [['strong',w.name,''],['p',zergitMeta(w),'muted'],['p',w.effect,'']]){const e=document.createElement(tag);e.textContent=value;e.className=cls;d.append(e);}return d;}if(w.rewardType==='ability')return abilityReward(w);if(w.rewardType==='spell'||w.c>=8)return arcaneReward(w);const d=document.createElement('div');d.className='reward';d.style.setProperty('--tier',colors[w.tier-1]);const title=document.createElement('strong'),meta=document.createElement('p'),a=document.createElement('a');title.textContent=w.name;meta.className='muted';meta.textContent=tierLabel(w)+' • '+types[w.c]+(w.c>=4?' • '+w.source+' #'+w.row:'');a.href=url(w);a.target='_blank';a.rel='noopener';a.textContent='View original '+(w.c>=4?'item effect':w.c===3?'armor statistics':'weapon statistics')+' ↗';d.append(title,meta);if(w.c===3){const p=document.createElement('p');p.textContent='Base thresholds: '+w.thresholds+' • Base Armor Score: '+w.score;d.append(p)}d.append(a);return d;}
+function renderSpecializedRules(){const root=$('specializedRules'),b=specializedBoxes.get(kind);root.replaceChildren();if(b.resourceGroups){const p=document.createElement('p');p.textContent='Roll each reward independently; exclude already won rewards and renormalize eligible groups and rarity ranks. No automatic inventory assignment.';root.append(p,arcaneTable('Initial category probabilities',['Rarity',...b.resourceGroups.map(g=>g.label)],boxes.map((x,i)=>[x[0],...resourceOdds(i,b).map(spPercent)])),arcaneTable('Base rarity odds',['Rarity',...lootRanks],boxes.map((x,i)=>[x[0],...specializedData.itemRarityOdds[i].map(spPercent)])));return;}const p=document.createElement('p');p.textContent='One themed reward. Roll reward category first, then card level, equipment tier or item rarity. Technique rolls use '+b.abilityWeight+'% ability / '+b.spellWeight+'% spell when both are available at that level. Materials use 80% primary / 20% compatible when both are present at the rolled rank; otherwise use the available group. Empty ranks or categories are excluded and remaining odds normalized. No automatic learning or inventory assignment.';root.append(p,arcaneTable('Effective category probabilities',['Box',...spCategoryLabels],boxes.map((x,i)=>[x[0],...spCategoryOdds(i,b).map(spPercent)])),arcaneTable('Technique level odds (conditional)',['Level',...boxes.map(b=>b[0])],Array.from({length:10},(_,i)=>[i+1,...boxes.map((_,j)=>spPercent(specializedOdds(j,b)[i]))])),arcaneTable('Overall reward-type probabilities',['Rarity','Ability','Spell','Equipment','Item','Consumable'],boxes.map((x,i)=>{let c=spCategoryOdds(i,b),a=specializedEffective(i,b);return [x[0],spPercent(c[0]*a/100),spPercent(c[0]*(100-a)/100),...c.slice(1).map(spPercent)]})));for(let c=1;c<4;c++)root.append(arcaneTable(spCategoryLabels[c]+' rank odds (conditional)',['Rank',...boxes.map(b=>b[0])],Array.from({length:4},(_,i)=>[c===1?'Tier/rank '+(i+1):lootRanks[i],...boxes.map((_,j)=>spPercent(spMaterialOdds(j,b,c)[i]))])));root.append(arcaneTable('Effective primary material chance (conditional on category)',['Rarity',...spCategoryLabels.slice(1)],boxes.map((x,i)=>[x[0],...[1,2,3].map(c=>spPercent(spPrimaryPercent(i,b,c)))])));}
+function renderSpecializedPools(){const root=$('pool'),b=specializedBoxes.get(kind);root.replaceChildren();if(b.resourceGroups){for(const g of b.resourceGroups){const d=document.createElement('details'),h=document.createElement('summary'),p=document.createElement('p'),ids=new Set(g.ids);h.textContent=g.label+' — '+g.ids.length+' rewards';p.textContent=spMaterialCatalog.filter(w=>ids.has(w.id)).map(w=>w.name+' ('+lootRanks[w.tier-1]+')').join(' • ')||'None';d.append(h,p);root.append(d);}$('pooltitle').textContent='Browse '+b.resourceGroups.reduce((n,g)=>n+g.ids.length,0)+' '+kind.toLowerCase()+' rewards';return;}function group(label,levels,describe){const outer=document.createElement('details'),h=document.createElement('summary');h.textContent=label+' — '+levels.flat().length+' rewards';outer.append(h);levels.forEach((pool,i)=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=describe(i)+' — '+pool.length+' rewards';p.textContent=pool.map(w=>w.name+(w.rewardType==='ability'||w.rewardType==='spell'?' ('+w.rewardType+')':w.match?' ['+w.match+']':'')).join(' • ')||'None';d.append(s,p);outer.append(d)});root.append(outer);}group('Techniques',b.pools.map(p=>p.flat()),i=>'Level '+(i+1));b.materials.forEach((pool,i)=>group(spCategoryLabels[i+1],pool,j=>i===0?'Tier/rank '+(j+1):lootRanks[j]));$('pooltitle').textContent='Browse '+(b.rewardIds.length+b.materials.flat(2).length)+' '+kind.toLowerCase()+' rewards';}
+
+const bossBoxData = {
+  "tiers": [
+    {
+      "name": "Bronze",
+      "grades": [
+        "Silver",
+        "Gold"
+      ]
+    },
+    {
+      "name": "Silver",
+      "grades": [
+        "Gold"
+      ]
+    },
+    {
+      "name": "Gold",
+      "grades": [
+        "Gold",
+        "Platinum"
+      ]
+    },
+    {
+      "name": "Platinum",
+      "grades": [
+        "Platinum"
+      ]
+    },
+    {
+      "name": "Legendary",
+      "grades": [
+        "Platinum",
+        "Legendary"
+      ]
+    }
+  ],
+  "rewardCountOdds": [
+    80,
+    15,
+    5
+  ],
+  "slotOrder": [
+    "main",
+    "bonus",
+    "main"
+  ],
+  "catalog": [
+    {
+      "name": "Gravewalker Boots",
+      "type": "Boots",
+      "effect": "While equipped, gain +1 Evasion.",
+      "grade": "Silver",
+      "slot": "main",
+      "flavor": "A heel starts to skid on loose stone. The seams flash white, and the sole finds its grip just in time to get you out of the way."
+    },
+    {
+      "name": "Ironroot Torque",
+      "type": "Amulet",
+      "effect": "While equipped, gain +1 maximum HP.",
+      "grade": "Silver",
+      "slot": "main",
+      "flavor": "Fine bronze roots unfurl against your collarbones. On a hard hit, they pull taut and hold your chest steady through the impact."
+    },
+    {
+      "name": "Warhound Band",
+      "type": "Ring",
+      "effect": "While equipped, add +1 to each damage roll for an attack you make.",
+      "grade": "Silver",
+      "slot": "main",
+      "flavor": "The little hound carved into the band bares its teeth whenever you strike. You feel its jaw clamp down at the point of impact."
+    },
+    {
+      "name": "Ashheart Brooch",
+      "type": "Brooch",
+      "effect": "While equipped, gain +1 maximum Stress.",
+      "grade": "Silver",
+      "slot": "main",
+      "flavor": "A coal glows inside the brooch. When your hands start to shake, it takes on that tremor and rattles against its pin."
+    },
+    {
+      "name": "Redleaf Tonic",
+      "type": "Consumable",
+      "effect": "Drink to clear up to 2 HP.",
+      "grade": "Silver",
+      "slot": "bonus",
+      "flavor": "It tastes like crushed berries and pennies. Bright red threads race toward your wounds and draw their edges together."
+    },
+    {
+      "name": "Boar’s Blood Salts",
+      "type": "Consumable",
+      "effect": "Until the end of the scene, add +2 to each damage roll for an attack you make.",
+      "grade": "Silver",
+      "slot": "bonus",
+      "flavor": "The crystals fizz on your tongue. Each blow lands with the crack of tusks hitting a tree trunk."
+    },
+    {
+      "name": "Galeskin Mantle",
+      "type": "Cloak",
+      "effect": "While equipped, gain +1 Evasion and +1 maximum Stress.",
+      "grade": "Gold",
+      "slot": "main",
+      "flavor": "Air gathers under the hem just before you move, tugging your hips aside. The draft steadies your breathing even when you are running on fumes."
+    },
+    {
+      "name": "Heartforge Rivet",
+      "type": "Armor fitting",
+      "effect": "While fitted to your armor, gain +1 Armor Score and +2 to your Major damage threshold.",
+      "grade": "Gold",
+      "slot": "main",
+      "flavor": "Seat this rivet in your armor and a thin blue field hums a finger’s width from your skin. When a blow lands, it vibrates from the point of impact in bright concentric rings."
+    },
+    {
+      "name": "Rubyfang Gauntlet",
+      "type": "Glove",
+      "effect": "While equipped, add +2 to each damage roll for an attack you make.",
+      "grade": "Gold",
+      "slot": "main",
+      "flavor": "Rubies shaped like fangs light up along your knuckles. When your attack lands, a second set of jaws snaps shut in the red flash."
+    },
+    {
+      "name": "Crownshard Ring",
+      "type": "Ring",
+      "effect": "Choose one trait when you first equip the ring. Gain +1 to that trait while wearing it.",
+      "grade": "Gold",
+      "slot": "main",
+      "flavor": "A sliver of a broken crown settles into the band. When you first put it on, a single rune forms and takes the shape of the gift you ask of it."
+    },
+    {
+      "name": "Brightblood Draught",
+      "type": "Consumable",
+      "effect": "Drink to clear 1d8 HP, up to your maximum.",
+      "grade": "Gold",
+      "slot": "bonus",
+      "flavor": "The liquid glows gold through the glass. It goes down hot, and the same light briefly traces the edges of your wounds as they close."
+    },
+    {
+      "name": "Silverhide Oil",
+      "type": "Consumable",
+      "effect": "Gain +2 Evasion until the end of the scene.",
+      "grade": "Gold",
+      "slot": "bonus",
+      "flavor": "It beads on your skin like liquid silver. When a strike comes close, the silver pulls sideways a heartbeat before you do."
+    },
+    {
+      "name": "Stormrunner’s Boots",
+      "type": "Boots",
+      "effect": "While equipped, gain +2 Evasion and +1 maximum Stress.",
+      "grade": "Platinum",
+      "slot": "main",
+      "flavor": "Tiny arcs crawl between the buckles. When danger comes, the soles kick like a crack of thunder, and your feet move before you finish drawing breath."
+    },
+    {
+      "name": "Dawnsteel Emblem",
+      "type": "Armor fitting",
+      "effect": "While fitted to your armor, gain +1 Armor Score and +2 to both your Major and Severe damage thresholds.",
+      "grade": "Platinum",
+      "slot": "main",
+      "flavor": "The emblem casts overlapping plates of warm light across your armor. Heavy impacts buckle the light into glowing creases, like a shield worked on a forge."
+    },
+    {
+      "name": "Sunstreak Seal",
+      "type": "Signet",
+      "effect": "Choose one trait when you first equip the seal. While equipped, gain +1 to that trait and add +2 to each damage roll for an attack you make.",
+      "grade": "Platinum",
+      "slot": "main",
+      "flavor": "A line of sunlight burns the mark of your chosen trait into the seal. On a hit, that line flares through the strike and leaves a streak in your vision."
+    },
+    {
+      "name": "Wyrmheart Pendant",
+      "type": "Amulet",
+      "effect": "While equipped, gain +2 maximum HP and +1 maximum Stress.",
+      "grade": "Platinum",
+      "slot": "main",
+      "flavor": "A pulse starts inside the stone a fraction behind your own. When your breath turns ragged, the second heartbeat keeps its rhythm until you find yours."
+    },
+    {
+      "name": "Iron Saint’s Salve",
+      "type": "Consumable",
+      "effect": "Restore up to 3 marked Armor Slots and clear up to 2 Stress.",
+      "grade": "Platinum",
+      "slot": "bonus",
+      "flavor": "Rub the paste into a dent and it climbs into the seam in silver threads. The plates click back into place as the smell of hot iron fades."
+    },
+    {
+      "name": "Giant’s Marrow",
+      "type": "Consumable",
+      "effect": "Until the end of the scene, add +4 to each damage roll for an attack you make.",
+      "grade": "Platinum",
+      "slot": "bonus",
+      "flavor": "For a moment the vial feels too heavy to lift. After the first swallow, that weight moves into your shoulders and comes down with every blow."
+    },
+    {
+      "name": "Ghostwind Mantle",
+      "type": "Cloak",
+      "effect": "While equipped, gain +3 Evasion.",
+      "grade": "Legendary",
+      "slot": "main",
+      "flavor": "The inside of the cloak is lined with funeral silk. Every sudden step leaves a pale outline hanging where you stood."
+    },
+    {
+      "name": "Titan’s Heartplate",
+      "type": "Armor fitting",
+      "effect": "While fitted to your armor, gain +2 Armor Score and +3 to both your Major and Severe damage thresholds.",
+      "grade": "Legendary",
+      "slot": "main",
+      "flavor": "Each impact sends a deep toll through the fitting. Dark bands of force roll out around your armor, widening as they carry the shock away from the point of impact."
+    },
+    {
+      "name": "Dreadstar Signet",
+      "type": "Ring",
+      "effect": "Choose two different traits when you first equip the signet. While equipped, gain +1 to each chosen trait and add +3 to each damage roll for an attack you make.",
+      "grade": "Legendary",
+      "slot": "main",
+      "flavor": "Two stars ignite inside the black stone when you put it on. At the instant of a hit they flare together, and a second thud follows the first."
+    },
+    {
+      "name": "Bloodstone Heart",
+      "type": "Amulet",
+      "effect": "While equipped, gain +3 maximum HP and +2 maximum Stress.",
+      "grade": "Legendary",
+      "slot": "main",
+      "flavor": "The stone warms in your palm and starts to beat. Through the chain you feel it steady your breathing and pound harder when your own pulse falters."
+    },
+    {
+      "name": "King’s Ichor",
+      "type": "Consumable",
+      "effect": "Drink to clear all marked HP and up to 3 Stress.",
+      "grade": "Legendary",
+      "slot": "bonus",
+      "flavor": "The gold sediment rises when the cork comes out. Warmth spreads out from your ribs, and for a moment your newest scars shine like gilded seams."
+    },
+    {
+      "name": "Sunscale Elixir",
+      "type": "Consumable",
+      "effect": "Gain +2 Evasion and +4 to both your Major and Severe damage thresholds until the end of the scene.",
+      "grade": "Legendary",
+      "slot": "bonus",
+      "flavor": "Gold scales of light rise along your arms as you drink. They flex with each dodge and flash white where a blow catches you."
+    }
+  ],
+  "equipmentRule": "Apply gear bonuses while the item is equipped. Track HP, Stress and Armor marks against the adjusted totals. Each named item grants its bonus once."
+};
+function bossCandidates(grade, slot) {
+    return bossBoxData.catalog.filter(reward => reward.grade === grade && reward.slot === slot);
+}
+function drawBossReward(tier, won) {
+    const slot = bossBoxData.slotOrder[won.length];
+    const used = new Set(won.map(w => w.name));
+    const grade = tier.grades[roll(tier.grades.length) - 1];
+    const pool = bossCandidates(grade, slot).filter(w => !used.has(w.name));
+    return pool[roll(pool.length) - 1];
+}
+function bossSummary(tier) {
+    return tier.grades.map(grade => grade + ' ' + (100 / tier.grades.length) + '%').join(' / ');
+}
+function bossRewardText(w) {
+    return w.name + ' (' + w.grade + ' · ' + w.type + ') — ' + w.effect;
+}
+function bossRewardCard(w) {
+    const card = document.createElement('div');
+    card.className = 'reward';
+    const title = document.createElement('strong');
+    const meta = document.createElement('p');
+    const effect = document.createElement('p');
+    const flavor = document.createElement('p');
+    title.textContent = w.name;
+    meta.className = 'muted';
+    meta.textContent = [w.grade, w.type, 'Boss exclusive'].join(' · ');
+    effect.textContent = w.effect;
+    flavor.className = 'muted';
+    flavor.textContent = w.flavor;
+    card.append(title, meta, effect, flavor);
+    return card;
+}
+function renderBossPools() {
+    const root = $('pool');
+    root.replaceChildren();
+    $('pooltitle').textContent = 'Browse Boss Box rewards';
+    const grades = new Set(bossBoxData.tiers.flatMap(tier => tier.grades));
+    for (const grade of grades) {
+        for (const slot of ['main','bonus']) {
+            const details = document.createElement('details');
+            const title = document.createElement('summary');
+            const items = document.createElement('ol');
+            const pool = bossCandidates(grade, slot);
+            title.textContent = grade + ' · ' + slot + ' · d' + pool.length;
+            for (const reward of pool) {
+                const item = document.createElement('li');
+                const flavor = document.createElement('p');
+                item.textContent = bossRewardText(reward);
+                flavor.className = 'muted';
+                flavor.textContent = reward.flavor;
+                item.append(flavor);
+                items.append(item);
+            }
+            details.append(title, items);
+            root.append(details);
+        }
+    }
+}
+let kind = "Weapon";
+const activePools = () => kind === "Adventurer" ? adventurerPools : kind === "Armor" ? armorPools : pools;
+const boxes = [
+    ['Bronze', '#c58e60', 1, 1, [95, 5, 0, 0]],
+    ['Silver', '#b8c4d3', 1, 2, [65, 30, 5, 0]],
+    ['Gold', '#e4be55', 1, 3, [20, 65, 14, 1]],
+    ['Platinum', '#77c4ed', 2, 3, [0, 30, 60, 10]],
+    ['Legendary', '#c49aff', 2, 4, [0, 0, 25, 75]]
+];
+const bossRarities = bossBoxData.tiers.map((tier, index) => {
+    return [tier.name, boxes[index][1], 1, bossBoxData.rewardCountOdds.length, []];
+});
+const adventurerQty = [[1, 2], [2, 3], [2, 4], [3, 5], [4, 6]], adventurerOdds = [[98, 2, 0, 0], [85, 14, 1, 0], [60, 34, 5.5, 0.5], [35, 45, 18, 2], [10, 30, 45, 15]], reusableOdds = [30, 40, 50, 65, 80], lootRanks = ['Common', 'Uncommon', 'Rare', 'Legendary'];
+const activeBox = (i) => kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
+const tierLabel = w => w.c >= 4 ? lootRanks[w.tier - 1] : 'Tier ' + w.tier;
+const boxKind = () => kind === 'Adventurer' ? 'Adventurer’s' : kind;
+const types = ['Physical primary', 'Magical primary', 'Secondary', 'Armor', 'Reusable item', 'Consumable'], colors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
+const $ = id => document.getElementById(id);
+let selected = 2, last = '', history = [];
+try {
+    history = JSON.parse(localStorage.getItem('zergit-loot-v1') || '[]');
+    if (!Array.isArray(history))
+        history = [];
+}
+catch { }
+function save() {
+    try {
+        localStorage.setItem('zergit-loot-v1', JSON.stringify(history));
+    }
+    catch { }
+}
+function showHistory() {
+    $('history').replaceChildren();
+    if (!history.length)
+        $('history').textContent = 'No boxes opened yet.';
+    history.forEach(h => {
+        let p = document.createElement('p');
+        p.textContent = h;
+        $('history').append(p);
+    });
+}
+function choose(i) {
+    selected = i;
+    let [n, col, min, max, p] = activeBox(i);
+    $('hero').style.setProperty('--accent', col);
+    $('boxname').textContent = n + ' ' + boxKind() + ' Box';
+    $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + ' reward(s)';
+    $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (isSpecialized() && specializedBoxes.get(kind).resourceGroups ? resourceOdds(i,specializedBoxes.get(kind)).map((v,j)=>specializedBoxes.get(kind).resourceGroups[j].label+': '+spPercent(v)).join(' / ') : isSpecialized() ? spCategoryOdds(i,specializedBoxes.get(kind)).map((v,j)=>spCategoryLabels[j]+': '+spPercent(v)).join(' / ') : kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
+    if (kind === 'Boss') $('odds').textContent = '1–3 rewards · ' + bossSummary(bossBoxData.tiers[i]) + ' · Guaranteed boss exclusive';
+    [...$('choices').children].forEach((b, j) => {
+        b.classList.toggle('active', j === i);
+        b.setAttribute('aria-pressed', j === i);
+    });
+    $('open').textContent = 'OPEN ' + boxKind().toUpperCase() + ' BOX';
+    $('results').hidden = true;
+}
+boxes.forEach(([n, col], i) => {
+    let b = document.createElement('button');
+    b.textContent = n;
+    b.style.setProperty('--accent', col);
+    b.style.color = col;
+    b.onclick = () => choose(i);
+    $('choices').append(b);
+});
+function renderRules() {
+    if (kind === 'Boss') {
+        $('rules').parentElement.hidden = true;
+        for (const id of ['abilityRules','arcaneRules','adventurerRules','mixTable']) $(id).hidden = true;
+        const root = $('specializedRules');
+        root.hidden = false;
+        root.replaceChildren();
+        const quantity = document.createElement('p');
+        quantity.textContent = bossBoxData.rewardCountOdds.map((chance, index) =>
+            (index + 1) + (index === 0 ? ' reward ' : ' rewards ') + chance + '%'
+        ).join(' · ');
+        root.append(quantity);
+        for (const tier of bossBoxData.tiers) {
+            const row = document.createElement('p');
+            row.textContent = tier.name + ' — ' + bossSummary(tier);
+            root.append(row);
+        }
+        root.append('Draw a main reward first, then a bonus and another main reward if the box has extra slots. Roll quality independently for each slot. Each item in its table is equally likely. Reroll duplicates within the same box.')
+        const equipment = document.createElement('p');
+        equipment.textContent = bossBoxData.equipmentRule;
+        root.append(equipment);;
+        return;
+    }
+    $('rules').parentElement.hidden = kind === 'Ability' || isSpecialized();
+    $('specializedRules').hidden = !isSpecialized();
+    if(isSpecialized()){ $('abilityRules').hidden=true; $('arcaneRules').hidden=true; $('adventurerRules').hidden=true; $('mixTable').hidden=true; renderSpecializedRules(); return; }
+    $('abilityRules').hidden = kind !== 'Ability';
+    if(kind === 'Ability'){
+        $('arcaneRules').hidden=true;
+        $('adventurerRules').hidden=true;
+        $('mixTable').hidden=true;
+        renderAbilityRules();
+        return;
+    }
+    renderArcaneRules();
+    $('rules').replaceChildren();
+    const header = $('rules').parentElement.querySelector('thead tr');
+    [...header.children].forEach((th, i) => {
+        if (i >= 2)
+            th.textContent = kind === 'Arcane' || kind === 'Adventurer' ? lootRanks[i - 2] : 'T' + (i - 1);
+    });
+    if (kind === 'Arcane')
+        header.children[0].textContent = 'Item rarity';
+    else
+        header.children[0].textContent = 'Box';
+    boxes.forEach((_, i) => {
+        let [n, col, min, max, p] = activeBox(i);
+        let tr = document.createElement('tr');
+        [n, min === max ? min : min + '–' + max, ...p.map(v => v + '%')].forEach(v => {
+            let td = document.createElement('td');
+            td.textContent = v;
+            tr.append(td);
+        });
+        $('rules').append(tr);
+    });
+    let show = kind === 'Adventurer';
+    $('adventurerRules').hidden = !show;
+    $('mixTable').hidden = !show;
+    $('mixTable').replaceChildren();
+    if (show) {
+        let table = document.createElement('table');
+        [['Box', 'Reusable', 'Consumable'], ...boxes.map((b, i) => [b[0], reusableOdds[i] + '%', (100 - reusableOdds[i]) + '%'])].forEach((row, i) => {
+            let tr = document.createElement('tr');
+            row.forEach(v => {
+                let cell = document.createElement(i ? 'td' : 'th');
+                cell.textContent = v;
+                tr.append(cell);
+            });
+            table.append(tr);
+        });
+        $('mixTable').append(table);
+    }
+}
+function roll(n) {
+    return Math.floor(Math.random() * n) + 1;
+}
+function url(w) {
+    if (w.c >= 4)
+        return 'https://daggerheartsrd.com/rules/' + (w.c === 4 ? 'loot' : 'consumables') + '/';
+    if (w.c === 3)
+        return 'https://daggerheartsrd.com/rules/armor-tables/';
+    return 'https://daggerheartsrd.com/rules/' + (w.c === 2 ? 'secondary' : 'primary') + '-weapon-tables/';
+}
+$('open').onclick = () => {
+    const [n, col, min, max, p] = activeBox(selected);
+    let count = kind === 'Boss'
+        ? weightedIndex(bossBoxData.rewardCountOdds) + 1
+        : min + roll(max - min + 1) - 1;
+    const won = [];
+    for (let i = 0; i < count; i++) {
+        if (kind === 'Boss') { won.push(drawBossReward(bossBoxData.tiers[selected], won)); continue; }
+        if (isSpecialized()) { const reward=specializedDraw(selected,won);if(!reward)break;won.push(reward); continue; }
+        if (kind === 'Ability') { won.push(abilityDraw(selected, won)); continue; }
+        if (kind === 'Arcane') {
+            won.push(arcaneDraw(selected, won));
+            continue;
+        }
+        let scale = kind === 'Adventurer' ? 10 : 1, r = roll(100 * scale), sum = 0, t = p.findIndex(v => (sum += v * scale) >= r), category = kind === 'Adventurer' ? (roll(100) <= reusableOdds[selected] ? 4 : 5) : null, avail = activePools()[t].filter(w => (category === null || w.c === category) && !won.some(x => x.name === w.name));
+        won.push({ ...avail[roll(avail.length) - 1], r });
+    }
+    count=won.length;
+    $('results').hidden = false;
+    $('resulttitle').textContent = 'Congratulations, Crawler! ' + count + ' reward' + (count === 1 ? '' : 's');
+    $('rewards').replaceChildren();
+    won.forEach(w => {
+        if (kind === 'Boss') { $('rewards').append(bossRewardCard(w)); return; }
+        if (isSpecialized()) { $('rewards').append(spReward(w)); return; }
+        if (kind === 'Ability') { $('rewards').append(abilityReward(w)); return; }
+        if (kind === 'Arcane') {
+            $('rewards').append(arcaneReward(w));
+            return;
+        }
+        let d = document.createElement('div');
+        d.className = 'reward';
+        d.style.setProperty('--tier', colors[w.tier - 1]);
+        let title = document.createElement('strong');
+        title.textContent = w.name;
+        let meta = document.createElement('p');
+        meta.className = 'muted';
+        meta.textContent = tierLabel(w) + ' • ' + types[w.c] + ' • d' + (w.c >= 4 ? 1000 : 100) + ': ' + w.r + (w.c >= 4 ? ' • ' + w.source + ' #' + w.row : '');
+        let a = document.createElement('a');
+        a.href = url(w);
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = 'View ' + (w.c >= 4 ? 'item' : w.c === 3 ? 'armor' : 'weapon') + ' ' + (w.c >= 4 ? 'effect' : 'statistics') + ' ↗';
+        d.append(title, meta);
+        if (w.c === 3) {
+            let stats = document.createElement('p');
+            stats.textContent = 'Base thresholds: ' + w.thresholds + ' • Base Armor Score: ' + w.score;
+            d.append(stats);
+        }
+        d.append(a);
+        $('rewards').append(d);
+    });
+    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => kind === 'Boss' ? bossRewardText(w) : isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
+    history.unshift(new Date().toLocaleString() + ' — ' + last);
+    history = history.slice(0, 100);
+    save();
+    showHistory();
+    $('status').textContent = '';
+};
+$('copy').onclick = async () => {
+    try {
+        await navigator.clipboard.writeText(last);
+        $('status').textContent = 'Copied!';
+    }
+    catch {
+        let t = document.createElement('textarea');
+        t.value = last;
+        $('status').replaceChildren(t);
+        t.select();
+        $('status').append(' Select and copy the text.');
+    }
+};
+$('clear').onclick = () => {
+    if (confirm('Clear all saved box history?')) {
+        history = [];
+        save();
+        showHistory();
+    }
+};
+function renderPools() {
+    if (kind === 'Boss') { renderBossPools(); return; }
+    if(isSpecialized()){renderSpecializedPools();return;}
+    if (kind === 'Ability') { renderAbilityPools(); return; }
+    if (kind === 'Arcane') {
+        renderArcanePools();
+        return;
+    }
+    $('pool').replaceChildren();
+    activePools().forEach((pool, t) => {
+        let d = document.createElement('details'), s = document.createElement('summary'), p = document.createElement('p');
+        s.textContent = (kind === 'Adventurer' ? lootRanks[t] : 'Tier ' + (t + 1)) + ' — ' + pool.length + ' entries';
+        p.textContent = pool.map(w => w.name + (w.c >= 4 ? ' (' + types[w.c] + ')' : '')).join(' • ');
+        d.append(s, p);
+        $('pool').append(d);
+    });
+    $('pooltitle').textContent = 'Browse ' + activePools().flat().length + ' ' + kind.toLowerCase() + ' entries';
+}
+function chooseType(k) {
+    kind = k;
+    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys()]) {
+        let b = $(v.toLowerCase() + 'Type');
+        b.classList.toggle('active', v === k);
+        b.setAttribute('aria-pressed', v === k);
+    }
+    renderPools();
+    renderRules();
+    choose(selected);
+}
+$('bossType').onclick = () => chooseType('Boss');
+$('weaponType').onclick = () => chooseType('Weapon');
+$('armorType').onclick = () => chooseType('Armor');
+$('adventurerType').onclick = () => chooseType('Adventurer');
+$('abilityType').onclick = () => chooseType('Ability');
+$('arcaneType').onclick = () => chooseType('Arcane');
+for(const name of specializedBoxes.keys()) $(name.toLowerCase()+'Type').onclick=()=>chooseType(name);
+chooseType('Weapon');
+showHistory();

@@ -1,0 +1,778 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #11151c;
+  color: #e9edf5;
+  font: 16px system-ui;
+}
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 32px 20px;
+}
+h1 {
+  font-size: 34px;
+  margin: 8px 0;
+}
+small,.muted {
+  color: #a4afc0;
+}
+header {
+  border-bottom: 1px solid #303947;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+}
+.eyebrow {
+  letter-spacing: 3px;
+  color: #d6b46b;
+  font-size: 11px;
+  font-weight: 700;
+}
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #445064;
+  background: #202938;
+  color: #e9edf5;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+button:hover {
+  filter: brightness(1.25);
+}
+button.active {
+  border: 2px solid var(--accent);
+  background: #2a303b;
+}
+button:focus-visible,a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+.panel {
+  background: #1a212c;
+  border: 1px solid #303947;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 20px 0;
+}
+.hero {
+  text-align: center;
+}
+.chest {
+  font-size: 68px;
+  color: var(--accent);
+  line-height: 1.2;
+}
+.open {
+  background: var(--accent);
+  color: #10141b;
+  font-weight: 800;
+  width: 100%;
+  border: 0;
+  margin-top: 16px;
+}
+.reward {
+  padding: 16px;
+  border: 1px solid #394555;
+  border-left: 4px solid var(--tier);
+  border-radius: 8px;
+  margin: 10px 0;
+  background: #151b24;
+}
+.reward strong {
+  font-size: 19px;
+}
+a {
+  color: #a9caff;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+details {
+  margin: 14px 0;
+}
+summary {
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+td,th {
+  text-align: left;
+  padding: 9px 5px;
+  border-bottom: 1px solid #303947;
+}
+footer {
+  font-size: 12px;
+  color: #a4afc0;
+}
+#history p {
+  border-bottom: 1px solid #303947;
+  padding-bottom: 10px;
+  line-height: 1.6;
+}
+.spellnav {
+  margin-bottom: 22px;
+  display: flex;
+  gap: 8px;
+}
+.spellnav button {
+  --accent: #d6b46b;
+  flex: 1;
+}
+.spellhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.spellhead h2 {
+  margin: 8px 0;
+}
+.spellfields,.learnform {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 12px;
+  align-items: end;
+  margin: 14px 0;
+}
+#spellView label {
+  display: block;
+  color: #a4afc0;
+  font-size: 14px;
+}
+#spellView input:not([type=file]),#spellView select {
+  display: block;
+  width: 100%;
+  background: #11151c;
+  color: #e9edf5;
+  border: 1px solid #445064;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 16px;
+  padding: 11px;
+  margin-top: 5px;
+  min-width: 0;
+}
+#spellView button {
+  min-height: 44px;
+}
+#spellView button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+/* keep main mana panel strongly arcane */
+.manaValue {
+  font-size: 34px;
+  color: #91baff;
+}
+.manaTrack,.xpTrack {
+  height: 12px;
+  border-radius: 999px;
+  background: #303947;
+  overflow: hidden;
+  margin: 10px 0;
+}
+.manaTrack div,.xpTrack div {
+  height: 100%;
+  background: #79aaff;
+}
+.xpTrack {
+  height: 7px;
+}
+.xpTrack div {
+  background: #c49aff;
+}
+.spellcard {
+  --tier: #c49aff;
+}
+.spellcard .actions {
+  align-items: end;
+}
+.spellcard .actions button {
+  padding: 10px 12px;
+}
+.spellcard .actions input {
+  width: 100px!important;
+}
+.spellcard .dangerbutton,.dangerbutton {
+  color: #f3a6a6;
+}
+.spellcard .cost {
+  color: #9dbfff;
+  font-weight: bold;
+}
+.spellcard .rank {
+  color: #c49aff;
+}
+.spellcard p {
+  margin: 7px 0;
+}
+.spellcard details {
+  margin-bottom: 0;
+}
+#spellStatus,#backupStatus {
+  color: #d6b46b;
+  min-height: 1em;
+}
+#spellHistory p {
+  border-bottom: 1px solid #303947;
+  padding-bottom: 8px;
+}
+#spellView input[type=file] {
+  display: block;
+  max-width: 100%;
+  margin-top: 5px;
+}
+@media(max-width:500px) {
+  main {
+    padding: 20px 12px;
+  }
+  .panel {
+    padding: 16px;
+  }
+  .learnform {
+    grid-template-columns: 1fr 1fr;
+  }
+  .learnform label:first-child {
+    grid-column: 1/-1;
+  }
+  .spellhead {
+    align-items: flex-start;
+  }
+}
+/* Arcane theme: only active in Spell Management. */
+body.spell-theme {
+  color-scheme: dark;
+  color: #f1eafc;
+  background-color: #100b1d;
+  background-image: radial-gradient(ellipse at 50% 0%,#3a2056 0%,transparent 58%),radial-gradient(ellipse at 0% 62%,#25183d 0%,transparent 60%),radial-gradient(circle at 1px 1px,#d6b6ff20 1px,transparent 1.5px);
+  background-size: auto,auto,37px 37px;
+  min-height: 100vh;
+}
+body.spell-theme header {
+  border-color: #54396d;
+  position: relative;
+}
+body.spell-theme header h1 {
+  color: #f3e8ff;
+}
+body.spell-theme .eyebrow {
+  color: #c9a1f7;
+}
+body.spell-theme .muted,body.spell-theme small {
+  color: #c0b1d5;
+}
+body.spell-theme .spellnav button {
+  --accent: #b88af4;
+  background: #21172f;
+  border-color: #563e72;
+  color: #d6c5ed;
+}
+body.spell-theme .spellnav button.active {
+  background: #3b2557;
+  border-color: #c19bf5;
+  color: #f5eaff;
+  box-shadow: 0 0 18px #a16de52b;
+}
+#spellView .panel {
+  position: relative;
+  background: linear-gradient(145deg,#2b1c40,#1b142b 72%);
+  border-color: #5a3d77;
+  box-shadow: 0 12px 32px #08041055,inset 0 1px 0 #dabaff0e;
+  overflow: hidden;
+}
+#spellView .panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: linear-gradient(90deg,transparent,#c8a1ff8c,transparent);
+  pointer-events: none;
+}
+#spellView .arcane-banner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 5px 23px;
+  border-bottom: 1px solid #573b70;
+  margin-bottom: 20px;
+}
+#spellView .arcane-banner h2 {
+  font-family: Georgia,serif;
+  font-size: clamp(29px,5vw,42px);
+  font-weight: normal;
+  margin: 5px 0;
+  color: #f1e4ff;
+  letter-spacing: .3px;
+}
+#spellView .arcane-banner p {
+  margin: 4px 0;
+  color: #c0add9;
+  font-size: 14px;
+  line-height: 1.5;
+}
+#spellView .sigil {
+  width: 88px;
+  height: 88px;
+  flex: none;
+  color: #d2a6ff;
+  filter: drop-shadow(0 0 8px #ad75ec70);
+}
+#spellView label {
+  color: #cbb7e2;
+}
+#spellView input:not([type=file]),#spellView select {
+  background: #160f25;
+  border-color: #67488a;
+  color: #f3eaff;
+}
+#spellView input::placeholder {
+  color: #a593bd;
+}
+#spellView button {
+  background: #322247;
+  border-color: #76549a;
+  color: #f3eaff;
+}
+#spellView button:focus-visible,#spellView input:focus-visible,#spellView select:focus-visible {
+  outline: 2px solid #d5afff;
+  outline-offset: 3px;
+}
+#spellView #newCrawler,#spellView #saveCrawler,#spellView #restMana,#spellView form button[type=submit] {
+  background: linear-gradient(135deg,#b991f1,#8d62ca);
+  color: #170c27;
+  border-color: #c4a1f5;
+  font-weight: 750;
+}
+#spellView .spellcard .actions button:first-child {
+  background: #61408a;
+  border-color: #a77bd6;
+  color: #fff;
+}
+#spellView .dangerbutton {
+  color: #ffb3c6;
+}
+#spellView /* keep main mana panel strongly arcane */
+.manaValue {
+  color: #d1b1ff;
+  text-shadow: 0 0 22px #a87bf358;
+}
+#spellView .manaTrack,#spellView .xpTrack {
+  background: #120d20;
+  border: 1px solid #56376f;
+  height: 13px;
+}
+#spellView .manaTrack div {
+  background: linear-gradient(90deg,#7045c1,#b990ff,#e1c5ff);
+  box-shadow: 0 0 13px #c598ff90;
+}
+#spellView .xpTrack {
+  height: 8px;
+}
+#spellView .xpTrack div {
+  background: linear-gradient(90deg,#8355c7,#dfb9ff);
+}
+#spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;
+  background: linear-gradient(115deg,#241734,#1b1429);
+  border-color: #503668;
+  border-left-color: #be91f5;
+}
+#spellView .spellcard strong {
+  color: #f1e6ff;
+}
+#spellView .spellcard .rank {
+  color: #cba1ff;
+}
+#spellView .spellcard .cost {
+  color: #e0c6ff;
+}
+#spellView #spellStatus,#spellView #backupStatus {
+  color: #dbc0ff;
+}
+#spellView td,#spellView th,#spellView #spellHistory p {
+  border-color: #513669;
+}
+#spellView summary {
+  color: #e1caff;
+}
+#spellView a {
+  color: #d9b9ff;
+}
+@media(max-width:500px) {
+  #spellView .arcane-banner {
+    gap: 12px;
+  }
+  #spellView .sigil {
+    width: 62px;
+    height: 62px;
+  }
+  #spellView .arcane-banner p {
+    font-size: 13px;
+  }
+}
+.catalogform {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: end;
+}
+.catalogwide {
+  grid-column: 1/-1;
+}
+.catalogform [hidden] {
+  display: none!important;
+}
+.catalogform #catalogInfo {
+  margin: 0;
+  line-height: 1.5;
+}
+.catalogform #learnSubmit {
+  font-weight: 700;
+}
+.catalogform select {
+  max-width: 100%;
+}
+@media(max-width:600px) {
+  .catalogform {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .catalogform label:first-child {
+    grid-column: 1/-1;
+  }
+}
+/* Homebrew compendium: a warm brass archive, independent from the Arcane Codex theme. */
+.spellnav {
+  flex-wrap: wrap;
+}
+.spellnav button {
+  min-width: 125px;
+}
+.compendium-banner {
+  background: linear-gradient(120deg,#30281e,#1a212c 70%);
+  border: 1px solid #66543b;
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.compendium-banner svg {
+  width: 62px;
+  flex: none;
+  color: #d6b46b;
+}
+.compendium-banner h2 {
+  margin: 6px 0;
+  font: 700 29px Georgia,serif;
+  color: #f1d8a6;
+}
+.compendium-banner p {
+  margin: 4px 0;
+  color: #c7bba7;
+  line-height: 1.5;
+}
+#compendiumView label {
+  display: block;
+  font-size: 14px;
+  color: #a4afc0;
+}
+#compendiumView input,#compendiumView select {
+  display: block;
+  width: 100%;
+  background: #11151c;
+  color: #e9edf5;
+  border: 1px solid #445064;
+  border-radius: 8px;
+  padding: 11px;
+  margin-top: 6px;
+  font: inherit;
+  min-width: 0;
+}
+.compendium-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 12px;
+  align-items: end;
+}
+.compendium-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.compendium-stats {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.compendium-stat {
+  flex: 1;
+  min-width: 100px;
+  border: 1px solid #394555;
+  border-radius: 9px;
+  padding: 12px;
+  background: #151b24;
+}
+.compendium-stat strong {
+  font-size: 23px;
+  display: block;
+  color: #e9edf5;
+}
+.compendium-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+.compendium-item {
+  border: 1px solid #394555;
+  border-left: 3px solid var(--item-rarity);
+  border-radius: 9px;
+  padding: 16px;
+  background: #151b24;
+  overflow-wrap: anywhere;
+}
+.compendium-item h3 {
+  font-size: 18px;
+  margin: 0 0 7px;
+}
+.compendium-item p {
+  line-height: 1.5;
+  margin: 9px 0;
+}
+.compendium-meta {
+  color: var(--item-rarity);
+  font-size: 13px;
+  font-weight: 600;
+}
+.compendium-apply {
+  border-top: 1px solid #303947;
+  padding-top: 10px;
+  font-size: 13px;
+  color: #a4afc0;
+}
+.compendium-apply strong {
+  display: block;
+  color: #d6b46b;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.compendium-empty {
+  grid-column: 1/-1;
+  color: #a4afc0;
+}
+.compendium-count {
+  font-variant-numeric: tabular-nums;
+}
+@media(max-width:600px) {
+  .compendium-grid {
+    grid-template-columns: 1fr;
+  }
+  .compendium-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+  .compendium-filters label:first-child {
+    grid-column: 1/-1;
+  }
+  .compendium-banner {
+    padding: 16px;
+    gap: 12px;
+  }
+  .compendium-banner svg {
+    width: 44px;
+  }
+  .spellnav button {
+    min-width: 92px;
+    padding: 11px 7px;
+    font-size: 14px;
+  }
+}
+/* V2.2: trust-based presentation mode; not an authorization boundary. */
+.modebar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.modebar .mode-label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #a4afc0;
+  font-weight: 700;
+}
+.modebuttons {
+  display: inline-flex;
+  gap: 4px;
+  background: #151b24;
+  border: 1px solid #394555;
+  border-radius: 10px;
+  padding: 4px;
+}
+.modebuttons button {
+  font-size: 13px;
+  padding: 7px 12px;
+  min-height: 36px;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.modebuttons button[aria-pressed="true"] {
+  background: #2a303b;
+  border-color: var(--mode-accent);
+  color: var(--mode-accent);
+  font-weight: 700;
+}
+.modebuttons button:focus-visible {
+  outline: 2px solid var(--mode-accent);
+  outline-offset: 2px;
+}
+.modehint {
+  font-size: 12px;
+  color: #a4afc0;
+  flex-basis: 100%;
+  margin: 0;
+  line-height: 1.4;
+}
+main[data-mode="player"] [data-dm-only],main[data-mode="dm"] [data-player-only] {
+  display: none!important;
+}
+main[data-mode="player"] {
+  --mode-accent: #9bb9e5;
+}
+main[data-mode="dm"] {
+  --mode-accent: #d6b46b;
+}
+@media(max-width:480px) {
+  .modebar {
+    gap: 8px;
+  }
+  .modebuttons {
+    max-width: 100%;
+  }
+  .modebuttons button {
+    padding: 8px 10px;
+  }
+}
+
+/* Ability Registry — warm wood and brass theme. */
+body.ability-theme {
+  color-scheme: dark;
+  color: #f1e7dd;
+  background-color: #140f0b;
+  background-image: radial-gradient(ellipse at 75% 0%,#5b3b28 0%,transparent 58%),
+    linear-gradient(90deg,#d7af7b0d 1px,transparent 1px),
+    linear-gradient(#d7af7b0d 1px,transparent 1px);
+  background-size: auto,32px 32px,32px 32px;
+  min-height: 100vh;
+}
+body.ability-theme header { border-color:#6a4a32; }
+body.ability-theme header h1 { color:#f4e7db; }
+body.ability-theme .eyebrow { color:#d3a17a; }
+body.ability-theme #terminal>.spellnav { background:#1b140f; border-color:#6a4a32; }
+body.ability-theme #terminal>.spellnav button.active {
+  border-color:#8a6242; border-left-color:#d8b184; background:#4a3223; color:#f7e8da;
+}
+body.ability-theme #terminal>.spellnav button.active svg { color:#d8b184; }
+body.ability-theme #terminal>.spellnav button:hover:not(.active) { background:#2a1d15; }
+#abilityView { --ability-accent:#d8b184; color:#f2e7dc; }
+#abilityView .ability-banner {
+  display:flex; align-items:center; gap:23px; position:relative; overflow:hidden;
+  padding:26px 24px; border:1px solid #8a6548; border-radius:10px;
+  background:repeating-linear-gradient(135deg,transparent 0 14px,#c5925b10 14px 15px),linear-gradient(115deg,#5b3b28,#251913 70%);
+  box-shadow:0 12px 30px #0004;
+}
+#abilityView .ability-banner::after { content:''; position:absolute; right:0; top:0; width:70px; height:5px; background:#d3a06f; pointer-events:none; }
+.ability-crest { width:92px; height:92px; flex:none; color:#e0be9c; filter:drop-shadow(0 0 12px #d1a17335); }
+#abilityView .ability-banner h2 { font-family:Georgia,serif; font-size:clamp(26px,4vw,40px); font-weight:normal; color:#f7ebdf; letter-spacing:.5px; }
+#abilityView .ability-banner p { color:#d5c2b1; line-height:1.5; font-size:14px; }
+#abilityView .panel {
+  position:relative; background:linear-gradient(145deg,#3a291f,#1f1510 78%); border:1px solid #6b4b33;
+  border-radius:10px; box-shadow:0 10px 26px #0003; overflow:hidden;
+}
+#abilityView .panel::before { content:''; position:absolute; top:0; left:0; width:42px; height:3px; background:#d19f70; pointer-events:none; }
+#abilityView .panel h2 { color:#f1e3d5; font-family:Georgia,serif; font-weight:normal; font-size:25px; }
+#abilityView .muted,#abilityView small { color:#cdbba9; }
+#abilityView .ability-stat { background:linear-gradient(155deg,#2a1d16,#19110d); border-color:#6d4d36; border-radius:6px; }
+#abilityView .ability-stat small { font-size:11px; letter-spacing:.6px; text-transform:uppercase; }
+#abilityView .ability-stat strong { color:#e7c299; font-variant-numeric:tabular-nums; }
+#abilityView .ability-slot { border:1px solid #76553d; border-radius:3px; background:repeating-linear-gradient(135deg,#211610 0 7px,#2b1d15 7px 8px); position:relative; height:29px; }
+#abilityView .ability-slot.used { border-color:#e0bf97; background:linear-gradient(145deg,#c99763,#855535); box-shadow:inset 0 0 0 3px #4f3020; }
+#abilityView .ability-slot.used::after { content:'◆'; position:absolute; inset:0; text-align:center; line-height:27px; color:#2f190e; font-size:14px; }
+#abilityView label { color:#dbc6b3; }
+#abilityView input,#abilityView select { background:#18110d; border-color:#76563e; color:#f5ece2; border-radius:5px; }
+#abilityView input::placeholder { color:#9f8570; }
+#abilityView button { background:#35241b; border-color:#7d5b40; color:#f2e7dc; border-radius:5px; }
+#abilityView button.ability-primary { background:linear-gradient(135deg,#e0ba8a,#bb7e4f); border-color:#edc89b; color:#28160c; font-weight:750; }
+#abilityView button:focus-visible,#abilityView input:focus-visible,#abilityView select:focus-visible { outline:2px solid #efc69b; outline-offset:3px; }
+#abilityView button:disabled { opacity:.48; }
+#abilityView .ability-card {
+  position:relative; padding:15px 17px; border:1px solid #6d4c35; border-left:4px solid var(--card-accent);
+  border-radius:5px; background:linear-gradient(120deg,#302117,#1b130e); box-shadow:0 4px 10px #0002;
+}
+#abilityView .ability-card h3 { font-size:18px; color:#f2e6da; letter-spacing:.15px; padding-right:14px; }
+#abilityView .ability-card::after { content:''; position:absolute; right:10px; top:11px; width:7px; height:7px; transform:rotate(45deg); background:var(--card-accent); pointer-events:none; }
+#abilityView .ability-card a { color:#e0b887; }
+#abilityView #abilityEquipped .ability-card { background:linear-gradient(120deg,#4a3223,#241913); border-top-color:#a17350; border-bottom-color:#a17350; }
+#abilityView #abilityEquipped,#abilityView #abilityVault,#abilityView #abilityCatalog { margin-top:12px; }
+#abilityView .ability-warning { color:#f1d6a4; padding:8px 10px; background:#8f64311f; border-left:2px solid #c08a4f; }
+#abilityView .ability-status { color:#f0cda1; }
+#abilityView details { border-color:#6d4d36; background:#19120e; }
+#abilityView summary { color:#e6ceb1; }
+/* Arcane Codex — domain-colored spell cards and mastery notices. */
+#spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;  --domain-color:#c39aff; padding:20px; border-left-color:var(--domain-color); }
+#spellView .spellcard .spell-title { font-size:20px; }
+#spellView .spellcard .spell-domain { color:var(--domain-color); font-size:13px; margin:5px 0; }
+#spellView .spellcard .spell-mastery { font-weight:700; margin-top:16px; color:#f1e6ff; }
+#spellView .spellcard .spell-rule-link { display:inline-block; font-size:12px; margin:2px 0 5px; }
+#spellView .spellcard .spell-affinity { border-top:1px solid #503c69; margin-top:14px; padding-top:12px; }
+#spellView .spell-affinity .affinity-label,#spellView .spell-affinity .affinity-value { color:var(--domain-color); }
+#spellView .spell-affinity .affinity-value { font-weight:700; white-space:nowrap; }
+#spellView .spell-affinity .affinity-next { font-size:13px; margin:5px 0 10px; }
+#spellView #catalogInfo .spell-domain { font-weight:700; }
+#spellView #spellStatus { white-space:pre-line; overflow-wrap:anywhere; }
+#spellView #spellStatus:not(:empty) { background:#251b34; border:1px solid #7656a0; border-left:3px solid #b993f0; border-radius:8px; padding:12px 15px; line-height:1.6; }
+#spellView #spellStatus:empty { display:none; }
+#spellView .spellcard .spellhead { align-items:baseline; }
+@media(max-width:500px) { #spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;  padding:14px; } }
+
+/* Domain Affinity: compact wood-and-brass domain ledger. */
+#abilityView .affinity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:16px 0; }
+#abilityView .affinity-domain { --domain-color:#d2a471; min-width:0; border:1px solid #6d4d36; border-left:3px solid var(--domain-color); border-radius:6px; background:#211710; padding:12px; }
+#abilityView .affinity-domain.ready { border-color:var(--domain-color); background:linear-gradient(130deg,#3d2b1d,#221810); box-shadow:inset 0 0 14px color-mix(in srgb,var(--domain-color) 10%,transparent); }
+#abilityView .affinity-head { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+#abilityView .affinity-head strong { color:var(--domain-color); font-size:15px; }
+#abilityView .affinity-points { color:var(--domain-color); font-size:18px; font-weight:700; font-variant-numeric:tabular-nums; }
+#abilityView .affinity-track { display:flex; gap:4px; margin:9px 0; }
+#abilityView .affinity-track span { flex:1; height:6px; border-radius:2px; background:#503a2b; }
+#abilityView .affinity-track span.filled { background:var(--domain-color); }
+#abilityView .affinity-breakdown { display:block; font-size:12px; }
+#abilityView .affinity-state { padding:9px 10px; border-left:2px solid #be8e59; background:#8f64311f; color:#efd0a5; }
+#abilityView .affinity-state.active { border-left-color:#a8ca91; background:#729b4420; color:#cce4b8; }
+@media(max-width:460px) { #abilityView .affinity-grid { grid-template-columns:1fr; } }
+@media(max-width:600px) {
+  #abilityView .ability-banner { gap:13px; padding:18px 15px; }
+  .ability-crest { width:58px; height:58px; }
+  #abilityView .ability-stat small { font-size:10px; letter-spacing:0; }
+  #abilityView .ability-card { padding:13px; }
+}
+@media(max-width:360px) { .ability-crest { width:44px; height:44px; } }

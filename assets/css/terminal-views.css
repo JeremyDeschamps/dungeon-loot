@@ -1,0 +1,567 @@
+#crawlerView .progress-banner {
+  background: linear-gradient(125deg,#30271d,#171d27 72%);
+  border: 1px solid #80653d;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 14px 0 18px;
+}
+#crawlerView .progress-banner h2 {
+  color: #f0d49c;
+  font-size: 27px;
+  margin: 6px 0;
+}
+#crawlerView .progress-banner p {
+  margin: 4px 0;
+  color: #bfc7d4;
+}
+#crawlerView .progress-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(130px,1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+#crawlerView .progress-stat {
+  background: #171d27;
+  border: 1px solid #3d4654;
+  border-radius: 10px;
+  padding: 12px;
+  min-width: 0;
+}
+#crawlerView .progress-stat small {
+  display: block;
+  color: #a6b2c2;
+}
+#crawlerView .progress-stat strong {
+  display: block;
+  color: #e4c17c;
+  font-size: 25px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+#crawlerView .progress-track {
+  height: 12px;
+  background: #313c4d;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+#crawlerView .progress-track>div {
+  height: 100%;
+  background: linear-gradient(90deg,#a17c46,#edcc83);
+  transition: width .2s;
+}
+#crawlerView label {
+  display: block;
+  color: #a4afc0;
+  font-size: 14px;
+}
+#crawlerView input:not([type=file]),#crawlerView select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  background: #11151c;
+  color: #e9edf5;
+  border: 1px solid #445064;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 16px;
+  padding: 11px;
+  margin-top: 5px;
+}
+#crawlerView input[type=file] {
+  display: block;
+  max-width: 100%;
+  margin-top: 5px;
+}
+#crawlerView button {
+  min-height: 44px;
+}
+#crawlerView button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+#crawlerView .progress-status {
+  white-space: pre-line;
+  color: #e4c17c;
+  line-height: 1.5;
+}
+#crawlerView .progress-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+  gap: 12px;
+  align-items: end;
+}
+#crawlerView .progress-log {
+  max-height: 250px;
+  overflow: auto;
+}
+#crawlerView .progress-log p {
+  border-bottom: 1px solid #354051;
+  padding-bottom: 8px;
+}
+#crawlerView .milestone {
+  border-left: 3px solid #d6b46b;
+  padding: 9px 12px;
+  background: #25272c;
+  margin: 12px 0;
+  color: #e8d7b7;
+}
+#crawlerView .progress-fields label {
+  display: block;
+}
+#crawlerView .progress-table {
+  overflow: auto;
+}
+#crawlerView .progress-table table {
+  min-width: 420px;
+}
+/* V3.0 navigation refresh: distinguish sections, reward categories and rarity. */
+#terminal {
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 220px minmax(0,1fr);
+  gap: 24px 28px;
+  align-items: start;
+  padding: 28px 24px 40px;
+}
+#terminal>header {
+  grid-column: 1/-1;
+  margin: 0;
+  padding: 0 0 20px;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: 0 24px;
+  align-items: center;
+}
+#terminal>header>.eyebrow,#terminal>header>h1,#terminal>header>.muted {
+  grid-column: 1;
+}
+#terminal>header h1 {
+  font-size: clamp(25px,3vw,34px);
+  letter-spacing: -.6px;
+}
+#terminal>header>.modebar {
+  grid-column: 2;
+  grid-row: 1/4;
+  justify-content: flex-end;
+  max-width: 340px;
+  margin: 0;
+  gap: 7px;
+}
+#terminal>header .modehint {
+  text-align: right;
+  line-height: 1.4;
+  font-size: 12px;
+}
+#terminal>.spellnav {
+  grid-column: 1;
+  position: sticky;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border: 1px solid #303947;
+  border-radius: 12px;
+  padding: 10px;
+  background: #151b24;
+  margin: 0;
+  min-width: 0;
+}
+.nav-caption {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #8997a9;
+  font-weight: 750;
+  padding: 8px 9px 10px;
+}
+#terminal>.spellnav button {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  min-width: 0;
+  min-height: 60px;
+  flex: none;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  border-radius: 7px;
+  padding: 10px 9px;
+  color: #b7c2d1;
+  box-shadow: none;
+  line-height: 1.3;
+}
+#terminal>.spellnav button svg {
+  width: 23px;
+  height: 23px;
+  flex: none;
+  color: #a5b2c6;
+}
+#terminal>.spellnav button strong {
+  font-size: 14px;
+  display: block;
+  font-weight: 650;
+}
+#terminal>.spellnav button small {
+  font-size: 11px;
+  display: block;
+  margin-top: 3px;
+  color: #8e9caf;
+}
+#terminal>.spellnav button.active {
+  border-color: #555044;
+  border-left-color: #d6b46b;
+  background: #282720;
+  color: #f2d89e;
+}
+#terminal>.spellnav button.active svg {
+  color: #d6b46b;
+}
+#terminal>.spellnav button:hover:not(.active) {
+  background: #202938;
+  filter: none;
+}
+body.spell-theme #terminal>.spellnav {
+  background: #191122;
+  border-color: #54396d;
+}
+body.spell-theme #terminal>.spellnav button.active {
+  border-color: #67498a;
+  border-left-color: #c19bf5;
+  background: #35234a;
+  color: #f1e4ff;
+}
+body.spell-theme #terminal>.spellnav button.active svg {
+  color: #c19bf5;
+}
+body.spell-theme #terminal>.spellnav button:hover:not(.active) {
+  background: #281b39;
+}
+#terminal>:is(#lootView,#crawlerView,#spellView,#abilityView,#compendiumView,#discoveryView,#monsterView,#encounterView,#petView) {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+}
+#terminal [hidden] {
+  display: none!important;
+}
+.loot-heading {
+  margin: 0 0 18px;
+}
+.loot-heading h2 {
+  font-size: 27px;
+  letter-spacing: -.4px;
+  margin: 5px 0;
+}
+.loot-heading p {
+  margin: 0;
+  font-size: 14px;
+}
+.loot-picker {
+  background: #171d27;
+  border: 1px solid #303947;
+  border-radius: 13px;
+  padding: 18px;
+}
+.picker-label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 12px;
+}
+.picker-label span {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #d6b46b;
+  border: 1px solid #65583d;
+  border-radius: 5px;
+  padding: 3px 6px;
+}
+.picker-label h3 {
+  font-size: 14px;
+  margin: 0;
+  font-weight: 700;
+}
+.rarity-heading {
+  margin-top: 22px;
+}
+.box-categories {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 9px;
+}
+.box-categories button.category-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 13px 12px;
+  border: 1px solid #3a4658;
+  border-radius: 9px;
+  background: #202835;
+  min-height: 76px;
+  min-width: 0;
+  line-height: 1.35;
+  position: relative;
+}
+.category-card svg {
+  width: 27px;
+  height: 27px;
+  color: var(--category);
+  flex: none;
+}
+.category-card strong {
+  display: block;
+  font-size: 15px;
+}
+.category-card small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.4;
+  margin-top: 4px;
+  color: #a4afc0;
+}
+.category-card>span:nth-child(2) {
+  min-width: 0;
+  flex: 1;
+}
+.category-check {
+  visibility: hidden;
+  color: var(--category);
+  font-size: 14px;
+  font-weight: bold;
+  align-self: flex-start;
+  flex: none;
+}
+.box-categories button.category-card.active {
+  border: 1px solid var(--category);
+  background: color-mix(in srgb,var(--category) 10%,#171d27);
+  box-shadow: inset 3px 0 var(--category);
+}
+.category-card.active .category-check {
+  visibility: visible;
+}
+#choices {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 6px;
+}
+#choices button {
+  font-size: 13px;
+  border: 1px solid #3c4858;
+  border-bottom: 3px solid color-mix(in srgb,var(--accent) 42%,#303947);
+  border-radius: 7px;
+  background: #1d2531;
+  padding: 10px 4px;
+  min-height: 44px;
+  font-weight: 650;
+  min-width: 0;
+}
+#choices button.active {
+  background: color-mix(in srgb,var(--accent) 16%,#171d27);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+#hero {
+  margin: 16px 0 20px;
+  background: radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 11%,#1a212c),#1a212c 70%);
+  border-color: color-mix(in srgb,var(--accent) 40%,#303947);
+}
+#hero .open {
+  min-height: 50px;
+  letter-spacing: .7px;
+}
+#hero .chest {
+  font-size: 52px;
+}
+#hero h2 {
+  margin: 8px 0;
+}
+#hero p {
+  line-height: 1.5;
+}
+#crawlerView .progress-banner {
+  margin-top: 0;
+}
+@media(max-width:800px) {
+  #terminal {
+    grid-template-columns: minmax(0,1fr);
+    padding: 20px 16px;
+    gap: 18px;
+  }
+  #terminal>header {
+    display: block;
+    padding-bottom: 15px;
+  }
+  #terminal>header>.modebar {
+    justify-content: flex-start;
+    max-width: none;
+    margin-top: 12px;
+  }
+  #terminal>header .modehint {
+    text-align: left;
+  }
+  #terminal>.spellnav {
+    position: static;
+    grid-column: 1;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 5px;
+    padding: 7px;
+  }
+  .nav-caption {
+    grid-column: 1/-1;
+    padding: 5px 8px;
+  }
+  #terminal>.spellnav button {
+    min-height: 53px;
+    padding: 8px;
+    gap: 8px;
+  }
+  #terminal>.spellnav button svg {
+    width: 21px;
+    height: 21px;
+  }
+  #terminal>:is(#lootView,#crawlerView,#spellView,#abilityView,#compendiumView,#discoveryView,#monsterView,#encounterView,#petView) {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}
+@media(max-width:480px) {
+  #terminal {
+    padding: 14px 11px;
+    gap: 15px;
+  }
+  #terminal>.spellnav button strong {
+    font-size: 12px;
+  }
+  #terminal>.spellnav button small {
+    font-size: 10px;
+  }
+  .loot-picker {
+    padding: 12px;
+  }
+  .box-categories {
+    gap: 7px;
+  }
+  .box-categories button.category-card {
+    padding: 11px 8px;
+    gap: 7px;
+    min-height: 78px;
+  }
+  .category-card svg {
+    width: 22px;
+    height: 22px;
+  }
+  .category-card strong {
+    font-size: 13px;
+  }
+  .category-card small {
+    font-size: 10px;
+  }
+  .category-check {
+    display: none;
+  }
+  #choices {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 7px;
+  }
+  #choices button {
+    font-size: 12px;
+  }
+  .loot-heading h2 {
+    font-size: 24px;
+  }
+}
+
+/* Ability management — separate teal-accented registry */
+#abilityView { --ability-accent: #d8b184; }
+.ability-banner { border:1px solid #805a3f; border-radius:14px; padding:22px; background:linear-gradient(120deg,#5a3b2a,#211813 75%); }
+.ability-banner .eyebrow { color:var(--ability-accent); }
+.ability-banner h2 { margin:7px 0; font-size:27px; }
+.ability-banner p { margin:0; color:#d7c3af; }
+.ability-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; margin:15px 0; }
+.ability-stat { background:#1f1712; border:1px solid #6b4b35; border-radius:9px; padding:12px; min-width:0; }
+.ability-stat strong { display:block; color:var(--ability-accent); font-size:24px; margin-top:4px; }
+.ability-slots { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0; }
+.ability-slot { flex:1; min-width:35px; min-height:24px; border:1px dashed #866247; border-radius:5px; background:#18110d; }
+.ability-slot.used { background:#8f5f3c; border:1px solid #d8b184; }
+.ability-fields { display:grid; grid-template-columns:2fr 1fr 1fr; gap:10px; }
+#abilityView input,#abilityView select { display:block; width:100%; min-width:0; background:#18110d; color:#f5ece2; border:1px solid #76563e; border-radius:7px; padding:10px; font:inherit; margin-top:6px; }
+#abilityView label { min-width:0; font-size:13px; color:#dbc6b3; }
+.ability-card { border:1px solid #6b4c36; border-left:3px solid var(--card-accent,#d8b184); border-radius:8px; background:#251a14; padding:13px; margin:9px 0; overflow-wrap:anywhere; }
+.ability-card h3 { margin:0 0 6px; font-size:16px; }
+.ability-card p { margin:6px 0; font-size:13px; line-height:1.45; }
+.ability-card .actions { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
+#abilityView button { min-height:40px; font-size:13px; padding:8px 12px; }
+#abilityView button:disabled { opacity:.46; cursor:not-allowed; filter:none; }
+#abilityView button.ability-primary { background:#9a6a43; border-color:#d8b184; color:#fff2e5; }
+.ability-card a { color:#a9dcd5; font-size:13px; }
+.ability-status { color:#a9e8da; white-space:pre-line; min-height:1.2em; }
+.ability-warning { color:#e5bf88; }
+@media(max-width:600px) { .ability-fields { grid-template-columns:repeat(2,minmax(0,1fr)); } .ability-fields label:first-child { grid-column:1/-1; } .ability-stat { padding:9px; } .ability-stat strong { font-size:20px; } }
+
+
+/* Arcane Codex: charcoal surfaces, violet magic, warm acquisition accents. */
+body.spell-theme {
+  color: #eeeaf4;
+  background-color: #111218;
+  background-image: radial-gradient(ellipse at 65% 0%,#30213f 0%,transparent 48%),radial-gradient(circle at 1px 1px,#c8b1ec13 1px,transparent 1.5px);
+  background-size: auto,37px 37px;
+}
+body.spell-theme header { border-color:#3c3548; }
+body.spell-theme .muted,body.spell-theme small { color:#b8b2c4; }
+body.spell-theme #terminal>.spellnav { background:#181820; border-color:#393343; }
+body.spell-theme .spellnav button { background:#1d1c25; border-color:#393343; color:#d6d0df; }
+body.spell-theme #terminal>.spellnav button:hover:not(.active) { background:#292531; }
+#spellView .panel { background:#1c1c25; border-color:#46404f; box-shadow:0 8px 22px #09080d40; }
+#spellView .panel::before { background:none; }
+#spellView .arcane-banner { border-color:#494052; }
+#spellView .arcane-mana { background:linear-gradient(125deg,#262137,#1c1c25 70%); border-color:#665184; border-left:3px solid #b990f5; }
+#spellView .arcane-mana::before { background:linear-gradient(90deg,transparent,#b990f56b,transparent); }
+#spellView .arcane-acquisition { background:linear-gradient(140deg,#1d1825,#121218 68%); border-color:#56436f; border-left:3px solid #9c7bd8; }
+#spellView .arcane-acquisition .eyebrow { color:#b899f0; }
+#spellView .arcane-acquisition h2 { color:#eee7fb; }
+#spellView .arcane-acquisition #learnSubmit { background:linear-gradient(135deg,#7f5fbe,#5d4297); color:#f6f0ff; border-color:#a68ae0; }
+#spellView .arcane-intro { margin:5px 0 16px; }
+#spellView .arcane-spellbook { background:linear-gradient(140deg,#15161c,#101117 72%); border-color:#45465a; }
+#spellView .arcane-spellbook .eyebrow { color:#b99af2; }
+#spellView .arcane-book-head { align-items:center; }
+#spellView .owned-count { font-size:13px; color:#c7bfda; white-space:normal; text-align:right; }
+#spellView label { color:#d4cfdd; }
+#spellView input:not([type=file]),#spellView select { background:#12131a; border-color:#514a5e; color:#efebf5; }
+#spellView input::placeholder { color:#9f97ae; }
+#spellView button { background:#292733; border-color:#575064; color:#eee9f5; }
+#spellView .spellcard { background:linear-gradient(155deg,#181920,#12131a 85%); border-color:#3d3d52;  background:linear-gradient(115deg,#24232e,#1d1d27); border-color:#4b4558; border-left-color:var(--domain-color); box-shadow:0 4px 14px #09090d35; }
+#spellView .spellcard .spell-affinity { border-top-color:#484252; }
+#spellView .spellcard .spell-mastery,#spellView .spellcard strong { color:#f1edf5; }
+#spellView .spellcard .rank { color:#cbb5e8; }
+#spellView .spellcard .actions button:first-child { background:#5b3f80; border-color:#9b76c9; color:#fff; }
+#spellView .spellcard details { background:#191923; border-color:#413b4d; }
+#spellView .arcane-feedback { white-space:pre-line; overflow-wrap:anywhere; border-radius:8px; padding:12px 15px; line-height:1.6; background:rgba(124,94,181,.08); border:1px solid rgba(166,138,224,.18); }
+#spellView .arcane-feedback:empty { display:none; }
+#spellView #learnStatus:not(:empty) { color:#f0d9b8; background:#2e261d; border:1px solid #8c714b; border-left:3px solid #d3b17e; }
+#spellView #manaStatus:not(:empty) { color:#dbc0ff; background:#251b34; border:1px solid #7656a0; border-left:3px solid #b993f0; }
+
+
+.box-categories #abilityType{grid-column:1/-1;background:linear-gradient(115deg,#3a2b20,#231d18);border-color:#705338}.box-categories #abilityType.active{border-color:#c6a16e;background:linear-gradient(115deg,#523a25,#2e241b);box-shadow:inset 3px 0 #c6a16e}#abilityType small{color:#c4ae95}.reward.ability-reward{background:linear-gradient(115deg,#35271d,#221c18);border-color:#785b3c;border-left-color:var(--tier);color:#f0e0cd}.ability-reward .ability-meta{color:var(--tier);font-size:12px;letter-spacing:.04em}.ability-reward .ability-note{color:#cbb69b;font-size:12px}.ability-reward a{color:#e4c295}#abilityRules{overflow-x:auto}#abilityRules[hidden]{display:none}
+/* Discovery: neutral dark archive with brass and violet reward distinctions. */
+body.discovery-theme{background:radial-gradient(ellipse at 70% 0%,#393026,transparent 55%),#141418;color:#eee8e1;min-height:100vh}
+body.discovery-theme #terminal>.spellnav{background:#1c1919;border-color:#504235}
+body.discovery-theme #terminal>.spellnav button.active{background:#362b24;border-color:#80654b;border-left-color:#d8b184;color:#f1d9b9}
+#discoveryView{--disc-accent:#d8b184;min-width:0}
+.discovery-banner{display:flex;align-items:center;gap:20px;padding:22px;border:1px solid #80664c;border-radius:12px;background:linear-gradient(120deg,#423326,#211e25 80%);box-shadow:0 8px 20px #0003}
+.discovery-banner h2{font:normal 36px Georgia,serif;color:#f4dfc4;margin:5px 0}.discovery-banner p{margin:4px 0;color:#d0c3b7;font-size:14px}.discovery-emblem{display:grid;place-items:center;border:1px solid #b58d65;border-radius:50%;width:68px;height:68px;flex:none;font-size:46px;color:#dbb487}
+#discoveryView .panel{background:#211f22;border-color:#504239;padding:20px}.discovery-search-panel h2,.discovery-results-panel h2{font:normal 26px Georgia,serif;margin:7px 0 13px;color:#f1dfcc}
+#discoveryView label{display:block;font-size:13px;color:#d4c7bc;min-width:0}#discoveryView input:not([type=checkbox]),#discoveryView select{display:block;width:100%;min-width:0;margin-top:6px;padding:11px;border:1px solid #6a584b;border-radius:6px;background:#151418;color:#f3e9df;font:inherit;font-size:16px}
+#discoveryView button{background:#302822;border-color:#735943;color:#eee0d0;border-radius:6px;min-height:40px;font-size:13px}#discoveryView button:focus-visible,#discoveryView input:focus-visible,#discoveryView select:focus-visible{outline:2px solid #e5bc8e;outline-offset:2px}
+.discovery-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}.discovery-chips,.discovery-card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.discovery-chips:empty{display:none}
+#discoveryView .discovery-chip,#discoveryQuick button{padding:6px 9px;min-height:34px;font-size:12px;background:#2a2525;border-color:#675547}#discoveryView .discovery-chip[aria-pressed=true]{background:#765638;color:#fff2df;border-color:#dfb585}.discovery-tag-browser{border:1px solid #53443b;border-radius:7px;padding:12px;background:#1a191c}.discovery-tag-browser summary{color:#e1bf98}.discovery-tag-browser #discoveryTagList{max-height:245px;overflow:auto}
+#discoveryRecognized{font-size:13px;color:#dfbd96}.discovery-checks{display:flex;flex-wrap:wrap;gap:16px}.discovery-checks label{display:flex!important;align-items:center;gap:6px}.discovery-checks input{accent-color:#d8b184;width:17px;height:17px}
+#discoveryResults{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.discovery-card{padding:15px;border:1px solid #6b5039;border-left:3px solid var(--domain-color);border-radius:8px;background:linear-gradient(145deg,#35291e,#211c1b);min-width:0;overflow-wrap:anywhere}.discovery-card.spell{background:linear-gradient(145deg,#2e243d,#1c1b25);border-top-color:#67547e;border-right-color:#67547e;border-bottom-color:#67547e}.discovery-card-head{display:flex;align-items:center;justify-content:space-between;gap:7px;font-size:11px}.discovery-domain{color:var(--domain-color);font-weight:700}.discovery-kind{color:#d5b48e;font-weight:700;letter-spacing:.8px}.discovery-card.spell .discovery-kind{color:#c8adf0}.discovery-card h3{font-size:19px;margin:9px 0 4px;color:#f3e9de}.discovery-meta{font-size:12px;color:#ddba8e;margin:4px 0}.discovery-card.spell .discovery-meta{color:#c9aef2}.discovery-trigger{line-height:1.5;font-size:14px;margin:10px 0}.discovery-card .muted,.discovery-cost{font-size:12px;line-height:1.5}.discovery-cost{color:#e3d4c3}.discovery-card a{font-size:12px;color:var(--domain-color)}#discoveryMore{width:100%;margin-top:12px}#discoveryStatus:not(:empty){padding:10px;border:1px solid #80664c;color:#e6cba9}
+@media(max-width:650px){#discoveryResults{grid-template-columns:1fr}.discovery-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-banner{padding:16px;gap:12px}.discovery-emblem{width:48px;height:48px;font-size:30px}.discovery-banner h2{font-size:29px}#discoveryView .panel{padding:14px}}
+.specialized-categories .category-card:last-child:nth-child(odd){grid-column:1/-1}.specialized-categories button.category-card{background:linear-gradient(130deg,color-mix(in srgb,var(--category) 8%,#202835),#171d27)}.specialized-categories button.category-card.active{background:color-mix(in srgb,var(--category) 14%,#171d27)}
+
+/* V3.3 bestiary */
+#monsterView .monster-banner{background:linear-gradient(115deg,#242c24,#151d1c);border:1px solid #52674e;border-radius:15px;padding:24px;display:flex;gap:18px;align-items:center;margin-bottom:16px}#monsterView .monster-banner h2{color:#c7d5ad;font-size:28px;margin:0 0 6px}#monsterView .monster-banner p{margin:0;color:#a8b6a4}.monster-emblem{font-size:40px;color:#a5bc82}.monster-filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px}.monster-filters input,.monster-filters select{width:100%;min-width:0}.monster-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.monster-card{background:#1b2422;border:1px solid #3d5047;border-radius:12px;padding:14px;min-width:0;overflow-wrap:anywhere}.monster-card h3{margin:5px 0 8px;color:#e0ead7}.monster-card p{margin:7px 0}.monster-meta{color:#b0c6a2;font-size:12px;text-transform:uppercase;letter-spacing:.06em}.monster-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}.monster-stat{background:#111918;border-radius:7px;padding:8px;display:grid;gap:4px}.monster-stat small{color:#a8b4a7}.monster-card a{color:#b9d2a1}.monster-card details{margin:10px 0}.monster-count{margin:12px 0}.monster-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.monster-summary{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 16px}.monster-summary span{padding:8px 12px;background:#222b27;border:1px solid #465448;border-radius:8px;color:#d4e1c5}@media(max-width:850px){.monster-filters{grid-template-columns:1fr 1fr}}@media(max-width:520px){.monster-list,.monster-filters{grid-template-columns:1fr}.monster-banner{padding:14px!important}.monster-emblem{display:none}}
