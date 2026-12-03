@@ -1153,6 +1153,242 @@ const themedCrateData = {
                     {"catalog": "adventurerItem", "ref": "Iron Dagger Pendant"},
                     {"id": "duelist-court-of-the-crossed-foils", "name": "Court of the Crossed Foils", "type": "Belt clasp", "tags": ["swordplay", "defense", "hope"], "effect": "Once per long rest, spend 2 Hope after you and a willing foe salute in melee. Until either leaves Close range of the other, or the scene ends, each reduces damage from outsiders by one severity step. Both remain free to break the duel.", "description": "A hundred tiny faces in the silver gallery turn their backs on interference."},
                     {"id": "duelist-last-touch-of-saint-ivara", "name": "Last Touch of Saint Ivara", "type": "Guard", "tags": ["swordplay", "risk", "precision"], "effect": "Once per long rest, after your successful melee attack, offer the foe a chance to yield. If they refuse, reroll any of your damage dice once and keep the new results. If they yield, deal no damage and both participants clear 1 Stress.", "description": "The saint's bronze thumb still presses gently against the blade."}
+    "rewardCountOdds": [80, 15, 5],
+    "rarityOdds": {
+        "Bronze": [85, 15, 0, 0],
+        "Silver": [60, 35, 5, 0],
+        "Gold": [20, 55, 23, 2],
+        "Platinum": [0, 25, 60, 15],
+        "Legendary": [0, 0, 40, 60]
+    },
+    "crates": [
+        {
+            "id": "knight",
+            "name": "Knight Crate",
+            "summary": "Sworn service, shield walls and the tourney field",
+            "color": "#b6cddd",
+            "pools": [
+                [
+                    {"catalog": "ability", "ref": "valor-i-am-your-shield"},
+                    {"catalog": "ability", "ref": "blade-a-soldiers-bond"},
+                    {"catalog": "ability", "ref": "valor-bold-presence"},
+                    {"catalog": "ability", "ref": "blade-get-back-up"},
+                    {"catalog": "adventurerItem", "ref": "Valorstone"},
+                    {"id": "knight-squire-s-third-buckle", "name": "Squire's Third Buckle", "type": "Clasp", "tags": ["chivalry", "support", "readiness"], "effect": "Once per scene, when a willing ally in reach is caught without their shield ready, pinch this buckle. Their carried shield immediately settles on their free arm.", "description": "The leather still shows the teeth marks of an impatient page."},
+                    {"id": "knight-favor-of-the-muddy-road", "name": "Favor of the Muddy Road", "type": "Ribbon", "tags": ["chivalry", "hope", "support"], "effect": "Once per short rest, when you yield your mount or dry footing to a stranger who needs it, knot this favor to their sleeve. They gain 1 Hope if they are a crawler, otherwise you gain 1 Hope.", "description": "White silk shows every kindness in brown."},
+                    {"id": "knight-blazon-wax", "name": "Blazon Wax", "type": "Consumable", "tags": ["chivalry", "heraldry", "identification"], "effect": "Press the wax against a coat of arms in reach. For one scene the impression shows the colors of the original design, even on bare carved stone.", "description": "Heralds can argue for hours over the precise shade of mud."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "bone-brace"},
+                    {"catalog": "ability", "ref": "blade-fortified-armor"},
+                    {"catalog": "ability", "ref": "valor-goad-them-on"},
+                    {"catalog": "ability", "ref": "blade-versatile-fighter"},
+                    {"catalog": "ability", "ref": "valor-lean-on-me"},
+                    {"id": "knight-listsman-s-pennon", "name": "Listsman's Pennon", "type": "Pennon", "tags": ["chivalry", "control", "positioning"], "effect": "Once per short rest, plant the pennon and challenge one foe within Close range who understands you. Until your next action, if it willingly moves closer to you, one ally beside it may immediately step Very Close away.", "description": "Its embroidery depicts a remarkably smug hare."},
+                    {"id": "knight-kneeling-spurs", "name": "Kneeling Spurs", "type": "Spurs", "tags": ["chivalry", "rescue", "mobility"], "effect": "Once per scene while mounted, offer a hand to one prone willing ally in reach. Your mount kneels and lifts them into the saddle behind you in one motion, if it can carry both.", "description": "The silver rowels turn only toward the ground."},
+                    {"id": "knight-ransom-knot", "name": "Ransom Knot", "type": "Cord", "tags": ["chivalry", "custody", "alarm"], "effect": "Once per rest, bind a surrendered foe's hands with their consent. Until the next rest they can free themselves by saying your name aloud. You hear it within Far range.", "description": "The oldest knights keep the cords others untied."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "valor-armorer"},
+                    {"catalog": "ability", "ref": "valor-rousing-strike"},
+                    {"catalog": "ability", "ref": "blade-champions-edge"},
+                    {"catalog": "ability", "ref": "bone-rapid-riposte"},
+                    {"catalog": "ability", "ref": "blade-battle-hardened"},
+                    {"catalog": "ability", "ref": "blade-glancing-blow"},
+                    {"id": "knight-mantle-of-the-empty-saddle", "name": "Mantle of the Empty Saddle", "type": "Mantle", "tags": ["chivalry", "rescue", "hope"], "effect": "Once per short rest, spend 1 Hope when a willing rider within Close range falls from their mount. The mantle catches the rider and seats them behind you if your mount can carry them, or sets them standing beside you.", "description": "A ghostly stirrup has worn a hole in the hem."},
+                    {"id": "knight-gatewatch-vambrace", "name": "Gatewatch Vambrace", "type": "Vambrace", "tags": ["chivalry", "defense", "stress"], "effect": "Once per short rest, mark 1 Stress and brace yourself in a doorway you fit. Until you move or take another action, a creature must beat your Strength reaction roll with its attack roll to push past you. On a tie you hold.", "description": "Its hinge once belonged to a postern gate."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "valor-hold-the-line"},
+                    {"catalog": "ability", "ref": "valor-lead-by-example"},
+                    {"catalog": "ability", "ref": "valor-unyielding-armor"},
+                    {"catalog": "adventurerItem", "ref": "Hero's Helm"},
+                    {"id": "knight-oathstone-of-the-last-crossing", "name": "Oathstone of the Last Crossing", "type": "Brooch", "tags": ["chivalry", "defense", "rescue"], "effect": "Once per long rest, spend 2 Hope while beside a bridge or threshold. Until you cross it or the scene ends, up to three allies who pass you there may each clear 1 Armor Slot. You must cross last to gain the same benefit.", "description": "Its face bears the names of those who got across."},
+                    {"id": "knight-white-hart-s-mercy", "name": "White Hart's Mercy", "type": "Scabbard", "tags": ["chivalry", "mercy", "support"], "effect": "Once per long rest, when your melee hit would defeat a foe, sheath your blade and spare it at 1 HP. Up to three allies who witness the act within Close range each clear 1 Stress. The foe decides what mercy means to it.", "description": "The hart on the leather lowers its antlers."}
+                ]
+            ]
+        },
+        {
+            "id": "oracle",
+            "name": "Oracle Crate",
+            "summary": "Omens, casting lots and questions with a price",
+            "color": "#c3a9dd",
+            "pools": [
+                [
+                    {"catalog": "scroll", "ref": "arcana-floating-eye"},
+                    {"catalog": "scroll", "ref": "grace-tell-no-lies"},
+                    {"catalog": "scroll", "ref": "codex-reveal"},
+                    {"catalog": "adventurerConsumable", "ref": "Deathseer's Powder"},
+                    {"id": "oracle-lots-of-the-narrow-mouth", "name": "Lots of the Narrow Mouth", "type": "Bones", "tags": ["divination", "exploration"], "effect": "Once per scene, cast the bones at two visible openings in reach. They clatter into the one through which a living creature passed most recently within the last day, or lie still if neither qualifies.", "description": "One bone always lands on its teeth."},
+                    {"id": "oracle-dripreader-s-saucer", "name": "Dripreader's Saucer", "type": "Tool", "tags": ["divination", "tracking"], "effect": "Once per scene, catch a drop from a wet track less than an hour old. Ripples point in the direction its maker was moving at that spot for one minute.", "description": "The rim is crooked from kneeling in cart ruts."},
+                    {"id": "oracle-black-fig-of-portents", "name": "Black Fig of Portents", "type": "Consumable", "tags": ["divination", "hazard"], "effect": "Break the fig over an unattended object in reach. Its seeds turn red if touching that object right now would trigger a trap, and pale otherwise.", "description": "Pickers wear mittens around the ripe ones."},
+                    {"id": "oracle-ashwife-s-distaff", "name": "Ashwife's Distaff", "type": "Tool", "tags": ["divination", "reconnaissance"], "effect": "Once per scene, hold the distaff in the ashes of a cold hearth. Its thread draws a silhouette of the last thing deliberately burned there, then falls slack.", "description": "Some hearths remember letters better than logs."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "splendor-divination"},
+                    {"catalog": "scroll", "ref": "grace-through-your-eyes"},
+                    {"catalog": "adventurerItem", "ref": "Reliquary of the Sightless Saint"},
+                    {"id": "oracle-three-crow-beads", "name": "Three Crow Beads", "type": "Necklace", "tags": ["divination", "scouting"], "effect": "Once per short rest, face three visible routes and ask which would take you outdoors soonest on foot. One bead caws for the shortest passable route, or all stay silent if none reaches open sky on this floor.", "description": "The smallest crow has never liked tunnels."},
+                    {"id": "oracle-tongue-of-the-weathervane", "name": "Tongue of the Weathervane", "type": "Charm", "tags": ["divination", "hazard", "timing"], "effect": "Once per scene, touch a moving mundane hazard and ask when it will next come to rest if left alone. The charm names the interval, or says never. Touching it still carries the ordinary risk.", "description": "It speaks with the voice of an old roof tiler."},
+                    {"id": "oracle-hollow-plum-stone", "name": "Hollow Plum Stone", "type": "Consumable", "tags": ["divination", "insight", "social"], "effect": "Crush the stone after a willing creature in reach tells you a dream. Ask the GM which one detail echoes something the dreamer actually saw while awake. If none does, the stone tastes of water.", "description": "Some mornings the kernel rattles before dawn."},
+                    {"id": "oracle-wax-eye-of-the-vigil", "name": "Wax Eye of the Vigil", "type": "Charm", "tags": ["divination", "alarm"], "effect": "Once per short rest, press the eye to an object and name a visible color. Until your next rest it weeps into your palm the first time a creature wearing that color touches the object within Far range.", "description": "Its painted lashes grow brittle in winter."},
+                    {"id": "oracle-twin-yolk-omen", "name": "Twin Yolk Omen", "type": "Consumable", "tags": ["divination", "support", "hope"], "effect": "Before two willing allies within Close range attempt a shared task, break the egg. Name which ally will roll first. If that ally succeeds with Hope this scene, the other may clear 1 Stress immediately.", "description": "The yolks drift together even on a tilted plate."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "arcana-premonition"},
+                    {"catalog": "scroll", "ref": "grace-thought-delver"},
+                    {"catalog": "adventurerItem", "ref": "Namer's Oracle"},
+                    {"catalog": "adventurerItem", "ref": "Map of Revelation"},
+                    {"catalog": "scroll", "ref": "codex-memory-delve"},
+                    {"id": "oracle-shears-of-the-crooked-thread", "name": "Shears of the Crooked Thread", "type": "Shears", "tags": ["divination", "risk", "reaction"], "effect": "Once per short rest, after your failed reaction roll, mark 1 Stress and reroll it. Keep the new result. Until your next rest the GM may ask you to speak one true omen aloud at an inconvenient moment.", "description": "One blade cuts the thread you wanted to keep."},
+                    {"id": "oracle-palmist-s-silver-moth", "name": "Palmist's Silver Moth", "type": "Brooch", "tags": ["divination", "insight"], "effect": "Once per short rest, spend 1 Hope and let the moth land on a willing creature in reach. Ask the GM what immediate danger that creature has sensed but cannot presently see. The wings spell the answer once, or fold if none exists.", "description": "It reads the lines people wear into their gloves."},
+                    {"id": "oracle-seventh-guest-s-chair", "name": "Seventh Guest's Chair", "type": "Figurine", "tags": ["divination", "warning"], "effect": "Once per rest, sit the figure at a doorway and name a creature you have met. Until dawn it stands one minute before that creature would arrive by its current route within Far range. A changed route can foil the omen.", "description": "An untouched place setting is carved into its knees."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Augur's Relic"},
+                    {"catalog": "scroll", "ref": "arcana-sensory-projection"},
+                    {"catalog": "scroll", "ref": "grace-astral-projection"},
+                    {"id": "oracle-goblet-of-two-dawns", "name": "Goblet of Two Dawns", "type": "Goblet", "tags": ["divination", "foresight", "hope"], "effect": "Once per long rest, spend 2 Hope and describe two immediate courses of action. The GM names one likely consequence of each based on the present situation. Drink before choosing; until you choose, the wine tastes of both futures.", "description": "The rim leaves two prints on the table."},
+                    {"id": "oracle-widow-star-s-kerchief", "name": "Widow Star's Kerchief", "type": "Kerchief", "tags": ["divination", "rescue"], "effect": "Once per long rest, tie this cloth around a willing ally's wrist in reach and name one hazard you can see. The first time that hazard would cause them to mark HP this scene, they mark 1 fewer HP and the knot burns away.", "description": "The constellation on the cloth has one loose stitch."},
+                    {"id": "oracle-unasked-question", "name": "Unasked Question", "type": "Consumable", "tags": ["divination", "revelation"], "effect": "Swallow the pearl beside a place where you failed an action this scene. Ask the GM one factual question about an obstacle there. Receive a truthful answer of up to twelve words. Until the scene ends you can speak only those words.", "description": "The oyster never opened of its own accord."}
+                ]
+            ]
+        },
+        {
+            "id": "apothecary",
+            "name": "Apothecary Crate",
+            "summary": "Materia medica, salves and inconvenient cures",
+            "color": "#a9c78a",
+            "pools": [
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Cupbearer's Bezoar"},
+                    {"catalog": "adventurerConsumable", "ref": "Minor Health Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Minor Stamina Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Varik Leaves"},
+                    {"catalog": "adventurerConsumable", "ref": "Grindletooth Venom"},
+                    {"id": "apothecary-leechwife-s-porcelain-spoon", "name": "Leechwife's Porcelain Spoon", "type": "Tool", "tags": ["herbalism", "diagnosis"], "effect": "Once per scene, let a willing creature in reach breathe on the spoon. Its glaze shows whether poison, illness or neither is chiefly responsible for one symptom you name.", "description": "The painted leech rolls over when the patient lies."},
+                    {"id": "apothecary-catkin-packing", "name": "Catkin Packing", "type": "Consumable", "tags": ["herbalism", "first-aid"], "effect": "Press the woolly catkins against a bleeding creature in reach. For one minute its blood leaves no scent or trail. The bleeding resumes leaving traces afterward unless treated.", "description": "Hounds sneeze and look personally betrayed."},
+                    {"id": "apothecary-mortar-linnet", "name": "Mortar Linnet", "type": "Tool", "tags": ["herbalism", "identification"], "effect": "Once per scene, grind a pinch from a mundane plant sample. The carved bird sings if the plant is edible for you in this form, croaks if poisonous, and sleeps otherwise.", "description": "Apprentices have learned to distrust a quiet lunch."}
+                ],
+                [
+                    {"catalog": "adventurerItem", "ref": "Minor Health Potion Recipe"},
+                    {"catalog": "adventurerItem", "ref": "Minor Stamina Potion Recipe"},
+                    {"catalog": "adventurerConsumable", "ref": "Health Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Gill Salve"},
+                    {"catalog": "adventurerConsumable", "ref": "Mnemonic Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Salamander Salve"},
+                    {"id": "apothecary-bitterroot-troche", "name": "Bitterroot Troche", "type": "Consumable", "tags": ["herbalism", "stress", "speech"], "effect": "Dissolve this lozenge when fear would silence you. You may immediately speak one sentence of up to twelve words despite that fear. Mark 1 Stress if you address the source of the fear directly.", "description": "No patient has ever asked for a second flavor."},
+                    {"id": "apothecary-bleeding-cup-of-saint-avra", "name": "Bleeding Cup of Saint Avra", "type": "Cup", "tags": ["herbalism", "support"], "effect": "Once per short rest, when a willing ally in reach would mark Stress from Bleed, apply the cup. You take that 1 Stress in their place. The underlying Bleed continues.", "description": "The saint's thumbprint fits equally well on either wrist."}
+                ],
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Major Health Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Major Stamina Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Dripfang Poison"},
+                    {"catalog": "adventurerConsumable", "ref": "Potion of Vigilance"},
+                    {"catalog": "adventurerConsumable", "ref": "Cockerel Claw Tea"},
+                    {"id": "apothecary-liar-s-rue-poultice", "name": "Liar's Rue Poultice", "type": "Consumable", "tags": ["herbalism", "antidote", "risk"], "effect": "Bind it to a poisoned creature in reach. Suppress one ongoing poison for this scene. At scene end the creature may mark 2 Stress to end that poison, otherwise it resumes for its remaining duration.", "description": "The herb promises the sting will be brief."},
+                    {"id": "apothecary-thimble-still", "name": "Thimble Still", "type": "Tool", "tags": ["herbalism", "preservation"], "effect": "Once per long rest, spend ten minutes separating one nonmagical poison from a waterskin of liquid. The drink becomes safe from that poison and the venom collects in one labeled thimble with its original properties.", "description": "Its spout drips uphill only when the catch is bitter."},
+                    {"id": "apothecary-briar-stitch-ointment", "name": "Briar Stitch Ointment", "type": "Consumable", "tags": ["herbalism", "healing", "support"], "effect": "When a willing ally in reach marks HP, smear ointment on yourself and clasp their hand. They immediately clear 1 HP and you mark 1 Stress as the briars stitch your palms together. The briars release immediately.", "description": "Its jar is wrapped in two matching gloves."}
+                ],
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Mesmer's Tonic"},
+                    {"catalog": "adventurerConsumable", "ref": "Steelskin Salve"},
+                    {"catalog": "adventurerConsumable", "ref": "Lionheart Tonic"},
+                    {"catalog": "adventurerConsumable", "ref": "Death Tea"},
+                    {"id": "apothecary-abbess-s-travelling-physic", "name": "Abbess's Travelling Physic", "type": "Case", "tags": ["herbalism", "healing", "hope"], "effect": "Once per long rest, spend 2 Hope during a short rest and tend up to three willing creatures present. Each may end one mundane poison or clear 1 extra HP. The case grows exactly enough leaves for those you tend.", "description": "Its drawers open like the beds of a cloister garden."},
+                    {"id": "apothecary-winter-under-the-tongue", "name": "Winter Under the Tongue", "type": "Consumable", "tags": ["herbalism", "rescue", "stasis"], "effect": "Place the pastille under the tongue of a willing or unconscious living creature in reach. For ten minutes it cannot act, take damage, heal or worsen from poison or bleeding. Moving it is safe. Removing the pastille ends the effect early.", "description": "A thin skin of frost keeps the shape of its last breath."}
+                ]
+            ]
+        },
+        {
+            "id": "fey",
+            "name": "Fey Crate",
+            "summary": "Fairy hospitality, borrowed names and thorn bargains",
+            "color": "#c7a1d4",
+            "pools": [
+                [
+                    {"catalog": "adventurerItem", "ref": "Glamour Stone"},
+                    {"catalog": "scroll", "ref": "codex-slumber"},
+                    {"catalog": "scroll", "ref": "grace-enrapture"},
+                    {"catalog": "scroll", "ref": "midnight-uncanny-disguise"},
+                    {"catalog": "scroll", "ref": "codex-illusion"},
+                    {"id": "fey-bramble-guest-pin", "name": "Bramble Guest Pin", "type": "Brooch", "tags": ["fairy-lore", "hospitality"], "effect": "Once per scene, ask permission from a living hedge in reach. It parts just enough for one creature to pass and closes behind them if you leave a ribbon on its thorn. A magically commanded hedge may refuse.", "description": "The pin is covered in scraps of other people's best sleeves."},
+                    {"id": "fey-milktooth-saucer", "name": "Milktooth Saucer", "type": "Dish", "tags": ["fairy-lore", "tracking"], "effect": "Once per scene, leave a spoonful of milk beside an ordinary entrance. For one hour, the next creature through leaves a tiny print of its foot, paw or hoof in the milk.", "description": "The wee folk collect the cream as rent."},
+                    {"id": "fey-buttercap-courtesy", "name": "Buttercap Courtesy", "type": "Consumable", "tags": ["fairy-lore", "social"], "effect": "Eat the cap before entering a dwelling as an invited guest. The first time this scene you would unknowingly violate a local custom, your tongue tastes sour just before you act. Ask the GM which intended act caused it.", "description": "It blushes when held with the wrong fork."}
+                ],
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Sprite Bottle"},
+                    {"catalog": "adventurerItem", "ref": "Corrector Sprite"},
+                    {"catalog": "scroll", "ref": "grace-hypnotic-shimmer"},
+                    {"catalog": "scroll", "ref": "grace-invisibility"},
+                    {"catalog": "adventurerConsumable", "ref": "Gossip Flower"},
+                    {"id": "fey-button-for-a-borrowed-name", "name": "Button for a Borrowed Name", "type": "Button", "tags": ["fairy-lore", "concealment"], "effect": "Once per short rest, give a willing creature in reach a name invented on the spot. Until it returns the button or the scene ends, magic that must call it by its true name must use the invented one instead.", "description": "A pearly thread wiggles like a tongue behind the holes."},
+                    {"id": "fey-toadstool-threshold", "name": "Toadstool Threshold", "type": "Consumable", "tags": ["fairy-lore", "shelter"], "effect": "Crumble the cap on the inner sill of a room. For one scene the first uninvited creature crossing the threshold must loudly announce its arrival in its own voice, or croak if it cannot speak.", "description": "Its spots resemble tiny door knockers."},
+                    {"id": "fey-hare-s-supper-napkin", "name": "Hare's Supper Napkin", "type": "Cloth", "tags": ["fairy-lore", "mobility"], "effect": "Once per short rest, offer your ration to a wild creature in reach. If it takes a bite, you may follow its tracks across mud or snow for ten minutes without sinking or leaving prints of your own.", "description": "The corners have been nibbled perfectly round."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "sage-thorn-skin"},
+                    {"catalog": "scroll", "ref": "midnight-mass-disguise"},
+                    {"catalog": "scroll", "ref": "sage-wild-fortress"},
+                    {"catalog": "scroll", "ref": "sage-forest-sprites"},
+                    {"catalog": "scroll", "ref": "sage-wild-surge"},
+                    {"id": "fey-tithe-of-the-crooked-mile", "name": "Tithe of the Crooked Mile", "type": "Purse", "tags": ["fairy-lore", "mobility", "hope"], "effect": "Once per short rest, spend 1 Hope and give up one treasured trinket at a fork in a natural path. You and up to two companions reaching that fork may step directly to a visible spot on either branch within Far range. The purse keeps the trinket.", "description": "There is no seam along which to cut it open."},
+                    {"id": "fey-elfshot-spindle", "name": "Elfshot Spindle", "type": "Spindle", "tags": ["fairy-lore", "control", "stress"], "effect": "Once per short rest, mark 1 Stress when a foe within Close range breaks a promise it knowingly made to you this scene. Its shoelace, hem or shadow knots to the ground. It is Restrained until it spends an action picking the knot apart.", "description": "Even bare feet have shadows worth spinning."},
+                    {"id": "fey-sloe-king-s-invitation", "name": "Sloe King's Invitation", "type": "Consumable", "tags": ["fairy-lore", "social", "concealment"], "effect": "Eat the sloe and invite one willing creature in reach to dance. For a minute onlookers beyond Melee range perceive both of you as anonymous revelers. The glamour ends immediately if either dancer attacks or leaves the other's reach.", "description": "The pit wears a crown small enough to catch between two teeth."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "sage-plant-dominion"},
+                    {"catalog": "scroll", "ref": "codex-transform"},
+                    {"catalog": "ability", "ref": "sage-fane-of-the-wilds"},
+                    {"id": "fey-thirteenth-place-setting", "name": "Thirteenth Place Setting", "type": "Figurine", "tags": ["fairy-lore", "shelter", "hope"], "effect": "Once per long rest, spend 2 Hope while sharing a meal with up to four willing guests. For ten minutes, outsiders cannot perceive your table or anyone seated there. A guest who rises becomes visible and loses this protection.", "description": "There is always one more stool than anyone remembers bringing."},
+                    {"id": "fey-thorn-queen-s-receivable", "name": "Thorn Queen's Receivable", "type": "Leaf", "tags": ["fairy-lore", "bargain", "defense"], "effect": "Once per long rest, when a willing ally within Close range would mark HP, pledge a favor to the thorn court and cancel 1 of those HP. Before your next long rest offer a possession you used this scene to a thorn bush, or mark 2 Stress.", "description": "The leaf curls into a fist until the debt is settled."},
+                    {"id": "fey-hush-of-the-first-cuckoo", "name": "Hush of the First Cuckoo", "type": "Consumable", "tags": ["fairy-lore", "escape"], "effect": "Break the painted egg when up to four willing allies stand with you in a natural clearing. For one minute their departed footprints and yours walk on without you in a direction you choose, while the group leaves no tracks. The decoy makes ordinary footfall sounds.", "description": "Something inside is very good at counting boots."}
+                ]
+            ]
+        },
+        {
+            "id": "dragon",
+            "name": "Dragon Crate",
+            "summary": "Hoard law, molten breath and the weight of wings",
+            "color": "#dc967b",
+            "pools": [
+                [
+                    {"catalog": "adventurerItem", "ref": "Box of Dragon Dust"},
+                    {"catalog": "scroll", "ref": "codex-wild-flame"},
+                    {"catalog": "scroll", "ref": "arcana-cinder-grasp"},
+                    {"id": "dragon-copper-wyrmling-s-worry-coin", "name": "Copper Wyrmling's Worry Coin", "type": "Coin", "tags": ["dragonlore", "detection"], "effect": "Once per scene, bury the coin under at least five other coins. Until you retrieve it or the scene ends, it squeals audibly the first time another creature takes a coin from that pile.", "description": "The dragon on its face counts with both claws."},
+                    {"id": "dragon-shed-fang-needle", "name": "Shed Fang Needle", "type": "Needle", "tags": ["dragonlore", "craft"], "effect": "Once per scene, stitch one handspan of torn nonmagical leather or hide in reach. The seam sheds water and holds without thread until your next rest.", "description": "A milk fang will bite anything except its mother."},
+                    {"id": "dragon-emberbelly-salt", "name": "Emberbelly Salt", "type": "Consumable", "tags": ["dragonlore", "survival"], "effect": "Lick one crystal before touching a hot mundane object. For ten seconds, one bare hand can handle it without burns. The object retains its heat and can still burn anything else.", "description": "The grains sparkle like banked coals between the teeth."},
+                    {"id": "dragon-scale-of-the-nestling", "name": "Scale of the Nestling", "type": "Scale", "tags": ["dragonlore", "ward"], "effect": "Once per scene, tuck the scale under one fragile egg or glass vessel in reach. Until moved, it chirps if the temperature there would crack the shell or glass within the next minute.", "description": "It piped for three nights before anyone found the draft."},
+                    {"id": "dragon-hoardmouse-whisker", "name": "Hoardmouse Whisker", "type": "Charm", "tags": ["dragonlore", "retrieval"], "effect": "Once per scene, touch the whisker to one coin and set it down. For one minute it scurries toward the nearest loose coin of the same mint within Very Close range, stopping at walls.", "description": "Dragons keep these mice for the coins that roll under their beds."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "arcana-flight"},
+                    {"catalog": "scroll", "ref": "codex-fireball"},
+                    {"catalog": "scroll", "ref": "codex-wall-of-flame"},
+                    {"id": "dragon-cowl-of-the-folded-frill", "name": "Cowl of the Folded Frill", "type": "Cowl", "tags": ["dragonlore", "defense"], "effect": "Once per short rest, when an audible roar would cause you to mark Stress, snap the frill shut. Mark 1 less Stress. Until your next action you cannot hear speech either.", "description": "The lining is stitched from a wyvern's least flattering portrait."},
+                    {"id": "dragon-gullet-bellows", "name": "Gullet Bellows", "type": "Tool", "tags": ["dragonlore", "control"], "effect": "Once per short rest, inhale lingering ordinary smoke through these palm-sized bellows. Clear a Very Close area of smoke and hold it until the scene ends. You may release it once into another Very Close area in reach, where it disperses in one round.", "description": "The leather hiccups when full."},
+                    {"id": "dragon-clutchmate-s-spur", "name": "Clutchmate's Spur", "type": "Clasp", "tags": ["dragonlore", "rescue", "mobility"], "effect": "Once per short rest, when a willing ally within Very Close range slips down a slope, hook their pack with the spur. Spectral wing-claws pull both of you sideways onto the nearest footing at that height within Very Close range, if any.", "description": "The little hooks are blunt on the side facing home."},
+                    {"id": "dragon-wyrmbrand-slate", "name": "Wyrmbrand Slate", "type": "Slate", "tags": ["dragonlore", "communication"], "effect": "Once per scene, breathe onto the slate while touching a metal object. For an hour, the next person who warms the mark with their breath hears the six words you spoke into the slate.", "description": "Dragons sign letters with their lungs."},
+                    {"id": "dragon-cinderpearl", "name": "Cinderpearl", "type": "Consumable", "tags": ["dragonlore", "hazard"], "effect": "Drop the pearl into a pool of ordinary water within reach. A dragon-shaped plume of steam obscures a Very Close area above it for one minute. It deals no damage.", "description": "Its skin peels away in one long translucent wing."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "dread-darkfire"},
+                    {"catalog": "adventurerConsumable", "ref": "Emberite Shard"},
+                    {"id": "dragon-tax-of-the-brass-wyrm", "name": "Tax of the Brass Wyrm", "type": "Claw", "tags": ["dragonlore", "control", "hope"], "effect": "Once per short rest, spend 1 Hope and touch an unattended metal weapon to your hoard of ten or more coins. Until scene end, the first creature other than you to lift it must drop a coin into the pile or mark 1 Stress.", "description": "The claw scratches an exact inventory onto its own palm."},
+                    {"id": "dragon-mantle-of-the-molting-drake", "name": "Mantle of the Molting Drake", "type": "Mantle", "tags": ["dragonlore", "escape"], "effect": "Once per short rest, when a creature has you Restrained by your clothing or body, shed the mantle's outer skin. End that restraint and move to a free spot within Very Close range. A hollow copy of your scales stays in its grip.", "description": "The empty skin looks mortified."},
+                    {"id": "dragon-roosthook-gorget", "name": "Roosthook Gorget", "type": "Gorget", "tags": ["dragonlore", "mobility", "stress"], "effect": "Once per short rest, mark 1 Stress while jumping. Spectral talons fasten you to an exposed ledge or ceiling within Close range that you can see. Hang hands-free until you release them or the scene ends.", "description": "The smallest gargoyle in the courtyard wears one upside down."},
+                    {"id": "dragon-bell-of-the-hoardfast", "name": "Bell of the Hoardfast", "type": "Bell", "tags": ["dragonlore", "tracking"], "effect": "Once per rest, ring the bell over up to three objects in reach. Until your next rest, name one of them to hear its direction while it is on the same floor. Each object answers only once.", "description": "Its clapper is a gold tooth worn smooth from counting."},
+                    {"id": "dragon-red-brood-s-kiln-egg", "name": "Red Brood's Kiln Egg", "type": "Consumable", "tags": ["dragonlore", "terrain"], "effect": "Crack the egg against a person-sized patch of loose sand or gravel in reach. It fuses into one solid slab in the shape it already occupies. It cools after a minute and remains ordinary glassy stone.", "description": "The embryo was a furnace with nowhere to go."},
+                    {"id": "dragon-sleepless-eyelid", "name": "Sleepless Eyelid", "type": "Lens", "tags": ["dragonlore", "scouting"], "effect": "Once per short rest, lay this dragon eyelid on a palm-sized treasure in reach. Until scene end you may close one eye to see from the treasure in any direction, provided it is within Far range. Your own closed eye sees nothing.", "description": "The gold lashes curl toward whichever hand is nearest."}
+                ],
+                [
+                    {"catalog": "adventurerConsumable", "ref": "Drakemantle"},
+                    {"catalog": "adventurerConsumable", "ref": "Dragonbloom Tea"},
+                    {"id": "dragon-mantle-of-the-broodmother", "name": "Mantle of the Broodmother", "type": "Mantle", "tags": ["dragonlore", "rescue", "hope"], "effect": "Once per long rest, spend 2 Hope when a single area attack hits you and allies within Very Close range. Wrap them in spectral wings. Up to three of those allies reduce their damage by one severity step. You take the attack at its original severity.", "description": "The red wing bones are threaded with much smaller blue scales."},
+                    {"id": "dragon-miser-king-s-last-molar", "name": "Miser King's Last Molar", "type": "Tooth", "tags": ["dragonlore", "defense", "risk"], "effect": "Once per long rest, after seeing damage against you, feed the tooth a prized permanent item you own. It swallows the item and cancels that hit's damage to you. The item is permanently lost.", "description": "The enamel is veined with little streaks of other people's gold."},
+                    {"id": "dragon-cloudscar-pinion", "name": "Cloudscar Pinion", "type": "Brooch", "tags": ["dragonlore", "mobility", "hope"], "effect": "Once per long rest, spend 2 Hope to spread spectral dragon wings beneath yourself and up to two willing creatures in reach. Fly together to one visible landing within Far range, then the wings vanish. You must land together.", "description": "The wingbeat sounds like a sail tearing over a cathedral."},
+                    {"id": "dragon-chalice-of-the-first-breath", "name": "Chalice of the First Breath", "type": "Chalice", "tags": ["dragonlore", "control"], "effect": "Once per long rest, catch a visible creature's breath attack in the chalice as it targets you. Reduce your damage by one severity step. Before scene end, pour its afterimage onto a Close stretch of floor. Creatures crossing it must mark 1 Stress once each or turn back.", "description": "Its rim has been bitten into the shape of mountain peaks."}
                 ]
             ]
         }
@@ -1163,6 +1399,7 @@ const crateCatalogs = {
     scroll: new Map(arcaneSpells.map(reward => [reward.id, { ...reward, rewardType: 'spell' }])),
     adventurerItem: new Map(adventurerItems.filter(reward => reward.c === 4).map(reward => [reward.name, reward])),
     adventurerConsumable: new Map(adventurerItems.filter(reward => reward.c === 5).map(reward => [reward.name, reward])),
+    zergit: new Map(zergitLoot.map(reward => [reward.id, reward]))
 };
 const themedCrates = new Map(themedCrateData.crates.map(crate => {
     const pools = crate.pools.map((pool, index) => pool.map(reward => {
