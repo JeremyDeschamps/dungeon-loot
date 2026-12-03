@@ -7,6 +7,7 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 ## Features
 
 - **Loot Boxes** offer Weapon, Armor, Adventurer’s, Arcane and Ability boxes, eight specialized boxes (Guardian, Assassin, Controller, Berserker, Healer, Endurance, Sadistic and Goblin), and Medical and Consumables boxes. Boss Boxes award stat-boosting gear and survival consumables. The Item Compendium has searchable custom gear and consumables.
+- **Themed crates** each have 30 distinct rewards. Bard rewards performance and public wagers. Druid draws on grove rites and wild growth. Illusionist uses stagecraft and false appearances. Necromancer bargains with bones and shades. Duelist rewards formal challenges and measured bladework.
 - **Crawler Profiles** track XP, progression across 100 crawler levels, and major Daggerheart milestones. Players manage Mana, spells, mastery, weighted ability loadouts, and Domain Affinity. Companion profiles track independent levels, combat stats, and growth. Each companion receives 50% of positive XP its owner earns.
 - **DM encounter tools** search 302 monster templates across 16 families and generate encounters from 47 curated groups. Filter by family, group or level, hide 1-HP minions, customize the roster, and estimate per-crawler XP. The DM XP Reward Terminal awards combat, accomplishment and manual XP to selected crawlers.
 - **DM Discovery Terminal** suggests rewards across 92 abilities and 138 spells using behavior tags and the selected crawler’s learned rewards and slot capacity.
@@ -100,6 +101,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data u
 | [encounter-xp-rules.json](data/encounter-xp-rules.json) | Monster XP formula, rank multipliers, overlevel penalties, sharing and encounter generation rules |
 | [encounter-affinity.json](data/encounter-affinity.json) | 47 curated faction, theme and habitat groups plus 26 standalone monster groups |
 | [specialized-loot-boxes.json](data/specialized-loot-boxes.json) | Specialized category weights, compatibility rules and generated pool snapshots |
+| [themed-crates.json](data/themed-crates.json) | Five crate inventories grouped by Common, Uncommon, Rare and Legendary. Catalog references use existing cards, spell scrolls and adventuring gear. Each crate includes two original items per rank. |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
@@ -490,3 +492,8 @@ Script tags load in dependency order and stylesheet links follow the CSS cascade
 ## References
 
 Unofficial homebrew tool, not affiliated with Darrington Press or Dungeon Crawler Carl. Game rules and item/spell references: [Daggerheart SRD](https://daggerheartsrd.com/).
+
+
+### Opening a themed crate
+
+Choose a theme and box rarity in Loot Boxes. Each opening gives one, two, or three different rewards (80%, 15%, and 5%). Each draw rolls the item rarity shown in the DM odds, then selects uniformly from the remaining entries at that rank. Card and scroll entries keep their existing learning rules. Look up original items in the Item Compendium by crate, name, or tag, such as `minstrelsy`, `grovekeeping`, `glamourcraft`, `gravecraft`, or `swordplay`. Track spent items and limited uses at the table.

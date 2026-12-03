@@ -886,7 +886,362 @@ function renderBossPools() {
         }
     }
 }
+// Runtime copy of data/themed-crates.json for the build-free terminal.
+const themedCrateData = {
+    "rewardCountOdds": [
+        80,
+        15,
+        5
+    ],
+    "rarityOdds": {
+        "Bronze": [
+            85,
+            15,
+            0,
+            0
+        ],
+        "Silver": [
+            60,
+            35,
+            5,
+            0
+        ],
+        "Gold": [
+            20,
+            55,
+            23,
+            2
+        ],
+        "Platinum": [
+            0,
+            25,
+            60,
+            15
+        ],
+        "Legendary": [
+            0,
+            0,
+            40,
+            60
+        ]
+    },
+    "crates": [
+        {
+            "id": "bard",
+            "name": "Bard Crate",
+            "summary": "Ballads, hecklers and the price of an encore",
+            "color": "#dca7ce",
+            "pools": [
+                [
+                    {"catalog": "adventurerItem", "ref": "Piper Whistle"},
+                    {"catalog": "adventurerItem", "ref": "Hollowbark Horn"},
+                    {"catalog": "adventurerConsumable", "ref": "Lyrebird Lozenge"},
+                    {"catalog": "ability", "ref": "grace-inspirational-words"},
+                    {"catalog": "scroll", "ref": "grace-enrapture"},
+                    {"id": "bard-tin-ear-of-the-front-row", "name": "Tin Ear of the Front Row", "type": "Earring", "tags": ["minstrelsy", "communication", "scouting"], "effect": "Once per scene, aim the cupped ear at a willing speaker you can see within Close range. For one minute you can hear their whispers over a crowd.", "description": "The cheapest seat in the hall came with the best ear."},
+                    {"id": "bard-penny-chorus", "name": "Penny Chorus", "type": "Consumable", "tags": ["minstrelsy", "distraction", "sound"], "effect": "Flip this penny onto a surface within Close range. For ten seconds it sings your last line in a dozen voices from where it lands, then splits into worthless tin petals.", "description": "The tiny faces disagree on the tune."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "grace-soothing-speech"},
+                    {"catalog": "ability", "ref": "splendor-voice-of-reason"},
+                    {"catalog": "ability", "ref": "valor-critical-inspiration"},
+                    {"catalog": "ability", "ref": "grace-troublemaker"},
+                    {"catalog": "scroll", "ref": "grace-tell-no-lies"},
+                    {"catalog": "adventurerConsumable", "ref": "Major Charm Potion"},
+                    {"id": "bard-cobblebeat-clogs", "name": "Cobblebeat Clogs", "type": "Footwear", "tags": ["minstrelsy", "mobility", "support"], "effect": "Once per scene, dance a route through mundane rubble within Close range. One willing ally who follows your exact steps before your next action crosses it without stumbling or losing speed.", "description": "Their heels leave little quarter notes in the dust."},
+                    {"id": "bard-ballad-of-the-empty-cup", "name": "Ballad of the Empty Cup", "type": "Songbook", "tags": ["minstrelsy", "hope", "social"], "effect": "Once per short rest, perform a verse naming another crawler's recent deed before a willing audience of three or more. The named crawler gains 1 Hope if present and gives the song its next line.", "description": "Every illustration shows somebody else buying the drinks."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "grace-never-upstaged"},
+                    {"catalog": "ability", "ref": "grace-endless-charisma"},
+                    {"catalog": "ability", "ref": "grace-grace-touched"},
+                    {"catalog": "scroll", "ref": "grace-words-of-discord"},
+                    {"catalog": "adventurerConsumable", "ref": "Cacophonous Concoction"},
+                    {"catalog": "adventurerItem", "ref": "Charm Relic"},
+                    {"id": "bard-heckler-s-handbell", "name": "Heckler's Handbell", "type": "Bell", "tags": ["minstrelsy", "stress", "interruption"], "effect": "Once per short rest, when a speaker within Close range orders a subordinate to act, mark 1 Stress and ring the bell. The subordinate hears a question in their own voice and must ask for the order a second time before acting on it.", "description": "Someone scratched “Pardon?” into the bronze."},
+                    {"id": "bard-widow-s-spare-string", "name": "Widow's Spare String", "type": "Lute string", "tags": ["minstrelsy", "support", "recovery"], "effect": "Once per rest, when a willing ally within Close range marks their last Stress, snap the string during a song. They immediately clear 1 Stress. You lose your voice until the scene ends.", "description": "The lute plays the rest of the lament alone."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "grace-master-of-the-craft"},
+                    {"catalog": "scroll", "ref": "grace-mass-enrapture"},
+                    {"catalog": "scroll", "ref": "grace-encore"},
+                    {"catalog": "adventurerConsumable", "ref": "Jar of Lost Voices"},
+                    {"catalog": "ability", "ref": "grace-notorious"},
+                    {"id": "bard-last-verse-of-the-bridge-troll", "name": "Last Verse of the Bridge Troll", "type": "Manuscript", "tags": ["minstrelsy", "travel", "hope"], "effect": "Once per long rest at a gap within Close range, spend 2 Hope and sing. A bridge of sheet music holds up to six willing travelers for one minute while you sing from either bank. The singer must cross last.", "description": "The toll is the last rhyme, and the troll always guesses wrong."},
+                    {"id": "bard-patron-s-gilded-ovation", "name": "Patron's Gilded Ovation", "type": "Brooch", "tags": ["minstrelsy", "risk", "support"], "effect": "Once per long rest, before an ally within Close range rolls, pledge your own good name. On a success both gain 1 Hope. On a failure they may reroll both Duality Dice and must use the new result. You mark 2 Stress for the public embarrassment.", "description": "Two little golden gloves clap even when they ought to stop."}
+                ]
+            ]
+        },
+        {
+            "id": "druid",
+            "name": "Druid Crate",
+            "summary": "Grove rites, wild shapes and the debts of spring",
+            "color": "#8ac699",
+            "pools": [
+                [
+                    {"catalog": "ability", "ref": "sage-natures-tongue"},
+                    {"catalog": "ability", "ref": "sage-gifted-tracker"},
+                    {"catalog": "scroll", "ref": "sage-vicious-entangle"},
+                    {"catalog": "adventurerConsumable", "ref": "Verglasian Seed"},
+                    {"catalog": "adventurerConsumable", "ref": "Mossmantle Potion"},
+                    {"catalog": "adventurerConsumable", "ref": "Glowmoss Mushroom"},
+                    {"id": "druid-rainroot-dibber", "name": "Rainroot Dibber", "type": "Tool", "tags": ["grovekeeping", "exploration", "survival"], "effect": "Once per scene, bury the tip in bare earth. After one minute it sprouts a leaf pointing toward the nearest drinkable surface water within Far range, or stays bare if there is none.", "description": "An old badger chewed the handle to fit a smaller hand."},
+                    {"id": "druid-barkguest-button", "name": "Barkguest Button", "type": "Charm", "tags": ["grovekeeping", "shelter", "utility"], "effect": "Once per scene, press the button to a living tree. A dry hollow opens for one unattended hand-sized object until dawn. Only your touch reopens it before then.", "description": "Woodpeckers tap politely before approaching."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "sage-conjure-swarm"},
+                    {"catalog": "scroll", "ref": "sage-natural-familiar"},
+                    {"catalog": "scroll", "ref": "sage-towering-stalk"},
+                    {"catalog": "scroll", "ref": "sage-healing-field"},
+                    {"catalog": "adventurerConsumable", "ref": "Snapthorn Seed"},
+                    {"id": "druid-mistletoe-stirrup", "name": "Mistletoe Stirrup", "type": "Stirrup", "tags": ["grovekeeping", "mobility", "rescue"], "effect": "Once per short rest, touch a low living branch and name a willing creature beneath it. The branch lifts that creature to a stable fork within Close range and gently sets them down.", "description": "It creaks like an old groom bending a knee."},
+                    {"id": "druid-hazel-jury", "name": "Hazel Jury", "type": "Twig bundle", "tags": ["grovekeeping", "tracking", "investigation"], "effect": "Once per scene, lay these twigs across fresh tracks on living soil. They grow one leaf per distinct creature that crossed this spot in the last hour, up to six.", "description": "A seventh witness has to wait outside."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "sage-thorn-skin"},
+                    {"catalog": "scroll", "ref": "sage-wild-fortress"},
+                    {"catalog": "scroll", "ref": "sage-conjured-steeds"},
+                    {"catalog": "scroll", "ref": "sage-wild-surge"},
+                    {"catalog": "ability", "ref": "sage-forager"},
+                    {"catalog": "ability", "ref": "sage-sage-touched"},
+                    {"id": "druid-red-ant-covenant", "name": "Red Ant Covenant", "type": "Amber ring", "tags": ["grovekeeping", "support", "stress"], "effect": "Once per short rest, mark 1 Stress and point to a loose object no larger than a pack within Close range. A column of ants carries it to your feet in a minute if they have a continuous path along the ground.", "description": "Each ant collects a single grain of your breakfast."},
+                    {"id": "druid-wintering-bud", "name": "Wintering Bud", "type": "Consumable", "tags": ["grovekeeping", "preservation", "healing"], "effect": "Feed the bud to one willing living creature in reach. For up to one hour they sleep, their breathing nearly stops, and ordinary poison or disease ceases to progress. They wake early if touched by an ally or harmed.", "description": "The petals close in the shape of folded hands."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "sage-plant-dominion"},
+                    {"catalog": "ability", "ref": "sage-fane-of-the-wilds"},
+                    {"catalog": "scroll", "ref": "sage-force-of-nature"},
+                    {"catalog": "scroll", "ref": "sage-forest-sprites"},
+                    {"catalog": "adventurerConsumable", "ref": "Bridge Seed"},
+                    {"id": "druid-coppice-crown", "name": "Coppice Crown", "type": "Crown", "tags": ["grovekeeping", "rescue", "hope"], "effect": "Once per long rest, spend 2 Hope and touch a living tree. Name a willing ally you can see touching another tree within Far range. You and that ally exchange places through the roots instantly, taking only worn and carried gear.", "description": "Each journey adds a fork to the antlers."},
+                    {"id": "druid-acorn-of-the-borrowed-summer", "name": "Acorn of the Borrowed Summer", "type": "Consumable", "tags": ["grovekeeping", "terrain", "shelter"], "effect": "Bury the acorn in soil. Over one minute, a hollow oak grows large enough to shelter six people. Its bark blocks wind and ordinary rain for one night. At dawn it becomes a sapling again and lowers its guests to the ground.", "description": "Inside, someone has already carved a heart in the wall."}
+                ]
+            ]
+        },
+        {
+            "id": "illusionist",
+            "name": "Illusionist Crate",
+            "summary": "False faces, stolen shadows and stage doubles",
+            "color": "#b3a2ef",
+            "pools": [
+                [
+                    {"catalog": "scroll", "ref": "midnight-uncanny-disguise"},
+                    {"catalog": "ability", "ref": "grace-deft-deceiver"},
+                    {"catalog": "adventurerItem", "ref": "Glamour Stone"},
+                    {"catalog": "adventurerItem", "ref": "Arcane Cloak"},
+                    {"catalog": "adventurerConsumable", "ref": "Iridian Dust"},
+                    {"catalog": "scroll", "ref": "codex-mysterious-mist"},
+                    {"id": "illusionist-buttonhole-audience", "name": "Buttonhole Audience", "type": "Brooch", "tags": ["glamourcraft", "distraction", "stealth"], "effect": "Once per scene, touch an empty seat. For one minute a silent silhouette seems to occupy it when viewed from behind. Touch or a view of its face reveals the trick.", "description": "Every performance deserves at least one paying customer."},
+                    {"id": "illusionist-counterfeit-crack", "name": "Counterfeit Crack", "type": "Consumable", "tags": ["glamourcraft", "deception", "terrain"], "effect": "Draw the chalk once on stone within reach. For one hour the surface looks split by a deep fissure up to a pace long. Touch reveals sound stone, and water washes the line away.", "description": "The chalk squeals like a mason seeing his final bill."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "codex-illusion"},
+                    {"catalog": "scroll", "ref": "grace-hypnotic-shimmer"},
+                    {"catalog": "scroll", "ref": "codex-adjust-appearance"},
+                    {"catalog": "scroll", "ref": "grace-invisibility"},
+                    {"catalog": "adventurerItem", "ref": "Escher's Mirrorball"},
+                    {"id": "illusionist-sleeve-of-false-weight", "name": "Sleeve of False Weight", "type": "Sleeve", "tags": ["glamourcraft", "deception", "social"], "effect": "Once per scene, lift one object you can actually carry. For one minute, observers see your arms and stance as if the object were featherlight or ruinously heavy, your choice. Its weight feels normal to anyone who touches it.", "description": "The velvet biceps were stuffed by a jealous strongman."},
+                    {"id": "illusionist-understudy-s-wooden-teeth", "name": "Understudy's Wooden Teeth", "type": "Mask", "tags": ["glamourcraft", "communication", "distraction"], "effect": "Once per short rest, spend 1 Hope and place the teeth within reach. Until the scene ends, you may speak through them while within Close range. Your own mouth moves silently and the teeth use your voice.", "description": "The incisors insist on excellent diction."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "midnight-mass-disguise"},
+                    {"catalog": "scroll", "ref": "midnight-phantom-retreat"},
+                    {"catalog": "scroll", "ref": "midnight-vanishing-dodge"},
+                    {"catalog": "scroll", "ref": "arcana-cloaking-blast"},
+                    {"catalog": "adventurerItem", "ref": "Elusive Amulet"},
+                    {"catalog": "adventurerItem", "ref": "Eclipse Coin"},
+                    {"id": "illusionist-curtain-of-the-wrong-room", "name": "Curtain of the Wrong Room", "type": "Curtain", "tags": ["glamourcraft", "concealment", "scouting"], "effect": "Once per short rest, hang the curtain across a doorway in reach. For ten minutes one side shows a still, life-sized view of the room as it looked when hung. A creature passing through parts the image like cloth.", "description": "The embroidered maid is always dusting an invisible shelf."},
+                    {"id": "illusionist-stolen-silhouette", "name": "Stolen Silhouette", "type": "Scissors", "tags": ["glamourcraft", "tracking", "misdirection"], "effect": "Once per rest, snip the shadow of a willing creature in reach. Pin it to a visible wall within Close range. Until scene end the ally casts no shadow and the pinned shadow copies their movements while they stay within Far range.", "description": "The scissors cut everything except the thread that holds them together."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "arcana-confusing-aura"},
+                    {"catalog": "scroll", "ref": "grace-copycat"},
+                    {"catalog": "scroll", "ref": "midnight-specter-of-the-dark"},
+                    {"catalog": "adventurerConsumable", "ref": "Mask of the Echoed Self"},
+                    {"catalog": "adventurerConsumable", "ref": "Invisibility Potion"},
+                    {"id": "illusionist-glasswright-s-false-horizon", "name": "Glasswright's False Horizon", "type": "Lens", "tags": ["glamourcraft", "defense", "hope"], "effect": "Once per long rest, when a ranged attack targets you or an ally within Close range, spend 2 Hope before the roll. A false horizon conceals the target's true position. The attack hits an empty image instead, and the lens clouds until dawn.", "description": "The sky in the lens has two sunsets."},
+                    {"id": "illusionist-pageant-of-the-absent-host", "name": "Pageant of the Absent Host", "type": "Banner", "tags": ["glamourcraft", "deception", "terrain"], "effect": "Once per long rest, plant this banner and mark 2 Stress. For ten minutes, an illusory procession fills a visible road within Far range with riders, hoofbeats and dust. You direct its pace while holding the pole. Touch reveals the illusion to that observer.", "description": "The last rider always turns to count the audience."}
+                ]
+            ]
+        },
+        {
+            "id": "necromancer",
+            "name": "Necromancer Crate",
+            "summary": "Grave debts, restless bones and borrowed voices",
+            "color": "#a5baaa",
+            "pools": [
+                [
+                    {"catalog": "scroll", "ref": "dread-blighting-strike"},
+                    {"catalog": "scroll", "ref": "dread-voice-of-dread"},
+                    {"catalog": "adventurerConsumable", "ref": "Deathseer's Powder"},
+                    {"catalog": "adventurerConsumable", "ref": "Slayer's Salt"},
+                    {"catalog": "adventurerConsumable", "ref": "Warding Candle"},
+                    {"id": "necromancer-pallbearer-s-chalk", "name": "Pallbearer's Chalk", "type": "Consumable", "tags": ["gravecraft", "tracking", "undead"], "effect": "Draw a ring up to a pace wide on a floor in reach. The first undead creature to cross it before dawn leaves a luminous heelprint pointing in its direction of travel for one hour.", "description": "A barefoot ghost leaves the print of its last good shoe."},
+                    {"id": "necromancer-mourner-s-marrow-spoon", "name": "Mourner's Marrow Spoon", "type": "Tool", "tags": ["gravecraft", "investigation", "necromancy"], "effect": "Once per scene, tap an exposed bone in reach. You hear the heartbeat its owner had in life for three beats, or silence if it was never alive. It cannot identify the owner.", "description": "The handle is worn thin where a thumb would check a pulse."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "splendor-final-words"},
+                    {"catalog": "scroll", "ref": "dread-siphon-essence"},
+                    {"catalog": "scroll", "ref": "midnight-midnight-spirit"},
+                    {"catalog": "adventurerItem", "ref": "Gravewarden's Bell"},
+                    {"catalog": "adventurerItem", "ref": "Reliquary of the Sightless Saint"},
+                    {"catalog": "scroll", "ref": "dread-chains-of-affliction"},
+                    {"id": "necromancer-grave-rent-penny", "name": "Grave Rent Penny", "type": "Consumable", "tags": ["gravecraft", "control", "undead"], "effect": "Place the penny on the brow of a motionless corpse in reach. Until dawn, the first attempt to animate that corpse consumes the penny and fails. Further attempts work normally.", "description": "The date is always tomorrow."},
+                    {"id": "necromancer-widowwax-wick", "name": "Widowwax Wick", "type": "Candle", "tags": ["gravecraft", "scouting", "undead"], "effect": "Once per short rest, light this wick and name one visible undead creature within Far range. For one minute the flame leans toward it, even behind ordinary walls. The flame dies if it leaves Far range.", "description": "Its wax falls upward like a tear being taken back."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "dread-spectral-mist"},
+                    {"catalog": "scroll", "ref": "dread-darkfire"},
+                    {"catalog": "adventurerItem", "ref": "Ghoulskin Gloves"},
+                    {"catalog": "adventurerConsumable", "ref": "Psychopomp's Shroud"},
+                    {"catalog": "ability", "ref": "dread-dread-touched"},
+                    {"catalog": "scroll", "ref": "dread-wall-of-hunger"},
+                    {"id": "necromancer-ossuary-knucklebones", "name": "Ossuary Knucklebones", "type": "Dice", "tags": ["gravecraft", "control", "stress"], "effect": "Once per short rest, mark 1 Stress and roll these bones into the space of one skeletal creature within Close range. Choose one held object. Its fingers come apart and drop that object before reforming immediately.", "description": "Somewhere in the set is a thumb that cheats."},
+                    {"id": "necromancer-epitaph-awl", "name": "Epitaph Awl", "type": "Tool", "tags": ["gravecraft", "communication", "investigation"], "effect": "Once per rest, spend 1 Hope to carve a question of up to seven words on a grave marker in reach. If the dead beneath knew the answer in life and wish to reply, up to seven words appear in lichen for one minute.", "description": "Spelling improves considerably after a century underground."}
+                ],
+                [
+                    {"catalog": "scroll", "ref": "dread-dark-army"},
+                    {"catalog": "scroll", "ref": "dread-eldritch-flesh"},
+                    {"catalog": "scroll", "ref": "codex-eternal-enervation"},
+                    {"catalog": "adventurerConsumable", "ref": "Necroprancer's Bell"},
+                    {"catalog": "scroll", "ref": "splendor-resurrection"},
+                    {"id": "necromancer-reliquary-of-the-second-burial", "name": "Reliquary of the Second Burial", "type": "Reliquary", "tags": ["gravecraft", "defense", "undead"], "effect": "Once per long rest, when an undead adversary within Close range is defeated, spend 2 Hope to close the lid on its departing shade. Until dawn it cannot reform, possess a body or return through its own features.", "description": "Two coffin nails turn inside the keyhole."},
+                    {"id": "necromancer-executor-s-rib-cage", "name": "Executor's Rib Cage", "type": "Cage", "tags": ["gravecraft", "rescue", "hope"], "effect": "Once per long rest, spend 2 Hope at the body of a creature that died this scene. Its willing shade can carry a single object weighing at most a pound to a visible creature within Far range, then departs. The shade cannot fight or speak.", "description": "The bars open outward. That was the condition of the bequest."}
+                ]
+            ]
+        },
+        {
+            "id": "duelist",
+            "name": "Duelist Crate",
+            "summary": "Measured steel, seconds and first blood",
+            "color": "#dda78a",
+            "pools": [
+                [
+                    {"catalog": "ability", "ref": "bone-deft-maneuvers"},
+                    {"catalog": "ability", "ref": "bone-i-see-it-coming"},
+                    {"catalog": "ability", "ref": "bone-untouchable"},
+                    {"catalog": "ability", "ref": "blade-not-good-enough"},
+                    {"catalog": "ability", "ref": "blade-whirlwind"},
+                    {"id": "duelist-second-s-white-glove", "name": "Second's White Glove", "type": "Glove", "tags": ["swordplay", "initiative", "social"], "effect": "Once per scene, toss this glove between two willing opponents within Close range. Each secretly names blade, guard or step. The glove reveals both choices together, giving neither opponent time to change their declaration.", "description": "There are two signatures on every cuff."},
+                    {"id": "duelist-button-of-first-blood", "name": "Button of First Blood", "type": "Brooch", "tags": ["swordplay", "training", "defense"], "effect": "Once per short rest, touch a willing sparring partner in reach. Until scene end, the first hit you would deal them becomes a red stain on their clothing and deals no damage. The mark washes out with water.", "description": "The oldest fencing school has never paid a laundry bill."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "blade-versatile-fighter"},
+                    {"catalog": "ability", "ref": "blade-deadly-focus"},
+                    {"catalog": "ability", "ref": "bone-redirect"},
+                    {"catalog": "ability", "ref": "bone-strategic-approach"},
+                    {"catalog": "ability", "ref": "blade-reckless"},
+                    {"catalog": "ability", "ref": "bone-brace"},
+                    {"id": "duelist-pacesetter-s-heel", "name": "Pacesetter's Heel", "type": "Boot fitting", "tags": ["swordplay", "mobility", "positioning"], "effect": "Once per scene, tap your heel opposite a willing opponent within Close range. Two glowing marks appear halfway between you, one sword-length apart, for a minute. While both stand on the marks neither can be pushed by spectators.", "description": "The brass clicks loudest at the tenth pace."},
+                    {"id": "duelist-bindmaster-s-rosin", "name": "Bindmaster's Rosin", "type": "Consumable", "tags": ["swordplay", "control", "disarm"], "effect": "Rub this rosin on a melee weapon. Before scene end, after your first successful melee attack against an armed foe, you may deal no damage and bind their weapon to yours instead. Neither weapon can strike until either wielder lets go.", "description": "Its maker would rather lose a blade than an argument."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "bone-rapid-riposte"},
+                    {"catalog": "ability", "ref": "bone-signature-move"},
+                    {"catalog": "ability", "ref": "blade-glancing-blow"},
+                    {"catalog": "ability", "ref": "bone-know-thy-enemy"},
+                    {"catalog": "ability", "ref": "bone-cruel-precision"},
+                    {"catalog": "ability", "ref": "blade-champions-edge"},
+                    {"id": "duelist-scabbard-of-the-honest-draw", "name": "Scabbard of the Honest Draw", "type": "Scabbard", "tags": ["swordplay", "risk", "hope"], "effect": "Once per short rest, challenge a foe within Close range and leave your blade sheathed. If they attack you before your next action, gain 1 Hope and immediately draw your blade. If you attack first, mark 1 Stress instead.", "description": "The mouth of the scabbard smiles at a patient hand."},
+                    {"id": "duelist-ribbon-of-the-narrow-measure", "name": "Ribbon of the Narrow Measure", "type": "Sash", "tags": ["swordplay", "mobility", "defense"], "effect": "Once per short rest, when a foe misses you in melee, mark 1 Stress. Circle to any open footing within their melee reach without crossing a barrier. Your next attack against them this scene gains advantage if you are now behind them.", "description": "The ribbon knots itself on the side your opponent forgot."}
+                ],
+                [
+                    {"catalog": "ability", "ref": "bone-breaking-blow"},
+                    {"catalog": "ability", "ref": "blade-onslaught"},
+                    {"catalog": "ability", "ref": "bone-swift-step"},
+                    {"catalog": "adventurerItem", "ref": "Gem of Precision"},
+                    {"catalog": "adventurerItem", "ref": "Iron Dagger Pendant"},
+                    {"id": "duelist-court-of-the-crossed-foils", "name": "Court of the Crossed Foils", "type": "Belt clasp", "tags": ["swordplay", "defense", "hope"], "effect": "Once per long rest, spend 2 Hope after you and a willing foe salute in melee. Until either leaves Close range of the other, or the scene ends, each reduces damage from outsiders by one severity step. Both remain free to break the duel.", "description": "A hundred tiny faces in the silver gallery turn their backs on interference."},
+                    {"id": "duelist-last-touch-of-saint-ivara", "name": "Last Touch of Saint Ivara", "type": "Guard", "tags": ["swordplay", "risk", "precision"], "effect": "Once per long rest, after your successful melee attack, offer the foe a chance to yield. If they refuse, reroll any of your damage dice once and keep the new results. If they yield, deal no damage and both participants clear 1 Stress.", "description": "The saint's bronze thumb still presses gently against the blade."}
+                ]
+            ]
+        }
+    ]
+};
+const crateCatalogs = {
+    ability: new Map(rewardAbilityCatalog.map(reward => [reward.id, { ...reward, rewardType: 'ability' }])),
+    scroll: new Map(arcaneSpells.map(reward => [reward.id, { ...reward, rewardType: 'spell' }])),
+    adventurerItem: new Map(adventurerItems.filter(reward => reward.c === 4).map(reward => [reward.name, reward])),
+    adventurerConsumable: new Map(adventurerItems.filter(reward => reward.c === 5).map(reward => [reward.name, reward])),
+};
+const themedCrates = new Map(themedCrateData.crates.map(crate => {
+    const pools = crate.pools.map((pool, index) => pool.map(reward => {
+        if (reward.catalog) {
+            const entry = crateCatalogs[reward.catalog].get(reward.ref);
+            if (!entry) throw new Error('Missing crate reward: ' + reward.ref);
+            return entry;
+        }
+        return { ...reward, tier: index + 1, c: reward.type === 'Consumable' ? 9 : 8,
+            homebrew: true, crateSource: crate.name };
+    }));
+    return [crate.id, { ...crate, pools }];
+}));
+const themedCrateItems = [...themedCrates.values()].flatMap(crate => crate.pools.flat())
+    .filter(reward => reward.crateSource);
+function drawThemedReward(crate, odds, won) {
+    const remaining = crate.pools.map(pool => pool.filter(reward => !won.includes(reward)));
+    const eligible = odds.map((chance, index) => remaining[index].length ? chance : 0);
+    const pool = remaining[weightedIndex(eligible)];
+    return pool[roll(pool.length) - 1];
+}
+function themedRewardCard(reward) {
+    if (!reward.crateSource) return spReward(reward);
+    const card = arcaneReward(reward);
+    card.querySelector('.muted').textContent = [
+        lootRanks[reward.tier - 1], reward.type, reward.crateSource
+    ].join(' • ');
+    const flavor = document.createElement('p');
+    flavor.className = 'muted';
+    flavor.textContent = reward.description;
+    card.append(flavor);
+    return card;
+}
+function renderThemedPools(crate) {
+    const root = $('pool');
+    root.replaceChildren();
+    crate.pools.forEach((pool, index) => {
+        const group = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = lootRanks[index] + ' — ' + pool.length + ' rewards';
+        const contents = document.createElement('ol');
+        for (const reward of pool) {
+            const row = document.createElement('li');
+            row.textContent = reward.name + (reward.rewardType === 'ability' ? ' (Ability Card)'
+                : reward.rewardType === 'spell' ? ' (Spell Scroll)' : '');
+            contents.append(row);
+        }
+        group.append(summary, contents);
+        root.append(group);
+    });
+    $('pooltitle').textContent = 'Browse ' + crate.name + ' rewards';
+}
+function buildThemedPicker() {
+    const heading = document.createElement('div');
+    heading.className = 'picker-label rarity-heading';
+    const title = document.createElement('h3');
+    title.textContent = 'Themed crates';
+    heading.append(title);
+    const group = document.createElement('div');
+    group.className = 'box-categories specialized-categories';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', title.textContent);
+    for (const crate of themedCrates.values()) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.id = crate.id + 'Type';
+        button.className = 'category-card';
+        button.style.setProperty('--category', crate.color);
+        button.innerHTML = '<span aria-hidden="true">⬡</span><span><strong></strong><small></small></span><span class="category-check" aria-hidden="true">✓</span>';
+        button.querySelector('strong').textContent = crate.name;
+        button.querySelector('small').textContent = crate.summary;
+        button.addEventListener('click', () => chooseType(crate.id));
+        group.append(button);
+    }
+    document.querySelector('.specialized-categories').after(heading, group);
+}
+
 let kind = "Weapon";
+const activeCrate = () => themedCrates.get(kind);
 const activePools = () => kind === "Adventurer" ? adventurerPools : kind === "Armor" ? armorPools : pools;
 const boxes = [
     ['Bronze', '#c58e60', 1, 1, [95, 5, 0, 0]],
@@ -899,9 +1254,11 @@ const bossRarities = bossBoxData.tiers.map((tier, index) => {
     return [tier.name, boxes[index][1], 1, bossBoxData.rewardCountOdds.length, []];
 });
 const adventurerQty = [[1, 2], [2, 3], [2, 4], [3, 5], [4, 6]], adventurerOdds = [[98, 2, 0, 0], [85, 14, 1, 0], [60, 34, 5.5, 0.5], [35, 45, 18, 2], [10, 30, 45, 15]], reusableOdds = [30, 40, 50, 65, 80], lootRanks = ['Common', 'Uncommon', 'Rare', 'Legendary'];
-const activeBox = (i) => kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
+const themedRarities = boxes.map(([name, color]) =>
+    [name, color, 1, themedCrateData.rewardCountOdds.length, themedCrateData.rarityOdds[name]]);
+const activeBox = (i) => activeCrate() ? themedRarities[i] : kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
 const tierLabel = w => w.c >= 4 ? lootRanks[w.tier - 1] : 'Tier ' + w.tier;
-const boxKind = () => kind === 'Adventurer' ? 'Adventurer’s' : kind;
+const boxLabel = () => activeCrate()?.name || (kind === 'Adventurer' ? 'Adventurer’s' : kind) + ' Box';
 const types = ['Physical primary', 'Magical primary', 'Secondary', 'Armor', 'Reusable item', 'Consumable'], colors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
 const $ = id => document.getElementById(id);
 let selected = 2, last = '', history = [];
@@ -931,15 +1288,19 @@ function choose(i) {
     selected = i;
     let [n, col, min, max, p] = activeBox(i);
     $('hero').style.setProperty('--accent', col);
-    $('boxname').textContent = n + ' ' + boxKind() + ' Box';
+    $('boxname').textContent = n + ' ' + boxLabel();
     $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + ' reward(s)';
     $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (isSpecialized() && specializedBoxes.get(kind).resourceGroups ? resourceOdds(i,specializedBoxes.get(kind)).map((v,j)=>specializedBoxes.get(kind).resourceGroups[j].label+': '+spPercent(v)).join(' / ') : isSpecialized() ? spCategoryOdds(i,specializedBoxes.get(kind)).map((v,j)=>spCategoryLabels[j]+': '+spPercent(v)).join(' / ') : kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
     if (kind === 'Boss') $('odds').textContent = '1–3 rewards · ' + bossSummary(bossBoxData.tiers[i]) + ' · Guaranteed boss exclusive';
+    if (activeCrate()) {
+        const odds = p.flatMap((chance, index) => chance ? [lootRanks[index] + ' ' + chance + '%'] : []);
+        $('odds').textContent = min + '–' + max + ' rewards · ' + odds.join(' / ');
+    }
     [...$('choices').children].forEach((b, j) => {
         b.classList.toggle('active', j === i);
         b.setAttribute('aria-pressed', j === i);
     });
-    $('open').textContent = 'OPEN ' + boxKind().toUpperCase() + ' BOX';
+    $('open').textContent = 'OPEN ' + boxLabel().toUpperCase();
     $('results').hidden = true;
 }
 boxes.forEach(([n, col], i) => {
@@ -973,9 +1334,14 @@ function renderRules() {
         root.append(equipment);;
         return;
     }
+    const crate = activeCrate();
     $('rules').parentElement.hidden = kind === 'Ability' || isSpecialized();
-    $('specializedRules').hidden = !isSpecialized();
+    $('specializedRules').hidden = !isSpecialized() && !crate;
     if(isSpecialized()){ $('abilityRules').hidden=true; $('arcaneRules').hidden=true; $('adventurerRules').hidden=true; $('mixTable').hidden=true; renderSpecializedRules(); return; }
+    if (crate) {
+        const count = themedCrateData.rewardCountOdds.map((chance, index) => (index + 1) + ' reward(s) ' + chance + '%').join(' · ');
+        $('specializedRules').textContent = count + '. Roll a rarity, then draw uniformly from its remaining rewards. Redistribute the odds if a rarity runs out. Learn cards and scrolls in their usual tabs and track original items at the table.';
+    }
     $('abilityRules').hidden = kind !== 'Ability';
     if(kind === 'Ability'){
         $('arcaneRules').hidden=true;
@@ -989,7 +1355,7 @@ function renderRules() {
     const header = $('rules').parentElement.querySelector('thead tr');
     [...header.children].forEach((th, i) => {
         if (i >= 2)
-            th.textContent = kind === 'Arcane' || kind === 'Adventurer' ? lootRanks[i - 2] : 'T' + (i - 1);
+            th.textContent = kind === 'Arcane' || kind === 'Adventurer' || crate ? lootRanks[i - 2] : 'T' + (i - 1);
     });
     if (kind === 'Arcane')
         header.children[0].textContent = 'Item rarity';
@@ -1035,12 +1401,13 @@ function url(w) {
 }
 $('open').onclick = () => {
     const [n, col, min, max, p] = activeBox(selected);
-    let count = kind === 'Boss'
-        ? weightedIndex(bossBoxData.rewardCountOdds) + 1
-        : min + roll(max - min + 1) - 1;
+    const crate = activeCrate();
+    const countOdds = crate ? themedCrateData.rewardCountOdds : kind === 'Boss' ? bossBoxData.rewardCountOdds : null;
+    let count = countOdds ? weightedIndex(countOdds) + 1 : min + roll(max - min + 1) - 1;
     const won = [];
     for (let i = 0; i < count; i++) {
         if (kind === 'Boss') { won.push(drawBossReward(bossBoxData.tiers[selected], won)); continue; }
+        if (crate) { won.push(drawThemedReward(crate, p, won)); continue; }
         if (isSpecialized()) { const reward=specializedDraw(selected,won);if(!reward)break;won.push(reward); continue; }
         if (kind === 'Ability') { won.push(abilityDraw(selected, won)); continue; }
         if (kind === 'Arcane') {
@@ -1056,6 +1423,7 @@ $('open').onclick = () => {
     $('rewards').replaceChildren();
     won.forEach(w => {
         if (kind === 'Boss') { $('rewards').append(bossRewardCard(w)); return; }
+        if (crate) { $('rewards').append(themedRewardCard(w)); return; }
         if (isSpecialized()) { $('rewards').append(spReward(w)); return; }
         if (kind === 'Ability') { $('rewards').append(abilityReward(w)); return; }
         if (kind === 'Arcane') {
@@ -1084,7 +1452,7 @@ $('open').onclick = () => {
         d.append(a);
         $('rewards').append(d);
     });
-    last = n + ' ' + boxKind() + ' Box: ' + won.map(w => kind === 'Boss' ? bossRewardText(w) : isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
+    last = n + ' ' + boxLabel() + ': ' + won.map(w => kind === 'Boss' ? bossRewardText(w) : crate || isSpecialized() ? spRewardText(w) : kind === 'Ability' ? w.name + ' (' + abilityRewardDescription(w) + ')' : kind === 'Arcane' ? arcaneName(w) + ' — ' + arcaneDescription(w) : w.name + ' (' + tierLabel(w) + (w.c >= 4 ? ', ' + types[w.c] : '') + ')').join(', ');
     history.unshift(new Date().toLocaleString() + ' — ' + last);
     history = history.slice(0, 100);
     save();
@@ -1113,6 +1481,7 @@ $('clear').onclick = () => {
 };
 function renderPools() {
     if (kind === 'Boss') { renderBossPools(); return; }
+    if (activeCrate()) { renderThemedPools(activeCrate()); return; }
     if(isSpecialized()){renderSpecializedPools();return;}
     if (kind === 'Ability') { renderAbilityPools(); return; }
     if (kind === 'Arcane') {
@@ -1131,7 +1500,7 @@ function renderPools() {
 }
 function chooseType(k) {
     kind = k;
-    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys()]) {
+    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys(), ...themedCrates.keys()]) {
         let b = $(v.toLowerCase() + 'Type');
         b.classList.toggle('active', v === k);
         b.setAttribute('aria-pressed', v === k);
@@ -1147,5 +1516,6 @@ $('adventurerType').onclick = () => chooseType('Adventurer');
 $('abilityType').onclick = () => chooseType('Ability');
 $('arcaneType').onclick = () => chooseType('Arcane');
 for(const name of specializedBoxes.keys()) $(name.toLowerCase()+'Type').onclick=()=>chooseType(name);
+buildThemedPicker();
 chooseType('Weapon');
 showHistory();

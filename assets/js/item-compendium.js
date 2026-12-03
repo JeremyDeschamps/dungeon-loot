@@ -9,7 +9,6 @@
         return e;
     };
     const ranks = ['Common', 'Uncommon', 'Rare', 'Legendary'], rarityColors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
-    // Shared source of truth: all custom rewards in the Arcane Box. Future custom pools can be appended here.
     // Special rewards are compendium-only and never enter randomized loot pools.
     const specialRewards = [
         {
@@ -26,8 +25,22 @@
             "description": "An elegantly crafted prosthetic hand made of polished silver, with finely articulated fingers and an almost mirror-like finish."
         }
     ];
-    const items = [...arcaneEquipment, ...arcaneConsumables,...zergitLoot,...specialRewards].filter(w => w.homebrew).sort((a, b) => a.c - b.c || a.tier - b.tier || a.name.localeCompare(b.name));
+    const items = [...arcaneEquipment, ...arcaneConsumables, ...zergitLoot, ...specialRewards, ...themedCrateItems]
+        .filter(w => w.homebrew).sort((a, b) => a.c - b.c || a.tier - b.tier || a.name.localeCompare(b.name));
     const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'");
+    const search = by('compendiumSearch');
+    search.placeholder = 'Name, effect, or tag…';
+    const tagsFor = item => [...(item.tags || []), ...(item.behaviourTags || []), ...(item.archetypeTags || [])];
+    function itemMeta(item) {
+        if (item.origin) return zergitMeta(item);
+        const type = item.type || (item.c === 8 ? 'Equipment' : 'Consumable');
+        return ranks[item.tier - 1] + ' • ' + type;
+    }
+    function itemSource(item) {
+        if (item.crateSource) return item.crateSource;
+        if (item.source === 'Special reward') return 'Special reward (manual award)';
+        return (item.origin || 'Arcane') + ' Box';
+    }
     function guidance(w) {
         if (w.guidance) return w.guidance;
         const e = w.effect;
@@ -55,8 +68,14 @@
     by('compendiumEquipment').textContent = items.filter(w => w.c === 8 || w.kind==='item' || w.kind==='weapon').length;
     by('compendiumConsumables').textContent = items.filter(w => w.c === 9 || w.kind==='consumable').length;
     function render() {
-        const q = norm(by('compendiumSearch').value.trim()), type = by('compendiumType').value, rarity = by('compendiumRarity').value;
-        const filtered = items.filter(w => (!type || (w.origin?(w.kind==='weapon'?'weapon':w.kind==='item'?'8':'9'):String(w.c)) === type) && (!rarity || String(w.tier) === rarity) && norm([w.name,w.effect,w.origin?zergitMeta(w):ranks[w.tier-1],w.origin?w.kind:w.c===8?'equipment':'consumable',guidance(w),w.description||'',w.source==='Special reward'?w.source:(w.origin||'Arcane Box')].join(' ')).includes(q));
+        const q = norm(search.value.trim()), type = by('compendiumType').value, rarity = by('compendiumRarity').value;
+        const filtered = items.filter(w => {
+            const filterType = w.origin ? ({ weapon: 'weapon', item: '8', consumable: '9' })[w.kind] : String(w.c);
+            if ((type && filterType !== type) || (rarity && String(w.tier) !== rarity)) return false;
+            const text = [w.name, w.effect, itemMeta(w), w.kind || (w.c === 8 ? 'equipment' : 'consumable'),
+                guidance(w), w.description, itemSource(w), ...tagsFor(w)].join(' ');
+            return norm(text).includes(q);
+        });
         by('compendiumCount').textContent = filtered.length + ' of ' + items.length + ' items';
         const list = by('compendiumList');
         list.replaceChildren();
@@ -67,19 +86,21 @@
         for (const w of filtered) {
             const card = make('article', undefined, 'compendium-item');
             card.style.setProperty('--item-rarity', rarityColors[w.tier - 1]);
-            card.append(make('h3', w.name), make('div', (w.origin?zergitMeta(w):ranks[w.tier - 1] + ' • ' + (w.c === 8 ? 'Equipment' : 'Consumable')) + ' • Homebrew', 'compendium-meta'), make('p', w.effect), make('small', 'Source: '+(w.source==='Special reward'?'Special reward (manual award)':(w.origin||'Arcane')+' Box'), 'muted'));
+            card.append(make('h3', w.name), make('div', itemMeta(w) + ' • Homebrew', 'compendium-meta'),
+                make('p', w.effect), make('small', 'Source: ' + itemSource(w), 'muted'));
             if (w.description) card.insertBefore(make('p',w.description,'muted'),card.children[2]);
+            if (w.tags?.length) card.append(make('p', 'Tags: ' + w.tags.join(', '), 'muted'));
             const apply = make('p', undefined, 'compendium-apply');
             apply.append(make('strong', 'Character update'), document.createTextNode(guidance(w)));
             card.append(apply);
             list.append(card);
         }
     }
-    by('compendiumSearch').addEventListener('input', render);
+    search.addEventListener('input', render);
     by('compendiumType').addEventListener('change', render);
     by('compendiumRarity').addEventListener('change', render);
     by('compendiumReset').onclick = () => {
-        by('compendiumSearch').value = '';
+        search.value = '';
         by('compendiumType').value = '';
         by('compendiumRarity').value = '';
         render();
