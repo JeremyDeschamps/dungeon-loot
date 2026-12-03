@@ -2133,6 +2133,1446 @@
           }
         ]
       ]
+    },
+    {
+      "id": "lamplighter",
+      "name": "Lamplighter Crate",
+      "summary": "Flame tending, lamp glass & borrowed light",
+      "color": "#ffc56d",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Alistair's Torch"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Fire Jar"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Warding Candle"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Glowmoss Mushroom"
+          },
+          {
+            "id": "lamplighter-wick-cricket",
+            "name": "Wick Cricket",
+            "type": "Tool",
+            "tags": [
+              "illumination",
+              "detection"
+            ],
+            "effect": "Once per scene, touch a cold wick. The cricket chirps once for each hour since it last burned, up to six.",
+            "description": "It winters in matchboxes."
+          },
+          {
+            "id": "lamplighter-shy-mantle",
+            "name": "Shy Mantle",
+            "type": "Lantern",
+            "tags": [
+              "illumination",
+              "stealth"
+            ],
+            "effect": "Once per scene, hood a lamp you carry. For one minute its light is visible only within Melee range.",
+            "description": "Moths queue around your boots."
+          },
+          {
+            "id": "lamplighter-smudge-ladder",
+            "name": "Smudge Ladder",
+            "type": "Consumable",
+            "tags": [
+              "illumination",
+              "tracking"
+            ],
+            "effect": "Rub this soot on one doorframe. Until the next rest, each creature crossing leaves one glowing tally on the frame.",
+            "description": "The fifth stroke always slants."
+          },
+          {
+            "id": "lamplighter-pilot-pea",
+            "name": "Pilot Pea",
+            "type": "Consumable",
+            "tags": [
+              "illumination",
+              "ignition"
+            ],
+            "effect": "Crack the pea against one damp ordinary torch or candle in reach. It lights immediately and resists rain for ten minutes.",
+            "description": "The pod rattles even when empty."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Mandragorian Torch"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Sunlight Orb"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Arcane Prism"
+          },
+          {
+            "id": "lamplighter-twinwick-snips",
+            "name": "Twinwick Snips",
+            "type": "Tool",
+            "tags": [
+              "illumination",
+              "support"
+            ],
+            "effect": "Once per short rest, cut a burning wick. Its severed tip lights one ally's fingertip within Close range for a scene. They can snuff it at will.",
+            "description": "Their shadow wears a brass cap."
+          },
+          {
+            "id": "lamplighter-shutter-alphabet",
+            "name": "Shutter Alphabet",
+            "type": "Lantern",
+            "tags": [
+              "illumination",
+              "communication"
+            ],
+            "effect": "Once per scene, aim at a willing creature you see within Far range. Flash up to twelve words only they can read, instantly.",
+            "description": "The lens blinks at punctuation."
+          },
+          {
+            "id": "lamplighter-amber-drip-tray",
+            "name": "Amber Drip Tray",
+            "type": "Tool",
+            "tags": [
+              "illumination",
+              "detection"
+            ],
+            "effect": "Once per short rest, hold the tray below a lit lamp. For one minute footprints in its light glow for three breaths after each step, including invisible feet.",
+            "description": "Wax pools in the shape of toes."
+          },
+          {
+            "id": "lamplighter-comfort-wick",
+            "name": "Comfort Wick",
+            "type": "Consumable",
+            "tags": [
+              "illumination",
+              "stress",
+              "support"
+            ],
+            "effect": "During a rest, burn the wick while a willing ally tells you what kept them awake. They clear 1 extra Stress when the wick burns out.",
+            "description": "The smoke curls under the blanket."
+          },
+          {
+            "id": "lamplighter-sunspout-spanner",
+            "name": "Sunspout Spanner",
+            "type": "Tool",
+            "tags": [
+              "illumination",
+              "utility"
+            ],
+            "effect": "Once per scene, touch two ordinary lamps within Melee range. Transfer all remaining fuel between them without spilling any, up to the receiving lamp's capacity.",
+            "description": "Its jaw is always oily."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Moonlight Orb"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Hopehold Flare"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-bolt-beacon"
+          },
+          {
+            "id": "lamplighter-spillglass-globe",
+            "name": "Spillglass Globe",
+            "type": "Lantern",
+            "tags": [
+              "illumination",
+              "defense"
+            ],
+            "effect": "Once per short rest, when a flame would deal damage to a creature within Close range, mark 1 Stress. The globe swallows the flame around that creature and reduces its damage severity by one step.",
+            "description": "An orange fish swims behind the glass afterward."
+          },
+          {
+            "id": "lamplighter-fusewalk-lantern",
+            "name": "Fusewalk Lantern",
+            "type": "Lantern",
+            "tags": [
+              "illumination",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope beside a lit lamp. Step out beside a second lit lamp you see within Close range, extinguishing both immediately.",
+            "description": "There is a brass door in every flame."
+          },
+          {
+            "id": "lamplighter-penny-dusk",
+            "name": "Penny Dusk",
+            "type": "Consumable",
+            "tags": [
+              "illumination",
+              "concealment"
+            ],
+            "effect": "Press this coin to a lamp. For one scene, light from that lamp conceals written words within Very Close range from everyone except the person holding the coin. The coin melts at scene end.",
+            "description": "The mint struck it at sundown."
+          },
+          {
+            "id": "lamplighter-flare-guarantor",
+            "name": "Flare Guarantor",
+            "type": "Brooch",
+            "tags": [
+              "illumination",
+              "rescue"
+            ],
+            "effect": "Once per short rest, pin this to a willing ally. If they mark HP before the scene ends, a stationary beacon above them shows their location to you through intervening walls for one minute.",
+            "description": "The sponsor charges by the lumen."
+          },
+          {
+            "id": "lamplighter-lens-of-lean-shadows",
+            "name": "Lens of Lean Shadows",
+            "type": "Lens",
+            "tags": [
+              "illumination",
+              "reconnaissance"
+            ],
+            "effect": "Once per short rest, shine a lamp through the lens at one closed door in reach. For three breaths, moving creatures within Very Close range on its far side cast silhouettes on your side.",
+            "description": "The shadows lean in to listen."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Blinding Orb"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-stunning-sunlight"
+          },
+          {
+            "id": "lamplighter-lampwright-s-aurora",
+            "name": "Lampwright's Aurora",
+            "type": "Lantern",
+            "tags": [
+              "illumination",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to hang this lamp. For one scene, up to four allies within Close range can each snuff one ribbon of light when marking Stress to mark 1 less Stress.",
+            "description": "Each ribbon smells of a different street at dawn."
+          },
+          {
+            "id": "lamplighter-last-lamp-on-the-landing",
+            "name": "Last Lamp on the Landing",
+            "type": "Lantern",
+            "tags": [
+              "illumination",
+              "rescue"
+            ],
+            "effect": "Once per long rest, light this lamp and leave it standing. For one scene, the first willing ally within Far range who would fall into a pit appears beside it instead. The lamp goes dark.",
+            "description": "There is a dent where somebody landed."
+          },
+          {
+            "id": "lamplighter-whiteout-hood",
+            "name": "Whiteout Hood",
+            "type": "Hood",
+            "tags": [
+              "illumination",
+              "defense"
+            ],
+            "effect": "Once per long rest, when a visible adversary targets you with a ranged attack, spend 1 Hope. Your hood flares and the attack automatically misses you. You shine visibly for the rest of the scene.",
+            "description": "Its care label forbids polishing indoors."
+          },
+          {
+            "id": "lamplighter-borrowed-noon",
+            "name": "Borrowed Noon",
+            "type": "Consumable",
+            "tags": [
+              "illumination",
+              "daylight"
+            ],
+            "effect": "Break this sun ampoule above a fixed point. For one scene, mundane and magical darkness within Close range of that point recede and creatures there count as standing in sunlight.",
+            "description": "The shadow of a clock hand sweeps across the floor."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "pit-orchestra",
+      "name": "Pit Orchestra Crate",
+      "summary": "Cues, ensemble timing & enchanted instruments",
+      "color": "#d8a6e8",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Piper Whistle"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Hollowbark Horn"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Lyrebird Lozenge"
+          },
+          {
+            "id": "pit-orchestra-rosin-mouse",
+            "name": "Rosin Mouse",
+            "type": "Tool",
+            "tags": [
+              "musicianship",
+              "repair"
+            ],
+            "effect": "Once per scene, stroke a broken ordinary instrument string with the mouse. It knots itself in tune for the rest of the scene.",
+            "description": "It nibbles the frayed ends."
+          },
+          {
+            "id": "pit-orchestra-footnote-pedal",
+            "name": "Footnote Pedal",
+            "type": "Pedal",
+            "tags": [
+              "musicianship",
+              "communication"
+            ],
+            "effect": "Once per scene, tap a rhythm of up to eight beats. For one minute, a willing ally touching the same floor within Close range feels the rhythm repeat in their soles.",
+            "description": "The pedal is stamped QUIET PLEASE."
+          },
+          {
+            "id": "pit-orchestra-page-turner-s-thumb",
+            "name": "Page-Turner's Thumb",
+            "type": "Ring",
+            "tags": [
+              "musicianship",
+              "utility"
+            ],
+            "effect": "Once per scene, point at an open book within Very Close range. For one minute, its pages turn in either direction each time you wink.",
+            "description": "The brass nail is chewed flat."
+          },
+          {
+            "id": "pit-orchestra-hollow-reed-rest",
+            "name": "Hollow Reed Rest",
+            "type": "Reed",
+            "tags": [
+              "musicianship",
+              "detection"
+            ],
+            "effect": "Once per scene, blow across this reed beside a wall. A second note answers if there is an open space immediately beyond the wall within Melee range.",
+            "description": "Masons hate the encore."
+          },
+          {
+            "id": "pit-orchestra-applause-mute",
+            "name": "Applause Mute",
+            "type": "Mute",
+            "tags": [
+              "musicianship",
+              "stealth"
+            ],
+            "effect": "Once per scene, cap an instrument in reach. For one minute only you hear its music, even if someone else plays it.",
+            "description": "The velvet is embroidered with one tiny ear."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Traveler's Bell"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ring of Silence"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gravewarden's Bell"
+          },
+          {
+            "id": "pit-orchestra-upbeat-baton",
+            "name": "Upbeat Baton",
+            "type": "Baton",
+            "tags": [
+              "musicianship",
+              "mobility"
+            ],
+            "effect": "Once per short rest, when a willing ally within Close range hears your count of four, they may immediately stand from prone without using their spotlight.",
+            "description": "It conducts the floorboards first."
+          },
+          {
+            "id": "pit-orchestra-split-lip-cornet",
+            "name": "Split-Lip Cornet",
+            "type": "Instrument",
+            "tags": [
+              "musicianship",
+              "decoy"
+            ],
+            "effect": "Once per scene, point at an unoccupied spot you see within Close range. One loud brass note sounds there instantly.",
+            "description": "Its bell points left when you aim right."
+          },
+          {
+            "id": "pit-orchestra-cadence-cork",
+            "name": "Cadence Cork",
+            "type": "Consumable",
+            "tags": [
+              "musicianship",
+              "support",
+              "stress"
+            ],
+            "effect": "When an ally within Very Close range marks Stress, pop the cork and match their breathing for one uninterrupted minute. They clear 1 Stress at the end.",
+            "description": "The stopper taps the bottle in slow time."
+          },
+          {
+            "id": "pit-orchestra-tuning-spoon",
+            "name": "Tuning Spoon",
+            "type": "Tool",
+            "tags": [
+              "musicianship",
+              "detection"
+            ],
+            "effect": "Once per scene, strike an unattended metal object. For one minute the spoon hums louder as you approach any broken-off piece of it within Close range.",
+            "description": "Its handle curls toward the missing note."
+          },
+          {
+            "id": "pit-orchestra-duet-pegs",
+            "name": "Duet Pegs",
+            "type": "Instrument",
+            "tags": [
+              "musicianship",
+              "communication"
+            ],
+            "effect": "Once per short rest, give one peg to a willing ally. For a scene, either holder can hum a pitch and the other hears it within Far range, through walls.",
+            "description": "Each peg is half a semitone lonely."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Cacophonous Concoction"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "grace-encore"
+          },
+          {
+            "id": "pit-orchestra-downbeat-drum",
+            "name": "Downbeat Drum",
+            "type": "Instrument",
+            "tags": [
+              "musicianship",
+              "control",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and strike the head while a moving adversary within Close range is on the ground. Its movement ends immediately at its current spot.",
+            "description": "The drumhead is a retired dance floor."
+          },
+          {
+            "id": "pit-orchestra-fermata-fork",
+            "name": "Fermata Fork",
+            "type": "Tool",
+            "tags": [
+              "musicianship",
+              "timing"
+            ],
+            "effect": "Once per short rest, strike the fork as a touched mundane sound-producing object starts ringing. It sustains exactly that sound at the same volume for one minute, even if removed from its source.",
+            "description": "The prongs refuse to take a breath."
+          },
+          {
+            "id": "pit-orchestra-emergency-bass-line",
+            "name": "Emergency Bass Line",
+            "type": "Instrument",
+            "tags": [
+              "musicianship",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope when an ally within Close range slips from a ledge. A vibrating string holds them at ledge height until the end of their next action.",
+            "description": "The thickest string has finger-shaped dents."
+          },
+          {
+            "id": "pit-orchestra-triangle-of-places",
+            "name": "Triangle of Places",
+            "type": "Instrument",
+            "tags": [
+              "musicianship",
+              "positioning"
+            ],
+            "effect": "Once per short rest, three willing creatures within Very Close range each touch a corner. Ring it to rotate all three immediately into the next creature's space clockwise.",
+            "description": "The invoice lists three standing tickets."
+          },
+          {
+            "id": "pit-orchestra-soundcheck-shell",
+            "name": "Soundcheck Shell",
+            "type": "Shell",
+            "tags": [
+              "musicianship",
+              "reconnaissance"
+            ],
+            "effect": "Once per short rest, place this shell against an opening in reach. For one minute, hear from the nearest space beyond it where a human voice could carry, up to Far range.",
+            "description": "Someone has scratched GOOD ACOUSTICS inside."
+          },
+          {
+            "id": "pit-orchestra-ovation-cuff",
+            "name": "Ovation Cuff",
+            "type": "Cuff",
+            "tags": [
+              "musicianship",
+              "teamwork",
+              "hope"
+            ],
+            "effect": "Once per short rest, after you Help an Ally and their roll succeeds with Hope, choose another ally who heard your accompaniment within Close range. They gain 1 Hope.",
+            "description": "Its little silver hands clap for the understudy."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Jar of Lost Voices"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Necroprancer's Bell"
+          },
+          {
+            "id": "pit-orchestra-intermission-gong",
+            "name": "Intermission Gong",
+            "type": "Instrument",
+            "tags": [
+              "musicianship",
+              "defense",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and ring the gong. Until your next action or anyone inside attacks, ranged attacks cannot cross a stationary circle of Very Close radius centered on the gong.",
+            "description": "A velvet curtain falls out of the note."
+          },
+          {
+            "id": "pit-orchestra-second-chair-s-bow",
+            "name": "Second Chair's Bow",
+            "type": "Bow",
+            "tags": [
+              "musicianship",
+              "support"
+            ],
+            "effect": "Once per long rest, when a willing ally within Close range would mark 2 or more HP, draw the bow across your arm. Transfer 1 of those HP to yourself and let that ally clear 1 Stress immediately.",
+            "description": "The wood carries scratches from both seats."
+          },
+          {
+            "id": "pit-orchestra-reprise-reel",
+            "name": "Reprise Reel",
+            "type": "Reel",
+            "tags": [
+              "musicianship",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to record the positions of up to three willing allies within Close range. Before the scene ends, rewind once to return each willing ally within Close range to their recorded space if empty.",
+            "description": "The tape spools backward to polite coughing."
+          },
+          {
+            "id": "pit-orchestra-final-rest-bar",
+            "name": "Final Rest Bar",
+            "type": "Consumable",
+            "tags": [
+              "musicianship",
+              "silence"
+            ],
+            "effect": "Snap this length of ivory. For one minute, sound cannot enter or leave a stationary Very Close radius around you. Sound within the area travels normally.",
+            "description": "The inscription is a full measure of blank paper."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "casino",
+      "name": "Casino Crate",
+      "summary": "Table stakes, crooked wagers & cashing out",
+      "color": "#ed9c96",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Loaded Dice"
+          },
+          {
+            "id": "casino-buy-in-button",
+            "name": "Buy-In Button",
+            "type": "Token",
+            "tags": [
+              "wagering",
+              "teamwork"
+            ],
+            "effect": "Once per scene, two willing allies in reach each whisper a number from one to six into the button. If they match, both hear a chime only they can hear; otherwise the button stays silent.",
+            "description": "The dealer calls this a conversation fee."
+          },
+          {
+            "id": "casino-sleeve-inspector",
+            "name": "Sleeve Inspector",
+            "type": "Cuff",
+            "tags": [
+              "wagering",
+              "detection"
+            ],
+            "effect": "Once per scene, deal one ordinary card to a willing creature in reach. Until it leaves their possession or the scene ends, your cuff tingles if they exchange it for another.",
+            "description": "It took early retirement from the security desk."
+          },
+          {
+            "id": "casino-railbird-glass",
+            "name": "Railbird Glass",
+            "type": "Lens",
+            "tags": [
+              "wagering",
+              "scouting"
+            ],
+            "effect": "Once per scene, watch a mundane die roll through the glass. You learn whether weight, magnets or magic biased that roll, even if the die is now covered.",
+            "description": "The lens has never blinked on a six."
+          },
+          {
+            "id": "casino-copper-ante",
+            "name": "Copper Ante",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "distraction"
+            ],
+            "effect": "Flick the chip onto an empty spot within Close range. It makes the sound of a purse spilling for ten seconds, then vanishes.",
+            "description": "Every coin sounds slightly more valuable than the last."
+          },
+          {
+            "id": "casino-house-felt",
+            "name": "House Felt",
+            "type": "Cloth",
+            "tags": [
+              "wagering",
+              "stealth"
+            ],
+            "effect": "Once per scene, lay the cloth on a surface in reach. For one minute, handheld objects landing on it make no noise and cannot bounce off.",
+            "description": "The pile always leans toward the dealer."
+          },
+          {
+            "id": "casino-marked-corner",
+            "name": "Marked Corner",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "tracking"
+            ],
+            "effect": "Tear the corner off this ticket and slip the rest into an unattended handheld object. For a scene the corner warms when pointed toward the object within Close range.",
+            "description": "A punched star casts a crooked shadow."
+          },
+          {
+            "id": "casino-change-cage",
+            "name": "Change Cage",
+            "type": "Purse",
+            "tags": [
+              "wagering",
+              "utility"
+            ],
+            "effect": "Once per scene, place ordinary coins inside and shut the latch. They emerge in smaller denominations of the same currency and total value if such denominations exist.",
+            "description": "A tiny clerk asks if you really need all those pennies."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Cheater's Coin"
+          },
+          {
+            "id": "casino-cold-table-rake",
+            "name": "Cold Table Rake",
+            "type": "Tool",
+            "tags": [
+              "wagering",
+              "retrieval"
+            ],
+            "effect": "Once per scene, point at one loose coin, die or token within Close range. It slides along an unobstructed surface to your hand immediately.",
+            "description": "The tines are filed to fit a rigged wheel."
+          },
+          {
+            "id": "casino-side-pot",
+            "name": "Side Pot",
+            "type": "Cup",
+            "tags": [
+              "wagering",
+              "hope",
+              "support"
+            ],
+            "effect": "Once per short rest, before an ally within Close range makes an action roll, spend 1 Hope and predict Hope or Fear. If the matching die is higher, the ally gains 1 Hope after the roll.",
+            "description": "The cup sweats while the dice settle."
+          },
+          {
+            "id": "casino-split-stake",
+            "name": "Split Stake",
+            "type": "Token",
+            "tags": [
+              "wagering",
+              "defense"
+            ],
+            "effect": "Once per short rest, before you and a willing ally in reach face the same hazard, name one of you. That creature gains +2 to their next reaction roll against the hazard this scene; the other takes −1 to theirs.",
+            "description": "The chip breaks into conspicuously unequal halves."
+          },
+          {
+            "id": "casino-burn-card",
+            "name": "Burn Card",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "concealment"
+            ],
+            "effect": "Tear this card after writing a sentence on it. For a minute, the sentence appears on the next blank playing card touched by the willing ally you name within Close range.",
+            "description": "The ashes smell of clean linen."
+          },
+          {
+            "id": "casino-tip-tray",
+            "name": "Tip Tray",
+            "type": "Tool",
+            "tags": [
+              "wagering",
+              "social"
+            ],
+            "effect": "Once per scene, set a coin on the tray and ask a willing creature in reach a yes-or-no question. They may silently choose either face of the coin to answer; only you see the result.",
+            "description": "The velvet hides more blushes than chips."
+          },
+          {
+            "id": "casino-blind-bid-bell",
+            "name": "Blind Bid Bell",
+            "type": "Bell",
+            "tags": [
+              "wagering",
+              "negotiation"
+            ],
+            "effect": "Once per scene, up to six willing bidders in Close range whisper an offer into their palms. Ring to announce the highest amount and bidder immediately without revealing the other offers.",
+            "description": "It rings twice for a tie and names both."
+          },
+          {
+            "id": "casino-comp-slip",
+            "name": "Comp Slip",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "recovery"
+            ],
+            "effect": "During a rest, redeem the slip by handing an ally a ration you own. If they eat it and you forgo eating that ration, they clear 1 additional Stress.",
+            "description": "Complimentary meals are billed to the nearest friend."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Eclipse Coin"
+          },
+          {
+            "id": "casino-all-in-plaque",
+            "name": "All-In Plaque",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "risk"
+            ],
+            "effect": "Break this plaque before rolling damage on your successful attack. Roll a d6. On 1–2 halve the total damage, rounding up; on 3–6 add 2d8 damage. Resolve only this attack.",
+            "description": "The cheque is signed in pencil."
+          },
+          {
+            "id": "casino-bust-insurance",
+            "name": "Bust Insurance",
+            "type": "Brooch",
+            "tags": [
+              "wagering",
+              "stress",
+              "defense"
+            ],
+            "effect": "Once per short rest, before your action roll, mark 1 Stress to insure it. If the roll fails, reduce the first damage severity you suffer as its immediate consequence by one step.",
+            "description": "The claims agent lives in the clasp."
+          },
+          {
+            "id": "casino-double-zero-marble",
+            "name": "Double-Zero Marble",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "mobility"
+            ],
+            "effect": "Drop the marble and pick two empty spaces on the same floor within Close range. Roll a d6. On an odd result you instantly occupy the first; on even, the second.",
+            "description": "Both pockets are painted green."
+          },
+          {
+            "id": "casino-cut-card-gate",
+            "name": "Cut Card Gate",
+            "type": "Card",
+            "tags": [
+              "wagering",
+              "control"
+            ],
+            "effect": "Once per short rest, slide the card beneath a closed ordinary door you touch. For a minute the door opens only after someone on either side names a suit. Post the winning suit on one side of your choice.",
+            "description": "House odds favor reading the sign."
+          },
+          {
+            "id": "casino-payout-handle",
+            "name": "Payout Handle",
+            "type": "Tool",
+            "tags": [
+              "wagering",
+              "hope",
+              "stress"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and pull the lever. Roll a d6. On 1–2 mark 1 Stress; on 3–5 clear 1 Stress; on 6 you and an ally within Close range each clear 1 Stress.",
+            "description": "The cherries have bags under their eyes."
+          },
+          {
+            "id": "casino-dealer-s-cutaway",
+            "name": "Dealer's Cutaway",
+            "type": "Sleeve",
+            "tags": [
+              "wagering",
+              "retrieval"
+            ],
+            "effect": "Once per short rest, tuck a handheld item into this sleeve and spend 1 Hope. Until scene end it occupies no space and can be drawn only by you. It drops at your feet when time expires.",
+            "description": "The lining is green on both sides."
+          },
+          {
+            "id": "casino-stakeout-visor",
+            "name": "Stakeout Visor",
+            "type": "Visor",
+            "tags": [
+              "wagering",
+              "detection"
+            ],
+            "effect": "Once per short rest, observe a game of chance for one minute. Ask the GM which visible participant most recently tampered with its equipment, or learn that none did.",
+            "description": "The brim is permanently stained with coffee."
+          }
+        ],
+        [
+          {
+            "id": "casino-cashier-s-last-window",
+            "name": "Cashier's Last Window",
+            "type": "Token",
+            "tags": [
+              "wagering",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and give this chip to a willing ally in reach. Before scene end they may cash it in to appear beside you from Far range or nearer, provided there is an empty space.",
+            "description": "The teller draws the blind behind them."
+          },
+          {
+            "id": "casino-veto-chip",
+            "name": "Veto Chip",
+            "type": "Token",
+            "tags": [
+              "wagering",
+              "control",
+              "stress"
+            ],
+            "effect": "Once per long rest, when a visible adversary rolls damage against you, mark 2 Stress to remove its single highest damage die before totaling. Leave all flat modifiers in place.",
+            "description": "The house reserves the right to refuse service."
+          },
+          {
+            "id": "casino-royal-flush-valve",
+            "name": "Royal Flush Valve",
+            "type": "Tool",
+            "tags": [
+              "wagering",
+              "escape"
+            ],
+            "effect": "Once per long rest, turn the handle on a mundane table you touch. For one minute, its underside opens into an empty booth for up to four willing creatures. When time expires they emerge beside the table.",
+            "description": "The booth serves tap water and no questions."
+          },
+          {
+            "id": "casino-debt-collector-s-marker",
+            "name": "Debt Collector's Marker",
+            "type": "Token",
+            "tags": [
+              "wagering",
+              "damage",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope after an adversary within Close range marks HP from your attack. Before scene end, the next ally who hits that adversary may cash the marker for an extra 1d8 damage on that hit.",
+            "description": "The chalk writes PAID across the target's shadow."
+          },
+          {
+            "id": "casino-jackpot-apron",
+            "name": "Jackpot Apron",
+            "type": "Apron",
+            "tags": [
+              "wagering",
+              "support"
+            ],
+            "effect": "Once per long rest, when you roll a critical success, shake the apron. Up to three allies within Close range may each immediately move to an empty spot within Very Close range of themselves.",
+            "description": "The pockets empty with the noise of a small riot."
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Gambler's Fallacy"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "quarry",
+      "name": "Quarry Crate",
+      "summary": "Stone cutting, haulage & controlled cave-ins",
+      "color": "#d6b083",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Grapnel"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Collapsible Pole"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Suspended Rod"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Morphing Clay"
+          },
+          {
+            "id": "quarry-seam-whisker",
+            "name": "Seam Whisker",
+            "type": "Gauge",
+            "tags": [
+              "stonework",
+              "detection"
+            ],
+            "effect": "Once per scene, run the wire across a stone block in reach. It bends toward the nearest natural crack in that block within Very Close range, or stays straight.",
+            "description": "It came from a granite catfish."
+          },
+          {
+            "id": "quarry-dust-biscuit",
+            "name": "Dust Biscuit",
+            "type": "Consumable",
+            "tags": [
+              "stonework",
+              "protection"
+            ],
+            "effect": "Bite the biscuit. For ten minutes you can breathe airborne rock dust without coughing or choking. You still need air.",
+            "description": "It tastes better after the first collapse."
+          },
+          {
+            "id": "quarry-wedge-choir",
+            "name": "Wedge Choir",
+            "type": "Tool",
+            "tags": [
+              "stonework",
+              "communication"
+            ],
+            "effect": "Once per scene, seat two wedges in the same rock face within Close range. For a minute, taps on one sound from the other at the same volume.",
+            "description": "Apprentices learn to knock before cutting."
+          },
+          {
+            "id": "quarry-load-line-ink",
+            "name": "Load Line Ink",
+            "type": "Consumable",
+            "tags": [
+              "stonework",
+              "safety"
+            ],
+            "effect": "Trace a line across a touched stone support. Until your next rest it glows red whenever its current load is enough to crack it.",
+            "description": "The label says to read before standing underneath."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Stonemason's Fortune"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Titan's Girdle"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Greatstone"
+          },
+          {
+            "id": "quarry-chip-catcher",
+            "name": "Chip Catcher",
+            "type": "Apron",
+            "tags": [
+              "stonework",
+              "defense"
+            ],
+            "effect": "Once per short rest, when flying stone fragments would hit you, turn out the apron to gain +2 on your reaction roll against that hazard.",
+            "description": "The pockets sort gravel by insult."
+          },
+          {
+            "id": "quarry-gravity-skip",
+            "name": "Gravity Skip",
+            "type": "Cart",
+            "tags": [
+              "stonework",
+              "transport"
+            ],
+            "effect": "Once per short rest, load a stone up to human size into this handcart. For one scene one person can pull it across level ground as easily as an empty cart.",
+            "description": "It squeaks only on payday."
+          },
+          {
+            "id": "quarry-chisel-of-quiet-hours",
+            "name": "Chisel of Quiet Hours",
+            "type": "Tool",
+            "tags": [
+              "stonework",
+              "stealth"
+            ],
+            "effect": "Once per scene, tap the chisel against ordinary stone. For one minute your stonecutting within Melee range is silent, though its marks and dust remain visible.",
+            "description": "The night shift gave it a medal."
+          },
+          {
+            "id": "quarry-shale-shingles",
+            "name": "Shale Shingles",
+            "type": "Consumable",
+            "tags": [
+              "stonework",
+              "shelter"
+            ],
+            "effect": "Unwrap the stack against a wall. It fans into a sloped roof over two adjacent creatures for a scene, shielding them from falling gravel and rain.",
+            "description": "Every tile bears a tiny union seal."
+          },
+          {
+            "id": "quarry-borehole-eye",
+            "name": "Borehole Eye",
+            "type": "Lens",
+            "tags": [
+              "stonework",
+              "scouting"
+            ],
+            "effect": "Once per scene, place the lens against a crack in stone. For one minute you see from any connected opening within Very Close range large enough for a grain of sand.",
+            "description": "The view smells of wet slate."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Acidpaste"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-shape-material"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "arcana-earthquake"
+          },
+          {
+            "id": "quarry-face-jack",
+            "name": "Face Jack",
+            "type": "Tool",
+            "tags": [
+              "stonework",
+              "control",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope to jack up a contiguous patch of ordinary stone within Melee range. Raise an area big enough for two standing creatures by one body height for the scene.",
+            "description": "The handle winds itself back at quitting time."
+          },
+          {
+            "id": "quarry-scree-skates",
+            "name": "Scree Skates",
+            "type": "Boots",
+            "tags": [
+              "stonework",
+              "mobility"
+            ],
+            "effect": "Once per short rest, on a rocky downhill slope, slide to a visible lower point within Far range without falling or rolling for unstable footing. Stop at the first obstruction.",
+            "description": "Their brakes are two deeply pessimistic teeth."
+          },
+          {
+            "id": "quarry-benchman-s-braces",
+            "name": "Benchman's Braces",
+            "type": "Braces",
+            "tags": [
+              "stonework",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress when a stone ceiling starts collapsing within Close range. Hold a person-sized opening clear for one minute while you remain stationary beneath it.",
+            "description": "They fasten with keystones instead of buckles."
+          },
+          {
+            "id": "quarry-fault-dividend",
+            "name": "Fault Dividend",
+            "type": "Consumable",
+            "tags": [
+              "stonework",
+              "control"
+            ],
+            "effect": "Press this wafer into exposed ordinary rock in reach. Once before scene end, snap your fingers to split off one marked slab up to door size. It falls according to gravity.",
+            "description": "The quarry pays by the fracture."
+          },
+          {
+            "id": "quarry-ballast-dolly",
+            "name": "Ballast Dolly",
+            "type": "Tool",
+            "tags": [
+              "stonework",
+              "positioning"
+            ],
+            "effect": "Once per short rest, touch a loose boulder up to wagon size. For a minute, it rolls at walking speed along a level route you trace within Close range, stopping against any creature or obstruction.",
+            "description": "The tiny iron wheels appear only underneath."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Molepaw Mittens"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gem of Might"
+          },
+          {
+            "id": "quarry-keystone-dividend",
+            "name": "Keystone Dividend",
+            "type": "Keystone",
+            "tags": [
+              "stonework",
+              "defense",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and fit the wedge into rocky ground. A stone arch rises over a Very Close area for one scene. Creatures underneath reduce overhead impact damage by one severity step.",
+            "description": "The arch resembles two enormous clasped hands."
+          },
+          {
+            "id": "quarry-mountain-s-spare-rib",
+            "name": "Mountain's Spare Rib",
+            "type": "Consumable",
+            "tags": [
+              "stonework",
+              "rescue"
+            ],
+            "effect": "Break this stone strut inside a failing tunnel. For ten minutes the natural tunnel within Close range remains open and holds back loose debris. When it expires, normal gravity resumes.",
+            "description": "It creaks a little louder every minute."
+          },
+          {
+            "id": "quarry-offcut-stair",
+            "name": "Offcut Stair",
+            "type": "Tool",
+            "tags": [
+              "stonework",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and tap a bare cliff. For one scene a stair cuts itself along the surface to a point you see within Far range. The chips fold back into place afterward.",
+            "description": "The top step has a lunch pail carved into it."
+          },
+          {
+            "id": "quarry-granite-overtime-bell",
+            "name": "Granite Overtime Bell",
+            "type": "Bell",
+            "tags": [
+              "stonework",
+              "terrain"
+            ],
+            "effect": "Once per long rest, ring against a natural stone wall. A person-wide tunnel opens straight through up to Close distance for one minute. When it closes, occupants slide safely to the nearer end.",
+            "description": "The echo clocks out one breath late."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "clockmaker",
+      "name": "Clockmaker Crate",
+      "summary": "Escapements, winding keys & stolen seconds",
+      "color": "#97cad9",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Windup Toy"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ball Bearings"
+          },
+          {
+            "id": "clockmaker-lunchbreak-watch",
+            "name": "Lunchbreak Watch",
+            "type": "Watch",
+            "tags": [
+              "horology",
+              "perception"
+            ],
+            "effect": "Once per scene, set a silent alarm for any interval up to one hour. At the chosen moment only you feel a tap, even if asleep.",
+            "description": "The dial has a sandwich where twelve belongs."
+          },
+          {
+            "id": "clockmaker-backlash-gauge",
+            "name": "Backlash Gauge",
+            "type": "Gauge",
+            "tags": [
+              "horology",
+              "detection"
+            ],
+            "effect": "Once per scene, touch a mundane moving mechanism. The pointer shows which visible moving part will come to rest first if power is cut now.",
+            "description": "Its needle is habitually ahead of itself."
+          },
+          {
+            "id": "clockmaker-secondhand-oil",
+            "name": "Secondhand Oil",
+            "type": "Consumable",
+            "tags": [
+              "horology",
+              "repair"
+            ],
+            "effect": "Oil a jammed mundane gear in reach. For one minute it can rotate freely despite rust or grit. Missing parts still need replacement.",
+            "description": "Every drop falls one tick late."
+          },
+          {
+            "id": "clockmaker-mainspring-pin",
+            "name": "Mainspring Pin",
+            "type": "Tool",
+            "tags": [
+              "horology",
+              "utility"
+            ],
+            "effect": "Once per scene, insert the pin into a hand-sized mechanism and turn it once. The pin supplies ten more turns in the same direction over one minute.",
+            "description": "The little handle develops a blister."
+          },
+          {
+            "id": "clockmaker-borrowed-tick",
+            "name": "Borrowed Tick",
+            "type": "Token",
+            "tags": [
+              "horology",
+              "stealth"
+            ],
+            "effect": "Once per scene, touch the token to a ticking mechanism. For one minute its ticking comes from the token instead, regardless of where you carry it.",
+            "description": "Pocket it and your trousers sound expensive."
+          },
+          {
+            "id": "clockmaker-pendulum-bobbin",
+            "name": "Pendulum Bobbin",
+            "type": "Tool",
+            "tags": [
+              "horology",
+              "precision"
+            ],
+            "effect": "Once per scene, release the bobbin on its thread. For one minute, it hangs straight toward local gravity despite wind or sideways acceleration.",
+            "description": "Its weight is stamped DOWN."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Enchanter's Loupe"
+          },
+          {
+            "id": "clockmaker-minute-minder",
+            "name": "Minute Minder",
+            "type": "Watch",
+            "tags": [
+              "horology",
+              "support"
+            ],
+            "effect": "Once per short rest, touch a willing ally and name an action they intend to take within a minute. Their wrist chimes immediately before the minute ends or when they start that action, whichever comes first.",
+            "description": "The second hand points accusingly."
+          },
+          {
+            "id": "clockmaker-counterweight-cuff",
+            "name": "Counterweight Cuff",
+            "type": "Cuff",
+            "tags": [
+              "horology",
+              "mobility"
+            ],
+            "effect": "Once per short rest, attach the cuff to a fixed point above you within reach. It winches you and your worn gear straight up one body length immediately.",
+            "description": "A brass acorn drops the same distance."
+          },
+          {
+            "id": "clockmaker-ratchet-stop",
+            "name": "Ratchet Stop",
+            "type": "Tool",
+            "tags": [
+              "horology",
+              "control"
+            ],
+            "effect": "Once per scene, fit the stop to one exposed wheel no taller than you. For one minute it can turn only in the direction you choose. Removing the stop ends the effect.",
+            "description": "The teeth chatter when asked to reverse."
+          },
+          {
+            "id": "clockmaker-spare-hand-kit",
+            "name": "Spare Hand Kit",
+            "type": "Tool",
+            "tags": [
+              "horology",
+              "utility"
+            ],
+            "effect": "Once per short rest, wind a detached clock hand and place it on a surface. For one minute it holds one small stationary part firmly in place, freeing your hands.",
+            "description": "It points to whatever you last dropped."
+          },
+          {
+            "id": "clockmaker-minute-glass-gum",
+            "name": "Minute Glass Gum",
+            "type": "Consumable",
+            "tags": [
+              "horology",
+              "timing"
+            ],
+            "effect": "Press this gum across an ordinary latch you touch and set a delay of up to ten minutes. It holds the latch shut until the time elapses or someone spends an action scraping it off.",
+            "description": "The bubbles are numbered backward."
+          },
+          {
+            "id": "clockmaker-pocket-escapement",
+            "name": "Pocket Escapement",
+            "type": "Brooch",
+            "tags": [
+              "horology",
+              "defense",
+              "stress"
+            ],
+            "effect": "Once per short rest, when moving machinery would pin you, mark 1 Stress. Its nearest moving part pauses for one breath, allowing you to step to an empty spot in Melee range.",
+            "description": "The pin has slipped every safety inspection."
+          },
+          {
+            "id": "clockmaker-shift-dial",
+            "name": "Shift Dial",
+            "type": "Watch",
+            "tags": [
+              "horology",
+              "communication"
+            ],
+            "effect": "Once per short rest, mark two willing creatures' wrists in reach. For a scene either can set one silent countdown of up to a minute on both wrists at once.",
+            "description": "Their pulse ticks in unison while it runs."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "codex-time-lock"
+          },
+          {
+            "id": "clockmaker-late-fee-key",
+            "name": "Late Fee Key",
+            "type": "Key",
+            "tags": [
+              "horology",
+              "timing",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and wind a visible ordinary countdown mechanism in reach. Delay its release by one minute. The floor clock and living creatures are unaffected.",
+            "description": "The teeth spell out a surcharge."
+          },
+          {
+            "id": "clockmaker-pinion-harness",
+            "name": "Pinion Harness",
+            "type": "Harness",
+            "tags": [
+              "horology",
+              "mobility"
+            ],
+            "effect": "Once per short rest, when an exposed wheel within Very Close range turns, hook its motion. Move immediately up to Close range along a clear straight line as the harness unwinds.",
+            "description": "It sounds like a bicycle coasting downhill."
+          },
+          {
+            "id": "clockmaker-pendulum-exchange",
+            "name": "Pendulum Exchange",
+            "type": "Tool",
+            "tags": [
+              "horology",
+              "positioning"
+            ],
+            "effect": "Once per short rest, swing the bob between two unattended handheld objects within Very Close range. They immediately exchange positions, retaining their original orientations.",
+            "description": "It weighs precisely one swap."
+          },
+          {
+            "id": "clockmaker-hourglass-splint",
+            "name": "Hourglass Splint",
+            "type": "Brace",
+            "tags": [
+              "horology",
+              "support",
+              "stress"
+            ],
+            "effect": "Once per short rest, before a willing ally in reach marks Stress, store 1 of that Stress in the glass. At scene end you or that ally must mark it; choose when the last grain falls.",
+            "description": "Both bulbs are labeled LATER."
+          },
+          {
+            "id": "clockmaker-deadbeat-escapement",
+            "name": "Deadbeat Escapement",
+            "type": "Tool",
+            "tags": [
+              "horology",
+              "control"
+            ],
+            "effect": "Once per short rest, touch an active mundane machine up to wagon size. For one minute it advances only while you audibly count seconds within Close range. Stops between counts do not reset it.",
+            "description": "It recognizes a surprising range of accents."
+          },
+          {
+            "id": "clockmaker-wound-up-exit",
+            "name": "Wound-Up Exit",
+            "type": "Boots",
+            "tags": [
+              "horology",
+              "escape"
+            ],
+            "effect": "Once per short rest, while standing still, wind the heel. Before scene end, when a nearby door begins closing, move up to Very Close range immediately toward either side of that door.",
+            "description": "The heel ticks faster near closing time."
+          },
+          {
+            "id": "clockmaker-alarm-reserve",
+            "name": "Alarm Reserve",
+            "type": "Clock",
+            "tags": [
+              "horology",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and balance the clock on a willing creature in reach. Until your next rest it wakes them instantly the first time an adversary enters Melee range while they sleep.",
+            "description": "It rings inside the sleeper's dream."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Timekeeper's Pendant"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Temporal Sanctuary"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-timejammer"
+          },
+          {
+            "id": "clockmaker-missing-tooth-calendar",
+            "name": "Missing Tooth Calendar",
+            "type": "Calendar",
+            "tags": [
+              "horology",
+              "defense",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope when a timed environmental hazard triggers within Close range. Skip this occurrence. The hazard resumes its ordinary schedule afterward. Floor collapse is exempt.",
+            "description": "The brass date wheel has one intentional defect."
+          },
+          {
+            "id": "clockmaker-grandfather-s-service-hatch",
+            "name": "Grandfather's Service Hatch",
+            "type": "Clock",
+            "tags": [
+              "horology",
+              "repair"
+            ],
+            "effect": "Once per long rest, press the hatch to a broken mundane machine up to wagon size. Its parts return to their physical condition one hour ago. Fuel, contents and spent charges are unaffected.",
+            "description": "A tiny pendulum sweeps up the filings."
+          },
+          {
+            "id": "clockmaker-hand-me-down-hour",
+            "name": "Hand-Me-Down Hour",
+            "type": "Watch",
+            "tags": [
+              "horology",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and press the watch against one expended once-per-short-rest item carried by a willing ally in reach. That item regains one use immediately.",
+            "description": "The face has two signatures and no maker's mark."
+          }
+        ]
+      ]
     }
   ]
 }
