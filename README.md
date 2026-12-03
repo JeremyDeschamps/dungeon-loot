@@ -12,40 +12,6 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 - **DM Discovery Terminal** suggests rewards across 92 abilities and 138 spells using behavior tags and the selected crawler’s learned rewards and slot capacity.
 - **Player and DM views** share the loot, crawler, companion, and spell tools. DM view exposes odds, loot pools, and encounter and reward controls. Browser storage keeps progress on the current device, and JSON backup/import transfers crawler data.
 
-## Themed crates
-
-| Crate | What fits the pool |
-| --- | --- |
-| Arena Stunt Crate | Showpiece moves, arena props, footwork, and crowd work |
-| Cartographer Crate | Survey equipment, reconnaissance, and new routes |
-| Mess Hall Crate | Dungeon food, shared meals, and enchanted cookware |
-| Mirror Magic Crate | Reflections, doubles, and false appearances |
-| Weather Witch Crate | Wind, fog, thunder, and frost |
-| Greenhouse Keeper Crate | Seeds, grafts, and emergency horticulture |
-| Vault Burglar Crate | Locks, entry tools, and quiet getaways |
-| Undertaker Crate | Funeral rites, burial gear, and restless dead |
-| Beast Handler Crate | Calls, harnesses, and creature care |
-| Dungeon Courier Crate | Parcel seals, dispatch riders, and express delivery |
-| Lamplighter Crate | Flame tending, lamp glass & borrowed light |
-| Pit Orchestra Crate | Cues, ensemble timing & enchanted instruments |
-| Casino Crate | Table stakes, crooked wagers & cashing out |
-| Quarry Crate | Stone cutting, haulage & controlled cave-ins |
-| Clockmaker Crate | Escapements, winding keys & stolen seconds |
-
-Each crate has 30 possible rewards across Common (8), Uncommon (8), Rare (8), and Legendary (6). Pools combine original items with thematic rewards already in the terminal, including Ability Cards and Spell Scrolls. A reward can appear in multiple crates. Its effect and learning rules stay the same.
-
-Roll d100 for quantity. **01–80** gives one reward, **81–95** gives two, and **96–100** gives three. For each reward, roll item rarity and pick uniformly from the remaining rewards in that pool. Reroll a rarity if its pool runs out. DM mode lists the odds and all 30 possibilities for each crate. Homebrew items are searchable in the Item Compendium by name, source crate, and tags such as `showmanship`, `routing`, `cookware`, `reflections`, and `forecasting`.
-
-| Crate rarity | Common | Uncommon | Rare | Legendary |
-| --- | ---: | ---: | ---: | ---: |
-| Bronze | 85% | 15% | 0% | 0% |
-| Silver | 60% | 35% | 5% | 0% |
-| Gold | 20% | 55% | 23% | 2% |
-| Platinum | 0% | 25% | 60% | 15% |
-| Legendary | 0% | 0% | 40% | 60% |
-
-Track original item effects and limits at the table. Copies of the same reusable item share its usage limit for each crawler. Each consumable is expended on use.
-
 ## Boss Box loot tables
 
 Roll a d100 for the reward count. **01–80** gives one main reward, **81–95** gives one main and one bonus, and **96–100** gives one main, one bonus and another main.
@@ -121,7 +87,6 @@ The [data/](data/) directory contains readable JSON snapshots of the game data u
 | [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
-| [themed-crates.json](data/themed-crates.json) | Fifteen 30-entry themed pools, 202 original items, existing reward references, and draw odds |
 | [special-rewards.json](data/special-rewards.json) | Compendium-only, manually awarded homebrew equipment (not eligible for randomized boxes) |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities, probability distributions and the Boss Box catalog |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
@@ -521,21 +486,6 @@ Script tags load in dependency order and stylesheet links follow the CSS cascade
 2. Publish changes to the private preview and iterate there with the GM.
 3. Verify the approved feature and update the relevant source files, data snapshots, and README.
 4. Commit to GitHub’s `main` branch after explicit GM approval. GitHub Pages serves the stable release.
-
-## Daily crate proposals
-
-[Daily crates](.github/workflows/daily-crates.yml) runs at 14:17 UTC each day
-(9:17 a.m. in Toronto in standard time and 10:17 a.m. in daylight time). It uses
-[the crate design prompt](.github/crates/prompt.md) to create five playable crates
-and add their items to the Item Compendium. A run that passes validation opens a
-draft pull request for review.
-
-To activate it, merge the workflow into the default branch, add a GitHub Actions
-repository secret named `OPENAI_API_KEY`, and enable **Allow GitHub Actions to
-create and approve pull requests** under **Settings → Actions → General**. The
-workflow uses your OpenAI API account and incurs API usage. Use **Actions →
-Daily crates → Run workflow** for the first run. You can pause it from the
-workflow's menu.
 
 ## References
 
