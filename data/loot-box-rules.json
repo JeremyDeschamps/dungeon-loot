@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "gameVersion": "3.8",
+  "themedCrates": "themed-crates.json",
   "notes": [
     "All weights are percentages per reward.",
     "No character level or dungeon floor scaling.",
