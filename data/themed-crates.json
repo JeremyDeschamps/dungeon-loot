@@ -1216,6 +1216,1194 @@
           }
         ]
       ]
+    },
+    {
+      "id": "thief",
+      "name": "Thief Crate",
+      "summary": "Burglars, cutpurses and the guild's share",
+      "color": "#ad9bc6",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Thief's Compass"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Grapnel"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Caltrops"
+          },
+          {
+            "catalog": "ability",
+            "ref": "midnight-pick-and-pull"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-uncanny-disguise"
+          },
+          {
+            "catalog": "ability",
+            "ref": "grace-deft-deceiver"
+          },
+          {
+            "id": "thief-widowpick-s-listening-hat",
+            "name": "Widowpick's Listening Hat",
+            "type": "Cap",
+            "tags": [
+              "burglary",
+              "scouting"
+            ],
+            "effect": "Once per scene, put your ear to a closed door. The tassel knots once for each moving pair of feet within Very Close range on its far side, up to four.",
+            "description": "Cats count twice. The guild learned this at considerable expense."
+          },
+          {
+            "id": "thief-pennyweight-purse",
+            "name": "Pennyweight Purse",
+            "type": "Purse",
+            "tags": [
+              "burglary",
+              "concealment"
+            ],
+            "effect": "Once per scene, slip a coin from this purse under an unattended object you lift with one hand. For a minute the coin presses down with the object's former weight.",
+            "description": "Stamped with a rat balancing a cheese."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Skeleton Key"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Whisperstep Anklet"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ring of Silence"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Vial of Darksmoke"
+          },
+          {
+            "catalog": "ability",
+            "ref": "midnight-stealth-expertise"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "grace-invisibility"
+          },
+          {
+            "id": "thief-catchfinger-s-dummy",
+            "name": "Catchfinger's Dummy",
+            "type": "Glove",
+            "tags": [
+              "burglary",
+              "escape"
+            ],
+            "effect": "Once per short rest, when someone grabs your wrist, mark 1 Stress. Their hand closes on a stuffed glove and your hand slips free. Other restraints still hold.",
+            "description": "Each fingertip has a little wooden nail."
+          },
+          {
+            "id": "thief-guildshare-scissors",
+            "name": "Guildshare Scissors",
+            "type": "Shears",
+            "tags": [
+              "burglary",
+              "smuggling"
+            ],
+            "effect": "Once per scene, snip a pocket in your own garment and touch a willing ally's pocket. Pass one palm-sized object between them while within Close range, then both seams mend.",
+            "description": "The guild takes its cut in lint."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Infinite Bag"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Elusive Amulet"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gloves of Alacrity"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-hush"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-vanishing-dodge"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-pass-through"
+          },
+          {
+            "id": "thief-latch-louse",
+            "name": "Latch Louse",
+            "type": "Brooch",
+            "tags": [
+              "burglary",
+              "sabotage"
+            ],
+            "effect": "Once per short rest, set this brass insect inside an open mundane lock. For one scene the lock appears to latch normally, but opens whenever someone knocks your chosen rhythm.",
+            "description": "A locksmith bred it out of spite."
+          },
+          {
+            "id": "thief-witness-tithe",
+            "name": "Witness Tithe",
+            "type": "Coin",
+            "tags": [
+              "burglary",
+              "misdirection",
+              "hope"
+            ],
+            "effect": "Once per short rest, when spotted taking an object, spend 1 Hope and flip the coin to one witness within Close range. For one minute they remember the theft but cannot describe the stolen object.",
+            "description": "The king's face keeps glancing away."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Invisibility Potion"
+          },
+          {
+            "catalog": "ability",
+            "ref": "bone-swift-step"
+          },
+          {
+            "catalog": "ability",
+            "ref": "grace-notorious"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Featherstep Potion"
+          },
+          {
+            "id": "thief-vault-of-the-ragpicker",
+            "name": "Vault of the Ragpicker",
+            "type": "Sack",
+            "tags": [
+              "burglary",
+              "smuggling",
+              "stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and cover an unattended nonmagical chest no larger than yourself with this sack. Carry it as a rag bundle weighing a pound until you uncover it or the scene ends. Locks and contents stay intact.",
+            "description": "The best-dressed thief in town looks penniless."
+          },
+          {
+            "id": "thief-gallows-refund",
+            "name": "Gallows Refund",
+            "type": "Ring",
+            "tags": [
+              "burglary",
+              "escape",
+              "hope"
+            ],
+            "effect": "Once per long rest, when you surrender a stolen possession to its owner, spend 2 Hope. You and one willing accomplice in reach vanish into the nearest unoccupied doorway you can see within Far range.",
+            "description": "The inscription reads PAID IN FULL in a hangman's hand."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "mason",
+      "name": "Mason Crate",
+      "summary": "Quarry craft, keystones and stubborn mortar",
+      "color": "#ccab87",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Morphing Clay"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Collapsible Pole"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Suspended Rod"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "arcana-wall-walk"
+          },
+          {
+            "id": "mason-tapstone",
+            "name": "Tapstone",
+            "type": "Hammer",
+            "tags": [
+              "stonework",
+              "scouting"
+            ],
+            "effect": "Once per scene, tap a stone surface in reach. A hollow space within one arm's depth answers with a second tap from its nearest point.",
+            "description": "The handle is polished where apprentices hold it to an ear."
+          },
+          {
+            "id": "mason-grout-mouse",
+            "name": "Grout Mouse",
+            "type": "Figurine",
+            "tags": [
+              "stonework",
+              "tracking"
+            ],
+            "effect": "Once per scene, press the mouse into a damp wall joint. For a minute it follows the seep upstream, leaving a white stripe to the entry point if it lies within Close range.",
+            "description": "It squeaks loudest at bad workmanship."
+          },
+          {
+            "id": "mason-coursekeeper",
+            "name": "Coursekeeper",
+            "type": "Cord",
+            "tags": [
+              "stonework",
+              "navigation"
+            ],
+            "effect": "Once per scene, stretch the cord between two stones in reach. For one hour a chalk line on each shows whether either stone has shifted since you tied it.",
+            "description": "Its knots are older than the leaning tower."
+          },
+          {
+            "id": "mason-dustman-s-apron",
+            "name": "Dustman's Apron",
+            "type": "Apron",
+            "tags": [
+              "stonework",
+              "cleanup"
+            ],
+            "effect": "Once per scene, shake the apron beside a person-sized patch of loose masonry dust in reach. The dust folds into one compact brick of chalk until it gets wet.",
+            "description": "No foreman has yet paid for the bricks."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Stonemason's Fortune"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Greatstone"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-create-construct"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-levitation"
+          },
+          {
+            "id": "mason-gargoyle-s-lunch-peg",
+            "name": "Gargoyle's Lunch Peg",
+            "type": "Wedge",
+            "tags": [
+              "stonework",
+              "support"
+            ],
+            "effect": "Once per scene, drive this peg into a stone joint in reach. It grows a seat that holds one person until they leave it or the scene ends.",
+            "description": "Even gargoyles get sore knees."
+          },
+          {
+            "id": "mason-rentman-s-pointing-iron",
+            "name": "Rentman's Pointing Iron",
+            "type": "Trowel",
+            "tags": [
+              "stonework",
+              "shelter"
+            ],
+            "effect": "Once per short rest, sweep the iron along a cracked stone door or wall. A person-sized patch becomes watertight for one scene. Moving the door breaks the seal.",
+            "description": "Mortar oozes out in little landlord faces."
+          },
+          {
+            "id": "mason-cairnmaker-s-mitt",
+            "name": "Cairnmaker's Mitt",
+            "type": "Glove",
+            "tags": [
+              "stonework",
+              "rescue"
+            ],
+            "effect": "Once per scene, name someone while clearing fallen stones by hand. The next loose stone in reach that bears their weight or pins them hums for a minute.",
+            "description": "Its wool comes from sheep raised among ruins."
+          },
+          {
+            "id": "mason-frog-in-the-footing",
+            "name": "Frog in the Footing",
+            "type": "Plumb bob",
+            "tags": [
+              "stonework",
+              "warning"
+            ],
+            "effect": "Once per short rest, hang the bob from a stone arch in reach. Until removed or your next rest, it croaks loudly a heartbeat before the arch takes damage or gives way.",
+            "description": "A cathedral once kept a whole choir."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "codex-manifest-wall"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-shape-material"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-pass-through"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Bag of Ficklesand"
+          },
+          {
+            "id": "mason-stairwright-s-comb",
+            "name": "Stairwright's Comb",
+            "type": "Comb",
+            "tags": [
+              "stonework",
+              "mobility"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and rake a stone slope in reach. Treads rise along a Close stretch for one scene, wide enough for two abreast.",
+            "description": "Each tooth is a tiny limestone boot."
+          },
+          {
+            "id": "mason-quarryman-s-truce",
+            "name": "Quarryman's Truce",
+            "type": "Mallet",
+            "tags": [
+              "stonework",
+              "defense"
+            ],
+            "effect": "Once per short rest, tap a loose boulder no larger than a wagon within reach. For one scene it refuses to roll or fall. Tap it again to release it early.",
+            "description": "The head bears the quarry union's oldest seal."
+          },
+          {
+            "id": "mason-lintel-sister",
+            "name": "Lintel Sister",
+            "type": "Bracelet",
+            "tags": [
+              "stonework",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and brace a collapsing stone opening in reach. It stays passable while you press both palms against it, up to one minute.",
+            "description": "Two carved sisters hold up each other's sleeves."
+          },
+          {
+            "id": "mason-borrowed-buttress",
+            "name": "Borrowed Buttress",
+            "type": "Chisel",
+            "tags": [
+              "stonework",
+              "terrain"
+            ],
+            "effect": "Once per short rest, cut a notch in a standing wall in reach. A stone rib grows from its base up to Close range across the floor, making waist-high cover until scene end.",
+            "description": "The guild charges by the running foot."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "arcana-earthquake"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Molepaw Mittens"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Clay Companion"
+          },
+          {
+            "id": "mason-abbey-in-a-brick",
+            "name": "Abbey in a Brick",
+            "type": "Brick",
+            "tags": [
+              "stonework",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and set the brick on bare ground. A stone shelter with one ordinary door encloses up to six willing creatures within Very Close range for an hour. It crumbles if any occupant attacks from inside.",
+            "description": "The tiny bell tower still observes a vow of silence."
+          },
+          {
+            "id": "mason-keystone-of-saint-orra",
+            "name": "Keystone of Saint Orra",
+            "type": "Keystone",
+            "tags": [
+              "stonework",
+              "repair"
+            ],
+            "effect": "Once per long rest, fit this stone among the ruins of a mundane arch or bridge. Fallen stones within Far range return to their old positions for one scene, provided both original supports remain.",
+            "description": "Pilgrims leave boot polish on its underside."
+          },
+          {
+            "id": "mason-last-wall-s-receipt",
+            "name": "Last Wall's Receipt",
+            "type": "Tablet",
+            "tags": [
+              "stonework",
+              "defense",
+              "risk"
+            ],
+            "effect": "Once per long rest, when a hit would make you mark HP beside a free-standing masonry wall, spend 2 Hope. Transfer that hit to a doorway-sized section in reach. It crumbles and you mark no HP from the hit. The GM resolves what the opening exposes.",
+            "description": "Signed by the mason who invented demolition."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "mariner",
+      "name": "Mariner Crate",
+      "summary": "Soundings, shipwrecks and bargains with the tide",
+      "color": "#76b8c1",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Grapnel"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Elven Spyglass"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Woven Net"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Self-Tying Rope"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Hollowbark Horn"
+          },
+          {
+            "id": "mariner-bilge-saint-s-crumb",
+            "name": "Bilge Saint's Crumb",
+            "type": "Consumable",
+            "tags": [
+              "seafaring",
+              "scouting"
+            ],
+            "effect": "Drop the crumb into water in reach. It floats toward the nearest leak in your vessel for one minute, then fish eat it.",
+            "description": "Every ship's cook claims the saint was theirs."
+          },
+          {
+            "id": "mariner-knotted-fathom",
+            "name": "Knotted Fathom",
+            "type": "Line",
+            "tags": [
+              "seafaring",
+              "navigation"
+            ],
+            "effect": "Once per scene, wet the line at the water's edge. It ties one knot per body length of depth directly below you, up to ten. The knots loosen when dry.",
+            "description": "The last knot has teeth marks."
+          },
+          {
+            "id": "mariner-wick-of-the-lee-shore",
+            "name": "Wick of the Lee Shore",
+            "type": "Lantern",
+            "tags": [
+              "seafaring",
+              "signaling"
+            ],
+            "effect": "Once per scene, shutter this lit lantern toward a willing creature you can see within Far range. For one minute only that creature sees the lamp's flashes.",
+            "description": "Old smugglers spell terribly."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Gill Salve"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Kingfisher's Net"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Homing Compasses"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Zephyr's Jar"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Ciscan Fog Bottle"
+          },
+          {
+            "id": "mariner-widow-s-reef-needle",
+            "name": "Widow's Reef Needle",
+            "type": "Needle",
+            "tags": [
+              "seafaring",
+              "navigation"
+            ],
+            "effect": "Once per scene, float this needle in a cup of local water. For one minute it points to the closest submerged hazard within Far range, or spins if none lies there.",
+            "description": "It is threaded with a drowned pilot's grey hair."
+          },
+          {
+            "id": "mariner-gunwale-button",
+            "name": "Gunwale Button",
+            "type": "Fastener",
+            "tags": [
+              "seafaring",
+              "rescue"
+            ],
+            "effect": "Once per short rest, when a creature falls overboard within Close range, unbutton your cuff. A canvas sling catches them at the waterline until they climb out or one minute passes.",
+            "description": "Its maker lost three hats testing it."
+          },
+          {
+            "id": "mariner-tar-that-holds-a-grudge",
+            "name": "Tar That Holds a Grudge",
+            "type": "Consumable",
+            "tags": [
+              "seafaring",
+              "repair"
+            ],
+            "effect": "Smear the tar across a hull breach no wider than your arm span. It seals until the next sunrise or until someone aboard speaks the vessel's name aloud.",
+            "description": "Boatwrights recommend nicknames."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Hopehold Flare"
+          },
+          {
+            "id": "mariner-crow-s-nest-eyecup",
+            "name": "Crow's Nest Eyecup",
+            "type": "Eyecup",
+            "tags": [
+              "seafaring",
+              "scouting"
+            ],
+            "effect": "Once per short rest while aloft, sight a vessel within Far range through the cup. Until scene end a reflection on the glass shows whether that vessel is closing or drawing away, even in fog.",
+            "description": "A painted crow squints over the rim."
+          },
+          {
+            "id": "mariner-windlass-tooth",
+            "name": "Windlass Tooth",
+            "type": "Gear",
+            "tags": [
+              "seafaring",
+              "rescue"
+            ],
+            "effect": "Once per short rest, bite this wooden tooth and grasp a line in reach. For one minute you can pay it out safely under the weight of a loaded ship's boat, even one-handed.",
+            "description": "No shipwright will take it back after the first use."
+          },
+          {
+            "id": "mariner-tidehook-capstan",
+            "name": "Tidehook Capstan",
+            "type": "Winch",
+            "tags": [
+              "seafaring",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and hook a boat-sized floating object within Close range. Turn the capstan to draw it alongside your own footing over one minute unless it is anchored.",
+            "description": "Its iron pawls click like a crab walking downstairs."
+          },
+          {
+            "id": "mariner-sounder-s-spare-breath",
+            "name": "Sounder's Spare Breath",
+            "type": "Flask",
+            "tags": [
+              "seafaring",
+              "support"
+            ],
+            "effect": "Once per short rest, breathe into the empty flask on dry land. Before your next rest, one submerged creature that uncorks it at its lips can breathe underwater for one scene.",
+            "description": "Glassblowers charge extra for the bubble inside."
+          },
+          {
+            "id": "mariner-lanternfish-pennant",
+            "name": "Lanternfish Pennant",
+            "type": "Flag",
+            "tags": [
+              "seafaring",
+              "scouting"
+            ],
+            "effect": "Once per short rest, dip the pennant overboard. Until scene end, submerged objects within Close range beneath your vessel cast clear silhouettes on the underside of the cloth.",
+            "description": "Children use it to count boots in the harbour."
+          },
+          {
+            "id": "mariner-mastwife-s-splice",
+            "name": "Mastwife's Splice",
+            "type": "Fid",
+            "tags": [
+              "seafaring",
+              "rescue"
+            ],
+            "effect": "Once per short rest, touch two severed ends of the same rope within reach. They knit together, hauling anything still tied to them up to Very Close toward the splice.",
+            "description": "The handle wears a wedding band of braided hemp."
+          },
+          {
+            "id": "mariner-mutineer-s-sea-biscuit",
+            "name": "Mutineer's Sea Biscuit",
+            "type": "Consumable",
+            "tags": [
+              "seafaring",
+              "support",
+              "risk"
+            ],
+            "effect": "Break the biscuit with one willing ally in reach while both stand aboard a vessel. Move up to 2 of their marked Stress to your sheet, within your remaining capacity. The crumbs shout your names across the deck.",
+            "description": "The recipe won a very public prize."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Lakestrider Boots"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-tempest"
+          },
+          {
+            "id": "mariner-keel-of-the-high-road",
+            "name": "Keel of the High Road",
+            "type": "Figurehead",
+            "tags": [
+              "seafaring",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and lash the figurehead to a boat no longer than a wagon. Until scene end the boat can be rowed over dry land at walking speed, including uphill. It needs two rowers.",
+            "description": "The keel leaves a wake of flattened grass."
+          },
+          {
+            "id": "mariner-anchor-of-yesterday-s-berth",
+            "name": "Anchor of Yesterday's Berth",
+            "type": "Anchor",
+            "tags": [
+              "seafaring",
+              "escape"
+            ],
+            "effect": "Once per long rest, drop the anchor and speak the name of this berth. Before your next rest, haul the anchor aboard to return this boat and its occupants to that berth if it is vacant, on the same water and within Far range.",
+            "description": "The barnacles face home."
+          },
+          {
+            "id": "mariner-bell-of-the-unwrecked",
+            "name": "Bell of the Unwrecked",
+            "type": "Bell",
+            "tags": [
+              "seafaring",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope as a vessel you stand on sinks. Ring the bell to keep its deck just above water for one scene. The vessel can drift and still takes damage.",
+            "description": "It tolls once for each soul still aboard."
+          },
+          {
+            "id": "mariner-leviathan-s-mooring-right",
+            "name": "Leviathan's Mooring Right",
+            "type": "Bollard",
+            "tags": [
+              "seafaring",
+              "control"
+            ],
+            "effect": "Once per long rest, plant the bollard at a water's edge and name a visible swimming creature within Far range. Until scene end it can swim closer or sideways but must mark 2 Stress each time it moves farther away. Uprooting the bollard ends the effect.",
+            "description": "An old sea court upheld the claim by one vote."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "giant",
+      "name": "Giant Crate",
+      "summary": "Hill feasts, hurled stones and enormous footsteps",
+      "color": "#bc9676",
+      "pools": [
+        [
+          {
+            "catalog": "ability",
+            "ref": "valor-forceful-push"
+          },
+          {
+            "catalog": "ability",
+            "ref": "valor-bare-bones"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Bolster Potion"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-power-push"
+          },
+          {
+            "id": "giant-heelprint-porridge",
+            "name": "Heelprint Porridge",
+            "type": "Consumable",
+            "tags": [
+              "giantkin",
+              "tracking"
+            ],
+            "effect": "Pour one spoonful into a footprint larger than your boot. It steams if the track is less than an hour old and bubbles if its maker is still within Far range.",
+            "description": "Breakfast should never catch up with the cook."
+          },
+          {
+            "id": "giant-hillwife-s-thimble",
+            "name": "Hillwife's Thimble",
+            "type": "Cup",
+            "tags": [
+              "giantkin",
+              "survival"
+            ],
+            "effect": "Once per scene, set the thimble upright in rain or running water. It catches a day's drinking water for one person in a minute and holds it without spilling until tipped by hand.",
+            "description": "A whole farm once borrowed the matching kettle."
+          },
+          {
+            "id": "giant-giant-s-knucklebone-die",
+            "name": "Giant's Knucklebone Die",
+            "type": "Die",
+            "tags": [
+              "giantkin",
+              "scouting"
+            ],
+            "effect": "Once per scene, roll it along the ground. It comes to rest with its single pip facing the heaviest creature touching that ground within Close range, excluding you. On a tie it balances on edge.",
+            "description": "One face shows a sheep in place of six dots."
+          },
+          {
+            "id": "giant-pebble-for-a-king-s-shoe",
+            "name": "Pebble for a King's Shoe",
+            "type": "Stone",
+            "tags": [
+              "giantkin",
+              "distraction"
+            ],
+            "effect": "Once per scene, toss the stone onto a hard surface within Close range. Three giant footfalls sound there, each louder than the last.",
+            "description": "Every hill king blames his brother."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Titan's Girdle"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Greatstone"
+          },
+          {
+            "catalog": "ability",
+            "ref": "valor-body-basher"
+          },
+          {
+            "catalog": "ability",
+            "ref": "bone-brace"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Major Bolster Potion"
+          },
+          {
+            "id": "giant-cragkin-s-thumbstall",
+            "name": "Cragkin's Thumbstall",
+            "type": "Gauntlet",
+            "tags": [
+              "giantkin",
+              "terrain"
+            ],
+            "effect": "Once per scene, pinch two unattended objects in reach. For a minute you may grip and hold them together with one hand as tightly as a carpenter's clamp, provided each weighs less than you.",
+            "description": "A thumbprint larger than your face runs down the leather."
+          },
+          {
+            "id": "giant-beanstalk-belt-loop",
+            "name": "Beanstalk Belt Loop",
+            "type": "Belt",
+            "tags": [
+              "giantkin",
+              "support"
+            ],
+            "effect": "Once per short rest, offer your belt loop to a willing ally in reach. For a scene they may ride weightlessly on your shoulder while seated, but must dismount before they attack.",
+            "description": "It was first awarded for carrying the smallest guest home."
+          },
+          {
+            "id": "giant-goatherd-s-thunder-spoon",
+            "name": "Goatherd's Thunder Spoon",
+            "type": "Spoon",
+            "tags": [
+              "giantkin",
+              "signaling"
+            ],
+            "effect": "Once per scene, strike a stone with the spoon and name one willing creature you know. If they touch the same hillside within Far range they feel a tap in their heel and know your direction.",
+            "description": "A giant calls this the indoor voice."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Knockback Bracelets"
+          },
+          {
+            "catalog": "ability",
+            "ref": "valor-shrug-it-off"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "arcana-telekinesis"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Bolster Relic"
+          },
+          {
+            "id": "giant-oath-of-the-boulder-bride",
+            "name": "Oath of the Boulder Bride",
+            "type": "Ring",
+            "tags": [
+              "giantkin",
+              "control",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and lift a stone in reach. Until your next action it weighs as little as bread in your hands. Set it down within reach to restore its weight. It regains weight before it can be thrown.",
+            "description": "Carved inside is the promise to put things back."
+          },
+          {
+            "id": "giant-tablecloth-of-seven-places",
+            "name": "Tablecloth of Seven Places",
+            "type": "Cloth",
+            "tags": [
+              "giantkin",
+              "support"
+            ],
+            "effect": "Once per short rest, spread the cloth beneath one ordinary meal. It grows to feed up to seven for a sitting. Each diner must tell a different true tale before their portion appears. Leftovers vanish when folded.",
+            "description": "The giant embroidered a smaller chair at every corner."
+          },
+          {
+            "id": "giant-mountain-cousin-s-cuff",
+            "name": "Mountain Cousin's Cuff",
+            "type": "Bracelet",
+            "tags": [
+              "giantkin",
+              "defense"
+            ],
+            "effect": "Once per short rest, when a blow would push you, hook the cuff into the ground. Stay in place and leave a waist-high ridge behind you until scene end. The hit still deals damage.",
+            "description": "The buckle is a miniature milestone."
+          },
+          {
+            "id": "giant-steppingstone-clogs",
+            "name": "Steppingstone Clogs",
+            "type": "Clogs",
+            "tags": [
+              "giantkin",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress as you cross mud or shallow water. Each of your next six steps leaves a flat boulder large enough for one ally to stand on until scene end.",
+            "description": "Mud between the toes becomes gravel."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Growing Potion"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gem of Might"
+          },
+          {
+            "catalog": "ability",
+            "ref": "valor-ground-pound"
+          },
+          {
+            "catalog": "ability",
+            "ref": "bone-breaking-blow"
+          },
+          {
+            "id": "giant-cloudherd-s-yoke",
+            "name": "Cloudherd's Yoke",
+            "type": "Yoke",
+            "tags": [
+              "giantkin",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and set the yoke across your shoulders. Lift one unattended object up to cottage size within reach for one minute. Both hands must stay on the yoke and you cannot walk or attack while lifting.",
+            "description": "The owner's mark is a mountain wearing a hat."
+          },
+          {
+            "id": "giant-supper-horn-of-the-hill-moot",
+            "name": "Supper Horn of the Hill Moot",
+            "type": "Horn",
+            "tags": [
+              "giantkin",
+              "control"
+            ],
+            "effect": "Once per long rest, sound the horn and offer your whole day's rations. Creatures within Close range may sit at the spectral feast for one minute. Seated guests cannot harm one another. Any guest may leave freely and loses the protection on standing.",
+            "description": "The smallest place setting is a washtub."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "runewright",
+      "name": "Runewright Crate",
+      "summary": "Carved wards, copying errors and enchanted alphabets",
+      "color": "#b293d7",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Blackwing Quill"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "arcana-rune-ward"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Warding Candle"
+          },
+          {
+            "id": "runewright-alphabet-flea",
+            "name": "Alphabet Flea",
+            "type": "Stamp",
+            "tags": [
+              "inscription",
+              "decoding"
+            ],
+            "effect": "Once per scene, press the stamp to an unfamiliar inscription in reach. Its little legs point to the start of the text and trace its reading order for one minute.",
+            "description": "It learned to crawl before it learned to spell."
+          },
+          {
+            "id": "runewright-vowelbone",
+            "name": "Vowelbone",
+            "type": "Stylus",
+            "tags": [
+              "inscription",
+              "communication"
+            ],
+            "effect": "Once per scene, touch the stylus to a word you wrote. The next creature to touch that word within one hour hears you pronounce it once.",
+            "description": "Novices use it to order soup abroad."
+          },
+          {
+            "id": "runewright-dry-scribe-s-bread",
+            "name": "Dry Scribe's Bread",
+            "type": "Consumable",
+            "tags": [
+              "inscription",
+              "repair"
+            ],
+            "effect": "Knead the bread against a waterlogged page in reach. It draws out the water and sets the surviving ink instantly. The text it saved appears backwards on the crust.",
+            "description": "It tastes like the last thing written."
+          },
+          {
+            "id": "runewright-border-beetle",
+            "name": "Border Beetle",
+            "type": "Brooch",
+            "tags": [
+              "inscription",
+              "scouting"
+            ],
+            "effect": "Once per scene, set the beetle on one visible line of script. For one minute it walks around characters added in a different hand, leaving a dust outline.",
+            "description": "It refuses to work on shopping lists."
+          },
+          {
+            "id": "runewright-slate-of-one-good-stroke",
+            "name": "Slate of One Good Stroke",
+            "type": "Slate",
+            "tags": [
+              "inscription",
+              "signaling"
+            ],
+            "effect": "Once per scene, mark one simple symbol on the slate and press it to a surface in reach. The symbol glows there for an hour or until you rub the slate clean.",
+            "description": "Its reverse is covered in crossed-out apprentices' names."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "codex-runic-lock"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-rune-circle"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-glyph-of-nightfall"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Replication Parchment"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Enchanter's Loupe"
+          },
+          {
+            "id": "runewright-errant-full-stop",
+            "name": "Errant Full Stop",
+            "type": "Seal",
+            "tags": [
+              "inscription",
+              "warning"
+            ],
+            "effect": "Once per short rest, end a handwritten instruction with this seal. Until your next rest, the dot turns red if anyone erases or changes a preceding word on that page.",
+            "description": "It dots the master's nose when he lies."
+          },
+          {
+            "id": "runewright-pilcrow-hook",
+            "name": "Pilcrow Hook",
+            "type": "Hook",
+            "tags": [
+              "inscription",
+              "utility"
+            ],
+            "effect": "Once per scene, hook a paragraph of mundane writing in reach. Lift it intact and lay it onto another blank surface in reach. Both surfaces retain the faint outline of the exchange.",
+            "description": "A scholar once moved house one paragraph at a time."
+          },
+          {
+            "id": "runewright-hingescript-chalk",
+            "name": "Hingescript Chalk",
+            "type": "Consumable",
+            "tags": [
+              "inscription",
+              "security"
+            ],
+            "effect": "Draw a curling rune across a closed hinge in reach. Until scene end, each time the hinge moves the rune speaks a sentence of up to six words in your voice.",
+            "description": "Frequently confiscated from monastery dormitories."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "codex-sigil-of-retribution"
+          },
+          {
+            "catalog": "ability",
+            "ref": "codex-codex-touched"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Stake of Abjuration"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Phial of Deep Ink"
+          },
+          {
+            "id": "runewright-palimpsest-lens",
+            "name": "Palimpsest Lens",
+            "type": "Lens",
+            "tags": [
+              "inscription",
+              "investigation"
+            ],
+            "effect": "Once per short rest, look through the lens at a palm-sized patch of scraped or erased writing in reach. Read its most recent erased layer for one minute, in its original language.",
+            "description": "It is ground from a scribe's discarded spectacles."
+          },
+          {
+            "id": "runewright-marginal-hand",
+            "name": "Marginal Hand",
+            "type": "Glove",
+            "tags": [
+              "inscription",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and draw a hand beside a willing ally's signature. For one scene while within Close range, that ally may tap your drawing once to pass a hand-sized object they hold into your empty palm.",
+            "description": "The thumb always has an ink stain."
+          },
+          {
+            "id": "runewright-wordweight",
+            "name": "Wordweight",
+            "type": "Paperweight",
+            "tags": [
+              "inscription",
+              "control"
+            ],
+            "effect": "Once per short rest, pin a written name under the weight and read it aloud. One creature of that name within Close range must mark 1 Stress or stay silent until your next action. Lift the weight to release it early.",
+            "description": "Iron letters rattle inside the lead shell."
+          },
+          {
+            "id": "runewright-inkbridge-nib",
+            "name": "Inkbridge Nib",
+            "type": "Nib",
+            "tags": [
+              "inscription",
+              "mobility"
+            ],
+            "effect": "Once per short rest, draw a line between two points on a sketch of a gap you can see. A narrow bridge of black letters spans that gap up to Close range for one crossing by one creature, then runs like wet ink.",
+            "description": "Every crossing ends with a flourish."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "codex-magic-immunity"
+          },
+          {
+            "id": "runewright-rune-eater-s-blotter",
+            "name": "Rune Eater's Blotter",
+            "type": "Blotter",
+            "tags": [
+              "inscription",
+              "dispel",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and lay the blotter over a visible magical inscription no larger than a shield in reach. Its effect pauses while the blotter covers it, up to one scene. Removing the blotter restores the inscription.",
+            "description": "An entire exorcism is trapped in one corner."
+          },
+          {
+            "id": "runewright-royal-writ-of-exception",
+            "name": "Royal Writ of Exception",
+            "type": "Scroll",
+            "tags": [
+              "inscription",
+              "defense",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and write a willing creature's name on the writ. For one scene they may cross one visible magical ward within Close range once without triggering it. The ward continues to affect everyone else.",
+            "description": "The signature is genuine. The king regrets it."
+          },
+          {
+            "id": "runewright-punctuation-of-the-deep-door",
+            "name": "Punctuation of the Deep Door",
+            "type": "Chisel",
+            "tags": [
+              "inscription",
+              "terrain",
+              "stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress to carve a colon in an unwarded wall in reach no more than an arm thick. The two dots widen into a person-sized opening until scene end. Anyone inside is eased to the nearer side when it closes.",
+            "description": "Dwarven masons insist on two spaces after it."
+          },
+          {
+            "id": "runewright-elder-rune-of-custody",
+            "name": "Elder Rune of Custody",
+            "type": "Signet",
+            "tags": [
+              "inscription",
+              "protection"
+            ],
+            "effect": "Once per long rest, stamp one unattended object in reach and name a willing keeper touching it. Until the next dawn, if anyone else carries the object beyond Close range of the keeper it returns to their feet once, ending the rune.",
+            "description": "The first impression was made on a stolen crown."
+          },
+          {
+            "id": "runewright-sponsor-s-last-letter",
+            "name": "Sponsor's Last Letter",
+            "type": "Tile",
+            "tags": [
+              "inscription",
+              "risk",
+              "hope"
+            ],
+            "effect": "Once per long rest before an ally within Close range makes an action roll, spend 2 Hope and carve the final letter of their name. On success they clear 2 Stress. On failure you mark 2 Stress and the tile loudly announces your sponsorship.",
+            "description": "The back lists three patrons who demanded smaller print."
+          }
+        ]
+      ]
     }
   ]
 }

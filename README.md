@@ -21,10 +21,15 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
 | Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
 | Dragon Crate | Hoard law, molten breath and the weight of wings |
+| Thief Crate | Burglars, cutpurses and the guild's share |
+| Mason Crate | Quarry craft, keystones and stubborn mortar |
+| Mariner Crate | Soundings, shipwrecks and bargains with the tide |
+| Giant Crate | Hill feasts, hurled stones and enormous footsteps |
+| Runewright Crate | Carved wards, copying errors and enchanted alphabets |
 
 Each crate has 30 possible rewards across Common (8), Uncommon (8), Rare (8), and Legendary (6). Pools combine original items with thematic rewards already in the terminal, including Ability Cards and Spell Scrolls. A reward can appear in multiple crates. Its effect and learning rules stay the same.
 
-Roll d100 for quantity. **01–80** gives one reward, **81–95** gives two, and **96–100** gives three. For each reward, roll item rarity and pick uniformly from the remaining rewards in that pool. Reroll a rarity if its pool runs out. DM mode lists the odds and all 30 possibilities for each crate. Homebrew items are searchable in the Item Compendium by name, source crate, and tags such as `chivalry`, `divination`, `herbalism`, `fairy-lore`, and `dragonlore`.
+Roll d100 for quantity. **01–80** gives one reward, **81–95** gives two, and **96–100** gives three. For each reward, roll item rarity and pick uniformly from the remaining rewards in that pool. Reroll a rarity if its pool runs out. DM mode lists the odds and all 30 possibilities for each crate. Homebrew items are searchable in the Item Compendium by name, source crate, and tags such as `chivalry`, `divination`, `herbalism`, `fairy-lore`, `dragonlore`, `burglary`, `stonework`, `seafaring`, `giantkin`, and `inscription`.
 
 | Crate rarity | Common | Uncommon | Rare | Legendary |
 | --- | ---: | ---: | ---: | ---: |
@@ -111,7 +116,7 @@ The [data/](data/) directory contains readable JSON snapshots of the game data u
 | [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
-| [themed-crates.json](data/themed-crates.json) | Five 30-entry themed pools, 67 original items, catalog references, and draw odds |
+| [themed-crates.json](data/themed-crates.json) | Ten 30-entry themed pools, 137 original items, catalog references, and draw odds |
 | [special-rewards.json](data/special-rewards.json) | Compendium-only, manually awarded homebrew equipment (not eligible for randomized boxes) |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities, probability distributions and the Boss Box catalog |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
