@@ -1216,6 +1216,1318 @@
           }
         ]
       ]
+    },
+    {
+      "id": "storm",
+      "name": "Storm Crate",
+      "summary": "Wind, hail and the bells that call down lightning",
+      "color": "#90bfe8",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Vial of Featherfall"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-mysterious-mist"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "codex-ice-spike"
+          },
+          {
+            "id": "storm-eavesdrop-cup",
+            "name": "Eavesdrop Cup",
+            "type": "Cup",
+            "tags": [
+              "weathercraft",
+              "scouting",
+              "weather"
+            ],
+            "effect": "Once per scene, catch a raindrop in this cup. For one minute it repeats the sound of the surface the rain is striking directly above you, even through a roof.",
+            "description": "Thatched roofs snore."
+          },
+          {
+            "id": "storm-draftwife-s-hem",
+            "name": "Draftwife's Hem",
+            "type": "Ribbon",
+            "tags": [
+              "weathercraft",
+              "detection",
+              "exploration"
+            ],
+            "effect": "Hold the hem against a closed door. While you hold it there, its fringe streams toward any gap admitting air, even a keyhole painted shut.",
+            "description": "A blue skirt survived the whirlwind in strips."
+          },
+          {
+            "id": "storm-hail-penny",
+            "name": "Hail Penny",
+            "type": "Consumable",
+            "tags": [
+              "weathercraft",
+              "distraction",
+              "sound"
+            ],
+            "effect": "Snap the penny and throw a half within Close range. For ten seconds hail drums on a shield-sized patch where it lands, masking quiet footfalls there.",
+            "description": "The mint owes every farmer a roof tile."
+          },
+          {
+            "id": "storm-rain-thief-s-hood",
+            "name": "Rain Thief's Hood",
+            "type": "Hood",
+            "tags": [
+              "weathercraft",
+              "survival",
+              "utility"
+            ],
+            "effect": "Once per scene, lower the hood over one open book or map in reach. Rain bends around the pages for ten minutes, even after you lift the hood.",
+            "description": "The margins smell of wet sheep."
+          },
+          {
+            "id": "storm-weatherglass-cricket",
+            "name": "Weatherglass Cricket",
+            "type": "Brooch",
+            "tags": [
+              "weathercraft",
+              "forecast",
+              "exploration"
+            ],
+            "effect": "Once per rest, set the cricket outdoors for a minute. It chirps once for each hour until the next natural downpour, up to six. Silence means a dry six hours.",
+            "description": "A seventh chirp costs the harvest."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Zephyr's Jar"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Ciscan Fog Bottle"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Glider"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "arcana-flight"
+          },
+          {
+            "id": "storm-leeward-apron",
+            "name": "Leeward Apron",
+            "type": "Apron",
+            "tags": [
+              "weathercraft",
+              "defense",
+              "rescue"
+            ],
+            "effect": "Once per short rest, face a gust and spread the apron. One creature directly behind you within Melee range ignores wind-driven movement while you stand still, up to one minute.",
+            "description": "Wind has manners around a laundress."
+          },
+          {
+            "id": "storm-hailstone-heel",
+            "name": "Hailstone Heel",
+            "type": "Spur",
+            "tags": [
+              "weathercraft",
+              "control",
+              "terrain"
+            ],
+            "effect": "Once per scene, stamp wet stone. A patch of hailstones fills a doorway in reach until your next action. The first creature to run across must stop on the far side or fall prone.",
+            "description": "The cobbler sells bruises by the dozen."
+          },
+          {
+            "id": "storm-rainwheel-reed",
+            "name": "Rainwheel Reed",
+            "type": "Whistle",
+            "tags": [
+              "weathercraft",
+              "utility",
+              "mechanism"
+            ],
+            "effect": "Once per short rest, blow across the reed in rain. One unattended wheel up to cart size within Close range turns at walking speed in either direction for a minute. A creature can stop it by bracing it.",
+            "description": "Millers pray for rain through pursed lips."
+          },
+          {
+            "id": "storm-button-of-stolen-thunder",
+            "name": "Button of Stolen Thunder",
+            "type": "Button",
+            "tags": [
+              "weathercraft",
+              "stealth",
+              "sound"
+            ],
+            "effect": "Once per short rest, twist this button before you strike a surface in reach. The impact sounds at the next clap of thunder or after one minute, whichever comes first.",
+            "description": "A cooper's neighbors paid for the first one."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "arcana-chain-lightning"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Fulgurite Shard"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Arcticite Shard"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Airblade Charm"
+          },
+          {
+            "id": "storm-squall-shepherd-s-crook",
+            "name": "Squall Shepherd's Crook",
+            "type": "Crook",
+            "tags": [
+              "weathercraft",
+              "control",
+              "visibility"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and hook a bank of ordinary mist, smoke or dust within Close range. Drag a wagon-sized portion to another spot within Close range, where it disperses normally.",
+            "description": "The bell on the handle is for lost clouds."
+          },
+          {
+            "id": "storm-copper-ram-s-horn",
+            "name": "Copper Ram's Horn",
+            "type": "Horn",
+            "tags": [
+              "weathercraft",
+              "defense",
+              "lightning"
+            ],
+            "effect": "Once per short rest, mark 1 Stress when lightning would strike a willing ally within Close range. Move the strike to yourself and reduce its damage to you by one severity step. Other targets resolve it normally.",
+            "description": "Its maker was the tallest thing on the moor."
+          },
+          {
+            "id": "storm-gutterwake-clogs",
+            "name": "Gutterwake Clogs",
+            "type": "Boots",
+            "tags": [
+              "weathercraft",
+              "mobility",
+              "rescue"
+            ],
+            "effect": "Once per short rest, step into flowing rainwater and take one willing ally's hand. Ride the runoff together up to Far range downhill to a visible space along its course, then step out.",
+            "description": "Even a cathedral has a back way down."
+          },
+          {
+            "id": "storm-cloudburst-stopper",
+            "name": "Cloudburst Stopper",
+            "type": "Stopper",
+            "tags": [
+              "weathercraft",
+              "water",
+              "extinguish"
+            ],
+            "effect": "Once per rest, uncork this flask above a mundane fire within Melee range. A private downpour quenches up to a wagon-sized blaze immediately and leaves the ground sodden.",
+            "description": "Shake it and the cork grumbles."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "sage-tempest"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "arcana-falling-sky"
+          },
+          {
+            "id": "storm-abbey-of-the-still-eye",
+            "name": "Abbey of the Still Eye",
+            "type": "Bell",
+            "tags": [
+              "weathercraft",
+              "defense",
+              "shelter"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and ring the bell outdoors. Until you move or the scene ends, creatures within Very Close range of you ignore wind, hail and lightning originating outside that circle. Anything can walk inside.",
+            "description": "Cast from six bells the same storm broke."
+          },
+          {
+            "id": "storm-thunderhead-s-second-anvil",
+            "name": "Thunderhead's Second Anvil",
+            "type": "Anvil",
+            "tags": [
+              "weathercraft",
+              "offense",
+              "positioning"
+            ],
+            "effect": "Once per long rest, after thunder damage is dealt within Far range, mark 2 Stress and strike this palm-sized anvil. Choose another visible foe within Close range of the first target. It takes the same damage roll as magic damage, capped at Severe.",
+            "description": "Every thunderclap has an apprentice."
+          },
+          {
+            "id": "storm-hail-king-s-ransom",
+            "name": "Hail King's Ransom",
+            "type": "Consumable",
+            "tags": [
+              "weathercraft",
+              "control",
+              "escape"
+            ],
+            "effect": "Crack the ice crown and spend 1 Hope. Hail entombs one unattended wagon-sized object within Close range for a scene. Moving or using it requires first dealing Severe damage to its icy shell. Living creatures are pushed gently clear.",
+            "description": "A king once paid winter to keep his gate shut."
+          },
+          {
+            "id": "storm-banner-of-the-uphill-rain",
+            "name": "Banner of the Uphill Rain",
+            "type": "Banner",
+            "tags": [
+              "weathercraft",
+              "mobility",
+              "terrain"
+            ],
+            "effect": "Once per long rest, plant the banner in falling rain and spend 2 Hope. Until scene end, rain rises in a column beside it. Any creature entering the column can float up or down to a visible landing within Far range.",
+            "description": "The pole has roots where its finial belongs."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "spider",
+      "name": "Spider Crate",
+      "summary": "Silk rigging, trapdoor ambushes and venom debts",
+      "color": "#bd99cf",
+      "pools": [
+        [
+          {
+            "catalog": "scroll",
+            "ref": "arcana-wall-walk"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Woven Net"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Grindletooth Venom"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Improved Grindletooth Venom"
+          },
+          {
+            "id": "spider-widow-s-tack",
+            "name": "Widow's Tack",
+            "type": "Peg",
+            "tags": [
+              "arachnology",
+              "alarm",
+              "scouting"
+            ],
+            "effect": "Once per scene, stretch a hair of silk from this tack across a doorway in reach. Until removed or scene end, your thumbnail twitches the first time a creature breaks it.",
+            "description": "It tickles eight times regardless of how many legs crossed."
+          },
+          {
+            "id": "spider-orbweaver-s-bobbin",
+            "name": "Orbweaver's Bobbin",
+            "type": "Bobbin",
+            "tags": [
+              "arachnology",
+              "repair",
+              "utility"
+            ],
+            "effect": "Once per scene, wind the bobbin around a tear in cloth within reach. Spider silk holds a handspan of torn fabric closed until soaked in water.",
+            "description": "The weaver accepts payment in flies."
+          },
+          {
+            "id": "spider-dew-eye-monocle",
+            "name": "Dew-Eye Monocle",
+            "type": "Lens",
+            "tags": [
+              "arachnology",
+              "detection",
+              "exploration"
+            ],
+            "effect": "Breathe on the lens. For one minute threads, tripwires and webs within Very Close range bead with phantom dew visible through it. Use once per scene.",
+            "description": "There is always a fly somewhere in the glass."
+          },
+          {
+            "id": "spider-trapdoor-saucer",
+            "name": "Trapdoor Saucer",
+            "type": "Dish",
+            "tags": [
+              "arachnology",
+              "concealment",
+              "cache"
+            ],
+            "effect": "Once per scene, press this hairy dish over a fist-sized hollow in soil. Its lid mimics the surrounding earth until lifted or sunrise. Touch reveals the rim.",
+            "description": "The lid prefers to be knocked on."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Bundle of Spiderlegs"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-conjure-swarm"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gecko Gloves"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "midnight-shadowbind"
+          },
+          {
+            "id": "spider-nursery-sling",
+            "name": "Nursery Sling",
+            "type": "Sling",
+            "tags": [
+              "arachnology",
+              "rescue",
+              "mobility"
+            ],
+            "effect": "Once per short rest, wrap a willing or unconscious creature in reach with silk. For one scene you can tow them up a wall you can climb, leaving both hands free. Cutting the sling releases them.",
+            "description": "A thousand tiny feet carry the load."
+          },
+          {
+            "id": "spider-spindle-of-the-dinner-bell",
+            "name": "Spindle of the Dinner Bell",
+            "type": "Spindle",
+            "tags": [
+              "arachnology",
+              "lure",
+              "tracking"
+            ],
+            "effect": "Once per scene, touch a continuous web. Pluck the spindle to imitate struggling prey at one point on that web within Close range for one minute. Its owner feels that point vibrating.",
+            "description": "The instructions are written in fly."
+          },
+          {
+            "id": "spider-molted-fang-sleeve",
+            "name": "Molted Fang Sleeve",
+            "type": "Sheath",
+            "tags": [
+              "arachnology",
+              "poison",
+              "protection"
+            ],
+            "effect": "Once per short rest, slip the sleeve over a venomous fang or dart in reach. The sleeve draws off one dose into itself. The next needle you sheath in it before scene end delivers that venom on a hit and empties the sleeve.",
+            "description": "The little jaw opens for supper."
+          },
+          {
+            "id": "spider-gossamer-ferry",
+            "name": "Gossamer Ferry",
+            "type": "Spool",
+            "tags": [
+              "arachnology",
+              "utility",
+              "transport"
+            ],
+            "effect": "Once per short rest, aim the spool at a fixed point within Close range. A silk strand walks one hand-sized object from your palm to that point or back. It parts after the delivery.",
+            "description": "Its knot has eight marching feet."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Dripfang Poison"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-death-grip"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-corrosive-projectile"
+          },
+          {
+            "id": "spider-eightfold-bridle",
+            "name": "Eightfold Bridle",
+            "type": "Bridle",
+            "tags": [
+              "arachnology",
+              "mobility",
+              "beast"
+            ],
+            "effect": "Once per rest, spend 1 Hope to harness a willing giant spider within reach. For a scene its rider and one passenger stay seated even when it moves upside down. Dismounting is voluntary.",
+            "description": "Saddlers argue over which end takes the reins."
+          },
+          {
+            "id": "spider-widow-s-escrow",
+            "name": "Widow's Escrow",
+            "type": "Brooch",
+            "tags": [
+              "arachnology",
+              "stress",
+              "poison"
+            ],
+            "effect": "Once per short rest when poison would make you mark HP, mark 1 Stress and seal the poison in this brooch. Delay those HP until scene end. Before then, a healer in reach can neutralize the dose with a successful Knowledge roll against 14.",
+            "description": "A dark bead blooms under the glass."
+          },
+          {
+            "id": "spider-flyloft-pulley",
+            "name": "Flyloft Pulley",
+            "type": "Pulley",
+            "tags": [
+              "arachnology",
+              "control",
+              "capture"
+            ],
+            "effect": "Once per short rest after you hit a foe standing under a ceiling within Close range, spend 1 Hope instead of dealing damage. Silk hauls the foe a body length upward. It is Restrained until it or a creature in reach spends an action cutting the line.",
+            "description": "Dinner keeps better off the floor."
+          },
+          {
+            "id": "spider-webwife-s-survey-frame",
+            "name": "Webwife's Survey Frame",
+            "type": "Frame",
+            "tags": [
+              "arachnology",
+              "scouting",
+              "terrain"
+            ],
+            "effect": "Once per rest, press the frame against a webbed surface. For ten minutes its silk traces all passages within Far range connected to it by unbroken web. Breaks show as loose ends.",
+            "description": "A map that must be fed."
+          },
+          {
+            "id": "spider-booklung-gorget",
+            "name": "Booklung Gorget",
+            "type": "Gorget",
+            "tags": [
+              "arachnology",
+              "survival",
+              "air"
+            ],
+            "effect": "Once per short rest, fold the gorget shut as you enter smoke or water. A silver bubble holds one minute of clean air for you and one willing creature touching your face. Separation ends their supply.",
+            "description": "Two faces stare back from the bubble."
+          }
+        ],
+        [
+          {
+            "id": "spider-loom-of-the-brood-matron",
+            "name": "Loom of the Brood Matron",
+            "type": "Loom",
+            "tags": [
+              "arachnology",
+              "defense",
+              "interception"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and stretch silk across an opening within reach up to Close range wide. Until scene end it catches the first three nonmagical projectiles crossing from either direction, then falls in ribbons.",
+            "description": "Each catch earns a bright glass fly."
+          },
+          {
+            "id": "spider-eighth-door-mantle",
+            "name": "Eighth Door Mantle",
+            "type": "Mantle",
+            "tags": [
+              "arachnology",
+              "mobility",
+              "ambush"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and crouch on bare earth. Emerge immediately from a loose patch of earth you can see within Far range. A silk trapdoor remains at each end until your next action, allowing one other creature to follow.",
+            "description": "Seven doors are for guests."
+          },
+          {
+            "id": "spider-cocoon-of-the-pale-instar",
+            "name": "Cocoon of the Pale Instar",
+            "type": "Consumable",
+            "tags": [
+              "arachnology",
+              "healing",
+              "rescue"
+            ],
+            "effect": "Wind the cocoon around a willing or unconscious living ally in reach and spend 2 Hope. If the cocoon remains intact for a minute, the ally clears 2 HP and emerges. Any damage to the cocoon ends the effect early without healing.",
+            "description": "Someone has embroidered room to grow."
+          },
+          {
+            "id": "spider-ballooner-s-diadem",
+            "name": "Ballooner's Diadem",
+            "type": "Diadem",
+            "tags": [
+              "arachnology",
+              "mobility",
+              "group"
+            ],
+            "effect": "Once per long rest in open air, loose the silk crown and spend 1 Hope. Up to four willing creatures within Very Close range drift together to a visible spot downwind within Far range, clearing gaps but unable to steer across the wind.",
+            "description": "Each traveler trails a shimmering thread."
+          },
+          {
+            "id": "spider-mother-s-last-egg",
+            "name": "Mother's Last Egg",
+            "type": "Consumable",
+            "tags": [
+              "arachnology",
+              "control",
+              "terrain"
+            ],
+            "effect": "Crack the egg on a surface in reach. For one scene a brood spins gauze over every open doorway within Close range. Each curtain holds the first creature to touch it Restrained until it uses an action to tear free, destroying that curtain.",
+            "description": "The hatchlings work from a floor plan."
+          },
+          {
+            "id": "spider-sovereign-of-the-listening-web",
+            "name": "Sovereign of the Listening Web",
+            "type": "Ring",
+            "tags": [
+              "arachnology",
+              "perception",
+              "communication"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and touch a web. For one hour you can hear and speak through any point on the same unbroken web within Far range, one point at a time. You feel each creature touching it as a separate pulse.",
+            "description": "One throne for every intersection."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "pilgrim",
+      "name": "Pilgrim Crate",
+      "summary": "Roadside shrines, burdens shared and vows kept on foot",
+      "color": "#ddbc86",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Premium Bedroll"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Warding Candle"
+          },
+          {
+            "catalog": "ability",
+            "ref": "splendor-reassurance"
+          },
+          {
+            "catalog": "ability",
+            "ref": "grace-inspirational-words"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-mending-touch"
+          },
+          {
+            "id": "pilgrim-scallop-of-the-last-well",
+            "name": "Scallop of the Last Well",
+            "type": "Shell",
+            "tags": [
+              "wayfaring",
+              "water",
+              "exploration"
+            ],
+            "effect": "Once per scene, dip this shell into standing water. Its ridges turn green if the water would sicken an ordinary traveler who drank it, white otherwise.",
+            "description": "Pilgrims count the green ridges before filling a skin."
+          },
+          {
+            "id": "pilgrim-beggar-s-hemweight",
+            "name": "Beggar's Hemweight",
+            "type": "Weight",
+            "tags": [
+              "wayfaring",
+              "shelter",
+              "utility"
+            ],
+            "effect": "Once per scene, pin your cloak to bare ground with this weight. For an hour it stands as a windbreak long enough for two people to sleep behind. Removing it folds the cloak.",
+            "description": "The pewter saint is wearing three coats."
+          },
+          {
+            "id": "pilgrim-roadside-votive",
+            "name": "Roadside Votive",
+            "type": "Consumable",
+            "tags": [
+              "wayfaring",
+              "navigation",
+              "signal"
+            ],
+            "effect": "Light the wick and name a willing companion present. For one hour that companion sees its flame through mundane fog or darkness within Far range, as long as no solid barrier intervenes.",
+            "description": "A tired foot sees farther than a fresh eye."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Traveler's Bell"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Reliquary of the Sightless Saint"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Instant Camp"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-healing-hands"
+          },
+          {
+            "catalog": "ability",
+            "ref": "valor-lean-on-me"
+          },
+          {
+            "id": "pilgrim-crutch-of-the-third-mile",
+            "name": "Crutch of the Third Mile",
+            "type": "Crutch",
+            "tags": [
+              "wayfaring",
+              "mobility",
+              "support"
+            ],
+            "effect": "Once per short rest, lend the crutch to a willing injured creature in reach. For a scene they walk at normal speed despite an injured leg. Running ends the blessing.",
+            "description": "Its previous owners wore finger grooves all down the shaft."
+          },
+          {
+            "id": "pilgrim-almsbox-with-two-mouths",
+            "name": "Almsbox With Two Mouths",
+            "type": "Reliquary",
+            "tags": [
+              "wayfaring",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per rest, give away your last ration to a hungry stranger. Open the other mouth and take a copper wafer. One ally who eats it before dawn gains 1 Hope.",
+            "description": "One mouth smiles only after the other has eaten."
+          },
+          {
+            "id": "pilgrim-kneeler-s-blue-tile",
+            "name": "Kneeler's Blue Tile",
+            "type": "Tile",
+            "tags": [
+              "wayfaring",
+              "defense",
+              "stability"
+            ],
+            "effect": "Once per scene, lay the tile on a moving surface and kneel on it. Until you stand or the scene ends, you cannot slide off that surface even if it overturns.",
+            "description": "The saint on the tile has decidedly practical knees."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Hopekeeper Locket"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "grace-share-the-burden"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-zone-of-protection"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-restoration"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Hopehold Flare"
+          },
+          {
+            "id": "pilgrim-milestone-of-the-carried-name",
+            "name": "Milestone of the Carried Name",
+            "type": "Stone",
+            "tags": [
+              "wayfaring",
+              "rescue",
+              "tracking"
+            ],
+            "effect": "Once per rest, exchange names with a willing traveling companion in reach. Until your next rest the stone warms whenever that companion marks their last Stress and points toward them for one minute.",
+            "description": "Names flake off when the travelers meet again."
+          },
+          {
+            "id": "pilgrim-mercy-at-the-ford",
+            "name": "Mercy at the Ford",
+            "type": "Staff",
+            "tags": [
+              "wayfaring",
+              "mobility",
+              "support"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and plant the staff in moving water. Until you let go or a minute passes, a Close stretch downstream becomes shallow enough to wade. The rest of the stream keeps its course.",
+            "description": "Its ferrule is carved from a ferryman's unpaid oar."
+          },
+          {
+            "id": "pilgrim-vow-of-the-empty-sandal",
+            "name": "Vow of the Empty Sandal",
+            "type": "Sandal",
+            "tags": [
+              "wayfaring",
+              "recovery",
+              "stress"
+            ],
+            "effect": "Once per rest, give the sandal to a willing ally in reach and travel barefoot for a scene. If you both reach a place of shelter on foot that scene, each clears 2 Stress. Putting on shoes ends the vow.",
+            "description": "The sole only fits the person who receives it."
+          }
+        ],
+        [
+          {
+            "catalog": "scroll",
+            "ref": "codex-safe-haven"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "splendor-resurrection"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Communion Relic"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Ring of Unbreakable Resolve"
+          },
+          {
+            "id": "pilgrim-shrine-on-a-donkey-s-back",
+            "name": "Shrine on a Donkey's Back",
+            "type": "Reliquary",
+            "tags": [
+              "wayfaring",
+              "shelter",
+              "recovery"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and unpack the shrine beside a road. Up to four willing travelers who spend ten uninterrupted minutes tending another traveler's feet here each clear 1 HP. The shrine then folds itself away.",
+            "description": "A tiny donkey inside stamps when anyone rushes."
+          },
+          {
+            "id": "pilgrim-last-pilgrim-s-indulgence",
+            "name": "Last Pilgrim's Indulgence",
+            "type": "Consumable",
+            "tags": [
+              "wayfaring",
+              "rescue",
+              "death"
+            ],
+            "effect": "Break the seal when a willing ally within Close range would make a death move. Spend 2 Hope. They stand with 1 HP unmarked instead and must name a shrine. Until they visit it they cannot benefit from another indulgence.",
+            "description": "The space for the destination is larger than the one for the sin."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "huntsman",
+      "name": "Huntsman Crate",
+      "summary": "The quarry's trail, the beaters' line and the right to call off the hunt",
+      "color": "#a6bf85",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Charging Quiver"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Piercing Arrows"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-gifted-tracker"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Hollowbark Horn"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Elven Spyglass"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Woven Net"
+          },
+          {
+            "id": "huntsman-split-hoof-measure",
+            "name": "Split-Hoof Measure",
+            "type": "Calipers",
+            "tags": [
+              "venery",
+              "tracking",
+              "scouting"
+            ],
+            "effect": "Once per scene, fit the calipers to an animal track. For one hour they click softly when placed over a track made by that same individual, even among a herd.",
+            "description": "An old poacher filed off the duke's crest."
+          },
+          {
+            "id": "huntsman-quarry-s-courtesy",
+            "name": "Quarry's Courtesy",
+            "type": "Consumable",
+            "tags": [
+              "venery",
+              "stealth",
+              "scent"
+            ],
+            "effect": "Break this pellet on your boot before approaching a wild animal. For one minute it smells only its own species on you. Sight and sound still give you away.",
+            "description": "The fox on the wrapper is holding its nose."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Whisperstep Anklet"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Kingfisher's Net"
+          },
+          {
+            "catalog": "ability",
+            "ref": "midnight-stealth-expertise"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-natures-tongue"
+          },
+          {
+            "catalog": "scroll",
+            "ref": "sage-natural-familiar"
+          },
+          {
+            "id": "huntsman-beater-s-red-rag",
+            "name": "Beater's Red Rag",
+            "type": "Pennant",
+            "tags": [
+              "venery",
+              "communication",
+              "coordination"
+            ],
+            "effect": "Once per scene, knot the rag to a branch. For ten minutes up to three willing allies who touched it can feel the direction of that branch whenever they close their eyes.",
+            "description": "No one gets sent home for losing the line twice."
+          },
+          {
+            "id": "huntsman-houndwife-s-spur",
+            "name": "Houndwife's Spur",
+            "type": "Spur",
+            "tags": [
+              "venery",
+              "tracking",
+              "beast"
+            ],
+            "effect": "Once per short rest, let a willing hound smell a quarry's track. For ten minutes you taste copper when the hound loses that scent, however far apart you are on this floor.",
+            "description": "The dog gets a biscuit. You get pennies."
+          },
+          {
+            "id": "huntsman-blunt-of-the-velvet-hart",
+            "name": "Blunt of the Velvet Hart",
+            "type": "Arrowhead",
+            "tags": [
+              "venery",
+              "capture",
+              "mercy"
+            ],
+            "effect": "Once per short rest, fit this velvet point before a ranged attack against a beast. On a hit deal no damage. The beast's antlers, horns or paws snag gently on nearby ground cover until it spends an action freeing itself.",
+            "description": "Fawns use the velvet to line their beds."
+          }
+        ],
+        [
+          {
+            "catalog": "ability",
+            "ref": "sage-forager"
+          },
+          {
+            "catalog": "ability",
+            "ref": "bone-know-thy-enemy"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Wildrider's Saddle"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Potion of Vigilance"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Ogre Musk"
+          },
+          {
+            "id": "huntsman-blind-of-the-patient-aunt",
+            "name": "Blind of the Patient Aunt",
+            "type": "Cloak",
+            "tags": [
+              "venery",
+              "concealment",
+              "ambush"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and settle beside a tree with one willing ally. Your outlines match its bark until either of you moves, attacks or scene end. Noise and scent remain.",
+            "description": "Patience runs on the mother's side."
+          },
+          {
+            "id": "huntsman-huntsman-s-borrowed-nose",
+            "name": "Huntsman's Borrowed Nose",
+            "type": "Whistle",
+            "tags": [
+              "venery",
+              "tracking",
+              "perception"
+            ],
+            "effect": "Once per rest, mark 1 Stress and blow this silent whistle over a fresh kill. For ten minutes, you can smell its predator's trail through running water and over bare rock, up to Far range from the carcass.",
+            "description": "The scent of supper stays with you all afternoon."
+          },
+          {
+            "id": "huntsman-fork-of-the-beaters-feast",
+            "name": "Fork of the Beaters' Feast",
+            "type": "Fork",
+            "tags": [
+              "venery",
+              "recovery",
+              "teamwork"
+            ],
+            "effect": "Once per rest, share a meal of game your party tracked and brought down this day. Up to three participants who name another person's contribution clear 1 Stress each when the pot is empty.",
+            "description": "The longest tine points to the quietest guest."
+          }
+        ],
+        [
+          {
+            "catalog": "ability",
+            "ref": "midnight-shadowhunter"
+          },
+          {
+            "catalog": "ability",
+            "ref": "bone-wrangle"
+          },
+          {
+            "catalog": "ability",
+            "ref": "sage-fane-of-the-wilds"
+          },
+          {
+            "id": "huntsman-hind-of-the-white-pennant",
+            "name": "Hind of the White Pennant",
+            "type": "Pennant",
+            "tags": [
+              "venery",
+              "lure",
+              "rescue"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and raise the pennant as a beast pursues a creature within Far range. A white hind takes the quarry's scent and races away. The beast follows it until harmed or for one minute, whichever comes first.",
+            "description": "The hind has survived every season."
+          },
+          {
+            "id": "huntsman-horn-of-the-unblooded-hunt",
+            "name": "Horn of the Unblooded Hunt",
+            "type": "Horn",
+            "tags": [
+              "venery",
+              "control",
+              "truce"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and sound the horn after a beast within Close range marks HP. Until your next action, attacks against that beast and attacks it makes deal no damage. Movement and rescue actions resolve normally.",
+            "description": "The old king hated this call. His hounds adored it."
+          },
+          {
+            "id": "huntsman-keeper-of-the-king-s-glade",
+            "name": "Keeper of the King's Glade",
+            "type": "Badge",
+            "tags": [
+              "venery",
+              "tracking",
+              "terrain"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and mark one animal track within reach. Until dawn, whenever its maker crosses a natural boundary within Far range of you, the badge names the boundary and which way it crossed.",
+            "description": "CREEK, it says on one side. FENCE, it mutters on the other."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "gambler",
+      "name": "Gambler Crate",
+      "summary": "Tavern dice, crooked stakes and windfalls that come due",
+      "color": "#d8a594",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Loaded Dice"
+          },
+          {
+            "catalog": "ability",
+            "ref": "grace-deft-deceiver"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Unstable Arcane Shard"
+          },
+          {
+            "id": "gambler-stakekeeper-s-saucer",
+            "name": "Stakekeeper's Saucer",
+            "type": "Saucer",
+            "tags": [
+              "wagering",
+              "social",
+              "security"
+            ],
+            "effect": "Once per scene, set two willing players' stakes on the saucer and name the game. Until they agree on the winner or one minute passes, the saucer rattles loudly if either stake is moved.",
+            "description": "It once woke an inn over a pickled egg."
+          },
+          {
+            "id": "gambler-cup-of-the-silent-throw",
+            "name": "Cup of the Silent Throw",
+            "type": "Cup",
+            "tags": [
+              "wagering",
+              "stealth",
+              "gaming"
+            ],
+            "effect": "Once per scene, shake up to six ordinary dice under this cup. Only creatures touching the same table hear the roll. The dice keep their results when revealed.",
+            "description": "The felt inside is stitched from a cat's favorite chair."
+          },
+          {
+            "id": "gambler-loser-s-bread",
+            "name": "Loser's Bread",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "survival",
+              "social"
+            ],
+            "effect": "After you lose a fair game with a real stake, break the crust. It becomes one full meal for the winner and one for you. The portions go stale in ten minutes.",
+            "description": "The house butter costs extra."
+          },
+          {
+            "id": "gambler-false-bottom-farthing",
+            "name": "False Bottom Farthing",
+            "type": "Coin",
+            "tags": [
+              "wagering",
+              "detection",
+              "gaming"
+            ],
+            "effect": "Once per scene, spin this farthing on a gaming surface. It balances upright if there is a concealed compartment directly beneath it, then falls flat after ten seconds.",
+            "description": "Its edge is worn smoother than either face."
+          },
+          {
+            "id": "gambler-pipwright-s-ivory-file",
+            "name": "Pipwright's Ivory File",
+            "type": "File",
+            "tags": [
+              "wagering",
+              "utility",
+              "identification"
+            ],
+            "effect": "Once per scene, touch the file to an ordinary die. For a minute its pips glow red if it is weighted and blue if it is fair. The file cannot predict the next throw.",
+            "description": "The guild forbids filing teeth with it."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Cheater's Coin"
+          },
+          {
+            "catalog": "ability",
+            "ref": "blade-reckless"
+          },
+          {
+            "catalog": "ability",
+            "ref": "grace-troublemaker"
+          },
+          {
+            "id": "gambler-purse-of-exact-change",
+            "name": "Purse of Exact Change",
+            "type": "Purse",
+            "tags": [
+              "wagering",
+              "social",
+              "utility"
+            ],
+            "effect": "Once per scene before a wager, put in up to ten ordinary coins of equal value. Until scene end, you may draw the same total value in smaller local denominations. Any still inside revert when the purse closes.",
+            "description": "It charges interest in lint."
+          },
+          {
+            "id": "gambler-cutpurse-s-cut-card",
+            "name": "Cutpurse's Cut Card",
+            "type": "Card",
+            "tags": [
+              "wagering",
+              "detection",
+              "security"
+            ],
+            "effect": "Once per short rest, slide the card into a shuffled deck in reach. Until the next deal ends, it pricks your thumb if anyone removes a card except from the top.",
+            "description": "The previous owner had nine good fingers."
+          },
+          {
+            "id": "gambler-rabbit-s-third-foot",
+            "name": "Rabbit's Third Foot",
+            "type": "Charm",
+            "tags": [
+              "wagering",
+              "mobility",
+              "risk"
+            ],
+            "effect": "Once per short rest, before crossing a visible gap within Very Close range, call odd or even and roll a d6. Correct, you land upright across it. Wrong, you remain on your side and mark 1 Stress.",
+            "description": "Two feet were never quite enough."
+          },
+          {
+            "id": "gambler-boxman-s-chalk",
+            "name": "Boxman's Chalk",
+            "type": "Chalk",
+            "tags": [
+              "wagering",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per rest, lend 1 Hope to a willing ally in reach before their action roll by chalking a tally on their sleeve. Spend 1 Hope and they gain 1 Hope. If their roll is a critical success, you also gain 1 Hope.",
+            "description": "Debts of kindness are recorded on the cuff."
+          },
+          {
+            "id": "gambler-bone-orchard-ante",
+            "name": "Bone Orchard Ante",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "risk",
+              "control"
+            ],
+            "effect": "Bury this die in loose ground in reach and call high or low. Roll a d6. On a correct call (4–6 high), ankle bones snag the next creature to cross the spot this scene, ending its movement. Otherwise the bones snag your own ankle until your next action.",
+            "description": "The crop is seldom what was sown."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Midas Flask"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Staff of Reversal"
+          },
+          {
+            "id": "gambler-pot-of-the-split-stake",
+            "name": "Pot of the Split Stake",
+            "type": "Pot",
+            "tags": [
+              "wagering",
+              "defense",
+              "risk"
+            ],
+            "effect": "Once per short rest, touch a willing ally in reach and spend 1 Hope before either is hit. On the next hit to either this scene, you may split the HP it would mark between the two of you as you choose. Both must take at least 1 or the hit resolves normally.",
+            "description": "Two handles. One crack straight down the middle."
+          },
+          {
+            "id": "gambler-dealer-s-spare-sleeve",
+            "name": "Dealer's Spare Sleeve",
+            "type": "Sleeve",
+            "tags": [
+              "wagering",
+              "utility",
+              "concealment"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and pass two palm-sized objects between your hands. Each appears to be the other until one is used or the scene ends. Weight and function stay true.",
+            "description": "The tailor demands payment in advance."
+          },
+          {
+            "id": "gambler-red-queen-s-marker",
+            "name": "Red Queen's Marker",
+            "type": "Token",
+            "tags": [
+              "wagering",
+              "risk",
+              "offense"
+            ],
+            "effect": "Once per short rest before your attack, predict the exact number of HP it will make one foe mark. If correct and at least 1 HP is marked, the foe also marks 2 Stress. Otherwise you mark 1 Stress.",
+            "description": "Her Majesty hates vague estimates."
+          },
+          {
+            "id": "gambler-cup-of-the-last-caller",
+            "name": "Cup of the Last Caller",
+            "type": "Cup",
+            "tags": [
+              "wagering",
+              "support",
+              "reroll"
+            ],
+            "effect": "Once per rest, before a willing ally within Close range rolls a damage die, stake 1 Hope. They may reroll that one die after seeing it and must keep the second result. If both faces match, recover the stake.",
+            "description": "A double makes the bottom ring like silver."
+          },
+          {
+            "id": "gambler-pouch-of-borrowed-luck",
+            "name": "Pouch of Borrowed Luck",
+            "type": "Pouch",
+            "tags": [
+              "wagering",
+              "stress",
+              "recovery"
+            ],
+            "effect": "Once per short rest, draw one of three ghost counters and roll a d6. On 1–2 mark 1 Stress, on 3–4 clear 1 Stress, on 5–6 give one willing ally in reach a counter that clears 2 Stress when crushed before scene end.",
+            "description": "Only the green counter likes to travel."
+          },
+          {
+            "id": "gambler-house-mouse-dividend",
+            "name": "House Mouse Dividend",
+            "type": "Charm",
+            "tags": [
+              "wagering",
+              "reconnaissance",
+              "risk"
+            ],
+            "effect": "Once per rest, stake a coin in a mouse hole in reach and name an adjoining room. If the mouse can reach it, it returns in one minute and scratches the number of creatures inside into the coin. Otherwise it keeps your stake.",
+            "description": "The whiskers are a shareholder's privilege."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Gambler's Fallacy"
+          },
+          {
+            "id": "gambler-the-empty-seat-s-share",
+            "name": "The Empty Seat's Share",
+            "type": "Chair",
+            "tags": [
+              "wagering",
+              "support",
+              "risk"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and name a willing ally within Close range before they take an action roll. On a success, they may take an immediate movement to a visible safe spot within Close range. On failure, you switch places with them if both spaces fit you.",
+            "description": "The house always seats the patron nearest the door."
+          },
+          {
+            "id": "gambler-last-copper-covenant",
+            "name": "Last Copper Covenant",
+            "type": "Coin",
+            "tags": [
+              "wagering",
+              "rescue",
+              "risk"
+            ],
+            "effect": "Once per long rest, when an ally within Close range would mark their last HP, flip this coin and spend 2 Hope. Heads, they keep 1 HP unmarked. Tails, they keep 1 HP unmarked and you mark 2 HP. Resolve any resulting death move normally.",
+            "description": "Both faces show the same patron at different ages."
+          },
+          {
+            "id": "gambler-siege-of-ninepins",
+            "name": "Siege of Ninepins",
+            "type": "Skittles",
+            "tags": [
+              "wagering",
+              "control",
+              "positioning"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and roll the wooden ball toward up to three visible foes standing within Very Close range of one another within Close range of you. Each must choose to fall prone or mark 2 Stress and remain standing.",
+            "description": "The ninth pin always looks a little like the duke."
+          },
+          {
+            "id": "gambler-doubleblind-escutcheon",
+            "name": "Doubleblind Escutcheon",
+            "type": "Shield charm",
+            "tags": [
+              "wagering",
+              "defense",
+              "risk"
+            ],
+            "effect": "Once per long rest before a foe within Close range deals damage to you, name physical or magic and mark 1 Stress. If the incoming damage matches, ignore that hit. Otherwise take the hit and lose 1 Hope if you have any.",
+            "description": "The reverse bears the arms of an exceptionally poor knight."
+          },
+          {
+            "id": "gambler-jackpot-of-the-beggar-king",
+            "name": "Jackpot of the Beggar King",
+            "type": "Consumable",
+            "tags": [
+              "wagering",
+              "terrain",
+              "escape"
+            ],
+            "effect": "Break the clay king on the floor in reach. A Close stretch of floor floods knee-deep with rolling copper. For one minute every creature there must either crawl or mark 1 Stress each time it moves. The coins turn to dust when removed.",
+            "description": "The first handful always looks like a fortune."
+          }
+        ]
+      ]
     }
   ]
 }
