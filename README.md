@@ -17,16 +17,23 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 
 | Crate | What fits the pool |
 | --- | --- |
-| Knight Crate | Sworn service, shield walls and the tourney field |
-| Oracle Crate | Omens, casting lots and questions with a price |
-| Apothecary Crate | Materia medica, salves and inconvenient cures |
-| Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
-| Dragon Crate | Hoard law, molten breath and the weight of wings |
 | Thief Crate | Burglars, cutpurses and the guild's share |
 | Mason Crate | Quarry craft, keystones and stubborn mortar |
 | Mariner Crate | Soundings, shipwrecks and bargains with the tide |
 | Giant Crate | Hill feasts, hurled stones and enormous footsteps |
 | Runewright Crate | Carved wards, copying errors and enchanted alphabets |
+| Frost Crate | Rime, black ice and bargains with the winter court |
+| Phoenix Crate | Ash nests, ember plumage and the price of a second life |
+| Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
+| Slime Crate | Ooze husbandry, dungeon solvents and hungry living jelly |
+| Dream Crate | Pillow prophets, wandering sleepers and nightmares bought on credit |
+| Knight Crate | Sworn service, shield walls and the tourney field |
+| Oracle Crate | Omens, casting lots and questions with a price |
+| Apothecary Crate | Materia medica, salves and inconvenient cures |
+| Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
+| Dragon Crate | Hoard law, molten breath and the weight of wings |
+
+The [crate catalog](data/themed-crates.json) lists each pool by rarity, with full homebrew effects and references to existing rewards. Use `rimecraft`, `rebirth`, `needlework`, `oozecraft`, or `oneiromancy` in the Item Compendium to find the new gear.
 
 Each crate has 30 possible rewards across Common (8), Uncommon (8), Rare (8), and Legendary (6). Pools combine original items with thematic rewards already in the terminal, including Ability Cards and Spell Scrolls. A reward can appear in multiple crates. Its effect and learning rules stay the same.
 
@@ -117,7 +124,6 @@ The [data/](data/) directory contains readable JSON snapshots of the game data u
 | [arcane-equipment.json](data/arcane-equipment.json) | 24 arcane equipment entries, including 14 custom items and effects |
 | [arcane-consumables.json](data/arcane-consumables.json) | 19 arcane consumables, including 9 custom items and effects |
 | [zergit-loot.json](data/zergit-loot.json) | 68 original Zergit rewards with effects, classifications and origins |
-| [themed-crates.json](data/themed-crates.json) | Ten 30-entry themed pools, 137 original items, catalog references, and draw odds |
 | [special-rewards.json](data/special-rewards.json) | Compendium-only, manually awarded homebrew equipment (not eligible for randomized boxes) |
 | [loot-box-rules.json](data/loot-box-rules.json) | Reward quantities, probability distributions and the Boss Box catalog |
 | [magic-rules.json](data/magic-rules.json) | Mana formulas, spell costs and all 100 mastery thresholds |
@@ -131,7 +137,6 @@ The [data/](data/) directory contains readable JSON snapshots of the game data u
 | [encounter-xp-rules.json](data/encounter-xp-rules.json) | Monster XP formula, rank multipliers, overlevel penalties, sharing and encounter generation rules |
 | [encounter-affinity.json](data/encounter-affinity.json) | 47 curated faction, theme and habitat groups plus 26 standalone monster groups |
 | [specialized-loot-boxes.json](data/specialized-loot-boxes.json) | Specialized category weights, compatibility rules and generated pool snapshots |
-| [themed-crates.json](data/themed-crates.json) | Five crate inventories grouped by Common, Uncommon, Rare and Legendary. Catalog references use existing cards, spell scrolls and adventuring gear. Each crate includes two original items per rank. |
 
 These snapshots reproduce the app's current data, including any existing inaccuracies. Full weapon statistics and original spell/loot effects are not present in the embedded catalog; refer to the source links for those details. No crawler profiles, spellbooks or personal session data are exported.
 
