@@ -17,6 +17,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 
 | Crate | What fits the pool |
 | --- | --- |
+| Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
+| Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
+| Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |
+| Mycelium Crate | Spore prints, nurse logs and news carried underfoot (search tag `fungal`) |
+| Gargoyle Crate | Stone sentries, rain disputes and rescues from the eaves (search tag `roofwatch`) |
 | Thief Crate | Burglars, cutpurses and the guild's share |
 | Mason Crate | Quarry craft, keystones and stubborn mortar |
 | Mariner Crate | Soundings, shipwrecks and bargains with the tide |
