@@ -47,6 +47,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
 | Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
 | Dragon Crate | Hoard law, molten breath and the weight of wings |
+| Cooper Crate | The cellar guild pays by the barrel. Even its rescue boats have taps. Search tag `cooperage`. |
+| Snail Crate | Garden prizes awarded for finishing last with your house intact. Search tag `gastropod`. |
+| Puppeteer Crate | The little wooden understudy has learned everybody’s part. Search tag `marionettes`. |
+| Moth Crate | The court of the moving moon pays its lamplighters in silk. Search tag `lepidoptera`. |
+| Minotaur Crate | A dividend from the maze keepers, payable at the seventh wrong turn. Search tag `labyrinthine`. |
 
 The [crate catalog](data/themed-crates.json) lists each pool by rarity, with full homebrew effects and references to existing rewards. Use `rimecraft`, `rebirth`, `needlework`, `oozecraft`, or `oneiromancy` in the Item Compendium to find the new gear.
 
