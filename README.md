@@ -38,6 +38,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Bellfounder Crate | Bell metal, cracked voices and civic alarms that demand an answer |
 | Shepherd Crate | Fold gates, stubborn strays and the bargains of lambing night |
 | Knight Crate | Sworn service, shield walls and the tourney field |
+| Salt Crate | Pickling, salt roads and the price of crossing brine (search tag `halurgy`) |
+| Mirror Crate | Reflected witnesses, borrowed faces and doors behind the glass (search tag `silvering`) |
+| Troll Crate | Bridge tolls, spare limbs and bargains with the folk underneath (search tag `bridgecraft`) |
+| Orchard Crate | Grafted branches, disputed windfalls and the last harvest (search tag `pomology`) |
+| Chandler Crate | Borrowed fire, candle auctions and night watches paid in wax (search tag `wickcraft`) |
 | Oracle Crate | Omens, casting lots and questions with a price |
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
 | Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
