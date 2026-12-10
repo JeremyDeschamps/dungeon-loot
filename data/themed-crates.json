@@ -10213,6 +10213,1785 @@
           }
         ]
       ]
+    },
+    {
+      "id": "cooper",
+      "name": "Cooper Crate",
+      "summary": "The cellar guild pays by the barrel. Even its rescue boats have taps.",
+      "color": "#c99961",
+      "pools": [
+        [
+          {
+            "id": "cooper-widow-s-ullage-reed",
+            "name": "Widow's Ullage Reed",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "measurement"
+            ],
+            "effect": "Dip the reed through a bung. Its dry tip whistles the number of mugs missing from the cask. Once per scene.",
+            "description": "The reed knows the cellarer’s pour better than his abbot does."
+          },
+          {
+            "id": "cooper-red-seam-beetle",
+            "name": "Red Seam Beetle",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "repair"
+            ],
+            "effect": "Set the wooden beetle on a leaking barrel. It crawls to the lowest leak and plugs it with its belly for an hour. Once per scene.",
+            "description": "The beetle has a cooper’s guild mark branded under each wooden wing."
+          },
+          {
+            "id": "cooper-headman-s-knocker",
+            "name": "Headman's Knocker",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "detection"
+            ],
+            "effect": "Rap a closed cask. The head answers once for liquid, twice for solids and three times for a mixture. Once per scene.",
+            "description": "The third knock always sounds a little wet."
+          },
+          {
+            "id": "cooper-crooked-cellar-wedge",
+            "name": "Crooked Cellar Wedge",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "control"
+            ],
+            "effect": "Kick the wedge beneath a rolling barrel in reach. It stops upright without spilling. Once per scene.",
+            "description": "Innkeepers wear it on a string for the annual downhill race."
+          },
+          {
+            "id": "cooper-cellarhand-s-thumb",
+            "name": "Cellarhand's Thumb",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "utility"
+            ],
+            "effect": "Press the oak thumb to an open bunghole. Liquid stops flowing through that opening until you lift your thumb. Once per scene.",
+            "description": "Carved by an apprentice who wanted both his real thumbs free."
+          },
+          {
+            "id": "cooper-penny-firkin",
+            "name": "Penny Firkin",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "sampling"
+            ],
+            "effect": "Dip the tiny barrel in a drink. Its staves keep one mouthful tasting exactly as it did when drawn until dawn, including any spoilage. Once per scene.",
+            "description": "The vintner’s guild calls one mouthful an adequate defense sample."
+          },
+          {
+            "id": "cooper-mute-hoop-hammer",
+            "name": "Mute Hoop Hammer",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "stealth"
+            ],
+            "effect": "Strike a barrel hoop with the felt-faced hammer. For a minute your coopering work on that cask makes no noise beyond arm's reach. Once per scene.",
+            "description": "Only the hammerer hears the tap, through their teeth."
+          },
+          {
+            "id": "cooper-stavewife-s-apron",
+            "name": "Stavewife's Apron",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "handling"
+            ],
+            "effect": "Gather loose barrel staves in the apron. For an hour they cling in their original order, even if you turn it upside down. Once per scene.",
+            "description": "There’s a pocket for the stave that always goes missing."
+          }
+        ],
+        [
+          {
+            "id": "cooper-guest-tap",
+            "name": "Guest Tap",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "support"
+            ],
+            "effect": "Fit this two-mouthed tap to a cask. For a scene every pour fills two cups equally, even when a guest tries to tip the scales. Once per scene.",
+            "description": "One mouth wears a crown. The other wears a begging bowl."
+          },
+          {
+            "id": "cooper-ferry-firkin",
+            "name": "Ferry Firkin",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "mobility"
+            ],
+            "effect": "Roll the empty firkin onto still water. For ten minutes it follows its tap nose and ferries one pack to a visible bank within Close range. Once per scene.",
+            "description": "Its nose points up when the little boat is thirsty."
+          },
+          {
+            "id": "cooper-taster-s-thief",
+            "name": "Taster's Thief",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "investigation"
+            ],
+            "effect": "Lower the hollow thief into a cask. Its three chambers draw separate samples from the top, middle and bottom without mixing them. Once per scene.",
+            "description": "Three sips have overturned more trials than three judges."
+          },
+          {
+            "id": "cooper-oak-lung",
+            "name": "Oak Lung",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "rescue"
+            ],
+            "effect": "Pull the bung underwater. For one minute the sealed barrel feeds its trapped air through the bung to one creature holding it between their teeth. Once per scene.",
+            "description": "The first breath tastes like whatever the barrel held last."
+          },
+          {
+            "id": "cooper-rattlehoop",
+            "name": "Rattlehoop",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "signal"
+            ],
+            "effect": "Clasp the hoop around a barrel. Until dawn its loose rivet taps your wrist whenever someone rolls that barrel within Far range. Once per scene.",
+            "description": "The rivet moves in its sleep."
+          },
+          {
+            "id": "cooper-coop-dog",
+            "name": "Coop Dog",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "tracking"
+            ],
+            "effect": "Give the carved dog a splinter from a cask. For one minute it noses toward the rest of that cask while within Close range. Once per scene.",
+            "description": "The maker insists the dog is half bloodhound, half brandy oak."
+          },
+          {
+            "id": "cooper-barrelback-brace",
+            "name": "Barrelback Brace",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "defense"
+            ],
+            "effect": "When a loose load would crush you against a cask, brace the hoop. The cask collapses around you and reduces that hit's damage by one severity. Once per scene.",
+            "description": "Customers leave their oldest bruises on the inside of the hoop."
+          },
+          {
+            "id": "cooper-innkeeper-s-racking-cane",
+            "name": "Innkeeper's Racking Cane",
+            "type": "Enchanted tool",
+            "tags": [
+              "cooperage",
+              "utility"
+            ],
+            "effect": "Link two open casks within Close range with this reed. For one minute their contents flow uphill from the first to the second at a bucket per breath. Once per scene.",
+            "description": "The cane has neither patience nor respect for hills."
+          }
+        ],
+        [
+          {
+            "id": "cooper-empty-tun-parade",
+            "name": "Empty Tun Parade",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "distraction"
+            ],
+            "effect": "Beat the painted tun. Up to three empty barrels within Close roll in single file after you for a minute, rattling like a marching patrol. Once per short rest.",
+            "description": "First prize at the cellar races was a barrel with brakes."
+          },
+          {
+            "id": "cooper-moonload-sling",
+            "name": "Moonload Sling",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "transport",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and sling one full cask. Until scene end it weighs as much as its empty shell while you carry it with both hands. Once per short rest.",
+            "description": "The embroidered giant on the strap never breaks a sweat."
+          },
+          {
+            "id": "cooper-split-head-charter",
+            "name": "Split Head Charter",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "access"
+            ],
+            "effect": "Trace a door on a cask head. For one minute it swings open on wooden hinges, then reseals with the original nails still in place. Once per short rest.",
+            "description": "The iron hinges are painted on the inside."
+          },
+          {
+            "id": "cooper-reserve-of-courage",
+            "name": "Reserve of Courage",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "support",
+              "hope",
+              "stress"
+            ],
+            "effect": "Spend 1 Hope and toast a willing ally with the last drink from a shared cask. They clear 2 Stress if they take the empty cask to safety this scene. Once per short rest.",
+            "description": "Even a coward can carry the empties home."
+          },
+          {
+            "id": "cooper-broached-promise",
+            "name": "Broached Promise",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "ward"
+            ],
+            "effect": "Speak a password into a filled cask and bung it. Until dawn any drink drawn without the password tastes of onions, an unmistakable warning even through poison or spice. Once per short rest.",
+            "description": "Tavern children know the password and hate onions."
+          },
+          {
+            "id": "cooper-pitchskin-roller",
+            "name": "Pitchskin Roller",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "terrain"
+            ],
+            "effect": "Roll the pitch-coated cask down a Close length of icy ground. For a scene its track gives ordinary boots secure footing. Once per short rest.",
+            "description": "Every turn leaves the cooper’s initials in little black crescents."
+          },
+          {
+            "id": "cooper-flood-collar",
+            "name": "Flood Collar",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "defense"
+            ],
+            "effect": "Snap the iron collar around a bursting cask. Its contents hang in a barrel-shaped column for one minute, allowing creatures in reach to draw or recover them. Once per short rest.",
+            "description": "An apprentice once spent the whole minute looking for a cup."
+          },
+          {
+            "id": "cooper-cellar-stair-drum",
+            "name": "Cellar Stair Drum",
+            "type": "Wondrous item",
+            "tags": [
+              "cooperage",
+              "mobility"
+            ],
+            "effect": "Roll the drum against a steep slope. Hinged staves unroll into Close stairs for a minute, supporting one climber at a time. Once per short rest.",
+            "description": "The last stave is always one step shorter than you remember."
+          }
+        ],
+        [
+          {
+            "id": "cooper-abbot-s-winter-vat",
+            "name": "Abbot's Winter Vat",
+            "type": "Relic",
+            "tags": [
+              "cooperage",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and open the vat at camp. Up to four willing creatures can climb into its dry cellar for an hour. The tap outside audibly snores while occupied. Once per long rest.",
+            "description": "The rent is one loud snore per guest."
+          },
+          {
+            "id": "cooper-cask-of-the-borrowed-flood",
+            "name": "Cask of the Borrowed Flood",
+            "type": "Relic",
+            "tags": [
+              "cooperage",
+              "control",
+              "stress"
+            ],
+            "effect": "Pull the black bung beside a flooded doorway and mark 2 Stress. The cask draws in water for one minute, keeping that doorway wadeable. Rebung it or the water spills back. Once per long rest.",
+            "description": "The bung is tethered to a chain thicker than the owner's wrist."
+          },
+          {
+            "id": "cooper-staves-of-the-last-raft",
+            "name": "Staves of the Last Raft",
+            "type": "Relic",
+            "tags": [
+              "cooperage",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a vessel founders, break the hoop and spend 1 Hope. A raft forms beneath up to four willing creatures within Close and floats for an hour. Once per long rest.",
+            "description": "The hoops fall away like the ribs of a great fish."
+          },
+          {
+            "id": "cooper-royal-ransom-barrel",
+            "name": "Royal Ransom Barrel",
+            "type": "Relic",
+            "tags": [
+              "cooperage",
+              "bargain"
+            ],
+            "effect": "Seal your most valuable carried item in the barrel and name a willing ally within Far. Until scene end they may draw it from any open cask once. If they do, their loudest secret as chosen by them echoes from both. Once per long rest.",
+            "description": "The first bill of sale names a duchess and a turnip."
+          },
+          {
+            "id": "cooper-mother-tun-s-brood",
+            "name": "Mother Tun's Brood",
+            "type": "Relic",
+            "tags": [
+              "cooperage",
+              "transport",
+              "stress"
+            ],
+            "effect": "Mark 2 Stress and divide one sealed cargo barrel into six palm-sized kegs. For an hour six bearers can carry the load. Bring all six together to restore it early. At expiry the cargo reappears evenly divided at their locations. Once per long rest.",
+            "description": "Six tiny excise seals appear with a soft, official cough."
+          },
+          {
+            "id": "cooper-cooper-s-ring-of-truce",
+            "name": "Cooper's Ring of Truce",
+            "type": "Relic",
+            "tags": [
+              "cooperage",
+              "ward",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and hoop a cask between two willing parties at Melee. Until either side moves the cask or scene end, attacks across its Close circle strike its staves instead. The third hit shatters it. Once per long rest.",
+            "description": "Even a peace barrel leaves room for three good arguments."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "snail",
+      "name": "Snail Crate",
+      "summary": "Garden prizes awarded for finishing last with your house intact.",
+      "color": "#adc98d",
+      "pools": [
+        [
+          {
+            "id": "snail-leftwhorl-button",
+            "name": "Leftwhorl Button",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "navigation"
+            ],
+            "effect": "Hold the shell against a spiral stair. Its tip points toward the stair's center even in complete darkness. Once per scene.",
+            "description": "The leftward shell was the only compass the little herd ever needed."
+          },
+          {
+            "id": "snail-snailherd-s-lettuce-purse",
+            "name": "Snailherd's Lettuce Purse",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "lure"
+            ],
+            "effect": "Open the purse on damp ground. Ordinary snails within Very Close crawl toward it for ten minutes, exposing their hiding places. Once per scene.",
+            "description": "The leaves inside rustle when rain is coming."
+          },
+          {
+            "id": "snail-trailshine-lens",
+            "name": "Trailshine Lens",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "tracking"
+            ],
+            "effect": "Tilt the shell lens over a damp surface. For one minute fresh snail trails shine violet to you, including their direction of travel. Once per scene.",
+            "description": "Best viewed from the undignified height of a snail."
+          },
+          {
+            "id": "snail-eyestalk-thimble",
+            "name": "Eyestalk Thimble",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "scouting"
+            ],
+            "effect": "Slip the thimble around a corner within reach. For one breath see a thumb-sized patch of whatever lies directly in front of it. Once per scene.",
+            "description": "The far side of a corner looks enormous to a thimble."
+          },
+          {
+            "id": "snail-rainlip-brooch",
+            "name": "Rainlip Brooch",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "detection"
+            ],
+            "effect": "Touch the shell lip to stone. Dew beads on the side nearest a damp patch within Very Close, even through plaster. Once per scene.",
+            "description": "Its first owner was a dowser with very wet cuffs."
+          },
+          {
+            "id": "snail-garden-gate-shell",
+            "name": "Garden Gate Shell",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "ward"
+            ],
+            "effect": "Set the empty shell in a planter. Until dawn ordinary snails turn aside from that planter and leave its seedlings intact. Once per scene.",
+            "description": "Each evicted tenant leaves one small wet signature."
+          },
+          {
+            "id": "snail-slickletter-stylus",
+            "name": "Slickletter Stylus",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "communication"
+            ],
+            "effect": "Write six words in snail mucus on stone. For an hour they become visible only when someone breathes on the inscription. Once per scene.",
+            "description": "Guest lists in the garden court are written on stone."
+          },
+          {
+            "id": "snail-bristlefoot-insole",
+            "name": "Bristlefoot Insole",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "mobility"
+            ],
+            "effect": "Stamp one boot in snail slime. For a minute that foot can pivot on the spot without slipping on that patch. Once per scene.",
+            "description": "The favoured shoe of a dancing snail is always the left."
+          }
+        ],
+        [
+          {
+            "id": "snail-mucus-mortise",
+            "name": "Mucus Mortise",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "repair"
+            ],
+            "effect": "Press the snail-shaped peg across a cracked tool handle. Its mucus binds the handle through one strenuous use or until dawn. Once per scene.",
+            "description": "Green glue fills the maker’s thumbprint."
+          },
+          {
+            "id": "snail-shellwarden-s-saucer",
+            "name": "Shellwarden's Saucer",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "shelter"
+            ],
+            "effect": "Set the saucer over a willing mouse-sized creature. A shell grows around it for ten minutes, shielding it from rain and falling gravel. It may leave at will. Once per scene.",
+            "description": "Its inhabitant can put up a little sign reading Occupied."
+          },
+          {
+            "id": "snail-slow-supper-spoon",
+            "name": "Slow Supper Spoon",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "preservation"
+            ],
+            "effect": "Stir one serving with the spiral spoon. For the next hour the food cools or spoils one minute's worth in total. Once per scene.",
+            "description": "Breakfast is still steaming at the end of a long excuse."
+          },
+          {
+            "id": "snail-ladder-slug-s-saddle",
+            "name": "Ladder Slug's Saddle",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "transport"
+            ],
+            "effect": "Place the snail saddle beneath a loose item smaller than your head. It crawls up a wall to your pointing finger within Close over one minute. Once per scene.",
+            "description": "The girth fits a very patient sort of porter."
+          },
+          {
+            "id": "snail-two-tentacle-salute",
+            "name": "Two-Tentacle Salute",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "signal"
+            ],
+            "effect": "Pair two shell pins by touching them. Until scene end either wearer can tap once to make the other's pin extend its feelers while within Far. Once per scene.",
+            "description": "A polite snail always waves both feelers back."
+          },
+          {
+            "id": "snail-stonegrazer-rasp",
+            "name": "Stonegrazer Rasp",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "exploration"
+            ],
+            "effect": "Stroke an inscription with the stone snail's tongue. In a minute it grazes away ordinary lichen without damaging the marks below. Once per scene.",
+            "description": "Its teeth rasp out the letters like a reader sounding syllables."
+          },
+          {
+            "id": "snail-coilback-clasp",
+            "name": "Coilback Clasp",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "defense"
+            ],
+            "effect": "When someone tries to pull off your pack, touch the clasp. It withdraws the loose straps into a smooth shell until your next action. Once per scene.",
+            "description": "The maker lost three lunch bags before carving this."
+          },
+          {
+            "id": "snail-snail-pace-ribbon",
+            "name": "Snail Pace Ribbon",
+            "type": "Enchanted tool",
+            "tags": [
+              "gastropod",
+              "stealth"
+            ],
+            "effect": "Tie the ribbon to your ankle. For one minute, while moving no faster than a snail, your footsteps cause no ripples in shallow water. Once per scene.",
+            "description": "Every inch of silk takes ten minutes to weave."
+          }
+        ],
+        [
+          {
+            "id": "snail-widow-whorl",
+            "name": "Widow Whorl",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress when an ally falls past you within Very Close. A mucus strand sticks them to your ledge until their next action or until you let go. Once per short rest.",
+            "description": "The widow spins rescue lines from her own silver wake."
+          },
+          {
+            "id": "snail-pilfered-footprint-shell",
+            "name": "Pilfered Footprint Shell",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "tracking"
+            ],
+            "effect": "Press it to a fresh footprint. Until scene end a snail inside follows that creature's trail at walking pace over dry stone, stopping at any break in the trail. Once per short rest.",
+            "description": "The bronze snail savours a fresh track like parsley."
+          },
+          {
+            "id": "snail-shellhouse-deed",
+            "name": "Shellhouse Deed",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "storage",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and tap the shell mouth to one unlocked chest. For a scene the shell opens into that chest while within Close. Objects must fit through its fist-wide mouth. Once per short rest.",
+            "description": "The latch fits both a chest and a shell's idea of a chest."
+          },
+          {
+            "id": "snail-silver-sole-gland",
+            "name": "Silver Sole Gland",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and coat your soles. Crawl hands-free across one Close stretch of ceiling within one minute, then the slime dries. Once per short rest.",
+            "description": "The underside reads Please do not salt the ceiling."
+          },
+          {
+            "id": "snail-tentacle-parasol",
+            "name": "Tentacle Parasol",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "defense"
+            ],
+            "effect": "Open the snail parasol when grit or blinding powder hits you. It retracts over your eyes, preventing that blindness while blocking your sight until your next action. Once per short rest.",
+            "description": "The parasol blinks a moment before its owner does."
+          },
+          {
+            "id": "snail-landwake-bobbin",
+            "name": "Landwake Bobbin",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "navigation"
+            ],
+            "effect": "Anchor the bobbin and walk. For one hour a silvery slime line links you to the start along your route, visible by touch in total darkness. Once per short rest.",
+            "description": "A silversmith once tried to wind the trail up for scrap."
+          },
+          {
+            "id": "snail-patient-grazer",
+            "name": "Patient Grazer",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "utility"
+            ],
+            "effect": "Set the bronze snail on a mundane paper document and name a word. In one minute it eats only instances of that word, leaving tiny spiral holes. Once per short rest.",
+            "description": "The snail likes short words best."
+          },
+          {
+            "id": "snail-recoil-mantle",
+            "name": "Recoil Mantle",
+            "type": "Wondrous item",
+            "tags": [
+              "gastropod",
+              "escape",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope when a foe grabs your clothing. Retreat into the mantle's shell until your next action. The foe holds the empty outer garment and you emerge at its feet free. Once per short rest.",
+            "description": "A pearl button rolls out as the old skin drops."
+          }
+        ],
+        [
+          {
+            "id": "snail-house-on-one-foot",
+            "name": "House on One Foot",
+            "type": "Relic",
+            "tags": [
+              "gastropod",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope to enlarge the snail shell at camp. Four willing sleepers fit inside for one rest. Their host crawls up to Close toward the dampest ground while they sleep. Once per long rest.",
+            "description": "Wake up somewhere a little damper."
+          },
+          {
+            "id": "snail-great-grey-crossing",
+            "name": "Great Grey Crossing",
+            "type": "Relic",
+            "tags": [
+              "gastropod",
+              "terrain",
+              "stress"
+            ],
+            "effect": "Mark 2 Stress and lay a silver trail between two visible surfaces within Far. For one minute willing creatures can walk the shining trail across open air in single file. Once per long rest.",
+            "description": "The bridge trembles when someone says hurry."
+          },
+          {
+            "id": "snail-shell-of-the-unhurried-blow",
+            "name": "Shell of the Unhurried Blow",
+            "type": "Relic",
+            "tags": [
+              "gastropod",
+              "defense",
+              "hope"
+            ],
+            "effect": "When a hit would deal Severe damage to you, spend 2 Hope and retreat into the shell. Delay that damage until scene end. You can act immediately by taking it early. Once per long rest.",
+            "description": "A tiny bruise appears on the shell where the blow is waiting."
+          },
+          {
+            "id": "snail-monarch-of-soft-bodies",
+            "name": "Monarch of Soft Bodies",
+            "type": "Relic",
+            "tags": [
+              "gastropod",
+              "control",
+              "hope"
+            ],
+            "effect": "Break the lettuce seal and spend 2 Hope. For one minute a moving carpet of snails carries unattended objects in a Close area toward one chosen edge at walking speed. Once per long rest.",
+            "description": "It takes an astonishing number of snails to move a chair."
+          },
+          {
+            "id": "snail-whorl-of-yesterday-s-rain",
+            "name": "Whorl of Yesterday's Rain",
+            "type": "Relic",
+            "tags": [
+              "gastropod",
+              "restoration",
+              "stress"
+            ],
+            "effect": "Set the shell on a dried pool and mark 2 Stress. For one hour fresh water fills it to yesterday's high-water mark, up to a Close circle, then sinks away. Once per long rest.",
+            "description": "The shell still smells of flagstones after summer rain."
+          },
+          {
+            "id": "snail-hermitage-of-one-turn",
+            "name": "Hermitage of One Turn",
+            "type": "Relic",
+            "tags": [
+              "gastropod",
+              "rescue",
+              "hope"
+            ],
+            "effect": "After a willing ally touches your shell, spend 2 Hope. Before scene end they may withdraw through its spiral from within Far and emerge beside you once, leaving a fistful of cold slime behind. Once per long rest.",
+            "description": "The inhabitant always wipes its feet afterward."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "puppeteer",
+      "name": "Puppeteer Crate",
+      "summary": "The little wooden understudy has learned everybody’s part.",
+      "color": "#ed9f98",
+      "pools": [
+        [
+          {
+            "id": "puppeteer-peasant-s-spare-jaw",
+            "name": "Peasant's Spare Jaw",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "performance"
+            ],
+            "effect": "Fit this jaw to a hand puppet. It mouths the next sentence you silently form, large enough to lip-read within Close. Once per scene.",
+            "description": "Its lower lip has been repainted after every scandal."
+          },
+          {
+            "id": "puppeteer-crossbar-comb",
+            "name": "Crossbar Comb",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "repair"
+            ],
+            "effect": "Run the comb across tangled marionette strings. They untwist in one breath, preserving every knot you tied deliberately. Once per scene.",
+            "description": "A long silver hair is permanently tangled in the last tooth."
+          },
+          {
+            "id": "puppeteer-backdrop-peg",
+            "name": "Backdrop Peg",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "concealment"
+            ],
+            "effect": "Hang a cloth between the pegs. For one minute its silhouette shows only actors in front of it, hiding movement backstage from ordinary sight. Once per scene.",
+            "description": "The cloth is backed with yesterday’s audience silhouettes."
+          },
+          {
+            "id": "puppeteer-button-eye-critic",
+            "name": "Button-Eye Critic",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "investigation"
+            ],
+            "effect": "Seat the puppet in a spectator's place. Look through its spare button to learn whether the audience there could see a chosen prop on stage. Once per scene.",
+            "description": "The painted eyebrow suggests the seat was overpriced."
+          },
+          {
+            "id": "puppeteer-bowstring-knee",
+            "name": "Bowstring Knee",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "signal"
+            ],
+            "effect": "Tie the hinged knee beneath a curtain. For one scene it bends once whenever a creature brushes the curtain, even in silence. Once per scene.",
+            "description": "The joint creaks only after the audience goes home."
+          },
+          {
+            "id": "puppeteer-punchin-s-penny-cup",
+            "name": "Punchin's Penny Cup",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "collection"
+            ],
+            "effect": "Pass the puppet's cup down a row. For one minute coins willingly dropped into its painted mouth land in your other hand within Close. Once per scene.",
+            "description": "The grin widens by exactly one penny."
+          },
+          {
+            "id": "puppeteer-understudy-s-nose",
+            "name": "Understudy's Nose",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "disguise"
+            ],
+            "effect": "Touch the wooden nose to a stage puppet. For ten minutes it copies the puppet's painted face onto another blank puppet in reach. Once per scene.",
+            "description": "The unpainted nose underneath is rather shy."
+          },
+          {
+            "id": "puppeteer-clapper-in-the-sleeve",
+            "name": "Clapper in the Sleeve",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "distraction"
+            ],
+            "effect": "Snap the puppet's hands. One burst of applause sounds from an empty seat you can see within Close. Once per scene.",
+            "description": "An encore fits between the little palms."
+          }
+        ],
+        [
+          {
+            "id": "puppeteer-promptbox-cricket",
+            "name": "Promptbox Cricket",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "support"
+            ],
+            "effect": "Whisper one line to the puppet cricket. Until dawn it repeats that line once into a willing actor's ear when they next fall silent mid-speech. Once per scene.",
+            "description": "The cricket takes its cues in crumbs."
+          },
+          {
+            "id": "puppeteer-tanglewife-s-bobbin",
+            "name": "Tanglewife's Bobbin",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "control"
+            ],
+            "effect": "Throw its strings across two unattended objects within Very Close. Until your next action, moving one pulls the other the same distance toward it. Once per scene.",
+            "description": "The puppet on the far string always bows first."
+          },
+          {
+            "id": "puppeteer-parade-giant-s-heel",
+            "name": "Parade Giant's Heel",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "deception"
+            ],
+            "effect": "Walk a finger puppet along the floor. For one minute its steps sound like heavy boots to listeners within Close while your own remain audible. Once per scene.",
+            "description": "The heaviest tread belongs to the smallest shoe."
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Self-Sewing Thread"
+          },
+          {
+            "id": "puppeteer-rod-king-s-scepter",
+            "name": "Rod King's Scepter",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "reach"
+            ],
+            "effect": "Point the puppet rod through a gap. For one minute its wooden hand can turn one simple handle or unlatch one hook within Very Close. Once per scene.",
+            "description": "Its royal thumb is stained with latch grease."
+          },
+          {
+            "id": "puppeteer-court-fool-s-false-pocket",
+            "name": "Court Fool's False Pocket",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "storage"
+            ],
+            "effect": "Feed a ring-sized item to the fool puppet. Until dawn only a sincere laugh within Melee makes it spit the item back out. Once per scene.",
+            "description": "A chuckle buys admission. A belly laugh buys your ring back."
+          },
+          {
+            "id": "puppeteer-little-mourner-s-veil",
+            "name": "Little Mourner's Veil",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "support",
+              "hope",
+              "stress"
+            ],
+            "effect": "When a willing listener tells your puppet about someone they miss, let it take a bow. They may mark 1 Stress to gain 1 Hope. Once per scene.",
+            "description": "The tear on her cheek is a clear glass bead."
+          },
+          {
+            "id": "puppeteer-hinge-doctor",
+            "name": "Hinge Doctor",
+            "type": "Enchanted tool",
+            "tags": [
+              "marionettes",
+              "repair"
+            ],
+            "effect": "Splint a broken mundane hinge with the articulated doll. For a scene the hinge bends where the doll bends, even after you let go. Once per scene.",
+            "description": "The doll wears its spare elbows on a chain."
+          }
+        ],
+        [
+          {
+            "id": "puppeteer-lantern-show-tyrant",
+            "name": "Lantern Show Tyrant",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Spend 1 Hope and cast the puppet's shadow across a doorway. The first foe to cross before your next action must announce their entrance aloud or mark 1 Stress. Once per short rest.",
+            "description": "His paper crown casts a very solid shadow."
+          },
+          {
+            "id": "puppeteer-paper-prince-s-proxy",
+            "name": "Paper Prince's Proxy",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "communication",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and seat the paper prince within Far. For one minute speak and hear through its paper mouth while your own voice is silent. Once per short rest.",
+            "description": "You can still feel your own lips moving."
+          },
+          {
+            "id": "puppeteer-stagehand-s-invisible-wrist",
+            "name": "Stagehand's Invisible Wrist",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "rescue"
+            ],
+            "effect": "When a willing ally at Close drops a held object, flick the marionette crossbar. Strings catch the object and hang it within their reach until their next action. Once per short rest.",
+            "description": "A stagehand earns their bread by catching the good china."
+          },
+          {
+            "id": "puppeteer-harlequin-s-joint",
+            "name": "Harlequin's Joint",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and bend one willing ally's shadow like a jointed doll. For one action they may fold through a gap as wide as their head along with their clothes. Once per short rest.",
+            "description": "The elbows fold the wrong way without the slightest discomfort."
+          },
+          {
+            "id": "puppeteer-wooden-soldier-s-salute",
+            "name": "Wooden Soldier's Salute",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "defense"
+            ],
+            "effect": "Stand the puppet beside a willing ally. Before scene end it intercepts one projectile that would hit them, reducing the damage by one severity and snapping its arm. Once per short rest.",
+            "description": "Its little tin medal reads Present at the time."
+          },
+          {
+            "id": "puppeteer-curtain-call-crook",
+            "name": "Curtain Call Crook",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "escape",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and hook the shadow of your own puppet within Close. It reels you to its position along an unobstructed path. Once per short rest.",
+            "description": "The hook catches only shadows with a seam down the back."
+          },
+          {
+            "id": "puppeteer-stitched-goose-courier",
+            "name": "Stitched Goose Courier",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "delivery"
+            ],
+            "effect": "Tuck a written message under its felt wing and name a visible recipient within Far. It waddles to them over one minute, loudly honking at obstacles. Once per short rest.",
+            "description": "The goose considers privacy a serious professional failing."
+          },
+          {
+            "id": "puppeteer-salttear-marionette",
+            "name": "Salttear Marionette",
+            "type": "Wondrous item",
+            "tags": [
+              "marionettes",
+              "investigation"
+            ],
+            "effect": "Let a willing witness operate the puppet while describing an event. For a scene its joints freeze in poses they remember, allowing companions to inspect the sequence. Once per short rest.",
+            "description": "Salt marks show where the joints have held a pose before."
+          }
+        ],
+        [
+          {
+            "id": "puppeteer-the-empty-role",
+            "name": "The Empty Role",
+            "type": "Relic",
+            "tags": [
+              "marionettes",
+              "deception",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and dress a man-sized puppet in your cloak. For a scene it repeats one route and six lines you rehearsed. Touch reveals painted wood, and it cannot improvise. Once per long rest.",
+            "description": "The guild understudy has never missed a performance."
+          },
+          {
+            "id": "puppeteer-grandmother-s-last-crossbar",
+            "name": "Grandmother's Last Crossbar",
+            "type": "Relic",
+            "tags": [
+              "marionettes",
+              "rescue",
+              "stress"
+            ],
+            "effect": "When a willing ally within Close would fall unconscious, mark 2 Stress. Strings let them perform one final action before they fall, even if they move beyond Close. Once per long rest.",
+            "description": "The old strings hum a lullaby when a weight comes on them."
+          },
+          {
+            "id": "puppeteer-long-table-company",
+            "name": "Long Table Company",
+            "type": "Relic",
+            "tags": [
+              "marionettes",
+              "support",
+              "hope",
+              "stress"
+            ],
+            "effect": "Spend 2 Hope and sit up to four willing allies around your puppets for a minute. Each assigns one personal fear to a doll. Once this scene each may destroy their doll to ignore 1 Stress from that named fear. Once per long rest.",
+            "description": "The smallest doll has a surprisingly broad shoulder."
+          },
+          {
+            "id": "puppeteer-the-giant-in-the-booth",
+            "name": "The Giant in the Booth",
+            "type": "Relic",
+            "tags": [
+              "marionettes",
+              "terrain",
+              "hope"
+            ],
+            "effect": "Unfold the booth and spend 2 Hope. Its enormous puppet hand can hold one collapsing gate or ceiling within Close for a minute while you operate it with both hands. Once per long rest.",
+            "description": "There’s a thimble on the thumb the size of a soup pot."
+          },
+          {
+            "id": "puppeteer-pulley-s-ransom",
+            "name": "Pulley's Ransom",
+            "type": "Relic",
+            "tags": [
+              "marionettes",
+              "bargain",
+              "stress"
+            ],
+            "effect": "When one of two willing allies on your strings falls within Close, mark 2 Stress. Exchange their heights immediately above their own positions. Both then land or fall normally. Once per long rest.",
+            "description": "The upper pulley bears a faded picture of a falling king."
+          },
+          {
+            "id": "puppeteer-hundred-hand-pageant",
+            "name": "Hundred-Hand Pageant",
+            "type": "Relic",
+            "tags": [
+              "marionettes",
+              "transport",
+              "hope"
+            ],
+            "effect": "Unpack the troupe and spend 2 Hope. For ten minutes wooden hands pass crates, treasure or willing creatures along a Close corridor without touching the floor. The painted palms leave red prints on everything. Once per long rest.",
+            "description": "Packing up is easy. Washing off the applause is harder."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "moth",
+      "name": "Moth Crate",
+      "summary": "The court of the moving moon pays its lamplighters in silk.",
+      "color": "#c4b0df",
+      "pools": [
+        [
+          {
+            "id": "moth-mealwing-sieve",
+            "name": "Mealwing Sieve",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "detection"
+            ],
+            "effect": "Shake one sack of grain through the sieve. Its carved moth flaps if any of that grain shelters living larvae. Once per scene.",
+            "description": "The carved specimen still has flour on its eyelashes."
+          },
+          {
+            "id": "moth-nightwing-shade",
+            "name": "Nightwing Shade",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "stealth"
+            ],
+            "effect": "Clip the folded wing over your lamp. For one minute its light falls only on your hands and whatever they touch. Once per scene.",
+            "description": "The lamp looks asleep from the wrong side of the wing."
+          },
+          {
+            "id": "moth-lunar-comb",
+            "name": "Lunar Comb",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "navigation"
+            ],
+            "effect": "Hold the moth comb under open sky. Its feathered teeth lean toward the moon even through heavy clouds for one minute. Once per scene.",
+            "description": "Each tooth has a tiny frosted tip."
+          },
+          {
+            "id": "moth-cloak-nibbler",
+            "name": "Cloak Nibbler",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "repair"
+            ],
+            "effect": "Set the bone moth at a frayed hem. It eats only loose threads for a minute, leaving a tidy edge. Once per scene.",
+            "description": "It leaves the good wool and eats the embarrassment."
+          },
+          {
+            "id": "moth-antenna-pair",
+            "name": "Antenna Pair",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "signal"
+            ],
+            "effect": "Hold one antenna before your face. For one minute the other quivers in your hand if a breeze crosses the first, however faint. Once per scene.",
+            "description": "The antennae came from a matched pair of weather vanes."
+          },
+          {
+            "id": "moth-flourwing-stamp",
+            "name": "Flourwing Stamp",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "tracking"
+            ],
+            "effect": "Dust one handle with the stamp. The next hand to grip it before dawn takes a pale moth print visible under lamplight for an hour. Once per scene.",
+            "description": "The flour never quite brushes off a guilty thumb."
+          },
+          {
+            "id": "moth-mothwife-s-cedar-box",
+            "name": "Mothwife's Cedar Box",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "preservation"
+            ],
+            "effect": "Fold one garment into the box. Until dawn ordinary insects flee its folds and leave their eggs in the removable drawer. Once per scene.",
+            "description": "The drawer has a label for each departing family."
+          },
+          {
+            "id": "moth-silken-eclosion-pin",
+            "name": "Silken Eclosion Pin",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "timing"
+            ],
+            "effect": "Push the pin into a natural cocoon. Without harming it, learn whether its occupant will emerge before the next dawn. Once per scene.",
+            "description": "The pin was once part of a very small midwife’s kit."
+          }
+        ],
+        [
+          {
+            "id": "moth-bog-lantern-brood",
+            "name": "Bog Lantern Brood",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "distraction"
+            ],
+            "effect": "Unstopper the moth jar within sight of a flame. For one minute its luminous brood orbits that light, outlining anything passing between flame and swarm. Once per scene.",
+            "description": "The jar rattles like a handful of loose stars."
+          },
+          {
+            "id": "moth-quietwing-slippers",
+            "name": "Quietwing Slippers",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "stealth"
+            ],
+            "effect": "Brush the scales across your soles. For your next Close movement over dry leaves they fold softly beneath your feet, leaving two pale trails. Once per scene.",
+            "description": "The soles look dusty even after rain."
+          },
+          {
+            "id": "moth-moonmeal-capsule",
+            "name": "Moonmeal Capsule",
+            "type": "Consumable",
+            "tags": [
+              "lepidoptera",
+              "lure"
+            ],
+            "effect": "Crush the capsule over an object. For a scene ordinary cloth moths within Close seek that object, even in darkness. Consumed on use.",
+            "description": "The smell is somewhere between a blanket and a banquet."
+          },
+          {
+            "id": "moth-tassel-of-last-molting",
+            "name": "Tassel of Last Molting",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "escape"
+            ],
+            "effect": "Tug the tassel when a hook catches your cloak. Your outer garment sheds a silk husk onto the hook while the garment stays on you. Once per scene.",
+            "description": "The husk retains a convincing pair of shoulders."
+          },
+          {
+            "id": "moth-owl-eye-fan",
+            "name": "Owl-Eye Fan",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "defense"
+            ],
+            "effect": "Open the moth fan as a mundane flying predator swoops within Close. Its huge eyespots make the predator veer aside once. Once per scene.",
+            "description": "The eyes are bright enough to make an owl reconsider."
+          },
+          {
+            "id": "moth-silk-cocoon-flask",
+            "name": "Silk Cocoon Flask",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "transport"
+            ],
+            "effect": "Wrap a fragile handheld object in the flask's silk. For an hour its cocoon cushions one fall from Close height, then splits. Once per scene.",
+            "description": "Packers prize a lining that hatches on impact."
+          },
+          {
+            "id": "moth-lantern-widow-s-locket",
+            "name": "Lantern Widow's Locket",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "investigation"
+            ],
+            "effect": "Open the locket beside cold lantern glass. A tiny moth beats once per hour since that lantern last burned, up to twelve beats. Once per scene.",
+            "description": "The lock clicks precisely like a little wing against glass."
+          },
+          {
+            "id": "moth-dustwing-blindfold",
+            "name": "Dustwing Blindfold",
+            "type": "Enchanted tool",
+            "tags": [
+              "lepidoptera",
+              "scouting"
+            ],
+            "effect": "Wear the blindfold and touch a moth in reach. For one minute sense the brightest light the moth sees and its direction, while your own eyes are covered. Once per scene.",
+            "description": "The wearer tends to turn their whole face toward a candle."
+          }
+        ],
+        [
+          {
+            "id": "moth-lappet-of-the-long-night",
+            "name": "Lappet of the Long Night",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress when you drop from a height. Moth wings carry you sideways up to Close and you land without fall damage if you reach a surface there. Once per short rest.",
+            "description": "The wing lining smells faintly of pear bark."
+          },
+          {
+            "id": "moth-mourning-silk-envelope",
+            "name": "Mourning Silk Envelope",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "support",
+              "stress"
+            ],
+            "effect": "Seal a willing ally's trembling hand in the cocoon for a minute. They clear 1 Stress, and its silk preserves their handprint until dawn. Once per short rest.",
+            "description": "The silk fits the hand like a memory of holding it."
+          },
+          {
+            "id": "moth-waxwing-decoy",
+            "name": "Waxwing Decoy",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and release the moth toward a visible lamp within Far. Until your next action it casts a person-sized shadow that mimics your movements beside the lamp. Once per short rest.",
+            "description": "The moon was painted on its wings by a very ambitious moth."
+          },
+          {
+            "id": "moth-luna-larva-s-mandible",
+            "name": "Luna Larva's Mandible",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "access"
+            ],
+            "effect": "Set the silver caterpillar on one mundane cloth barrier. Within a minute it chews a person-sized flap and stitches its edges against fraying. Once per short rest.",
+            "description": "The larva leaves a neat scallop along every cut."
+          },
+          {
+            "id": "moth-scale-collector-s-cape",
+            "name": "Scale Collector's Cape",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a visible foe points at you to choose you as a target, scatter the cape's eyespots and mark 1 Stress. Impose disadvantage on that attack if it relies on sight. Once per short rest.",
+            "description": "The eyes wink shut one after another."
+          },
+          {
+            "id": "moth-moon-scent-vial",
+            "name": "Moon Scent Vial",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "tracking"
+            ],
+            "effect": "Paint its moth scent onto a willing creature. Until dawn your antenna brooch points toward them while within Far, even through smoke. Once per short rest.",
+            "description": "The scent is much too faint for a human nose."
+          },
+          {
+            "id": "moth-moth-prince-s-supper-ticket",
+            "name": "Moth Prince's Supper Ticket",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "bargain",
+              "hope"
+            ],
+            "effect": "Feed a prized scrap of cloth to its embroidered moth before a social roll about its former owner. Spend 1 Hope to roll with advantage. The scrap is eaten either way. Once per short rest.",
+            "description": "The embroidered jaws have a particular taste for brocade."
+          },
+          {
+            "id": "moth-atlas-wing-sleeve",
+            "name": "Atlas Wing Sleeve",
+            "type": "Wondrous item",
+            "tags": [
+              "lepidoptera",
+              "rescue"
+            ],
+            "effect": "Stretch the sleeve between both arms beneath one falling ally within Very Close. The silk tears free, catching them at your height and lowering them to the nearest ground over one minute. Once per short rest.",
+            "description": "The moth on the sleeve has a back the width of a thumb."
+          }
+        ],
+        [
+          {
+            "id": "moth-mantle-of-the-moving-moon",
+            "name": "Mantle of the Moving Moon",
+            "type": "Relic",
+            "tags": [
+              "lepidoptera",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and pin a moon moth to your cloak. For a minute mundane light sources within Close cast their beams toward you. Allies behind the lights can move in darkness. Once per long rest.",
+            "description": "The pin bears the arms of a moon nobody remembers."
+          },
+          {
+            "id": "moth-silk-sleep-of-the-emperor",
+            "name": "Silk Sleep of the Emperor",
+            "type": "Relic",
+            "tags": [
+              "lepidoptera",
+              "restoration",
+              "stress"
+            ],
+            "effect": "Mark 2 Stress and cocoon one willing ally in reach for ten minutes. If left undisturbed they emerge with 2 HP cleared. They may break out early and forfeit healing. Once per long rest.",
+            "description": "The patient hears nothing but summer leaves being chewed."
+          },
+          {
+            "id": "moth-whitewing-migration",
+            "name": "Whitewing Migration",
+            "type": "Relic",
+            "tags": [
+              "lepidoptera",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and release the white moths. For a minute up to four willing creatures who follow them within Close can run across treetops or roof ridges without breaking their footing. Once per long rest.",
+            "description": "The procession has a different leader at every turn."
+          },
+          {
+            "id": "moth-last-lantern-chrysalis",
+            "name": "Last Lantern Chrysalis",
+            "type": "Relic",
+            "tags": [
+              "lepidoptera",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When mundane fire fills your space, spend 2 Hope and fold the shell around yourself and one willing creature in reach. For one minute it shields both from heat and smoke but cannot move. Once per long rest.",
+            "description": "A pair of black antennae curls out through the smoke."
+          },
+          {
+            "id": "moth-noonday-moth-king",
+            "name": "Noonday Moth King",
+            "type": "Relic",
+            "tags": [
+              "lepidoptera",
+              "stealth",
+              "stress"
+            ],
+            "effect": "Mark 2 Stress and open the royal specimen case. For one minute its vast circling wings cast night-dark shade across one Close clearing. A pale moon-shaped mark shows the case's position. Once per long rest.",
+            "description": "The case is lined with scraps of the darkest blue velvet."
+          },
+          {
+            "id": "moth-thousand-eyes-of-silk",
+            "name": "Thousand Eyes of Silk",
+            "type": "Relic",
+            "tags": [
+              "lepidoptera",
+              "scouting",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and release six embroidered moths into adjacent corridors. After a minute each returning moth's eyespots show one still image of the first moving creature it passed within Close of the release point. Once per long rest.",
+            "description": "No two witnesses agree on the colour of a torch."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "minotaur",
+      "name": "Minotaur Crate",
+      "summary": "A dividend from the maze keepers, payable at the seventh wrong turn.",
+      "color": "#d49b80",
+      "pools": [
+        [
+          {
+            "id": "minotaur-bullcalf-s-corner-chalk",
+            "name": "Bullcalf's Corner Chalk",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "navigation"
+            ],
+            "effect": "Mark a corner and turn away. Until dawn the mark shows your own last turn there as a hoofprint pointing left or right. Once per scene.",
+            "description": "The calf who drew the first arrow eventually made it home."
+          },
+          {
+            "id": "minotaur-hollow-horn-cup",
+            "name": "Hollow Horn Cup",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "scouting"
+            ],
+            "effect": "Press the horn to a maze wall. For one breath it carries the sound of footsteps directly opposite you through up to a handspan of stone. Once per scene.",
+            "description": "The cup has two ear-shaped handles and no lip."
+          },
+          {
+            "id": "minotaur-red-rag-peg",
+            "name": "Red Rag Peg",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "signal"
+            ],
+            "effect": "Stake the minotaur's rag beside a fork. Until dawn it flicks its tail whenever a creature passes that fork with anything red in plain sight. Once per scene.",
+            "description": "It was a calf’s favourite game before anyone called it sentry duty."
+          },
+          {
+            "id": "minotaur-duel-hoof-gauge",
+            "name": "Duel Hoof Gauge",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "tracking"
+            ],
+            "effect": "Lower the brass hoof into a hoofprint. It tilts toward the deeper edge, showing which way the maker put their weight. Once per scene.",
+            "description": "The deeper edge has a little extra brass for luck."
+          },
+          {
+            "id": "minotaur-corner-tax-penny",
+            "name": "Corner Tax Penny",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "measurement"
+            ],
+            "effect": "Roll the coin down a straight corridor. It tolls once per doorway it passes before the first bend or Close range. Once per scene.",
+            "description": "The coin bears a king with an exceptionally square head."
+          },
+          {
+            "id": "minotaur-calf-s-blunt-tips",
+            "name": "Calf's Blunt Tips",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "handling"
+            ],
+            "effect": "Cap a pair of horns or a horned helm. For ten minutes the covered points push cloth and ropes aside without snagging. Once per scene.",
+            "description": "A horn needs a mitten only once to appreciate one."
+          },
+          {
+            "id": "minotaur-ariadne-s-spare-knot",
+            "name": "Ariadne's Spare Knot",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "communication"
+            ],
+            "effect": "Knot a guide thread across a turn. Until dawn the first creature to touch it hears a single direction you whispered into it. Once per scene.",
+            "description": "The knot remembers its instructions even after the speaker does not."
+          },
+          {
+            "id": "minotaur-worn-threshold-rubbing",
+            "name": "Worn Threshold Rubbing",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "investigation"
+            ],
+            "effect": "Rub the hoof-shaped pumice over a threshold. It darkens the side more heavily worn by traffic for one minute. Once per scene.",
+            "description": "The sculpted hoof wears smooth on the busier side."
+          }
+        ],
+        [
+          {
+            "id": "minotaur-bullring-latch",
+            "name": "Bullring Latch",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "control"
+            ],
+            "effect": "Hook the nose ring through two adjacent gate bars. For one minute the bars bend together just enough to catch a swinging gate against its frame. Once per scene.",
+            "description": "The smith bent it around the horn of a particularly patient aunt."
+          },
+          {
+            "id": "minotaur-red-course-pennant",
+            "name": "Red Course Pennant",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "mobility"
+            ],
+            "effect": "Plant the pennant at a straight corridor's end. For one minute a willing runner moving directly toward it can ignore loose gravel and rubble underfoot. Once per scene.",
+            "description": "Each runner leaves a little red lint at the finish."
+          },
+          {
+            "id": "minotaur-labyrinth-lunchbox",
+            "name": "Labyrinth Lunchbox",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "navigation"
+            ],
+            "effect": "Break bread at a junction and close the box. For an hour the smell of lunch is strongest on the branch leading back there while within Close. Once per scene.",
+            "description": "It smells strongest just before lunch."
+          },
+          {
+            "id": "minotaur-hornwright-s-lever",
+            "name": "Hornwright's Lever",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "rescue"
+            ],
+            "effect": "Wedge the horn beneath a fallen beam. For one minute it bears the weight of one person, letting someone trapped under that weight slide free. Once per scene.",
+            "description": "The tip has a flat spot where it held up the first roof."
+          },
+          {
+            "id": "minotaur-blind-bull-s-tassel",
+            "name": "Blind Bull's Tassel",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "scouting"
+            ],
+            "effect": "Swing the tassel in darkness. For a minute its two horns pull apart when you stand at a branching passage. Once per scene.",
+            "description": "The tassel was designed for a blindfolded calf at play."
+          },
+          {
+            "id": "minotaur-maze-warden-s-turnstile",
+            "name": "Maze Warden's Turnstile",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "control"
+            ],
+            "effect": "Set the palm-sized horns across a narrow doorway. Until dawn they count crossings separately in each direction, up to twenty each. Once per scene.",
+            "description": "The old gatekeeper polished one horn much more than the other."
+          },
+          {
+            "id": "minotaur-hoofbeat-ante",
+            "name": "Hoofbeat Ante",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "bargain",
+              "hope",
+              "stress"
+            ],
+            "effect": "Before charging a visible foe along a straight Close path, mark 1 Stress. On a successful melee attack the little bookie returns 1 Hope. On a miss it loudly announces your odds. Once per scene.",
+            "description": "The bookie accepts apologies at very poor odds."
+          },
+          {
+            "id": "minotaur-bronze-knuckle-horn",
+            "name": "Bronze Knuckle Horn",
+            "type": "Enchanted tool",
+            "tags": [
+              "labyrinthine",
+              "utility"
+            ],
+            "effect": "Set the horn against a jammed cart wheel and shove straight ahead. For one action you can free that wheel from a rut without unloading the cart. Once per scene.",
+            "description": "The knuckle bears the dents of several uncooperative axles."
+          }
+        ],
+        [
+          {
+            "id": "minotaur-thread-tax-collector",
+            "name": "Thread Tax Collector",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "tracking",
+              "hope"
+            ],
+            "effect": "Touch the idol to a taut guide thread and spend 1 Hope. Learn how many creatures currently hold it and which end is nearer, while the thread stays intact. Once per short rest.",
+            "description": "The idol bites thread with tiny bronze milk teeth."
+          },
+          {
+            "id": "minotaur-crown-of-the-narrow-turn",
+            "name": "Crown of the Narrow Turn",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress while running. Once during that movement take a right-angle turn without losing momentum, carrying one willing ally in reach around the corner with you. Once per short rest.",
+            "description": "The crown has one straight horn and one bent into a right angle."
+          },
+          {
+            "id": "minotaur-wallows-of-the-exile",
+            "name": "Wallows of the Exile",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "shelter"
+            ],
+            "effect": "Stamp the hoof mold on bare ground. For a scene it makes a person-deep hollow with a winding entrance that keeps direct wind and airborne ash off two crouching occupants. Once per short rest.",
+            "description": "Each hollow bears a tiny niche for a household bull."
+          },
+          {
+            "id": "minotaur-horned-porter-s-yoke",
+            "name": "Horned Porter's Yoke",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "transport"
+            ],
+            "effect": "Lower your head beneath the yoke. For one minute push a load normally carried by four people along a straight level path. Turning drops it. Once per short rest.",
+            "description": "The leather straps are broad enough for a gatehouse door."
+          },
+          {
+            "id": "minotaur-black-heifer-s-challenge",
+            "name": "Black Heifer's Challenge",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Wave the red cloth at a foe within Close and spend 1 Hope. Until your next action they must mark 1 Stress the first time they move farther from you. Once per short rest.",
+            "description": "The cloth has survived seven champions and one very rude cow."
+          },
+          {
+            "id": "minotaur-wall-scoring-greaves",
+            "name": "Wall-Scoring Greaves",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "navigation"
+            ],
+            "effect": "Drag a horn along one maze wall as you walk. For an hour allies who touch that continuous wall within Far feel an arrow pointing along your route. Once per short rest.",
+            "description": "A hoof dragged down the wall leaves warm grooves."
+          },
+          {
+            "id": "minotaur-matador-s-last-button",
+            "name": "Matador's Last Button",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a foe charges straight toward you from Close, mark 1 Stress and drop the button. Step one pace aside before impact if there is open ground there. Once per short rest.",
+            "description": "The button keeps rolling long after the charge has stopped."
+          },
+          {
+            "id": "minotaur-crooked-passage-horn",
+            "name": "Crooked Passage Horn",
+            "type": "Wondrous item",
+            "tags": [
+              "labyrinthine",
+              "communication"
+            ],
+            "effect": "Blow into the horn and choose left or right at each of three turns. Your next sentence travels along that exact open path up to Far, audible only at its end. Once per short rest.",
+            "description": "Its bell has three small brass elbows."
+          }
+        ],
+        [
+          {
+            "id": "minotaur-keeper-of-the-middle",
+            "name": "Keeper of the Middle",
+            "type": "Relic",
+            "tags": [
+              "labyrinthine",
+              "navigation",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and set the bull idol in a maze. For a minute its shadow sketches a route to the nearest chamber with three or more approaches within Far, including blocked openings marked in red. Once per long rest.",
+            "description": "The keeper has never needed to see the sky."
+          },
+          {
+            "id": "minotaur-king-s-unbroken-charge",
+            "name": "King's Unbroken Charge",
+            "type": "Relic",
+            "tags": [
+              "labyrinthine",
+              "terrain",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and charge straight through one mundane interior wall no thicker than your horns. You leave a person-sized arch until scene end. Stop on the far side. Once per long rest.",
+            "description": "The arch has the unmistakable outline of lowered horns."
+          },
+          {
+            "id": "minotaur-mercy-of-the-seventh-tribute",
+            "name": "Mercy of the Seventh Tribute",
+            "type": "Relic",
+            "tags": [
+              "labyrinthine",
+              "rescue",
+              "stress"
+            ],
+            "effect": "When an ally within Close is cornered on three sides, mark 2 Stress and lower the horned mask. You exchange places immediately if both consent. The mask bellows your name. Once per long rest.",
+            "description": "The mask knows your name even if your friends do not."
+          },
+          {
+            "id": "minotaur-bronze-bull-s-switchback",
+            "name": "Bronze Bull's Switchback",
+            "type": "Relic",
+            "tags": [
+              "labyrinthine",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope at a junction. For a minute a creature entering your chosen branch returns to this junction after its first three steps. A creature can bypass it by walking backward. Once per long rest.",
+            "description": "The painted bull on the gate walks tail first."
+          },
+          {
+            "id": "minotaur-thread-of-the-unlost-herd",
+            "name": "Thread of the Unlost Herd",
+            "type": "Relic",
+            "tags": [
+              "labyrinthine",
+              "support",
+              "hope"
+            ],
+            "effect": "Tie the crimson thread to up to four willing creatures in reach and spend 2 Hope. Until scene end each can retrace their own last Close movement once, instantly, if the route is still open. Once per long rest.",
+            "description": "Each knot smells of the stable the herd calls home."
+          },
+          {
+            "id": "minotaur-burden-of-the-labyrinth",
+            "name": "Burden of the Labyrinth",
+            "type": "Relic",
+            "tags": [
+              "labyrinthine",
+              "bargain",
+              "stress"
+            ],
+            "effect": "Mark 2 Stress and shoulder the carved lintel in a maze. For one minute one passage within Close stays wide enough for the party despite shifting walls. You must stand still until the last ally clears it or you release the lintel. Once per long rest.",
+            "description": "The lintel is carved with hoofprints on both sides."
+          }
+        ]
+      ]
     }
   ]
 }
