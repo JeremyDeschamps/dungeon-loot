@@ -27,6 +27,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
 | Slime Crate | Ooze husbandry, dungeon solvents and hungry living jelly |
 | Dream Crate | Pillow prophets, wandering sleepers and nightmares bought on credit |
+| Beekeeper Crate | Hive law, borrowed wings and the queen's share of the honey |
+| Miller Crate | Millstones, disputed measures and the stream that turns the wheel |
+| Scribe Crate | Palimpsests, marginal witnesses and the dangerous privilege of revision |
+| Bellfounder Crate | Bell metal, cracked voices and civic alarms that demand an answer |
+| Shepherd Crate | Fold gates, stubborn strays and the bargains of lambing night |
 | Knight Crate | Sworn service, shield walls and the tourney field |
 | Oracle Crate | Omens, casting lots and questions with a price |
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
@@ -34,6 +39,8 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Dragon Crate | Hoard law, molten breath and the weight of wings |
 
 The [crate catalog](data/themed-crates.json) lists each pool by rarity, with full homebrew effects and references to existing rewards. Use `rimecraft`, `rebirth`, `needlework`, `oozecraft`, or `oneiromancy` in the Item Compendium to find the new gear.
+
+Search the Item Compendium for `apiculture`, `grist`, `penmanship`, `campanology`, or `flockkeeping` to browse original rewards from these five trades. Each item also has functional tags such as `rescue` and `support`.
 
 Each crate has 30 possible rewards across Common (8), Uncommon (8), Rare (8), and Legendary (6). Pools combine original items with thematic rewards already in the terminal, including Ability Cards and Spell Scrolls. A reward can appear in multiple crates. Its effect and learning rules stay the same.
 
