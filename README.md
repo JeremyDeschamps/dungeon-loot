@@ -27,6 +27,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Mariner Crate | Soundings, shipwrecks and bargains with the tide |
 | Giant Crate | Hill feasts, hurled stones and enormous footsteps |
 | Runewright Crate | Carved wards, copying errors and enchanted alphabets |
+| Ferryman Crate | The crossing takes a penny. The river decides what counts. Search tag `ferrymanship`. |
+| Basilisk Crate | The royal hatchery pays hazard wages in very small statues. Search tag `petrification`. |
+| Cheesemaker Crate | A cellar guild pays its champions in wheels old enough to vote. Search tag `dairycraft`. |
+| Badger Crate | The deep sett rewards anyone who brings the last cub home. Search tag `burrowing`. |
+| Hourglass Crate | The glassmakers lend precious seconds and remember every debtor. Search tag `chronometry`. |
 | Frost Crate | Rime, black ice and bargains with the winter court |
 | Phoenix Crate | Ash nests, ember plumage and the price of a second life |
 | Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
