@@ -29,6 +29,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Runewright Crate | Carved wards, copying errors and enchanted alphabets |
 | Frost Crate | Rime, black ice and bargains with the winter court |
 | Phoenix Crate | Ash nests, ember plumage and the price of a second life |
+| Oyster Crate | A diver earns an oyster for bringing the catch up alive. The reef pays its debts in pearls. Search tag `shellfish`. |
+| Bookbinder Crate | The abbey bindery rewards readers who return even the loose pages. Search tag `bookcraft`. |
+| Scarecrow Crate | The harvest guild pays a straw double the same wage as a living watchman. Search tag `fieldwatch`. |
+| Magnet Crate | The lodestone court grants salvage rights to anything a claimant can attract. Search tag `magnetism`. |
+| Cobbler Crate | The road guild pays its couriers by the pair of soles they wear through. Search tag `shoemaking`. |
 | Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
 | Slime Crate | Ooze husbandry, dungeon solvents and hungry living jelly |
 | Dream Crate | Pillow prophets, wandering sleepers and nightmares bought on credit |
