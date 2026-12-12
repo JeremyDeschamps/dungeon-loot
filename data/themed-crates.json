@@ -6361,6 +6361,1786 @@
       ]
     },
     {
+      "id": "oyster",
+      "name": "Oyster Crate",
+      "summary": "A diver earns an oyster for bringing the catch up alive. The reef pays its debts in pearls.",
+      "color": "#bce7db",
+      "pools": [
+        [
+          {
+            "id": "oyster-widow-s-shucker",
+            "name": "Widow's Shucker",
+            "type": "Knife",
+            "tags": [
+              "shellfish",
+              "investigation"
+            ],
+            "effect": "Slip the blade against a closed shell or case. A bead forms over its weakest seam for a minute. Once per scene.",
+            "description": "The handle has six thumbprints."
+          },
+          {
+            "id": "oyster-spat-spoon",
+            "name": "Spat Spoon",
+            "type": "Spoon",
+            "tags": [
+              "shellfish",
+              "husbandry"
+            ],
+            "effect": "Dip the spoon into water. Its bowl fills with tiny painted oysters showing whether shellfish could live there for a day. Once per scene.",
+            "description": "The smallest one wears a bib."
+          },
+          {
+            "id": "oyster-pearly-gag",
+            "name": "Pearly Gag",
+            "type": "Shell",
+            "tags": [
+              "shellfish",
+              "stealth"
+            ],
+            "effect": "Close the valves around one jangling object. Its rattle stays inside until the shell opens or the scene ends. Once per scene.",
+            "description": "Shake it afterward for applause."
+          },
+          {
+            "id": "oyster-reef-taster",
+            "name": "Reef Taster",
+            "type": "Brooch",
+            "tags": [
+              "shellfish",
+              "detection"
+            ],
+            "effect": "Touch the nacre to a drink. A gray ring appears for a minute if the drink contains dissolved metal. Once per scene.",
+            "description": "A favorite at pewter weddings."
+          },
+          {
+            "id": "oyster-mudlark-s-heel",
+            "name": "Mudlark's Heel",
+            "type": "Sandal",
+            "tags": [
+              "shellfish",
+              "mobility"
+            ],
+            "effect": "Stamp one heel into soft mud. A shell platform supports one standing creature there for a minute. Once per scene.",
+            "description": "It leaves the mark of a dinner plate."
+          },
+          {
+            "id": "oyster-grit-purse",
+            "name": "Grit Purse",
+            "type": "Pouch",
+            "tags": [
+              "shellfish",
+              "utility"
+            ],
+            "effect": "Pour a handful of loose grit into the pouch. It returns one smooth bead containing the grit, released when cracked. Once per scene.",
+            "description": "The velvet lining hates crumbs."
+          },
+          {
+            "id": "oyster-hinge-listener",
+            "name": "Hinge Listener",
+            "type": "Earring",
+            "tags": [
+              "shellfish",
+              "scouting"
+            ],
+            "effect": "Press the oyster hinge to a submerged surface. For a minute hear the direction of the nearest repeated knock through that surface. Once per scene.",
+            "description": "Divers swear it understands drums."
+          },
+          {
+            "id": "oyster-brine-napkin",
+            "name": "Brine Napkin",
+            "type": "Cloth",
+            "tags": [
+              "shellfish",
+              "preservation"
+            ],
+            "effect": "Wrap one freshly shucked shellfish or fist-sized food in the wet cloth. It stays fresh until dawn or unwrapped. Once per scene.",
+            "description": "Embroidered with today's catch."
+          }
+        ],
+        [
+          {
+            "id": "oyster-reef-rent-token",
+            "name": "Reef Rent Token",
+            "type": "Token",
+            "tags": [
+              "shellfish",
+              "bargain"
+            ],
+            "effect": "Pay one coin into the shell and set it in shallow water. For the scene it points at the nearest firm footing within Close range. Once per scene.",
+            "description": "The landlord is a limpet."
+          },
+          {
+            "id": "oyster-valve-clasp",
+            "name": "Valve Clasp",
+            "type": "Clasp",
+            "tags": [
+              "shellfish",
+              "rescue"
+            ],
+            "effect": "When an object you hold slips underwater within Very Close range, snap the valves shut. It clamps to your sleeve at once. Once per scene.",
+            "description": "The cuff comes with tooth marks."
+          },
+          {
+            "id": "oyster-mother-s-lining",
+            "name": "Mother's Lining",
+            "type": "Pauldron",
+            "tags": [
+              "shellfish",
+              "defense"
+            ],
+            "effect": "When sand, ash or grit would blind you, touch the lining. It captures that cloud in a blister pearl and protects your eyes for one action. Once per scene.",
+            "description": "Every blister gets a name."
+          },
+          {
+            "id": "oyster-tide-table-setting",
+            "name": "Tide Table Setting",
+            "type": "Plate",
+            "tags": [
+              "shellfish",
+              "navigation"
+            ],
+            "effect": "Float the shell plate for a minute. Its rim shows the highest waterline reached here during the previous day. Once per scene.",
+            "description": "The high mark is always gravy-colored."
+          },
+          {
+            "id": "oyster-silent-supper",
+            "name": "Silent Supper",
+            "type": "Goblet",
+            "tags": [
+              "shellfish",
+              "communication"
+            ],
+            "effect": "Two willing creatures sip brine from opposite lips. They can exchange one whispered sentence through touching shells within Far range this scene. Once per scene.",
+            "description": "Eavesdroppers hear chewing."
+          },
+          {
+            "id": "oyster-tongue-of-the-dredge",
+            "name": "Tongue of the Dredge",
+            "type": "Oyster rake",
+            "tags": [
+              "shellfish",
+              "retrieval"
+            ],
+            "effect": "Draw the rake through silt for a minute. It lifts all loose thumb-sized objects in one arm's sweep without scratching them. Once per scene.",
+            "description": "Designed for a countess who ate her ring."
+          },
+          {
+            "id": "oyster-pearl-in-arrears",
+            "name": "Pearl in Arrears",
+            "type": "Pendant",
+            "tags": [
+              "shellfish",
+              "hope"
+            ],
+            "effect": "When an ally within Close range gives away their last coin to aid a stranger, spend 1 Hope. A pearl hatches in their purse and they gain 1 Hope. Once per scene.",
+            "description": "Generosity incurs interest."
+          },
+          {
+            "id": "oyster-closed-season-badge",
+            "name": "Closed Season Badge",
+            "type": "Badge",
+            "tags": [
+              "shellfish",
+              "ward"
+            ],
+            "effect": "Pin the shell to one unattended fishing net. For the scene it opens around any breathing creature that touches it and retains loose objects. Once per scene.",
+            "description": "The oysters have unionized."
+          }
+        ],
+        [
+          {
+            "id": "oyster-white-lip-coracle",
+            "name": "White Lip Coracle",
+            "type": "Shell boat",
+            "tags": [
+              "shellfish",
+              "transport",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and float the valve. It grows large enough for two riders until they reach shore or the scene ends. Once per rest.",
+            "description": "Its keel still smells of lemon."
+          },
+          {
+            "id": "oyster-throat-of-the-reef",
+            "name": "Throat of the Reef",
+            "type": "Collar",
+            "tags": [
+              "shellfish",
+              "survival",
+              "stress"
+            ],
+            "effect": "While submerged, mark 1 Stress and close the collar. Its living gills let you breathe underwater for the scene, provided you stay in motion. Once per rest.",
+            "description": "A lazy swimmer gets a pinch."
+          },
+          {
+            "id": "oyster-nacre-splint",
+            "name": "Nacre Splint",
+            "type": "Brace",
+            "tags": [
+              "shellfish",
+              "support"
+            ],
+            "effect": "Fasten two valves around a willing ally's injured hand. Until scene end the shell can hold one chosen object firmly even if the fingers release it. Once per rest.",
+            "description": "A surgeon's signature shines inside."
+          },
+          {
+            "id": "oyster-shucker-s-ransom",
+            "name": "Shucker's Ransom",
+            "type": "Pearl",
+            "tags": [
+              "shellfish",
+              "control"
+            ],
+            "effect": "Roll the pearl under an unattended door within reach. A reef seals the floor gap until the end of the scene or until struck hard from either side. Once per rest.",
+            "description": "Its oysters demand a proper knock."
+          },
+          {
+            "id": "oyster-bed-of-witnesses",
+            "name": "Bed of Witnesses",
+            "type": "Oyster basket",
+            "tags": [
+              "shellfish",
+              "investigation"
+            ],
+            "effect": "Scatter the shells over ground within Very Close range. For the scene they close in sequence beneath invisible weight, revealing the path taken. Once per rest.",
+            "description": "They gossip in clicks."
+          },
+          {
+            "id": "oyster-hinge-feast",
+            "name": "Hinge Feast",
+            "type": "Platter",
+            "tags": [
+              "shellfish",
+              "stress"
+            ],
+            "effect": "During a quiet meal split the platter's oyster with a willing ally. You may mark 1 Stress so that ally clears 2 Stress. Each ally can benefit once per rest. Once per rest.",
+            "description": "Someone must swallow the grit."
+          },
+          {
+            "id": "oyster-diver-s-wager",
+            "name": "Diver's Wager",
+            "type": "Gaming shell",
+            "tags": [
+              "shellfish",
+              "bargain",
+              "hope",
+              "stress"
+            ],
+            "effect": "Before retrieving something underwater, name it and stake 1 Hope. If you surface holding it this scene, recover that Hope and clear 1 Stress. Once per rest.",
+            "description": "The house employs a very patient crab."
+          },
+          {
+            "id": "oyster-overgrowth-buckle",
+            "name": "Overgrowth Buckle",
+            "type": "Belt",
+            "tags": [
+              "shellfish",
+              "defense",
+              "hope"
+            ],
+            "effect": "When you brace against a shove on wet stone, spend 1 Hope. Oysters cement your boots in place through the shove and release when you lift a heel. Once per rest.",
+            "description": "The boots come with a tiny eviction bell."
+          }
+        ],
+        [
+          {
+            "id": "oyster-pearl-of-the-unsaid",
+            "name": "Pearl of the Unsaid",
+            "type": "Pearl",
+            "tags": [
+              "shellfish",
+              "communication",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and whisper one question into a living oyster. Offer it to a willing creature by dawn. Its pearl lets you hear their spoken answer once across any distance on this floor. Once per long rest.",
+            "description": "It grows around a question mark."
+          },
+          {
+            "id": "oyster-reefqueen-s-mantle",
+            "name": "Reefqueen's Mantle",
+            "type": "Mantle",
+            "tags": [
+              "shellfish",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When water sweeps away allies, spend 2 Hope. Up to three willing creatures within Close range close inside buoyant oyster shells for one minute. Each can open theirs early. Once per long rest.",
+            "description": "Every royal passenger gets a window."
+          },
+          {
+            "id": "oyster-bench-of-nine-valves",
+            "name": "Bench of Nine Valves",
+            "type": "Folding reef",
+            "tags": [
+              "shellfish",
+              "terrain",
+              "stress"
+            ],
+            "effect": "Set the reef in water and mark 2 Stress. Nine broad oyster steps grow to a visible ledge within Close range, carrying the party until scene end. Once per long rest.",
+            "description": "Each step shuts after the last heel."
+          },
+          {
+            "id": "oyster-pearl-debt-crown",
+            "name": "Pearl Debt Crown",
+            "type": "Circlet",
+            "tags": [
+              "shellfish",
+              "defense",
+              "hope",
+              "stress"
+            ],
+            "effect": "When a willing ally within Close range would mark Severe damage, spend 2 Hope. They mark Major instead. A black pearl forms and you mark 2 Stress when it falls at scene end. Once per long rest.",
+            "description": "A crown is a fine place to hide a bill."
+          },
+          {
+            "id": "oyster-cathedral-shuck",
+            "name": "Cathedral Shuck",
+            "type": "Great shell",
+            "tags": [
+              "shellfish",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and plant both valves in mud. A dry chamber for six rises for one hour. Opening its great hinge ends the chamber and releases everyone safely at the surface. Once per long rest.",
+            "description": "Services begin at low tide."
+          },
+          {
+            "id": "oyster-reef-s-last-dividend",
+            "name": "Reef's Last Dividend",
+            "type": "Pearl scale",
+            "tags": [
+              "shellfish",
+              "restoration",
+              "stress"
+            ],
+            "effect": "At a rest dissolve a valuable pearl on the scale. Divide three points of Stress recovery among up to three present allies as you choose. The pearl is consumed. Once per long rest.",
+            "description": "The scale keeps the pretty part."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "bookbinder",
+      "name": "Bookbinder Crate",
+      "summary": "The abbey bindery rewards readers who return even the loose pages.",
+      "color": "#cc9770",
+      "pools": [
+        [
+          {
+            "id": "bookbinder-folio-bone",
+            "name": "Folio Bone",
+            "type": "Folder",
+            "tags": [
+              "bookcraft",
+              "repair"
+            ],
+            "effect": "Stroke a folded paper with the bone. It lies flat for copying for ten minutes without weakening its crease. Once per scene.",
+            "description": "Cut from the shin of a very orderly goose."
+          },
+          {
+            "id": "bookbinder-margin-mouse",
+            "name": "Margin Mouse",
+            "type": "Bookmark",
+            "tags": [
+              "bookcraft",
+              "investigation"
+            ],
+            "effect": "Set the leather mouse on an open page and name a word. It noses the first instance on that page, including faint erased ink, then sleeps. Once per scene.",
+            "description": "It nests between footnotes."
+          },
+          {
+            "id": "bookbinder-endpaper-apron",
+            "name": "Endpaper Apron",
+            "type": "Apron",
+            "tags": [
+              "bookcraft",
+              "preservation"
+            ],
+            "effect": "Cover an open book in reach during a spill. The endpaper drinks the liquid and keeps that book dry for a minute. Once per scene.",
+            "description": "Wine leaves little purple flowers."
+          },
+          {
+            "id": "bookbinder-spine-cradle",
+            "name": "Spine Cradle",
+            "type": "Bookrest",
+            "tags": [
+              "bookcraft",
+              "utility"
+            ],
+            "effect": "Place one damaged volume on the cradle. You can turn its pages safely for the scene even if the binding is loose. Once per scene.",
+            "description": "The feet have felt slippers."
+          },
+          {
+            "id": "bookbinder-quire-counter",
+            "name": "Quire Counter",
+            "type": "Awl",
+            "tags": [
+              "bookcraft",
+              "detection"
+            ],
+            "effect": "Tap a sewn book's spine. The awl taps once for each missing gathering, up to ten, then falls silent. Once per scene.",
+            "description": "It learned arithmetic at the bindery."
+          },
+          {
+            "id": "bookbinder-foreedge-finch",
+            "name": "Foreedge Finch",
+            "type": "Clip",
+            "tags": [
+              "bookcraft",
+              "scouting"
+            ],
+            "effect": "Fan a stack of pages under the brass beak. It chirps over one concealed insert or object, if present. Once per scene.",
+            "description": "A bird with a taste for loose change."
+          },
+          {
+            "id": "bookbinder-paste-warden",
+            "name": "Paste Warden",
+            "type": "Paste pot",
+            "tags": [
+              "bookcraft",
+              "security"
+            ],
+            "effect": "Brush paste over the edge of a closed letter. Until dawn its green edge turns brown the first time the letter opens. Once per scene.",
+            "description": "The maker calls brown a guilty color."
+          },
+          {
+            "id": "bookbinder-reading-weight",
+            "name": "Reading Weight",
+            "type": "Paperweight",
+            "tags": [
+              "bookcraft",
+              "terrain"
+            ],
+            "effect": "Set the weight on one spread map. Wind cannot move or tear that map until lifted or until scene end. Once per scene.",
+            "description": "Heavy with unfavorable reviews."
+          }
+        ],
+        [
+          {
+            "id": "bookbinder-collator-s-mitten",
+            "name": "Collator's Mitten",
+            "type": "Glove",
+            "tags": [
+              "bookcraft",
+              "sorting"
+            ],
+            "effect": "Sweep scattered leaves of a single volume into a pile. The mitten restores their original order immediately if all are within reach. Once per scene.",
+            "description": "It scolds folded corners."
+          },
+          {
+            "id": "bookbinder-borrower-s-headband",
+            "name": "Borrower's Headband",
+            "type": "Headband",
+            "tags": [
+              "bookcraft",
+              "tracking"
+            ],
+            "effect": "Sew the band onto one book and lend it freely. Until dawn you can feel whether the borrower is holding it or has put it down. Once per scene.",
+            "description": "It tugs a little at overdue hours."
+          },
+          {
+            "id": "bookbinder-indexer-s-ribbon",
+            "name": "Indexer's Ribbon",
+            "type": "Ribbon",
+            "tags": [
+              "bookcraft",
+              "navigation"
+            ],
+            "effect": "Walk a route carrying the ribbon. Fold it into a book within ten minutes. The next reader sees a sketch of the turns until the book closes. Once per scene.",
+            "description": "The illustrator charges by the bend."
+          },
+          {
+            "id": "bookbinder-errata-knife",
+            "name": "Errata Knife",
+            "type": "Knife",
+            "tags": [
+              "bookcraft",
+              "disguise"
+            ],
+            "effect": "Lift one printed word intact from mundane paper and lay it on another page. At scene end it curls back into its original spot. Once per scene.",
+            "description": "The editor accepts no permanent corrections."
+          },
+          {
+            "id": "bookbinder-clasp-of-due-notice",
+            "name": "Clasp of Due Notice",
+            "type": "Book clasp",
+            "tags": [
+              "bookcraft",
+              "signal"
+            ],
+            "effect": "Latch it over a shut book with a willing reader's permission. When the reader next opens it today, your matching thumb ring clicks once. Once per scene.",
+            "description": "Delivered with a thimble for the jumpy."
+          },
+          {
+            "id": "bookbinder-kettle-stitch",
+            "name": "Kettle Stitch",
+            "type": "Sewing frame",
+            "tags": [
+              "bookcraft",
+              "rescue"
+            ],
+            "effect": "Loop thread around two loose parts of a hand-sized object in reach. They work as one for the scene while the thread stays taut. Once per scene.",
+            "description": "Good binding starts with a little tension."
+          },
+          {
+            "id": "bookbinder-gutter-lantern",
+            "name": "Gutter Lantern",
+            "type": "Booklamp",
+            "tags": [
+              "bookcraft",
+              "stealth"
+            ],
+            "effect": "Clip it into an open volume. For the scene its light shows that spread clearly only to those touching the cover. Once per scene.",
+            "description": "The night librarian approves."
+          },
+          {
+            "id": "bookbinder-board-shears",
+            "name": "Board Shears",
+            "type": "Shears",
+            "tags": [
+              "bookcraft",
+              "access"
+            ],
+            "effect": "Slip their tip under the pasted lining of a box. For a minute lift the whole lining to inspect beneath it without tearing it. Once per scene.",
+            "description": "Smugglers give these terrible reviews."
+          }
+        ],
+        [
+          {
+            "id": "bookbinder-rebound-atlas",
+            "name": "Rebound Atlas",
+            "type": "Atlas cover",
+            "tags": [
+              "bookcraft",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and fold a mundane map around a loose object you can lift. Slide the parcel across a matching surface within Close range to a willing ally, then unfold it there. Once per rest.",
+            "description": "The folds resemble little knees."
+          },
+          {
+            "id": "bookbinder-blank-signature",
+            "name": "Blank Signature",
+            "type": "Gathering",
+            "tags": [
+              "bookcraft",
+              "communication"
+            ],
+            "effect": "Two willing writers each take a facing page. Until scene end, marks on either appear on both within Far range. Each sheet holds thirty words. Once per rest.",
+            "description": "The margins are reserved for arguments."
+          },
+          {
+            "id": "bookbinder-covers-of-reprieve",
+            "name": "Covers of Reprieve",
+            "type": "Book boards",
+            "tags": [
+              "bookcraft",
+              "defense"
+            ],
+            "effect": "Close the boards on a mundane flame smaller than your hand. It survives between them for the scene, escaping only when opened. Once per rest.",
+            "description": "The imprint reads First Fire Edition."
+          },
+          {
+            "id": "bookbinder-hollow-volume",
+            "name": "Hollow Volume",
+            "type": "Book safe",
+            "tags": [
+              "bookcraft",
+              "concealment",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and shelve the safe among at least five books. Until dawn its cover copies a nearby title and only your chosen reader sees its real spine. Once per rest.",
+            "description": "The title is usually something about turnips."
+          },
+          {
+            "id": "bookbinder-threadbare-chronicle",
+            "name": "Threadbare Chronicle",
+            "type": "Binding cord",
+            "tags": [
+              "bookcraft",
+              "hope"
+            ],
+            "effect": "When an ally within Close range succeeds using information you read to them from a book this scene, knot its cord and gain 1 Hope. Once per rest.",
+            "description": "Each knot marks a reader who listened."
+          },
+          {
+            "id": "bookbinder-binder-s-nerve",
+            "name": "Binder's Nerve",
+            "type": "Finger guard",
+            "tags": [
+              "bookcraft",
+              "stress"
+            ],
+            "effect": "After you spend an uninterrupted minute repairing another person's treasured book, both of you may clear 1 Stress. Each creature benefits once per rest. Once per rest.",
+            "description": "The guard is polished by anxious thumbs."
+          },
+          {
+            "id": "bookbinder-deckle-gate",
+            "name": "Deckle Gate",
+            "type": "Paper frame",
+            "tags": [
+              "bookcraft",
+              "scouting"
+            ],
+            "effect": "Press a palm-sized drawing of a window to a closed book. For one minute see through the book's far cover as if looking through that window. Once per rest.",
+            "description": "Its tiny curtains are hand marbled."
+          },
+          {
+            "id": "bookbinder-blind-tooler-s-roll",
+            "name": "Blind Tooler's Roll",
+            "type": "Stamp wheel",
+            "tags": [
+              "bookcraft",
+              "accessibility"
+            ],
+            "effect": "Roll it over one written page. Raised images and letters reproduce the layout by touch for the scene, including diagrams hidden under ordinary opaque ink. Once per rest.",
+            "description": "At last, cartography for the fingertips."
+          }
+        ],
+        [
+          {
+            "id": "bookbinder-library-of-one-breath",
+            "name": "Library of One Breath",
+            "type": "Miniature press",
+            "tags": [
+              "bookcraft",
+              "preservation",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and press a damaged volume for a minute. Loose pieces within reach reunite, and surviving text becomes legible until dawn. Missing words appear as gaps. Once per long rest.",
+            "description": "The press respects a good mystery."
+          },
+          {
+            "id": "bookbinder-processional-binding",
+            "name": "Processional Binding",
+            "type": "Giant boards",
+            "tags": [
+              "bookcraft",
+              "transport",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and bind up to four willing travelers by their shadows like leaves. For one minute they can file through any gap the first traveler fits, following the same steps. Opening the boards releases them. Once per long rest.",
+            "description": "The party is issued in one volume."
+          },
+          {
+            "id": "bookbinder-last-page-stay",
+            "name": "Last Page Stay",
+            "type": "Bookmark",
+            "tags": [
+              "bookcraft",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Before a willing ally descends, slip the ribbon into their belt. If they fall within Far range this scene, spend 2 Hope to snap the ribbon and return them to the takeoff point. Once per long rest.",
+            "description": "A reader may always go back a page."
+          },
+          {
+            "id": "bookbinder-folio-of-temporary-custody",
+            "name": "Folio of Temporary Custody",
+            "type": "Ledger",
+            "tags": [
+              "bookcraft",
+              "security"
+            ],
+            "effect": "Have two willing creatures sign around a small object. It lies sealed between pages until both sign again or dawn returns it beside the ledger. Once per long rest.",
+            "description": "Its lock is a pair of commas."
+          },
+          {
+            "id": "bookbinder-abbess-s-concordance",
+            "name": "Abbess's Concordance",
+            "type": "Book chain",
+            "tags": [
+              "bookcraft",
+              "support",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and chain three books together. For one scene up to three willing readers holding them can all understand any text that at least one of them can read. Once per long rest.",
+            "description": "The abbess expected group work."
+          },
+          {
+            "id": "bookbinder-the-uncut-quire",
+            "name": "The Uncut Quire",
+            "type": "Uncut folio",
+            "tags": [
+              "bookcraft",
+              "bargain",
+              "hope"
+            ],
+            "effect": "Before a willing ally rolls an action within Close range, seal 2 of your Hope inside the folio. On success they recover 1 HP. On failure you regain the sealed Hope. Tear the pages after the roll. Once per long rest.",
+            "description": "The ending must be cut by hand."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "scarecrow",
+      "name": "Scarecrow Crate",
+      "summary": "The harvest guild pays a straw double the same wage as a living watchman.",
+      "color": "#dfbb64",
+      "pools": [
+        [
+          {
+            "id": "scarecrow-roster-button",
+            "name": "Roster Button",
+            "type": "Button",
+            "tags": [
+              "fieldwatch",
+              "tracking"
+            ],
+            "effect": "Sew it on a straw figure beside a path. Until dusk it turns one quarter-turn the first time a flock crosses overhead. Once per scene.",
+            "description": "The birds call it management."
+          },
+          {
+            "id": "scarecrow-straw-ears",
+            "name": "Straw Ears",
+            "type": "Cap",
+            "tags": [
+              "fieldwatch",
+              "scouting"
+            ],
+            "effect": "Set the cap on a fence post. For one minute you hear the rustling of grain within Very Close range of that post while you touch the fence. Once per scene.",
+            "description": "Stuffed with last year's gossip."
+          },
+          {
+            "id": "scarecrow-ragged-tenant",
+            "name": "Ragged Tenant",
+            "type": "Smock",
+            "tags": [
+              "fieldwatch",
+              "disguise"
+            ],
+            "effect": "Hang the smock on a stick. Until scene end it has your silhouette when viewed from Far range in dim light. Once per scene.",
+            "description": "The sleeves beg for elbows."
+          },
+          {
+            "id": "scarecrow-crow-tax-saucer",
+            "name": "Crow Tax Saucer",
+            "type": "Dish",
+            "tags": [
+              "fieldwatch",
+              "bargain"
+            ],
+            "effect": "Leave one bright trinket beside the dish. Within a minute a straw crow carries it to one visible perch within Close range and stays there until touched. Once per scene.",
+            "description": "Delivery paid in shininess."
+          },
+          {
+            "id": "scarecrow-button-eye-needle",
+            "name": "Button-Eye Needle",
+            "type": "Needle",
+            "tags": [
+              "fieldwatch",
+              "utility"
+            ],
+            "effect": "Stitch two buttons to a sack and name which is left. Until dawn its left eye winks when the sack is upside down. Once per scene.",
+            "description": "Even potatoes deserve a view."
+          },
+          {
+            "id": "scarecrow-sleeve-rattler",
+            "name": "Sleeve Rattler",
+            "type": "Rattle",
+            "tags": [
+              "fieldwatch",
+              "signal"
+            ],
+            "effect": "Tie it to an empty sleeve and choose a breeze direction. It rattles for a breath the next time the wind shifts that way today. Once per scene.",
+            "description": "Cut from a gossip's favorite gourd."
+          },
+          {
+            "id": "scarecrow-haymaker-s-cuff",
+            "name": "Haymaker's Cuff",
+            "type": "Cuff",
+            "tags": [
+              "fieldwatch",
+              "preservation"
+            ],
+            "effect": "Stuff the cuff with damp straw. Pull it through your hand to dry an armful of straw instantly. Once per scene.",
+            "description": "The rain has lodged a complaint."
+          },
+          {
+            "id": "scarecrow-fence-hanger",
+            "name": "Fence Hanger",
+            "type": "Peg",
+            "tags": [
+              "fieldwatch",
+              "support"
+            ],
+            "effect": "Peg a coat to a post. Its sleeves hold two unattended tools ready at waist height through the scene, releasing either when grasped. Once per scene.",
+            "description": "The coat expects a lunch break."
+          }
+        ],
+        [
+          {
+            "id": "scarecrow-harrowfield-hat",
+            "name": "Harrowfield Hat",
+            "type": "Hat",
+            "tags": [
+              "fieldwatch",
+              "stealth"
+            ],
+            "effect": "Remain motionless in open ground wearing the hat. For a minute mundane birds treat you as a fixture and resume their ordinary behavior. Once per scene.",
+            "description": "Its previous owner stood for election."
+          },
+          {
+            "id": "scarecrow-stubble-marshal",
+            "name": "Stubble Marshal",
+            "type": "Straw doll",
+            "tags": [
+              "fieldwatch",
+              "control"
+            ],
+            "effect": "Plant the doll and clap. Small mundane birds within Close range rise together and circle overhead for one minute or until attacked. Once per scene.",
+            "description": "Tiny epaulettes shed chaff."
+          },
+          {
+            "id": "scarecrow-scavenger-s-pocket",
+            "name": "Scavenger's Pocket",
+            "type": "Coat pocket",
+            "tags": [
+              "fieldwatch",
+              "retrieval"
+            ],
+            "effect": "Pin the pocket to a scarecrow. Offer one seed and name a loose visible trinket within Close range. A straw bird fetches it if it weighs less than a spoon. Once per scene.",
+            "description": "Its favorite seed is silver."
+          },
+          {
+            "id": "scarecrow-borrowed-posture",
+            "name": "Borrowed Posture",
+            "type": "Crossbar",
+            "tags": [
+              "fieldwatch",
+              "deception"
+            ],
+            "effect": "Spend a minute posing beside the crossbar. Until scene end a coat hung from it repeats that one gesture whenever a creature calls your name nearby. Once per scene.",
+            "description": "It has mastered the royal wave."
+          },
+          {
+            "id": "scarecrow-worried-hem",
+            "name": "Worried Hem",
+            "type": "Rag fringe",
+            "tags": [
+              "fieldwatch",
+              "alarm"
+            ],
+            "effect": "Stretch the fringe between two posts. For the scene the first creature breaking the line finds a harmless straw braid tied around its ankle until removed. Once per scene.",
+            "description": "A burglar's first friendship bracelet."
+          },
+          {
+            "id": "scarecrow-thresher-s-stuffing",
+            "name": "Thresher's Stuffing",
+            "type": "Vest",
+            "tags": [
+              "fieldwatch",
+              "defense"
+            ],
+            "effect": "When a hook catches your clothing, shed one sleeve of straw to slip free immediately. The sleeve regrows after the scene. Once per scene.",
+            "description": "Sold with a sincere note to tailors."
+          },
+          {
+            "id": "scarecrow-blackwing-ribbon",
+            "name": "Blackwing Ribbon",
+            "type": "Hatband",
+            "tags": [
+              "fieldwatch",
+              "navigation"
+            ],
+            "effect": "Point the ribbon at a visible flock. For ten minutes its loose end follows the direction of their flight even after they vanish. Once per scene.",
+            "description": "It longs to migrate."
+          },
+          {
+            "id": "scarecrow-harvest-substitute",
+            "name": "Harvest Substitute",
+            "type": "Effigy",
+            "tags": [
+              "fieldwatch",
+              "utility"
+            ],
+            "effect": "Stand the effigy on a floor plate you are holding down. It matches your weight for one minute or until lifted, letting you step away. Once per scene.",
+            "description": "Paid a whole turnip for the shift."
+          }
+        ],
+        [
+          {
+            "id": "scarecrow-second-hand-fright",
+            "name": "Second-Hand Fright",
+            "type": "Mask",
+            "tags": [
+              "fieldwatch",
+              "control",
+              "hope"
+            ],
+            "effect": "When a creature within Close range drives birds from cover, spend 1 Hope. Those birds wheel around its head, giving disadvantage on its next sight-based roll this scene. Once per rest.",
+            "description": "Fear comes home to roost."
+          },
+          {
+            "id": "scarecrow-the-honest-decoy",
+            "name": "The Honest Decoy",
+            "type": "Tabard",
+            "tags": [
+              "fieldwatch",
+              "defense",
+              "stress"
+            ],
+            "effect": "Plant the stuffed tabard beside a willing ally. When a distant attacker first targets them this scene, mark 1 Stress to grant them +2 Evasion against that attack. Once per rest.",
+            "description": "A target painted its own bullseye."
+          },
+          {
+            "id": "scarecrow-lantern-in-the-straw",
+            "name": "Lantern in the Straw",
+            "type": "Gourd head",
+            "tags": [
+              "fieldwatch",
+              "scouting"
+            ],
+            "effect": "Set the head on a post and look through its mouth. For a minute see from any one straw hat you placed within Close range this scene. Once per rest.",
+            "description": "It smiles around your nose."
+          },
+          {
+            "id": "scarecrow-fieldhand-s-vacancy",
+            "name": "Fieldhand's Vacancy",
+            "type": "Empty shirt",
+            "tags": [
+              "fieldwatch",
+              "support",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and stuff the shirt. For the scene it repeats one simple stationary two-handed chore you demonstrate, stopping at danger or resistance. Once per rest.",
+            "description": "It was promised Sundays off."
+          },
+          {
+            "id": "scarecrow-chaff-curtain",
+            "name": "Chaff Curtain",
+            "type": "Stuffing sack",
+            "tags": [
+              "fieldwatch",
+              "concealment",
+              "stress"
+            ],
+            "effect": "Rip the seam and mark 1 Stress. Dry husks obscure sight across one doorway within Close range until the next action or a strong gust. Once per rest.",
+            "description": "A magnificent exit for a sack."
+          },
+          {
+            "id": "scarecrow-crows-appeals-bench",
+            "name": "Crows' Appeals Bench",
+            "type": "Crosspiece",
+            "tags": [
+              "fieldwatch",
+              "communication"
+            ],
+            "effect": "Offer grain and perch the crosspiece near a mundane crow. For one minute it can answer three questions about things it saw by pecking yes or no, if willing. Once per rest.",
+            "description": "The witness may eat the fee."
+          },
+          {
+            "id": "scarecrow-lonely-watchman-s-patch",
+            "name": "Lonely Watchman's Patch",
+            "type": "Elbow patch",
+            "tags": [
+              "fieldwatch",
+              "stress"
+            ],
+            "effect": "During a rest lend your straw double to a willing lookout. They clear 1 extra Stress if they tell it aloud one thing they fear. Once per rest.",
+            "description": "It listens with both elbows."
+          },
+          {
+            "id": "scarecrow-pitchfork-pension",
+            "name": "Pitchfork Pension",
+            "type": "Forked stand",
+            "tags": [
+              "fieldwatch",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a willing ally within Close range falls from a height, throw the stand and spend 1 Hope. A straw double takes their place for the last body-length, reducing fall damage one severity. Once per rest.",
+            "description": "The double always lands face first."
+          }
+        ],
+        [
+          {
+            "id": "scarecrow-court-of-empty-coats",
+            "name": "Court of Empty Coats",
+            "type": "Seed sack",
+            "tags": [
+              "fieldwatch",
+              "deception",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and scatter seeds across open soil. Six posed scarecrows resembling chosen visible people rise for the scene. Touch reveals straw. Once per long rest.",
+            "description": "The audience has been planted."
+          },
+          {
+            "id": "scarecrow-harvestman-s-exchange",
+            "name": "Harvestman's Exchange",
+            "type": "Straw heart",
+            "tags": [
+              "fieldwatch",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Build your double within Close range. Once before scene end spend 2 Hope to trade places with it while both stand on earth and neither is held. Once per long rest.",
+            "description": "Both parties get straw in their socks."
+          },
+          {
+            "id": "scarecrow-king-of-the-rookery",
+            "name": "King of the Rookery",
+            "type": "Crown",
+            "tags": [
+              "fieldwatch",
+              "scouting",
+              "hope"
+            ],
+            "effect": "Offer a meal of grain and spend 2 Hope. A willing flock scouts outdoors for ten minutes and settles above the largest moving group it sees within Far range. Once per long rest.",
+            "description": "The crown has room for droppings."
+          },
+          {
+            "id": "scarecrow-the-last-fieldhand",
+            "name": "The Last Fieldhand",
+            "type": "Coat",
+            "tags": [
+              "fieldwatch",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a willing ally within Close range would fall unconscious from lost HP, spend 2 Hope. Their coat stands them upright long enough for one final nonattack action before they fall. Once per long rest.",
+            "description": "The harvest waits one breath."
+          },
+          {
+            "id": "scarecrow-siege-of-straw",
+            "name": "Siege of Straw",
+            "type": "Fence stake",
+            "tags": [
+              "fieldwatch",
+              "terrain",
+              "stress"
+            ],
+            "effect": "Drive the stake into soil and mark 2 Stress. A double row of straw sentries makes a Close-length windbreak for the scene, blocking ordinary wind and windblown debris. Fire disperses it. Once per long rest.",
+            "description": "The entire regiment is dry tinder."
+          },
+          {
+            "id": "scarecrow-scarecrow-s-severance",
+            "name": "Scarecrow's Severance",
+            "type": "Pay envelope",
+            "tags": [
+              "fieldwatch",
+              "hope"
+            ],
+            "effect": "At scene start appoint a straw double to guard a willing ally. If the ally leaves danger carrying the double intact, up to three allies who helped the retreat each gain 1 Hope at scene end. Once per long rest.",
+            "description": "The straw employee gets the envelope."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "Magnet Crate",
+      "summary": "The lodestone court grants salvage rights to anything a claimant can attract.",
+      "color": "#95acd9",
+      "pools": [
+        [
+          {
+            "id": "magnet-northcrumb",
+            "name": "Northcrumb",
+            "type": "Lodestone",
+            "tags": [
+              "magnetism",
+              "navigation"
+            ],
+            "effect": "Float the chip on a leaf. It turns toward north for a minute unless a stronger magnet is within reach, in which case it spins. Once per scene.",
+            "description": "Baked into sailors' bread by mistake."
+          },
+          {
+            "id": "magnet-needle-shepherd",
+            "name": "Needle Shepherd",
+            "type": "Rod",
+            "tags": [
+              "magnetism",
+              "retrieval"
+            ],
+            "effect": "Sweep the rod above a handspan of fabric. Loose iron pins gather harmlessly at its painted tip. Once per scene.",
+            "description": "Each pin returns point first for roll call."
+          },
+          {
+            "id": "magnet-black-sand-pounce",
+            "name": "Black Sand Pounce",
+            "type": "Pouch",
+            "tags": [
+              "magnetism",
+              "inspection"
+            ],
+            "effect": "Dust a hand-sized surface with filings. For a minute they outline ferrous parts hidden just beneath it. Once per scene.",
+            "description": "The dust draws excellent hinges."
+          },
+          {
+            "id": "magnet-pole-twins",
+            "name": "Pole Twins",
+            "type": "Beads",
+            "tags": [
+              "magnetism",
+              "signal"
+            ],
+            "effect": "Split the two beads between willing hands. When brought within Very Close range they tug toward each other through ordinary cloth. Once per scene.",
+            "description": "Neither likes being the youngest."
+          },
+          {
+            "id": "magnet-lodestar-latch",
+            "name": "Lodestar Latch",
+            "type": "Latch",
+            "tags": [
+              "magnetism",
+              "storage"
+            ],
+            "effect": "Touch the latch to one iron tool. It stays fixed to a nearby iron shelf through ordinary shaking until pulled by hand or scene end. Once per scene.",
+            "description": "Its favorite sound is a decisive click."
+          },
+          {
+            "id": "magnet-ore-moustache",
+            "name": "Ore Moustache",
+            "type": "Brooch",
+            "tags": [
+              "magnetism",
+              "detection"
+            ],
+            "effect": "Touch the brooch to a coin. For a minute its whiskers stick straight out if the core contains iron. Once per scene.",
+            "description": "The assay office requires facial hair."
+          },
+          {
+            "id": "magnet-nail-ballet",
+            "name": "Nail Ballet",
+            "type": "Tile",
+            "tags": [
+              "magnetism",
+              "utility"
+            ],
+            "effect": "Set up to ten loose iron nails on the tile and hum. They stand upright in a row until the tune stops or a minute passes. Once per scene.",
+            "description": "The bent one gets the solo."
+          },
+          {
+            "id": "magnet-polarity-chalk",
+            "name": "Polarity Chalk",
+            "type": "Chalk holder",
+            "tags": [
+              "magnetism",
+              "tracking"
+            ],
+            "effect": "Draw a mark on iron. Until dawn only a pinch of filings reveals that mark, after which it becomes visible to everyone. Once per scene.",
+            "description": "The quarry foreman reads with dirty fingers."
+          }
+        ],
+        [
+          {
+            "id": "magnet-smith-s-fishhook",
+            "name": "Smith's Fishhook",
+            "type": "Magnetic line",
+            "tags": [
+              "magnetism",
+              "retrieval"
+            ],
+            "effect": "Lower the hook into a gap. For one minute it draws the nearest loose iron object lighter than a tankard within an arm's length to its tip. Once per scene.",
+            "description": "Catch of the day is usually keys."
+          },
+          {
+            "id": "magnet-lodestone-kneecaps",
+            "name": "Lodestone Kneecaps",
+            "type": "Knee guards",
+            "tags": [
+              "magnetism",
+              "mobility"
+            ],
+            "effect": "Press your knees to ironwork. For one minute you can hang there hands-free while both knees keep contact. Once per scene.",
+            "description": "Made for an unusually prayerful roofer."
+          },
+          {
+            "id": "magnet-compass-of-courtesy",
+            "name": "Compass of Courtesy",
+            "type": "Compass",
+            "tags": [
+              "magnetism",
+              "detection"
+            ],
+            "effect": "Set down the compass beside two iron objects. Until moved it points to whichever was moved most recently this scene, or spins on a tie. Once per scene.",
+            "description": "It yields to recent arrivals."
+          },
+          {
+            "id": "magnet-hammer-s-homesick-wedge",
+            "name": "Hammer's Homesick Wedge",
+            "type": "Wedge",
+            "tags": [
+              "magnetism",
+              "support"
+            ],
+            "effect": "Set the wedge into a hand tool. Once this scene while you hold its paired handle within Close range, the unattended tool skids along clear ground to you. Once per scene.",
+            "description": "It hates being lent out."
+          },
+          {
+            "id": "magnet-repulsion-washer",
+            "name": "Repulsion Washer",
+            "type": "Washer",
+            "tags": [
+              "magnetism",
+              "defense"
+            ],
+            "effect": "Slip the washer between two touching iron surfaces. For one minute they repel each other by a finger's width unless forced together by a creature. Once per scene.",
+            "description": "A little breathing room for hinges."
+          },
+          {
+            "id": "magnet-tinkerer-s-turning-dish",
+            "name": "Tinkerer's Turning Dish",
+            "type": "Dish",
+            "tags": [
+              "magnetism",
+              "sorting"
+            ],
+            "effect": "Spin a handful of mixed swarf in the dish. Iron separates cleanly from other materials within one minute. Once per scene.",
+            "description": "The guild fines anyone who uses it for soup."
+          },
+          {
+            "id": "magnet-warden-s-quiet-ring",
+            "name": "Warden's Quiet Ring",
+            "type": "Ring",
+            "tags": [
+              "magnetism",
+              "stealth"
+            ],
+            "effect": "Touch a loose iron bell clapper within reach. It sticks silently to the nearest inner wall until scene end or someone pulls it free. Once per scene.",
+            "description": "The bell considers this rude."
+          },
+          {
+            "id": "magnet-pilferproof-scabbard",
+            "name": "Pilferproof Scabbard",
+            "type": "Scabbard",
+            "tags": [
+              "magnetism",
+              "security"
+            ],
+            "effect": "Sheathe an iron blade and name a willing bearer. Until dawn anyone else needs both hands and one action to overcome its magnetic grip. Once per scene.",
+            "description": "The first tug is free."
+          }
+        ],
+        [
+          {
+            "id": "magnet-pole-vault-anklet",
+            "name": "Pole Vault Anklet",
+            "type": "Anklet",
+            "tags": [
+              "magnetism",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Touch iron underfoot and spend 1 Hope. Repulsion launches you to a visible safe landing within Close range, clearing one intervening obstacle. Once per rest.",
+            "description": "Stamped Keep Away From Spurs."
+          },
+          {
+            "id": "magnet-compass-riot",
+            "name": "Compass Riot",
+            "type": "Needle fan",
+            "tags": [
+              "magnetism",
+              "disruption",
+              "stress"
+            ],
+            "effect": "Unfold the fan and mark 1 Stress. For the scene mundane compasses within Close range point at you. Fold the fan to end this early. Once per rest.",
+            "description": "Every map agrees you are important."
+          },
+          {
+            "id": "magnet-mailcoat-mooring",
+            "name": "Mailcoat Mooring",
+            "type": "Shoulder hook",
+            "tags": [
+              "magnetism",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a willing ally wearing iron is swept past within Very Close range, spend 1 Hope. They snap to your hook and you both stay put if you have firm footing. Once per rest.",
+            "description": "A knight's least dignified rescue."
+          },
+          {
+            "id": "magnet-filings-veil",
+            "name": "Filings Veil",
+            "type": "Veil",
+            "tags": [
+              "magnetism",
+              "scouting"
+            ],
+            "effect": "Shake iron dust into moving air. For a minute the veil traces drafts within Very Close range as floating black streamers, revealing working vents and leaks. Once per rest.",
+            "description": "The wind looks rather distinguished in ink."
+          },
+          {
+            "id": "magnet-quarrel-collector",
+            "name": "Quarrel Collector",
+            "type": "Shield boss",
+            "tags": [
+              "magnetism",
+              "defense",
+              "stress"
+            ],
+            "effect": "When an iron-tipped missile would hit an ally within Very Close range, mark 1 Stress to draw it onto your shield. Resolve the attack against your Evasion instead. Once per rest.",
+            "description": "The boss keeps an untidy bouquet."
+          },
+          {
+            "id": "magnet-lodestone-loom",
+            "name": "Lodestone Loom",
+            "type": "Frame",
+            "tags": [
+              "magnetism",
+              "construction"
+            ],
+            "effect": "Spend a minute arranging loose iron scraps within reach. The frame holds them together as a rigid object no larger than a chair until scene end. It cannot sharpen or shape them. Once per rest.",
+            "description": "A chair with entirely too many horseshoes."
+          },
+          {
+            "id": "magnet-rust-market-scales",
+            "name": "Rust Market Scales",
+            "type": "Balance",
+            "tags": [
+              "magnetism",
+              "bargain",
+              "hope"
+            ],
+            "effect": "Set one iron item on each pan. Spend 1 Hope to trade their magnetic attraction until dawn, making an ordinary nail attract filings while a lodestone sits inert. Once per rest.",
+            "description": "The buyer pays in opposites."
+          },
+          {
+            "id": "magnet-orebeat-drum",
+            "name": "Orebeat Drum",
+            "type": "Drum",
+            "tags": [
+              "magnetism",
+              "signal"
+            ],
+            "effect": "Strike the drum against a continuous iron rail. A willing ally touching that rail within Far range feels a pattern of up to ten beats immediately. Once per rest.",
+            "description": "Its best performances are inaudible."
+          }
+        ],
+        [
+          {
+            "id": "magnet-north-on-loan",
+            "name": "North on Loan",
+            "type": "Standard",
+            "tags": [
+              "magnetism",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and plant the standard. For a minute loose iron objects lighter than a shield within Close range slide to it on clear ground. Held or fastened objects stay put. Once per long rest.",
+            "description": "Every spoon in the hall defects."
+          },
+          {
+            "id": "magnet-bridge-of-wayward-nails",
+            "name": "Bridge of Wayward Nails",
+            "type": "Bar magnet",
+            "tags": [
+              "magnetism",
+              "terrain",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and feed the bar a bucket of iron scraps. They form a suspended Close-length walkway between two iron anchors for the scene, falling harmlessly in piles when all travelers leave. Once per long rest.",
+            "description": "The toll is payable in bent cutlery."
+          },
+          {
+            "id": "magnet-the-gentle-avalanche",
+            "name": "The Gentle Avalanche",
+            "type": "Pole shoes",
+            "tags": [
+              "magnetism",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When loose iron debris falls within Close range, spend 2 Hope. Push it sideways into an empty visible space, sparing everyone underneath from that one collapse. Once per long rest.",
+            "description": "There is nothing gentle about the noise."
+          },
+          {
+            "id": "magnet-mail-of-two-horizons",
+            "name": "Mail of Two Horizons",
+            "type": "Gorget",
+            "tags": [
+              "magnetism",
+              "transport",
+              "stress"
+            ],
+            "effect": "Touch two willing people in iron armor and mark 2 Stress. For one minute either can draw the other across open ground toward them within Close range with the other's consent. Once per long rest.",
+            "description": "The smith sold it as a dance lesson."
+          },
+          {
+            "id": "magnet-black-sand-orrery",
+            "name": "Black Sand Orrery",
+            "type": "Orrery",
+            "tags": [
+              "magnetism",
+              "investigation",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and pour filings on a level floor. For ten minutes they map stationary iron masses larger than a helmet within Close range, including those behind stone. Moving masses disappear. Once per long rest.",
+            "description": "One constellation is always the cookpot."
+          },
+          {
+            "id": "magnet-pole-king-s-amnesty",
+            "name": "Pole King's Amnesty",
+            "type": "Scepter",
+            "tags": [
+              "magnetism",
+              "defense",
+              "hope"
+            ],
+            "effect": "When three or more iron weapons are drawn within Close range, spend 2 Hope. Until your next action, anyone there can release their weapon to pin it to the ground and gain +2 Evasion while unarmed. The pins then release. Once per long rest.",
+            "description": "The armistice expires with a clatter."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cobbler",
+      "name": "Cobbler Crate",
+      "summary": "The road guild pays its couriers by the pair of soles they wear through.",
+      "color": "#db997d",
+      "pools": [
+        [
+          {
+            "id": "cobbler-pebble-confessor",
+            "name": "Pebble Confessor",
+            "type": "Shoehorn",
+            "tags": [
+              "shoemaking",
+              "investigation"
+            ],
+            "effect": "Tap a boot's heel. One loose object trapped between its insole and outsole drops into your hand. Once per scene.",
+            "description": "Clients invariably blame a stone."
+          },
+          {
+            "id": "cobbler-last-of-little-toes",
+            "name": "Last of Little Toes",
+            "type": "Shoe last",
+            "tags": [
+              "shoemaking",
+              "fitting"
+            ],
+            "effect": "Press it to one willing foot. It keeps that foot's exact shape for the scene so boots can be fitted at a distance. Once per scene.",
+            "description": "The pinky toe signs for delivery."
+          },
+          {
+            "id": "cobbler-heelblack-pot",
+            "name": "Heelblack Pot",
+            "type": "Polish tin",
+            "tags": [
+              "shoemaking",
+              "tracking"
+            ],
+            "effect": "Black one heel. Its next six prints show only when viewed from the direction the wearer came from, until dawn. Once per scene.",
+            "description": "A runaway apprentice invented it."
+          },
+          {
+            "id": "cobbler-tack-penny",
+            "name": "Tack Penny",
+            "type": "Tack box",
+            "tags": [
+              "shoemaking",
+              "repair"
+            ],
+            "effect": "Tap the lid over a loose heel. One copper tack straightens and fastens it until the end of the scene. Once per scene.",
+            "description": "The cobbler bills by the limp."
+          },
+          {
+            "id": "cobbler-dry-tongue",
+            "name": "Dry Tongue",
+            "type": "Boot tongue",
+            "tags": [
+              "shoemaking",
+              "survival"
+            ],
+            "effect": "Tuck it into one soaked pair of boots. They dry in one minute, leaving a tiny puddle shaped like both feet. Once per scene.",
+            "description": "The puddle has exceptionally high arches."
+          },
+          {
+            "id": "cobbler-lace-valet",
+            "name": "Lace Valet",
+            "type": "Lace ends",
+            "tags": [
+              "shoemaking",
+              "utility"
+            ],
+            "effect": "Tap the paired ends together and name a knot you know. They tie themselves in that knot around one unattended object within reach. Once per scene.",
+            "description": "Their bow is unbearably smug."
+          },
+          {
+            "id": "cobbler-toe-cap-candlecup",
+            "name": "Toe Cap Candlecup",
+            "type": "Toe cap",
+            "tags": [
+              "shoemaking",
+              "lighting"
+            ],
+            "effect": "Kick a pebble with the cap. The pebble glows just brightly enough to see your footing for one minute. Once per scene.",
+            "description": "Made for midnight trips to the privy."
+          },
+          {
+            "id": "cobbler-widower-s-insole",
+            "name": "Widower's Insole",
+            "type": "Insole",
+            "tags": [
+              "shoemaking",
+              "comfort"
+            ],
+            "effect": "Give the insole to a willing traveler. For the next hour their shoes fit comfortably despite ordinary swelling, chill or blisters. Once per scene.",
+            "description": "Its maker still keeps the matching slipper warm."
+          }
+        ],
+        [
+          {
+            "id": "cobbler-gossiping-galosh",
+            "name": "Gossiping Galosh",
+            "type": "Overshoe",
+            "tags": [
+              "shoemaking",
+              "scouting"
+            ],
+            "effect": "Press the sole to one fresh print. The galosh makes the sound that shoe made on its last step here, once at speaking volume. Once per scene.",
+            "description": "It does a fine squelch."
+          },
+          {
+            "id": "cobbler-switchback-hobnails",
+            "name": "Switchback Hobnails",
+            "type": "Hobnails",
+            "tags": [
+              "shoemaking",
+              "mobility"
+            ],
+            "effect": "Tap your heels before turning on a narrow slope. For one minute you can pivot on that spot without slipping on loose gravel. Once per scene.",
+            "description": "The mountain gets a polite curtsey."
+          },
+          {
+            "id": "cobbler-apprentice-s-spare-upper",
+            "name": "Apprentice's Spare Upper",
+            "type": "Shoe upper",
+            "tags": [
+              "shoemaking",
+              "repair"
+            ],
+            "effect": "Stretch the upper over a broken boot. It takes the same shape and closes any split above the sole for the rest of the day. Once per scene.",
+            "description": "The stitches spell Good Enough."
+          },
+          {
+            "id": "cobbler-ballroom-welts",
+            "name": "Ballroom Welts",
+            "type": "Shoe welts",
+            "tags": [
+              "shoemaking",
+              "support"
+            ],
+            "effect": "A willing partner steps on your toe. Until scene end the first time you both attempt the same sequence of footwork, they can follow your steps exactly at walking pace. Once per scene.",
+            "description": "A kindness to both partners."
+          },
+          {
+            "id": "cobbler-sole-census",
+            "name": "Sole Census",
+            "type": "Measuring strip",
+            "tags": [
+              "shoemaking",
+              "investigation"
+            ],
+            "effect": "Stretch the strip across overlapping shoeprints in one patch within reach. It shows how many distinct sole patterns made them, up to twelve. Once per scene.",
+            "description": "Barefoot witnesses refuse to register."
+          },
+          {
+            "id": "cobbler-pilgrim-s-lace-hook",
+            "name": "Pilgrim's Lace Hook",
+            "type": "Hook",
+            "tags": [
+              "shoemaking",
+              "rescue"
+            ],
+            "effect": "Catch the lace of a dangling willing creature within reach. For one minute the lace bears their weight without tightening around their foot. Once per scene.",
+            "description": "A saint proved the knot personally."
+          },
+          {
+            "id": "cobbler-tavern-slippers",
+            "name": "Tavern Slippers",
+            "type": "Slippers",
+            "tags": [
+              "shoemaking",
+              "stealth"
+            ],
+            "effect": "Stamp at a threshold and choose one floorboard you can see. For the scene your slippers make no sound on that board alone. Once per scene.",
+            "description": "Ideal for the board outside the landlord's door."
+          },
+          {
+            "id": "cobbler-heel-bellows",
+            "name": "Heel Bellows",
+            "type": "Heel insert",
+            "tags": [
+              "shoemaking",
+              "utility"
+            ],
+            "effect": "Pump the insert by walking ten steps. Squeezing it then supplies a minute of gentle air to a small fire or clears dust from one object. Once per scene.",
+            "description": "The smith wants his apprentice back."
+          }
+        ],
+        [
+          {
+            "id": "cobbler-leftfoot-s-warrant",
+            "name": "Leftfoot's Warrant",
+            "type": "Boot seal",
+            "tags": [
+              "shoemaking",
+              "control"
+            ],
+            "effect": "Press the seal into one empty shoe. Until scene end the first creature putting it on must spend one action undoing a bow before they can run in it. Once per rest.",
+            "description": "The bow bears an official stamp."
+          },
+          {
+            "id": "cobbler-runaway-pattens",
+            "name": "Runaway Pattens",
+            "type": "Platform shoes",
+            "tags": [
+              "shoemaking",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and knock the soles together. For the scene they keep your feet a handspan above shallow mud or grime while you walk, ending if you run. Once per rest.",
+            "description": "Designed for a mayor who promised clean streets."
+          },
+          {
+            "id": "cobbler-double-entry-insteps",
+            "name": "Double Entry Insteps",
+            "type": "Insoles",
+            "tags": [
+              "shoemaking",
+              "deception"
+            ],
+            "effect": "Choose a willing companion and swap one insole each. For the scene each person's tracks show the other's sole pattern while both wear their shoes. Once per rest.",
+            "description": "An accountant married into the trade."
+          },
+          {
+            "id": "cobbler-mourner-s-halfsole",
+            "name": "Mourner's Halfsole",
+            "type": "Halfsole",
+            "tags": [
+              "shoemaking",
+              "stress"
+            ],
+            "effect": "When you finish walking a quiet circuit with a willing grieving ally, each may clear 1 Stress. Each traveler can benefit only once per rest. Once per rest.",
+            "description": "The leather is worn smooth in circles."
+          },
+          {
+            "id": "cobbler-tackstorm-counter",
+            "name": "Tackstorm Counter",
+            "type": "Heel counter",
+            "tags": [
+              "shoemaking",
+              "defense",
+              "hope"
+            ],
+            "effect": "When loose caltrops or thorns would hurt you, spend 1 Hope. Your soles draw up the points within Very Close range and hold them until you stamp them harmlessly into earth. Once per rest.",
+            "description": "The cobbler prefers payment by the dozen."
+          },
+          {
+            "id": "cobbler-courier-s-toe-spring",
+            "name": "Courier's Toe Spring",
+            "type": "Toe spring",
+            "tags": [
+              "shoemaking",
+              "support",
+              "hope"
+            ],
+            "effect": "When a willing ally within Very Close range starts carrying a heavier ally, spend 1 Hope. Their boots support the extra weight for one scene while walking on solid ground. Once per rest.",
+            "description": "Parcel rate applies to knights."
+          },
+          {
+            "id": "cobbler-the-spare-footfall",
+            "name": "The Spare Footfall",
+            "type": "Oversole",
+            "tags": [
+              "shoemaking",
+              "signal"
+            ],
+            "effect": "Take one deliberate step in the oversole and remove it. Before dusk an ally holding it can replay the impact once against any surface in reach, with the same sound and weight. Once per rest.",
+            "description": "Useful when a third dancer is required."
+          },
+          {
+            "id": "cobbler-pavement-dividend",
+            "name": "Pavement Dividend",
+            "type": "Toll shoe",
+            "tags": [
+              "shoemaking",
+              "hope"
+            ],
+            "effect": "When you give a usable pair of shoes to someone who needs them and leave on foot, touch the toll shoe. Gain 1 Hope after your first uninterrupted minute walking away. Once per rest.",
+            "description": "A generous heel always pays."
+          }
+        ],
+        [
+          {
+            "id": "cobbler-the-worn-way-home",
+            "name": "The Worn Way Home",
+            "type": "Shoe lasts",
+            "tags": [
+              "shoemaking",
+              "navigation",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and fit the lasts into boots worn frequently by a willing owner. For the scene the boots turn toward the last place on this floor where that owner removed them to sleep. Once per long rest.",
+            "description": "Home is where the laces loosen."
+          },
+          {
+            "id": "cobbler-seven-league-stitcher",
+            "name": "Seven-League Stitcher",
+            "type": "Waxed awl",
+            "tags": [
+              "shoemaking",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and stitch together the boot shadows of up to three willing allies within reach. The next time one clears a physical gap within Close range this scene, the others may cross that same gap in their next step. Once per long rest.",
+            "description": "The guild insists the name is traditional."
+          },
+          {
+            "id": "cobbler-royal-right-of-tread",
+            "name": "Royal Right of Tread",
+            "type": "Gilt overshoes",
+            "tags": [
+              "shoemaking",
+              "terrain",
+              "stress"
+            ],
+            "effect": "Mark 2 Stress and pace across a fragile floor. For a minute the places you step support your weight and that of anyone following exactly in your prints. Each step must reach actual flooring. Once per long rest.",
+            "description": "The gilt stamp reads Inspected."
+          },
+          {
+            "id": "cobbler-bootmaker-s-last-claim",
+            "name": "Bootmaker's Last Claim",
+            "type": "Iron last",
+            "tags": [
+              "shoemaking",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a worn boot is caught by falling rubble within Close range, spend 2 Hope. The last takes its place instantly, leaving the wearer and foot free on the nearest clear footing. Once per long rest.",
+            "description": "Customer may collect the shoe later."
+          },
+          {
+            "id": "cobbler-supper-for-the-soles",
+            "name": "Supper for the Soles",
+            "type": "Leather cauldron",
+            "tags": [
+              "shoemaking",
+              "support",
+              "stress"
+            ],
+            "effect": "At a rest simmer the worn shoes of up to three willing travelers for ten minutes. Their shoes return whole and each traveler may clear 1 Stress or repair one marked Armor Slot on worn armor. Once per long rest.",
+            "description": "The broth is emphatically for boots."
+          },
+          {
+            "id": "cobbler-the-unwalked-mile",
+            "name": "The Unwalked Mile",
+            "type": "Pilgrim soles",
+            "tags": [
+              "shoemaking",
+              "bargain",
+              "hope",
+              "stress"
+            ],
+            "effect": "Before a dangerous group crossing on foot, pledge 2 Hope. If everyone who starts reaches the other side on foot this scene, regain the pledge and each other traveler clears 1 Stress. Otherwise the pledge is spent. Once per long rest.",
+            "description": "The receipt has room for every footprint."
+          }
+        ]
+      ]
+    },
+    {
       "id": "tailor",
       "name": "Tailor Crate",
       "summary": "Enchanted hems, royal fittings and debts paid by the yard",
