@@ -17,6 +17,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 
 | Crate | What fits the pool |
 | --- | --- |
+| Bat Crate | The belfry pays out for every lost bat brought back before sunrise. Search tag `chiropteran`. |
+| Laundress Crate | The washhouse awards its finest linen to whoever brings it the worst stain. Search tag `washcraft`. |
+| Salamander Crate | Ember newts award salvage rights to those who keep their spawning hearths alight. Search tag `firekin`. |
+| Cuttlefish Crate | The reef court pays performers in pigments distilled from their own applause. Search tag `cephalopod`. |
+| Stag Crate | The antler court grants passage to those who yield the trail during the rut. Search tag `cervine`. |
 | Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
 | Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
 | Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |

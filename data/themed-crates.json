@@ -4155,6 +4155,1770 @@
       ]
     },
     {
+      "id": "bat",
+      "name": "Bat Crate",
+      "summary": "The belfry pays out for every lost bat brought back before sunrise.",
+      "color": "#a69acb",
+      "pools": [
+        [
+          {
+            "id": "bat-pip-s-missing-note",
+            "name": "Pip's Missing Note",
+            "type": "Whistle",
+            "tags": [
+              "chiropteran",
+              "detection"
+            ],
+            "effect": "Whistle into a dark room. A returning pip tells you whether its far wall is within Close range. Once per scene.",
+            "description": "The brass bat has one enormous ear."
+          },
+          {
+            "id": "bat-roost-peg",
+            "name": "Roost Peg",
+            "type": "Peg",
+            "tags": [
+              "chiropteran",
+              "utility"
+            ],
+            "effect": "Press the peg overhead. For ten minutes it holds a pack upside down without spilling its contents. Once per scene.",
+            "description": "For the traveler who sleeps feet first."
+          },
+          {
+            "id": "bat-wingfold-purse",
+            "name": "Wingfold Purse",
+            "type": "Purse",
+            "tags": [
+              "chiropteran",
+              "concealment"
+            ],
+            "effect": "Fold the leather wings over one palm-sized object. Until opened it feels like an empty pouch to searching fingers. Once per scene.",
+            "description": "The clasp yawns at noon."
+          },
+          {
+            "id": "bat-guano-tithe",
+            "name": "Guano Tithe",
+            "type": "Token",
+            "tags": [
+              "chiropteran",
+              "tracking"
+            ],
+            "effect": "Touch the token to bat droppings. It points toward the colony's sleeping place for one minute. Once per scene.",
+            "description": "A collector always knows where to call."
+          },
+          {
+            "id": "bat-pupcatch-bib",
+            "name": "Pupcatch Bib",
+            "type": "Apron",
+            "tags": [
+              "chiropteran",
+              "rescue"
+            ],
+            "effect": "When a tiny creature falls within reach, open the bib to catch it unharmed in a hammock of fur. Once per scene.",
+            "description": "A thousand mothers signed the hem."
+          },
+          {
+            "id": "bat-evening-census",
+            "name": "Evening Census",
+            "type": "Tally",
+            "tags": [
+              "chiropteran",
+              "scouting"
+            ],
+            "effect": "Hold the tally below a flying swarm for one breath. Learn its approximate size and direction of travel. Once per scene.",
+            "description": "Each notch has ears."
+          },
+          {
+            "id": "bat-fruitbat-straw",
+            "name": "Fruitbat Straw",
+            "type": "Straw",
+            "tags": [
+              "chiropteran",
+              "provision"
+            ],
+            "effect": "Pierce one fruit. Draw a cup of its juice without breaking the skin elsewhere or dropping the fruit. Once per scene.",
+            "description": "The guild fines littering."
+          },
+          {
+            "id": "bat-wingbone-spindle",
+            "name": "Wingbone Spindle",
+            "type": "Spindle",
+            "tags": [
+              "chiropteran",
+              "utility"
+            ],
+            "effect": "Spin a length of thread. For a minute it trembles whenever a flying creature crosses directly overhead. Once per scene.",
+            "description": "A little wing beats inside the bobbin."
+          }
+        ],
+        [
+          {
+            "id": "bat-clapper-s-blindfold",
+            "name": "Clapper's Blindfold",
+            "type": "Blindfold",
+            "tags": [
+              "chiropteran",
+              "perception"
+            ],
+            "effect": "Cover your eyes and click your tongue. For one minute you can sense moving solid bodies within Very Close range while you keep clicking. Once per scene.",
+            "description": "Every click gives away the listener."
+          },
+          {
+            "id": "bat-hooktoe-spurs",
+            "name": "Hooktoe Spurs",
+            "type": "Spurs",
+            "tags": [
+              "chiropteran",
+              "mobility"
+            ],
+            "effect": "Catch a beam with your heels. Hang hands-free until you move or the scene ends. Once per scene.",
+            "description": "Forged upside down."
+          },
+          {
+            "id": "bat-nursery-call",
+            "name": "Nursery Call",
+            "type": "Ocarina",
+            "tags": [
+              "chiropteran",
+              "support"
+            ],
+            "effect": "Choose a willing ally within Close range and trade a squeak. For the scene you can recognize each other's call through any mundane imitation. Once per scene.",
+            "description": "Two notes that always find their mother."
+          },
+          {
+            "id": "bat-duskleather-fan",
+            "name": "Duskleather Fan",
+            "type": "Fan",
+            "tags": [
+              "chiropteran",
+              "control"
+            ],
+            "effect": "When loose dust or pollen fills your reach, beat the fan. Clear a person-wide pocket for one action. Once per scene.",
+            "description": "Its maker preferred gnats to hay fever."
+          },
+          {
+            "id": "bat-noselobe-brooch",
+            "name": "Noselobe Brooch",
+            "type": "Brooch",
+            "tags": [
+              "chiropteran",
+              "detection"
+            ],
+            "effect": "Pin this to your nose and hum at a closed vessel you touch. Hear whether its contents slosh, rattle or lie still. Once per scene.",
+            "description": "The jeweler swears it flatters everyone."
+          },
+          {
+            "id": "bat-cave-kiss",
+            "name": "Cave Kiss",
+            "type": "Salve tin",
+            "tags": [
+              "chiropteran",
+              "stealth"
+            ],
+            "effect": "Rub salve on one crawler's eyelids. For ten minutes their open eyes reflect no torchlight. Once per scene.",
+            "description": "Derived from bats that dislike portraits."
+          },
+          {
+            "id": "bat-night-market-perch",
+            "name": "Night Market Perch",
+            "type": "Perch",
+            "tags": [
+              "chiropteran",
+              "social"
+            ],
+            "effect": "Offer a morsel to a mundane bat on the perch. For a minute it will indicate the direction of the nearest insect swarm. Once per scene.",
+            "description": "One beetle buys more than a copper."
+          },
+          {
+            "id": "bat-velvet-baffle",
+            "name": "Velvet Baffle",
+            "type": "Mantle",
+            "tags": [
+              "chiropteran",
+              "defense"
+            ],
+            "effect": "When a sonic effect would reveal one hidden ally within reach, spread the mantle to absorb that ally's echo for that effect. Once per scene.",
+            "description": "Black velvet eats the applause."
+          }
+        ],
+        [
+          {
+            "id": "bat-colony-cloak",
+            "name": "Colony Cloak",
+            "type": "Cloak",
+            "tags": [
+              "chiropteran",
+              "mobility",
+              "stress"
+            ],
+            "effect": "When you leave a high ledge, mark 1 Stress to unfold bat wings and glide up to Far range to a lower landing without falling damage. Once per rest.",
+            "description": "The lining argues about which way is down."
+          },
+          {
+            "id": "bat-split-pip-fork",
+            "name": "Split Pip Fork",
+            "type": "Fork",
+            "tags": [
+              "chiropteran",
+              "scouting"
+            ],
+            "effect": "Strike the fork at a passage that branches within Close range. Its two echoes reveal which branch first opens into a larger chamber. Once per rest.",
+            "description": "One tine is always smug."
+          },
+          {
+            "id": "bat-bloodbat-rosette",
+            "name": "Bloodbat Rosette",
+            "type": "Badge",
+            "tags": [
+              "chiropteran",
+              "tracking",
+              "hope"
+            ],
+            "effect": "Touch one fresh bloodstain and spend 1 Hope. For the scene the badge pulses faster as you get closer to its living source within Far range. Once per rest.",
+            "description": "Its wings blush before its cheeks."
+          },
+          {
+            "id": "bat-night-shift-throat",
+            "name": "Night Shift Throat",
+            "type": "Gorget",
+            "tags": [
+              "chiropteran",
+              "support"
+            ],
+            "effect": "When an ally within Close range calls for help, echo their call. One willing ally within Far range hears it and learns the caller's direction immediately. Once per rest.",
+            "description": "Night porters take cries seriously."
+          },
+          {
+            "id": "bat-belfry-turncoat",
+            "name": "Belfry Turncoat",
+            "type": "Cape",
+            "tags": [
+              "chiropteran",
+              "evasion",
+              "stress"
+            ],
+            "effect": "When a foe targets you from above, mark 1 Stress to pivot upside down around a nearby handhold. Gain +2 Evasion against that attack. Once per rest.",
+            "description": "Inside the lining is another ceiling."
+          },
+          {
+            "id": "bat-furling-cradle",
+            "name": "Furling Cradle",
+            "type": "Sling",
+            "tags": [
+              "chiropteran",
+              "rescue"
+            ],
+            "effect": "Wrap a willing or unconscious ally in the wings. For the scene you can carry them up a climb with both hands free at half your normal pace. Once per rest.",
+            "description": "The patient looks like a sulking pear."
+          },
+          {
+            "id": "bat-noon-roost-seal",
+            "name": "Noon Roost Seal",
+            "type": "Seal",
+            "tags": [
+              "chiropteran",
+              "shelter"
+            ],
+            "effect": "Press the seal above one alcove. For one hour the interior stays dark even when a torch is held inside. Light returns if you remove the seal. Once per rest.",
+            "description": "Stamped by the Ministry of Naps."
+          },
+          {
+            "id": "bat-midgecloud-pennant",
+            "name": "Midgecloud Pennant",
+            "type": "Pennant",
+            "tags": [
+              "chiropteran",
+              "distraction"
+            ],
+            "effect": "Shake the pennant near a light. For a minute harmless glowing bats orbit it and outline any moving body passing within Very Close range. Once per rest.",
+            "description": "The moths filed a grievance."
+          }
+        ],
+        [
+          {
+            "id": "bat-one-long-squeak",
+            "name": "One Long Squeak",
+            "type": "Horn",
+            "tags": [
+              "chiropteran",
+              "reconnaissance",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and sound the horn at a cavern mouth. Hear the outline of connected open chambers within Far range, including ceiling shafts, in one breath. Once per long rest.",
+            "description": "The cartographer wears earplugs."
+          },
+          {
+            "id": "bat-borrowed-nightfall",
+            "name": "Borrowed Nightfall",
+            "type": "Shawl",
+            "tags": [
+              "chiropteran",
+              "stealth"
+            ],
+            "effect": "Open the shawl under the sky. For the scene a Close area dims to twilight. Everyone inside can see outlines, but colors disappear. Once per long rest.",
+            "description": "Its hem is the color of plums after sunset."
+          },
+          {
+            "id": "bat-thousandfold-wing",
+            "name": "Thousandfold Wing",
+            "type": "Standard",
+            "tags": [
+              "chiropteran",
+              "defense",
+              "hope"
+            ],
+            "effect": "When a volley crosses your position, spend 1 Hope. A bat colony catches mundane missiles aimed at you and allies within Very Close range for that volley. Once per long rest.",
+            "description": "Every arrow comes down well chewed."
+          },
+          {
+            "id": "bat-royal-roost-writ",
+            "name": "Royal Roost Writ",
+            "type": "Writ",
+            "tags": [
+              "chiropteran",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Touch a ceiling and mark 1 Stress. Up to four willing creatures within Very Close range rise to hang safely from it for a minute or until each releases. Once per long rest.",
+            "description": "The ceiling owes the crown four beds."
+          },
+          {
+            "id": "bat-last-echo-locket",
+            "name": "Last Echo Locket",
+            "type": "Locket",
+            "tags": [
+              "chiropteran",
+              "investigation"
+            ],
+            "effect": "At a spot where someone shouted within the past hour, open the locket. It plays the last shout once in the original voice. Once per long rest.",
+            "description": "The little silver bat hates unfinished conversations."
+          },
+          {
+            "id": "bat-dusk-migration-pin",
+            "name": "Dusk Migration Pin",
+            "type": "Pin",
+            "tags": [
+              "chiropteran",
+              "mobility",
+              "hope"
+            ],
+            "effect": "At dusk or in darkness spend 2 Hope. You and up to two touching allies glide as a flight of bats to a visible stable landing within Far range, then regain your forms. Once per long rest.",
+            "description": "Three pairs of shoes arrive a heartbeat late."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "laundress",
+      "name": "Laundress Crate",
+      "summary": "The washhouse awards its finest linen to whoever brings it the worst stain.",
+      "color": "#94c6d4",
+      "pools": [
+        [
+          {
+            "id": "laundress-scolding-beetle",
+            "name": "Scolding Beetle",
+            "type": "Washing bat",
+            "tags": [
+              "washcraft",
+              "investigation"
+            ],
+            "effect": "Beat one stained garment against stone. The splash takes the color of the original stain even if someone dyed it over. Once per scene.",
+            "description": "The washhouse calls evidence dirty linen."
+          },
+          {
+            "id": "laundress-sunday-peg",
+            "name": "Sunday Peg",
+            "type": "Clothespeg",
+            "tags": [
+              "washcraft",
+              "utility"
+            ],
+            "effect": "Peg two wet hems together. In a minute one dries completely while the other holds all their water. Once per scene.",
+            "description": "The peg has a favorite."
+          },
+          {
+            "id": "laundress-sock-reckoner",
+            "name": "Sock Reckoner",
+            "type": "Basket",
+            "tags": [
+              "washcraft",
+              "search"
+            ],
+            "effect": "Put one sock in the basket. For a minute its toe points at its mate if both are within Close range. Once per scene.",
+            "description": "Widows in wool receive special consideration."
+          },
+          {
+            "id": "laundress-blueing-spoon",
+            "name": "Blueing Spoon",
+            "type": "Spoon",
+            "tags": [
+              "washcraft",
+              "signaling"
+            ],
+            "effect": "Stir a bucket of water. For ten minutes fabric dipped in it shows a blue mark visible only when soaked again. Once per scene.",
+            "description": "Every washer has a secret signature."
+          },
+          {
+            "id": "laundress-lint-mouse",
+            "name": "Lint Mouse",
+            "type": "Brush",
+            "tags": [
+              "washcraft",
+              "retrieval"
+            ],
+            "effect": "Brush a pocket turned inside out. A mouse of fluff retrieves the smallest loose object from its lining and unravels. Once per scene.",
+            "description": "It keeps the crumbs."
+          },
+          {
+            "id": "laundress-rinse-penny",
+            "name": "Rinse Penny",
+            "type": "Coin",
+            "tags": [
+              "washcraft",
+              "provision"
+            ],
+            "effect": "Drop the penny in a bucket of soapy water. In one minute the soap collects in a cake around it for reuse. Once per scene.",
+            "description": "Nothing goes down this drain for free."
+          },
+          {
+            "id": "laundress-hem-weights",
+            "name": "Hem Weights",
+            "type": "Weights",
+            "tags": [
+              "washcraft",
+              "utility"
+            ],
+            "effect": "Clip the weights to a hanging cloth. For ten minutes wind cannot lift its bottom edge, though a hand can. Once per scene.",
+            "description": "Indispensable on laundry day at the parapet."
+          },
+          {
+            "id": "laundress-cuff-chalk",
+            "name": "Cuff Chalk",
+            "type": "Chalk",
+            "tags": [
+              "washcraft",
+              "tracking"
+            ],
+            "effect": "Circle a cuff. For an hour its wearer leaves a small soap bubble on the first doorway they touch each minute. Once per scene.",
+            "description": "The forewoman counts late arrivals."
+          }
+        ],
+        [
+          {
+            "id": "laundress-wringer-s-courtesy",
+            "name": "Wringer's Courtesy",
+            "type": "Wringer",
+            "tags": [
+              "washcraft",
+              "rescue"
+            ],
+            "effect": "Run the edge of a soaked cloak through the rollers. Immediately draw all water from that cloak and everything wrapped in it into the nearest basin. Once per scene.",
+            "description": "The handle politely averts its gaze."
+          },
+          {
+            "id": "laundress-starch-cravat",
+            "name": "Starch Cravat",
+            "type": "Cravat",
+            "tags": [
+              "washcraft",
+              "support"
+            ],
+            "effect": "Wet and knot the cravat around a broken mundane handle. Until the scene ends it sets hard enough for normal use. Once per scene.",
+            "description": "Even an axe must dress for supper."
+          },
+          {
+            "id": "laundress-spinwife-s-cord",
+            "name": "Spinwife's Cord",
+            "type": "Line",
+            "tags": [
+              "washcraft",
+              "mobility"
+            ],
+            "effect": "Throw the coiled line across a gap within Close range. If it catches a peg or branch it pulls one pack across as you reel it in. Once per scene.",
+            "description": "The toll is one missing button."
+          },
+          {
+            "id": "laundress-widow-s-washboard",
+            "name": "Widow's Washboard",
+            "type": "Washboard",
+            "tags": [
+              "washcraft",
+              "communication"
+            ],
+            "effect": "Scratch a short message on the wet board. The words appear in soap on a wet garment you designate within sight for one minute. Once per scene.",
+            "description": "Washboard gossip travels remarkably cleanly."
+          },
+          {
+            "id": "laundress-blister-mitt",
+            "name": "Blister Mitt",
+            "type": "Mitt",
+            "tags": [
+              "washcraft",
+              "defense"
+            ],
+            "effect": "When hot water or steam touches your hand, catch it in the mitt. Your hand and one object held in it escape that exposure unharmed. Once per scene.",
+            "description": "The thumb smells permanently of tea."
+          },
+          {
+            "id": "laundress-rinseday-veil",
+            "name": "Rinseday Veil",
+            "type": "Veil",
+            "tags": [
+              "washcraft",
+              "concealment"
+            ],
+            "effect": "Wave the damp veil above a puddle. For one minute a hanging sheet of mist conceals one doorway from sight in both directions. Once per scene.",
+            "description": "A considerate neighbor knocks."
+          },
+          {
+            "id": "laundress-forewoman-s-number",
+            "name": "Forewoman's Number",
+            "type": "Pin",
+            "tags": [
+              "washcraft",
+              "social"
+            ],
+            "effect": "Pin a number to a bundle. For the scene you know immediately if anyone other than its named owner opens it. Once per scene.",
+            "description": "Lost claims cost double."
+          },
+          {
+            "id": "laundress-lather-skiff",
+            "name": "Lather Skiff",
+            "type": "Soap dish",
+            "tags": [
+              "washcraft",
+              "mobility"
+            ],
+            "effect": "Float the dish on a puddle and tap it. For one minute a slippery ribbon extends across the wet ground to Close range, enough to slide a heavy crate along by hand. Once per scene.",
+            "description": "Freight paid in suds."
+          }
+        ],
+        [
+          {
+            "id": "laundress-floodshirt",
+            "name": "Floodshirt",
+            "type": "Shirt",
+            "tags": [
+              "washcraft",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a wave would knock you down, mark 1 Stress. The shirt drinks enough of it to keep you and one ally holding your sleeve upright. Once per rest.",
+            "description": "It dries with a look of reproach."
+          },
+          {
+            "id": "laundress-laundry-chute-ring",
+            "name": "Laundry Chute Ring",
+            "type": "Hoop",
+            "tags": [
+              "washcraft",
+              "transport"
+            ],
+            "effect": "Mount the hoop below an opening within Close range. For the scene unattended clothes dropped through the opening land neatly folded inside the hoop despite intervening wind. Once per rest.",
+            "description": "No one has persuaded it to iron."
+          },
+          {
+            "id": "laundress-stolen-stain-napkin",
+            "name": "Stolen Stain Napkin",
+            "type": "Napkin",
+            "tags": [
+              "washcraft",
+              "investigation",
+              "hope"
+            ],
+            "effect": "Press the napkin to a stain and spend 1 Hope. Move the stain intact onto the napkin, preserving its smell and shape for a day. Once per rest.",
+            "description": "The guild archives its best disasters."
+          },
+          {
+            "id": "laundress-steam-widow-s-hood",
+            "name": "Steam Widow's Hood",
+            "type": "Hood",
+            "tags": [
+              "washcraft",
+              "stealth"
+            ],
+            "effect": "When someone lifts a boiling lid, step through its steam. Reappear beside a visible wet cloth within Close range, dripping and audibly coughing. Once per rest.",
+            "description": "The first widow used it to skip inspection."
+          },
+          {
+            "id": "laundress-mangle-tooth",
+            "name": "Mangle Tooth",
+            "type": "Crank",
+            "tags": [
+              "washcraft",
+              "control"
+            ],
+            "effect": "Fit the crank to a doorway and turn it. For one minute lengths of loose cloth that pass through stretch taut across the opening until cut or released. Once per rest.",
+            "description": "The mangle always wanted promotion."
+          },
+          {
+            "id": "laundress-borrower-s-smock",
+            "name": "Borrower's Smock",
+            "type": "Smock",
+            "tags": [
+              "washcraft",
+              "disguise"
+            ],
+            "effect": "Wash a willing creature's shirt alongside the smock. Until the scene ends the smock bears that shirt's scent and stains while worn. Once per rest.",
+            "description": "Dogs believe what they smell."
+          },
+          {
+            "id": "laundress-picket-line",
+            "name": "Picket Line",
+            "type": "Clothesline",
+            "tags": [
+              "washcraft",
+              "ward"
+            ],
+            "effect": "Hang three pieces of washing across a Close passage. Until one falls or the scene ends, each garment calls out the color of the first creature to brush it. Once per rest.",
+            "description": "Management regrets teaching the sheets to speak."
+          },
+          {
+            "id": "laundress-starching-bellows",
+            "name": "Starching Bellows",
+            "type": "Bellows",
+            "tags": [
+              "washcraft",
+              "shelter"
+            ],
+            "effect": "Blow starch onto a draped sheet. For ten minutes it hardens into a freestanding rainproof shelter for two, then falls limp. Once per rest.",
+            "description": "The cheapest cottage on the high road."
+          }
+        ],
+        [
+          {
+            "id": "laundress-grandmother-s-final-rinse",
+            "name": "Grandmother's Final Rinse",
+            "type": "Basin",
+            "tags": [
+              "washcraft",
+              "recovery",
+              "hope",
+              "stress"
+            ],
+            "effect": "During a rest, spend 1 Hope washing three willing creatures' travel clothes together. Each owner clears 1 Stress when they put the clothes back on. Once per long rest.",
+            "description": "Three chairs always stand beside the basin."
+          },
+          {
+            "id": "laundress-red-sock-injunction",
+            "name": "Red Sock Injunction",
+            "type": "Stocking",
+            "tags": [
+              "washcraft",
+              "tracking"
+            ],
+            "effect": "Drop the stocking into connected flowing water. For ten minutes its red dye outlines every downstream outlet within Far range, including concealed drains. Once per long rest.",
+            "description": "An entire abbey once went pink."
+          },
+          {
+            "id": "laundress-palace-sheet-exchange",
+            "name": "Palace Sheet Exchange",
+            "type": "Basket",
+            "tags": [
+              "washcraft",
+              "transport",
+              "hope"
+            ],
+            "effect": "Place one willing crawler under a sheet in this basket. Spend 2 Hope to exchange them with a bundle of laundry of similar size visible within Far range. Once per long rest.",
+            "description": "Royal delivery includes a small surcharge for boots."
+          },
+          {
+            "id": "laundress-whites-of-winter",
+            "name": "Whites of Winter",
+            "type": "Linen roll",
+            "tags": [
+              "washcraft",
+              "rescue"
+            ],
+            "effect": "Unroll the linen over a Close stretch of snow or mud. For the scene it bears six crossings without sinking. The sixth traveler must bring it back by hand. Once per long rest.",
+            "description": "Instructions are embroidered on the far end."
+          },
+          {
+            "id": "laundress-last-shift-apron",
+            "name": "Last Shift Apron",
+            "type": "Apron",
+            "tags": [
+              "washcraft",
+              "protection",
+              "hope"
+            ],
+            "effect": "When an ally within reach would mark armor, spend 1 Hope and soak the apron to mark one of your own available Armor Slots in their place. Once per long rest.",
+            "description": "The red stitching records every extra shift."
+          },
+          {
+            "id": "laundress-rain-levy-tub",
+            "name": "Rain Levy Tub",
+            "type": "Tub",
+            "tags": [
+              "washcraft",
+              "control"
+            ],
+            "effect": "Set the tub outdoors in rain. For ten minutes a Close area stays dry. Tip the tub during that time to release the collected rain in one rush that sweeps loose objects within reach away. Once per long rest.",
+            "description": "The sky pays its bill in arrears."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "salamander",
+      "name": "Salamander Crate",
+      "summary": "Ember newts award salvage rights to those who keep their spawning hearths alight.",
+      "color": "#ed985c",
+      "pools": [
+        [
+          {
+            "id": "salamander-cinder-clutch",
+            "name": "Cinder Clutch",
+            "type": "Egg cup",
+            "tags": [
+              "firekin",
+              "utility"
+            ],
+            "effect": "Place a live coal in the cup. For an hour it stays alive without smoke or fuel. Once per scene.",
+            "description": "A painted newt broods on the lid."
+          },
+          {
+            "id": "salamander-flicker-toe",
+            "name": "Flicker Toe",
+            "type": "Charm",
+            "tags": [
+              "firekin",
+              "detection"
+            ],
+            "effect": "Hold it above a cold hearth. Its toes show how many separate fires burned there since dawn, up to five. Once per scene.",
+            "description": "The sixth fire is officially excessive."
+          },
+          {
+            "id": "salamander-sootshed-comb",
+            "name": "Sootshed Comb",
+            "type": "Comb",
+            "tags": [
+              "firekin",
+              "cleaning"
+            ],
+            "effect": "Comb soot from one face. It peels off as a readable impression of anything pressed against that face since the soot settled. Once per scene.",
+            "description": "Sweeps sometimes wake wearing yesterday's news."
+          },
+          {
+            "id": "salamander-copper-gullet",
+            "name": "Copper Gullet",
+            "type": "Flask",
+            "tags": [
+              "firekin",
+              "utility"
+            ],
+            "effect": "Pour a cup of hot liquid through the flask. It emerges lukewarm and the copper scales glow for one minute. Once per scene.",
+            "description": "An ember newt never scalds its tongue."
+          },
+          {
+            "id": "salamander-hatchling-s-appetite",
+            "name": "Hatchling's Appetite",
+            "type": "Figurine",
+            "tags": [
+              "firekin",
+              "ignition"
+            ],
+            "effect": "Feed the clay newt a handful of dry twigs. It spits one glowing coal into your palm that is safe to hold for one minute. Once per scene.",
+            "description": "It refuses second helpings."
+          },
+          {
+            "id": "salamander-tail-tip-tinder",
+            "name": "Tail Tip Tinder",
+            "type": "Brooch",
+            "tags": [
+              "firekin",
+              "signaling"
+            ],
+            "effect": "Snap off the tin newt's tail. It flashes orange once and grows back when next used. Once per scene.",
+            "description": "Designed by a particularly nervous lizard."
+          },
+          {
+            "id": "salamander-blackbrick-slipper",
+            "name": "Blackbrick Slipper",
+            "type": "Slipper",
+            "tags": [
+              "firekin",
+              "scouting"
+            ],
+            "effect": "Tap a brick underfoot. If flame touches its other side the sole warms for a breath. Once per scene.",
+            "description": "Forge apprentices wear one and hop."
+          },
+          {
+            "id": "salamander-ash-nest-scoop",
+            "name": "Ash Nest Scoop",
+            "type": "Scoop",
+            "tags": [
+              "firekin",
+              "search"
+            ],
+            "effect": "Sift a handful of ash. Any eggs, seeds or tiny bones in it collect unharmed in the scoop's hollow tail. Once per scene.",
+            "description": "The ash nursery hates false alarms."
+          }
+        ],
+        [
+          {
+            "id": "salamander-salamander-s-milk-tooth",
+            "name": "Salamander's Milk Tooth",
+            "type": "Pick",
+            "tags": [
+              "firekin",
+              "utility"
+            ],
+            "effect": "Draw the pick along a cold wax or pitch seam within reach. It melts a handspan cleanly without scorching what lies beneath. Once per scene.",
+            "description": "The newt that lost it now eats horseshoes."
+          },
+          {
+            "id": "salamander-ember-gill-scarf",
+            "name": "Ember Gill Scarf",
+            "type": "Scarf",
+            "tags": [
+              "firekin",
+              "protection"
+            ],
+            "effect": "When smoke fills your space, wet the scarf. For one minute you can breathe through it, but its bright gills show your position. Once per scene.",
+            "description": "Four little frills turn scarlet."
+          },
+          {
+            "id": "salamander-coal-court-anklet",
+            "name": "Coal Court Anklet",
+            "type": "Anklet",
+            "tags": [
+              "firekin",
+              "mobility"
+            ],
+            "effect": "Touch a live hearth and name a second visible fire within Close range. For one crossing this scene, bare coals between them support your weight without burning your feet. Once per scene.",
+            "description": "A courtesy for visiting ambassadors."
+          },
+          {
+            "id": "salamander-fireskin-cast",
+            "name": "Fireskin Cast",
+            "type": "Sheath",
+            "tags": [
+              "firekin",
+              "defense"
+            ],
+            "effect": "Slip the shed skin over one flammable object you hold. It survives a minute of ordinary flame while the skin blackens. Once per scene.",
+            "description": "Stamped with yesterday's scales."
+          },
+          {
+            "id": "salamander-hearth-nursery-spoon",
+            "name": "Hearth Nursery Spoon",
+            "type": "Spoon",
+            "tags": [
+              "firekin",
+              "support"
+            ],
+            "effect": "Stir embers with the spoon and name a willing ally. For an hour that ally can feel whether those embers are burning, cold or scattered. Once per scene.",
+            "description": "The hatchlings know when supper is late."
+          },
+          {
+            "id": "salamander-sparkling-luretail",
+            "name": "Sparkling Luretail",
+            "type": "Lure",
+            "tags": [
+              "firekin",
+              "distraction"
+            ],
+            "effect": "Dangle the tail at a small ordinary fire. Its flame leans toward the lure for a minute, exposing whatever lay directly behind it. Once per scene.",
+            "description": "Flame is easily flattered."
+          },
+          {
+            "id": "salamander-basking-warrant",
+            "name": "Basking Warrant",
+            "type": "Tile",
+            "tags": [
+              "firekin",
+              "shelter"
+            ],
+            "effect": "Warm the tile at a flame for an action. For the scene one creature seated on it stays comfortable in mundane cold. Once per scene.",
+            "description": "Ownership contested by every cat."
+          },
+          {
+            "id": "salamander-salamander-s-ashprint",
+            "name": "Salamander's Ashprint",
+            "type": "Stamp",
+            "tags": [
+              "firekin",
+              "tracking"
+            ],
+            "effect": "Stamp a warm stone surface. For an hour the print turns orange each time a warm body crosses it, then slowly fades over one minute. Once per scene.",
+            "description": "Useful for finding the last newt out."
+          }
+        ],
+        [
+          {
+            "id": "salamander-crucible-tadpole",
+            "name": "Crucible Tadpole",
+            "type": "Ladle",
+            "tags": [
+              "firekin",
+              "crafting",
+              "stress"
+            ],
+            "effect": "Dip the ladle in a furnace and mark 1 Stress. For one minute its bowl holds a fist-sized portion of molten metal safely and pours it into any prepared mold within reach. Once per rest.",
+            "description": "The ladle swims upstream when frightened."
+          },
+          {
+            "id": "salamander-firebreak-slough",
+            "name": "Firebreak Slough",
+            "type": "Belt",
+            "tags": [
+              "firekin",
+              "defense"
+            ],
+            "effect": "When ordinary fire would spread past you, shed the belt. For the scene its skin forms a Close line on the ground that fire cannot cross. Once per rest.",
+            "description": "The belt underneath is one scale brighter."
+          },
+          {
+            "id": "salamander-coalrunner-s-throat",
+            "name": "Coalrunner's Throat",
+            "type": "Gorget",
+            "tags": [
+              "firekin",
+              "transport"
+            ],
+            "effect": "Swallow a mundane key-sized metal object warmed in a fire. Retrieve it unharmed from the gorget's mouth at will before the scene ends. Once per rest.",
+            "description": "The maker recommends explaining this to the locksmith."
+          },
+          {
+            "id": "salamander-kilnlung-reed",
+            "name": "Kilnlung Reed",
+            "type": "Reed",
+            "tags": [
+              "firekin",
+              "scouting",
+              "hope"
+            ],
+            "effect": "Breathe through the reed beside a chimney and spend 1 Hope. For a minute see from the highest point reached by that chimney's smoke within Far range. Once per rest.",
+            "description": "A rooftop view with an aftertaste of bacon."
+          },
+          {
+            "id": "salamander-molting-gauntlet",
+            "name": "Molting Gauntlet",
+            "type": "Gauntlet",
+            "tags": [
+              "firekin",
+              "escape"
+            ],
+            "effect": "When grabbed by a limb wearing the gauntlet, shed its outer layer to release that limb immediately. A hot empty glove stays in the grabber's hand. Once per rest.",
+            "description": "It even waves goodbye."
+          },
+          {
+            "id": "salamander-scoria-raft",
+            "name": "Scoria Raft",
+            "type": "Tile",
+            "tags": [
+              "firekin",
+              "mobility"
+            ],
+            "effect": "Set the tile on hot ash or molten rock. For one minute it bears one rider safely and drifts up to Close range in the direction the rider leans. Once per rest.",
+            "description": "The underside paddles with four stubby feet."
+          },
+          {
+            "id": "salamander-newt-s-hearth-mortgage",
+            "name": "Newt's Hearth Mortgage",
+            "type": "Deed",
+            "tags": [
+              "firekin",
+              "resource"
+            ],
+            "effect": "Quench a campfire with the deed to store its warmth. Before your next rest, tear its wax seal to rekindle that same fire in a new empty hearth within reach. Once per rest.",
+            "description": "The salamander bank retains the ashes."
+          },
+          {
+            "id": "salamander-nesting-season-pin",
+            "name": "Nesting Season Pin",
+            "type": "Pin",
+            "tags": [
+              "firekin",
+              "control"
+            ],
+            "effect": "Pin this beside an open flame. For ten minutes that flame stays egg-sized no matter how much mundane fuel is added. Removing the pin ends the effect. Once per rest.",
+            "description": "The flame is sitting on something."
+          }
+        ],
+        [
+          {
+            "id": "salamander-ashskin-champion",
+            "name": "Ashskin Champion",
+            "type": "Mantle",
+            "tags": [
+              "firekin",
+              "defense",
+              "hope"
+            ],
+            "effect": "When fire damage would make you mark HP, spend 2 Hope and shed the mantle's glowing skin to mark 2 fewer HP, minimum zero, from that hit. Once per long rest.",
+            "description": "The skin stands up and takes a bow."
+          },
+          {
+            "id": "salamander-queen-of-the-banked-coals",
+            "name": "Queen of the Banked Coals",
+            "type": "Crown",
+            "tags": [
+              "firekin",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope to bank a bonfire around a Close campsite. For one hour its warmth reaches everyone inside while its light and smoke stay within the boundary. Once per long rest.",
+            "description": "Outside the circle it looks like yesterday."
+          },
+          {
+            "id": "salamander-red-brood-procession",
+            "name": "Red Brood Procession",
+            "type": "Banner",
+            "tags": [
+              "firekin",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and plant the banner beside a burning building. For a minute a train of ember newts outlines a traversable exit route within Far range if one exists. Once per long rest.",
+            "description": "Each little back carries a different house number."
+          },
+          {
+            "id": "salamander-tail-of-two-hearths",
+            "name": "Tail of Two Hearths",
+            "type": "Sash",
+            "tags": [
+              "firekin",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope beside a hearth. Step into it and out of another hearth you personally kindled today within Far range. Both fires go cold. Once per long rest.",
+            "description": "The sash follows at its leisure."
+          },
+          {
+            "id": "salamander-salamander-s-dowry",
+            "name": "Salamander's Dowry",
+            "type": "Egg",
+            "tags": [
+              "firekin",
+              "recovery",
+              "stress"
+            ],
+            "effect": "Nest the unbroken stone egg in a flame for ten minutes during a rest. One willing creature holding it clears 1 HP or 2 Stress as the hatchling briefly stirs. Once per long rest.",
+            "description": "Its wedding was postponed for several centuries."
+          },
+          {
+            "id": "salamander-cinder-sovereign-s-tongue",
+            "name": "Cinder Sovereign's Tongue",
+            "type": "Scepter",
+            "tags": [
+              "firekin",
+              "control",
+              "hope"
+            ],
+            "effect": "Touch a nonmagical blaze and spend 1 Hope. For one minute move a person-sized portion along bare ground within Close range as an action each turn. It requires fuel to remain afterward. Once per long rest.",
+            "description": "There is always one more log to govern."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cuttlefish",
+      "name": "Cuttlefish Crate",
+      "summary": "The reef court pays performers in pigments distilled from their own applause.",
+      "color": "#88c9bc",
+      "pools": [
+        [
+          {
+            "id": "cuttlefish-shy-sepia-button",
+            "name": "Shy Sepia Button",
+            "type": "Button",
+            "tags": [
+              "cephalopod",
+              "signaling"
+            ],
+            "effect": "Tap the button against a color. Until tapped again or the scene ends it turns that color when someone squeezes its twin on the reverse side of the cloth. Once per scene.",
+            "description": "The smallest possible semaphore."
+          },
+          {
+            "id": "cuttlefish-chalkbone-biscuit",
+            "name": "Chalkbone Biscuit",
+            "type": "Tablet",
+            "tags": [
+              "cephalopod",
+              "navigation"
+            ],
+            "effect": "Press the chalkbone to a wet wall. Its white arrow stays visible underwater until the scene ends, then floats away. Once per scene.",
+            "description": "Divers call it writing uphill."
+          },
+          {
+            "id": "cuttlefish-pupil-brooch",
+            "name": "Pupil Brooch",
+            "type": "Brooch",
+            "tags": [
+              "cephalopod",
+              "perception"
+            ],
+            "effect": "Look through the W-shaped eye at a nearby pool. For one minute surface glare disappears from your view. Once per scene.",
+            "description": "A cuttlefish disapproves of glitter."
+          },
+          {
+            "id": "cuttlefish-sepia-dropper",
+            "name": "Sepia Dropper",
+            "type": "Dropper",
+            "tags": [
+              "cephalopod",
+              "investigation"
+            ],
+            "effect": "Drop ink onto an underwater surface within reach. For one breath the ink gathers in scratches and seams before dispersing. Once per scene.",
+            "description": "The reef notary works on wet parchment."
+          },
+          {
+            "id": "cuttlefish-tenarm-thimble",
+            "name": "Tenarm Thimble",
+            "type": "Thimble",
+            "tags": [
+              "cephalopod",
+              "utility"
+            ],
+            "effect": "Touch a handful of loose beads or coins. Tiny arms sort them into piles by diameter in one action. Once per scene.",
+            "description": "Two arms always insist on recounting."
+          },
+          {
+            "id": "cuttlefish-floatbone-bob",
+            "name": "Floatbone Bob",
+            "type": "Float",
+            "tags": [
+              "cephalopod",
+              "retrieval"
+            ],
+            "effect": "Tie the bob to a hand-sized object underwater. When released it carries the object to the surface over one minute. Once per scene.",
+            "description": "Stamped with a cuttlefish wearing a porter's cap."
+          },
+          {
+            "id": "cuttlefish-courtship-cuff",
+            "name": "Courtship Cuff",
+            "type": "Cuff",
+            "tags": [
+              "cephalopod",
+              "social"
+            ],
+            "effect": "Touch the cuff to a willing creature's skin. For ten minutes the cuff flashes the pattern they choose whenever they wave. Once per scene.",
+            "description": "The marriage dance has thirty-seven verses."
+          },
+          {
+            "id": "cuttlefish-squinter-s-egg-chain",
+            "name": "Squinter's Egg Chain",
+            "type": "Beads",
+            "tags": [
+              "cephalopod",
+              "detection"
+            ],
+            "effect": "Dip the beads into water. For a minute the black eggs turn pale on whichever side faces the strongest current. Once per scene.",
+            "description": "Each bead votes with its own eyelid."
+          }
+        ],
+        [
+          {
+            "id": "cuttlefish-sucker-seal",
+            "name": "Sucker Seal",
+            "type": "Ring",
+            "tags": [
+              "cephalopod",
+              "grip"
+            ],
+            "effect": "Press the ring and a palm to a smooth surface. Until you lift your palm or the scene ends that hand can bear your weight. Once per scene.",
+            "description": "The kiss it leaves is perfectly circular."
+          },
+          {
+            "id": "cuttlefish-rival-s-left-flank",
+            "name": "Rival's Left Flank",
+            "type": "Tabard",
+            "tags": [
+              "cephalopod",
+              "disguise"
+            ],
+            "effect": "Choose two colors. For ten minutes the tabard displays one to people on your left and the other to people on your right. Once per scene.",
+            "description": "A cuttlefish can court and threaten simultaneously."
+          },
+          {
+            "id": "cuttlefish-sepia-dummy",
+            "name": "Sepia Dummy",
+            "type": "Vial",
+            "tags": [
+              "cephalopod",
+              "evasion"
+            ],
+            "effect": "When pursued underwater, uncork the refillable vial. For one action an ink silhouette continues along your previous path while you turn aside. Once per scene.",
+            "description": "The silhouette is a slightly better swimmer."
+          },
+          {
+            "id": "cuttlefish-tentacle-tape",
+            "name": "Tentacle Tape",
+            "type": "Ribbon",
+            "tags": [
+              "cephalopod",
+              "measurement"
+            ],
+            "effect": "Sight a target within Close range and snap the ribbon. It reports the exact distance in handspans by raising one sucker per span for one minute. Once per scene.",
+            "description": "Every number is technically firsthand."
+          },
+          {
+            "id": "cuttlefish-reef-mimic-collar",
+            "name": "Reef Mimic Collar",
+            "type": "Collar",
+            "tags": [
+              "cephalopod",
+              "stealth"
+            ],
+            "effect": "Lean against stone or coral without moving. For ten minutes your clothing copies its color and surface texture until you leave it or move. Once per scene.",
+            "description": "The embroidery includes several offended barnacles."
+          },
+          {
+            "id": "cuttlefish-beak-purse",
+            "name": "Beak Purse",
+            "type": "Purse",
+            "tags": [
+              "cephalopod",
+              "utility"
+            ],
+            "effect": "Feed its little beak a length of fishing line or cord no thicker than a finger. It bites cleanly even under water or under tension. Once per scene.",
+            "description": "It saves the frayed ends for pudding."
+          },
+          {
+            "id": "cuttlefish-hoverbone-buckle",
+            "name": "Hoverbone Buckle",
+            "type": "Buckle",
+            "tags": [
+              "cephalopod",
+              "mobility"
+            ],
+            "effect": "While submerged, set the buckle to your present depth. For one minute you can let go of handholds without rising or sinking unless another force moves you. Once per scene.",
+            "description": "The diver's favorite floor is imaginary."
+          },
+          {
+            "id": "cuttlefish-inkling-sleeve",
+            "name": "Inkling Sleeve",
+            "type": "Sleeve",
+            "tags": [
+              "cephalopod",
+              "communication"
+            ],
+            "effect": "Touch sleeves with a willing ally. Until the scene ends each can send one colored spot per action to the other's sleeve within Close range. Once per scene.",
+            "description": "An old reef joke requires only two colors."
+          }
+        ],
+        [
+          {
+            "id": "cuttlefish-dazzle-mantilla",
+            "name": "Dazzle Mantilla",
+            "type": "Mantle",
+            "tags": [
+              "cephalopod",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope to flash ripples at one sighted enemy within Close range. Until it next acts, the first ally to cross its line of sight gains advantage on a roll to slip past. Once per rest.",
+            "description": "The pattern is rude in six reef dialects."
+          },
+          {
+            "id": "cuttlefish-cuttlebone-saddle",
+            "name": "Cuttlebone Saddle",
+            "type": "Saddle",
+            "tags": [
+              "cephalopod",
+              "transport"
+            ],
+            "effect": "Fasten the saddle to an inert submerged load up to the size of a cart. For a minute the load is neutrally buoyant and can be towed by one swimmer. Once per rest.",
+            "description": "A customs sticker depicts an entire drowned piano."
+          },
+          {
+            "id": "cuttlefish-chromatic-confessor",
+            "name": "Chromatic Confessor",
+            "type": "Mask",
+            "tags": [
+              "cephalopod",
+              "insight"
+            ],
+            "effect": "Have a willing creature hold the mask and recall a scene. For a minute it shows the three colors they remember most strongly, in sequence. Once per rest.",
+            "description": "The mask remembers a queen entirely in yellow."
+          },
+          {
+            "id": "cuttlefish-seabed-semaphore",
+            "name": "Seabed Semaphore",
+            "type": "Flag",
+            "tags": [
+              "cephalopod",
+              "communication",
+              "hope"
+            ],
+            "effect": "Stake the flag underwater and spend 1 Hope. For the scene willing allies in the water within Far range can read silent three-word messages flashed by its bearer. Once per rest.",
+            "description": "Each sentence ends with a polite fin curl."
+          },
+          {
+            "id": "cuttlefish-ambush-arms",
+            "name": "Ambush Arms",
+            "type": "Bracers",
+            "tags": [
+              "cephalopod",
+              "retrieval",
+              "stress"
+            ],
+            "effect": "When a loose object within Very Close range begins to fall, mark 1 Stress to shoot out two feeding arms and reel it into your hands. Once per rest.",
+            "description": "The arms sometimes offer one another congratulations."
+          },
+          {
+            "id": "cuttlefish-sepia-backdrop",
+            "name": "Sepia Backdrop",
+            "type": "Scroll",
+            "tags": [
+              "cephalopod",
+              "concealment"
+            ],
+            "effect": "Unroll the treated hide in water. For a minute it projects a stationary image of the scenery behind it across one doorway-sized opening, even if someone swims behind it. Once per rest.",
+            "description": "Painted entirely in disappearing ink."
+          },
+          {
+            "id": "cuttlefish-ripple-invoice",
+            "name": "Ripple Invoice",
+            "type": "Plate",
+            "tags": [
+              "cephalopod",
+              "tracking"
+            ],
+            "effect": "Press the plate against a freshly disturbed sandy bottom. For a minute ink reproduces the last creature-shaped impression there, up to cart size. Once per rest.",
+            "description": "The reef court charges by the footprint."
+          },
+          {
+            "id": "cuttlefish-siphon-turnspit",
+            "name": "Siphon Turnspit",
+            "type": "Belt",
+            "tags": [
+              "cephalopod",
+              "mobility",
+              "stress"
+            ],
+            "effect": "After a foe moves into your reach underwater, mark 1 Stress to jet sideways up to Close range before their next action. Carry one willing creature already holding you. Once per rest.",
+            "description": "The belt takes water in at the least dignified end."
+          }
+        ],
+        [
+          {
+            "id": "cuttlefish-grand-masquerade-skin",
+            "name": "Grand Masquerade Skin",
+            "type": "Cloak",
+            "tags": [
+              "cephalopod",
+              "stealth",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and choose up to three willing allies within Very Close range. For a scene their clothing copies the surface behind them whenever they stand still. Movement reveals them until they stop. Once per long rest.",
+            "description": "The court's best tableau once lasted through supper."
+          },
+          {
+            "id": "cuttlefish-the-ink-regent",
+            "name": "The Ink Regent",
+            "type": "Crown",
+            "tags": [
+              "cephalopod",
+              "control"
+            ],
+            "effect": "Release a Close cloud of black ink into water. For one minute choose a single clear person-wide corridor through it and change its direction as an action. Everyone can see through the corridor. Once per long rest.",
+            "description": "The regent reserves the right to edit the view."
+          },
+          {
+            "id": "cuttlefish-one-last-color",
+            "name": "One Last Color",
+            "type": "Pendant",
+            "tags": [
+              "cephalopod",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When an ally within Close range disappears from sight, spend 1 Hope. Their outline flashes through mundane cover for one breath, visible to everyone within Close range. Once per long rest.",
+            "description": "The rescue guild calls that color overdue."
+          },
+          {
+            "id": "cuttlefish-royal-hatchery-purse",
+            "name": "Royal Hatchery Purse",
+            "type": "Purse",
+            "tags": [
+              "cephalopod",
+              "transport"
+            ],
+            "effect": "Stow up to six hand-sized objects in its egg pockets. Before the next rest, squeeze the purse underwater to float each to a different visible recipient within Close range. Once per long rest.",
+            "description": "Delivery is accompanied by six proud little squeaks."
+          },
+          {
+            "id": "cuttlefish-devilfish-tableau",
+            "name": "Devilfish Tableau",
+            "type": "Standard",
+            "tags": [
+              "cephalopod",
+              "distraction",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and raise the standard. For a minute a silent, cart-sized hunting cuttlefish made of light stalks a visible route within Far range. Touch disperses it. Once per long rest.",
+            "description": "The original performer demanded top billing."
+          },
+          {
+            "id": "cuttlefish-tideskin-panorama",
+            "name": "Tideskin Panorama",
+            "type": "Skin",
+            "tags": [
+              "cephalopod",
+              "scouting"
+            ],
+            "effect": "Press the hide to a submerged landmark for one minute. Until your next rest it shows the surrounding water within Close range as it looked at that moment, from any angle you turn it to. Once per long rest.",
+            "description": "The artist insists the little fish held still."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "stag",
+      "name": "Stag Crate",
+      "summary": "The antler court grants passage to those who yield the trail during the rut.",
+      "color": "#bba37d",
+      "pools": [
+        [
+          {
+            "id": "stag-velvet-splinter",
+            "name": "Velvet Splinter",
+            "type": "Needle",
+            "tags": [
+              "cervine",
+              "tracking"
+            ],
+            "effect": "Lay the splinter in a fresh hoofprint. It tips toward the deepest edge and indicates whether the animal was walking or running. Once per scene.",
+            "description": "The young buck's first contribution to science."
+          },
+          {
+            "id": "stag-fawn-s-quiet-cup",
+            "name": "Fawn's Quiet Cup",
+            "type": "Cup",
+            "tags": [
+              "cervine",
+              "stealth"
+            ],
+            "effect": "Offer the cup to a willing creature. For a minute they can drink from it without making a sound or sending ripples beyond the rim. Once per scene.",
+            "description": "Spotted porcelain from the nursery herd."
+          },
+          {
+            "id": "stag-burr-rake",
+            "name": "Burr Rake",
+            "type": "Comb",
+            "tags": [
+              "cervine",
+              "utility"
+            ],
+            "effect": "Draw the miniature antler across one garment. It collects every burr and thorn in its tines in one sweep. Once per scene.",
+            "description": "An exclusive scratching post for coat sleeves."
+          },
+          {
+            "id": "stag-rut-post-penny",
+            "name": "Rut Post Penny",
+            "type": "Coin",
+            "tags": [
+              "cervine",
+              "investigation"
+            ],
+            "effect": "Press the coin to scored tree bark. It shows whether antlers, a blade or claws made the freshest mark. Once per scene.",
+            "description": "Stamped with three very different scratches."
+          },
+          {
+            "id": "stag-hindwatch-browband",
+            "name": "Hindwatch Browband",
+            "type": "Band",
+            "tags": [
+              "cervine",
+              "signaling"
+            ],
+            "effect": "Name one willing companion within sight. For the scene your band lifts its little ears when that companion beckons you. Once per scene.",
+            "description": "Handy during a boring royal hunt."
+          },
+          {
+            "id": "stag-acorn-snuffer",
+            "name": "Acorn Snuffer",
+            "type": "Cap",
+            "tags": [
+              "cervine",
+              "concealment"
+            ],
+            "effect": "Press the hoof-shaped cap over one set of footprints. One pace of prints fills with ordinary leaf litter for an hour. Once per scene.",
+            "description": "The buck takes a very short holiday."
+          },
+          {
+            "id": "stag-saltlick-rosette",
+            "name": "Saltlick Rosette",
+            "type": "Badge",
+            "tags": [
+              "cervine",
+              "lure"
+            ],
+            "effect": "Press the badge to stone. For ten minutes a handspan tastes salty to herbivores and gives off a scent they can follow from Close range. Once per scene.",
+            "description": "The forest fair awards this to its least persuasive caller."
+          },
+          {
+            "id": "stag-fallow-spot-beads",
+            "name": "Fallow Spot Beads",
+            "type": "Beads",
+            "tags": [
+              "cervine",
+              "identification"
+            ],
+            "effect": "Touch one bead to a fawn, mount or willing companion. For the scene its spots reproduce a distinctive patch of their coloring. Once per scene.",
+            "description": "Nobody loses the right horse twice."
+          }
+        ],
+        [
+          {
+            "id": "stag-tinehook-belt",
+            "name": "Tinehook Belt",
+            "type": "Belt",
+            "tags": [
+              "cervine",
+              "retrieval"
+            ],
+            "effect": "Hook a dangling object within reach with the antler buckle. For a minute it stays fixed there through a climb until you deliberately release it. Once per scene.",
+            "description": "A shed antler's second career."
+          },
+          {
+            "id": "stag-hart-s-crossing-shoe",
+            "name": "Hart's Crossing Shoe",
+            "type": "Shoe charm",
+            "tags": [
+              "cervine",
+              "mobility"
+            ],
+            "effect": "Mark a muddy stretch up to Close range with the charm. The next willing creature crossing this scene leaves shallow deer tracks in place of its own. Once per scene.",
+            "description": "The deer in question appears to wear boots."
+          },
+          {
+            "id": "stag-fawnfold-hood",
+            "name": "Fawnfold Hood",
+            "type": "Hood",
+            "tags": [
+              "cervine",
+              "stealth"
+            ],
+            "effect": "Crouch motionless in dappled light. Until you move or the light changes, gain advantage on your next roll to hide among foliage. Once per scene.",
+            "description": "The spots never quite match yesterday's."
+          },
+          {
+            "id": "stag-challenge-scrape",
+            "name": "Challenge Scrape",
+            "type": "Hoofpick",
+            "tags": [
+              "cervine",
+              "communication"
+            ],
+            "effect": "Scratch two crossing lines on earth and name a willing ally who sees you do it. Until sunset you both feel a tug when someone deliberately erases them. Once per scene.",
+            "description": "The herd has a robust system of complaints."
+          },
+          {
+            "id": "stag-velvet-nurse-wrap",
+            "name": "Velvet Nurse Wrap",
+            "type": "Wrap",
+            "tags": [
+              "cervine",
+              "support"
+            ],
+            "effect": "Wrap a willing creature's bruised limb. For the scene they can grip or walk comfortably with it for ordinary tasks. Further damage removes the wrap. Once per scene.",
+            "description": "Soft as the season before the antlers harden."
+          },
+          {
+            "id": "stag-hindmilk-horn",
+            "name": "Hindmilk Horn",
+            "type": "Horn",
+            "tags": [
+              "cervine",
+              "provision"
+            ],
+            "effect": "Pour one ration of milk into the horn. For a day it stays fresh and takes on the scent of the nursing animal familiar to a young beast you feed. Once per scene.",
+            "description": "Seven orphan fawns approved this horn."
+          },
+          {
+            "id": "stag-trophy-rack-hinge",
+            "name": "Trophy Rack Hinge",
+            "type": "Hinge",
+            "tags": [
+              "cervine",
+              "utility"
+            ],
+            "effect": "Press the shed antler hinge onto a tree. For ten minutes its branching rack holds four packs off the ground and folds flat on command. Once per scene.",
+            "description": "The stag came back to inspect the joinery."
+          },
+          {
+            "id": "stag-white-rump-pennon",
+            "name": "White Rump Pennon",
+            "type": "Pennon",
+            "tags": [
+              "cervine",
+              "navigation"
+            ],
+            "effect": "When you flee, raise the pennon. For one minute allies behind you within Close range can follow its bright flash through undergrowth even if they lose sight of you. Once per scene.",
+            "description": "A herald's version of an undignified truth."
+          }
+        ],
+        [
+          {
+            "id": "stag-rutting-crown",
+            "name": "Rutting Crown",
+            "type": "Circlet",
+            "tags": [
+              "cervine",
+              "control",
+              "stress"
+            ],
+            "effect": "When a horned or armed foe charges you, mark 1 Stress to lock its weapon or horns in spectral tines. Both stop where you meet until either lets go or the scene ends. Once per rest.",
+            "description": "The first to sneeze loses."
+          },
+          {
+            "id": "stag-shed-season-scabbard",
+            "name": "Shed Season Scabbard",
+            "type": "Scabbard",
+            "tags": [
+              "cervine",
+              "escape"
+            ],
+            "effect": "When someone seizes your sheathed weapon, shed its antler shell. They keep an empty trophy while you retain the weapon and step out of reach. Once per rest.",
+            "description": "A hunter's wall has several of these."
+          },
+          {
+            "id": "stag-stag-leap-garter",
+            "name": "Stag Leap Garter",
+            "type": "Garter",
+            "tags": [
+              "cervine",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Take a running start and spend 1 Hope. Bound across one obstacle within Close range with a willing child, pet or pack in your arms and land on all fours. Once per rest.",
+            "description": "Elegance ends at the landing."
+          },
+          {
+            "id": "stag-antler-gate",
+            "name": "Antler Gate",
+            "type": "Paired stakes",
+            "tags": [
+              "cervine",
+              "ward"
+            ],
+            "effect": "Plant the stakes a doorway apart. For ten minutes branches admit creatures moving at a walk and lock together against anything charging or rolling through. Once per rest.",
+            "description": "The old forest dislikes a hurried entrance."
+          },
+          {
+            "id": "stag-herdheart-drum",
+            "name": "Herdheart Drum",
+            "type": "Drum",
+            "tags": [
+              "cervine",
+              "support",
+              "hope"
+            ],
+            "effect": "After two willing allies within Close range finish a dangerous crossing, beat the drum. One transfers 1 Hope to the other if both agree. Once per rest.",
+            "description": "The herd counts the slowest hoofbeat twice."
+          },
+          {
+            "id": "stag-royal-browsing-right",
+            "name": "Royal Browsing Right",
+            "type": "Writ",
+            "tags": [
+              "cervine",
+              "travel"
+            ],
+            "effect": "Show the leaf-shaped writ to living brambles. For the scene a deer-width trail within Close range bends down for your party and springs back behind the last traveler. Once per rest.",
+            "description": "The prince signed with half a hoof."
+          },
+          {
+            "id": "stag-hind-s-diversion",
+            "name": "Hind's Diversion",
+            "type": "Whistle",
+            "tags": [
+              "cervine",
+              "distraction"
+            ],
+            "effect": "Blow the whistle as you emerge from cover. For one minute a spectral limping hind follows a route you point out within Close range, leaving real prints but no scent. Once per rest.",
+            "description": "Predators have written letters to the guild."
+          },
+          {
+            "id": "stag-stagskin-quiver",
+            "name": "Stagskin Quiver",
+            "type": "Quiver",
+            "tags": [
+              "cervine",
+              "resource"
+            ],
+            "effect": "Place one spent mundane arrow in the quiver. After a minute its shaft grows two tines. Fired into wood, it becomes a climbing peg for the scene. Once per rest.",
+            "description": "Fletchers trim the spring growth weekly."
+          }
+        ],
+        [
+          {
+            "id": "stag-crown-of-twelve-points",
+            "name": "Crown of Twelve Points",
+            "type": "Crown",
+            "tags": [
+              "cervine",
+              "defense",
+              "hope"
+            ],
+            "effect": "When falling debris strikes your group, spend 2 Hope to grow an antler canopy. You and allies within Very Close range each mark 1 fewer HP from that fall of debris, minimum zero. Once per long rest.",
+            "description": "Every tine holds a little chipped stone."
+          },
+          {
+            "id": "stag-white-hart-invitation",
+            "name": "White Hart Invitation",
+            "type": "Brooch",
+            "tags": [
+              "cervine",
+              "navigation",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and name one natural landmark you have seen on this floor. For ten minutes a white stag leads you toward it by a walkable route if one exists. It waits at junctions. Once per long rest.",
+            "description": "Only invited guests hear its hooves."
+          },
+          {
+            "id": "stag-great-shed-sledge",
+            "name": "Great Shed Sledge",
+            "type": "Antler",
+            "tags": [
+              "cervine",
+              "rescue"
+            ],
+            "effect": "Lay the antler by an incapacitated creature. For the scene it grows into a sledge and a spectral hart tows that creature and one attendant at walking speed wherever the attendant directs. Once per long rest.",
+            "description": "The old hart takes payment in windfall apples."
+          },
+          {
+            "id": "stag-stag-king-s-truce",
+            "name": "Stag King's Truce",
+            "type": "Torc",
+            "tags": [
+              "cervine",
+              "social"
+            ],
+            "effect": "Raise empty hands before a willing rival. If both bow, a ring of tines surrounds you for one minute and chimes the instant anyone crosses it. Either speaker may end the meeting early. Once per long rest.",
+            "description": "Old enemies know the ceremony by heart."
+          },
+          {
+            "id": "stag-thirteen-hind-step",
+            "name": "Thirteen Hind Step",
+            "type": "Mantle",
+            "tags": [
+              "cervine",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope while leading up to three touching allies. For one action your group bounds in single file across a Close stretch of loose scree or deep snow without disturbing it. Once per long rest.",
+            "description": "There is one more set of hoofprints at the far end."
+          },
+          {
+            "id": "stag-autumn-toll-rack",
+            "name": "Autumn Toll Rack",
+            "type": "Rack",
+            "tags": [
+              "cervine",
+              "shelter"
+            ],
+            "effect": "At a rest, hang a cherished token on the rack until dawn. Up to four resting allies hear an alarm if a creature larger than a hare approaches within Close range before dawn. The token drops at sunrise. Once per long rest.",
+            "description": "Forest hospitality requires something worth coming back for."
+          }
+        ]
+      ]
+    },
+    {
       "id": "necromancer",
       "name": "Necromancer Crate",
       "summary": "Grave debts, restless bones and borrowed voices",
