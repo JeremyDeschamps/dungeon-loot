@@ -39,6 +39,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Shepherd Crate | Fold gates, stubborn strays and the bargains of lambing night |
 | Knight Crate | Sworn service, shield walls and the tourney field |
 | Salt Crate | Pickling, salt roads and the price of crossing brine (search tag `halurgy`) |
+| Frog Crate | A pond reeve pays a bounty for every tadpole returned to its own puddle. Search tag `pondcraft`. |
+| Locksmith Crate | The guild rewards anyone who returns a borrowed key with all its teeth. Search tag `wardcutting`. |
+| Pelican Crate | A fishing abbey pays its tithe in whatever its cleverest pelican brings home. Search tag `pouchfishing`. |
+| Jester Crate | The fool's pension fund pays double for making a sovereign laugh under oath. Search tag `foolery`. |
+| Porcupine Crate | The burrow guild buys back every spine its apprentices can extract in one piece. Search tag `quillwork`. |
 | Mirror Crate | Reflected witnesses, borrowed faces and doors behind the glass (search tag `silvering`) |
 | Troll Crate | Bridge tolls, spare limbs and bargains with the folk underneath (search tag `bridgecraft`) |
 | Orchard Crate | Grafted branches, disputed windfalls and the last harvest (search tag `pomology`) |
