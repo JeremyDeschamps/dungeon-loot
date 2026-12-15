@@ -20,6 +20,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
 | Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
 | Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |
+| Camel Crate | The drovers' guild pays for delivering every last waterskin, including the leaking one. Search tag `caravanning`. |
+| Glazier Crate | The cathedral pays by the saint installed and deducts for every holy nose broken in transit. Search tag `fenestration`. |
+| Cricket Crate | The hearth crickets award a purse to any fiddler who can make a whole county miss a beat. Search tag `stridulation`. |
+| Peacock Crate | The palace flock awards the best entrance. Leaving by the same door counts as a second entry. Search tag `courtship`. |
+| Leech Crate | The marsh infirmary buys blood by the drop. An honest leech always offers a receipt. Search tag `hirudiculture`. |
 | Mycelium Crate | Spore prints, nurse logs and news carried underfoot (search tag `fungal`) |
 | Gargoyle Crate | Stone sentries, rain disputes and rescues from the eaves (search tag `roofwatch`) |
 | Thief Crate | Burglars, cutpurses and the guild's share |

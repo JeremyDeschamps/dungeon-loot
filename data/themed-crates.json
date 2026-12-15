@@ -392,6 +392,1794 @@
       ]
     },
     {
+      "id": "camel",
+      "name": "Camel Crate",
+      "summary": "The drovers' guild pays for delivering every last waterskin, including the leaking one.",
+      "color": "#d6aa72",
+      "pools": [
+        [
+          {
+            "id": "camel-third-eyelid",
+            "name": "Third Eyelid",
+            "type": "Veil",
+            "tags": [
+              "caravanning",
+              "survival"
+            ],
+            "effect": "Once per scene, blink through the woven camel lashes. For one minute you can read and see normally in blowing sand.",
+            "description": "Sand collects in the embroidered corners."
+          },
+          {
+            "id": "camel-nosepeg-of-the-night-stop",
+            "name": "Nosepeg of the Night Stop",
+            "type": "Peg",
+            "tags": [
+              "caravanning",
+              "navigation"
+            ],
+            "effect": "Once per scene, press the peg into a fresh camel track. It points toward the animal's next print for one minute, even across stone.",
+            "description": "The peg has a permanent sneer."
+          },
+          {
+            "id": "camel-cud-counter",
+            "name": "Cud Counter",
+            "type": "Bead",
+            "tags": [
+              "caravanning",
+              "inspection"
+            ],
+            "effect": "Once per scene, roll the bead under your tongue while touching a sack of fodder. Taste how many camel meals it contains.",
+            "description": "The last meal always tastes of onions."
+          },
+          {
+            "id": "camel-kneeling-cup",
+            "name": "Kneeling Cup",
+            "type": "Cup",
+            "tags": [
+              "caravanning",
+              "utility"
+            ],
+            "effect": "Once per scene, set the cup on a moving saddle. It kneels on four tiny legs and keeps its contents level for an hour.",
+            "description": "The silversmith charged extra for the knees."
+          },
+          {
+            "id": "camel-humpwright-s-thumb",
+            "name": "Humpwright's Thumb",
+            "type": "Thimble",
+            "tags": [
+              "caravanning",
+              "packing"
+            ],
+            "effect": "Once per scene, pinch two camel panniers. The heavier one sprouts a felt hump until their weights match or you let go.",
+            "description": "Even the guild scales envy that thumb."
+          },
+          {
+            "id": "camel-caravan-flea-comb",
+            "name": "Caravan Flea Comb",
+            "type": "Comb",
+            "tags": [
+              "caravanning",
+              "detection"
+            ],
+            "effect": "Once per scene, comb a willing beast of burden. The comb catches one tuft colored like the last cloth that rubbed its coat today.",
+            "description": "Frequently subpoenaed in saddle disputes."
+          },
+          {
+            "id": "camel-broadfoot-pattens",
+            "name": "Broadfoot Pattens",
+            "type": "Pattens",
+            "tags": [
+              "caravanning",
+              "mobility"
+            ],
+            "effect": "Once per scene, stamp both camel soles on one patch of loose sand in reach. It can hold a standing person's weight for a minute.",
+            "description": "Each toe wears its own little shoe."
+          },
+          {
+            "id": "camel-spit-judge",
+            "name": "Spit Judge",
+            "type": "Badge",
+            "tags": [
+              "caravanning",
+              "direction"
+            ],
+            "effect": "Once per scene, wet the brass camel's lip and point it into open air. It spits toward the nearest source of blowing dust within Far range.",
+            "description": "Its verdict lands on somebody."
+          }
+        ],
+        [
+          {
+            "id": "camel-last-skin-sling",
+            "name": "Last Skin Sling",
+            "type": "Sling",
+            "tags": [
+              "caravanning",
+              "preservation"
+            ],
+            "effect": "Once per scene, loop the camel strap over a leaking waterskin you hold. Its seams retain water until you remove the strap or make camp.",
+            "description": "A thirsty drover invented the third buckle."
+          },
+          {
+            "id": "camel-caravan-s-outside-knee",
+            "name": "Caravan's Outside Knee",
+            "type": "Pad",
+            "tags": [
+              "caravanning",
+              "mobility"
+            ],
+            "effect": "Once per scene, touch the pad to a willing prone creature within reach. A camel knee lifts them upright with their hands free.",
+            "description": "The leather groans like an elderly uncle."
+          },
+          {
+            "id": "camel-dune-chewer",
+            "name": "Dune Chewer",
+            "type": "Bit",
+            "tags": [
+              "caravanning",
+              "survival"
+            ],
+            "effect": "Once per scene, have a willing mount mouth the bit for a minute. It can digest one meal of thorny scrub as ordinary fodder.",
+            "description": "Half the thorns end up in the bridle."
+          },
+          {
+            "id": "camel-dust-train-tassel",
+            "name": "Dust Train Tassel",
+            "type": "Tassel",
+            "tags": [
+              "caravanning",
+              "tracking"
+            ],
+            "effect": "Once per scene, tie it to the rear pack. For an hour, a chosen follower within Far range sees a line of little camel tails above your trail.",
+            "description": "The tails swat invisible flies."
+          },
+          {
+            "id": "camel-patient-hobbles",
+            "name": "Patient Hobbles",
+            "type": "Hobbles",
+            "tags": [
+              "caravanning",
+              "control"
+            ],
+            "effect": "Once per scene, loop these around an unattended cart wheel. A kneeling camel shadow holds the cart against gravity until touched by a driver or scene end.",
+            "description": "The shadow expects a tip."
+          },
+          {
+            "id": "camel-twin-calf-blanket",
+            "name": "Twin Calf Blanket",
+            "type": "Blanket",
+            "tags": [
+              "caravanning",
+              "shelter"
+            ],
+            "effect": "Once per scene, drape the blanket over two willing creatures touching backs. Its wool blocks wind and sand while they stay together, up to an hour.",
+            "description": "Both corners try to nuzzle."
+          },
+          {
+            "id": "camel-bellow-behind-the-dune",
+            "name": "Bellow Behind the Dune",
+            "type": "Whistle",
+            "tags": [
+              "caravanning",
+              "misdirection"
+            ],
+            "effect": "Once per scene, blow across the camel whistle at a visible mound within Close range. One loud rutting call erupts behind it immediately.",
+            "description": "The maker advises against practicing at market."
+          },
+          {
+            "id": "camel-the-drover-s-long-lip",
+            "name": "The Drover's Long Lip",
+            "type": "Glove",
+            "tags": [
+              "caravanning",
+              "retrieval"
+            ],
+            "effect": "Once per scene, reach the glove into thornbush or cactus. For a minute its split camel lip can pick up small objects inside without harm to your hand.",
+            "description": "It also steals the ripest bud."
+          }
+        ],
+        [
+          {
+            "id": "camel-second-hump-mortgage",
+            "name": "Second Hump Mortgage",
+            "type": "Saddle",
+            "tags": [
+              "caravanning",
+              "packing",
+              "stress"
+            ],
+            "effect": "Once per short rest, touch a laden pack and mark 1 Stress. Its weight rides in a spectral hump until scene end. The pack remains accessible and regains its weight when removed from you.",
+            "description": "Interest accrues in camel hair."
+          },
+          {
+            "id": "camel-kneel-for-the-litter",
+            "name": "Kneel for the Litter",
+            "type": "Harness",
+            "tags": [
+              "caravanning",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope beside a willing fallen ally. A kneeling camel shade scoops them up and carries them to a clear spot within Close range before sinking into sand.",
+            "description": "The drovers embroider the names of rescued travelers on its reins."
+          },
+          {
+            "id": "camel-caravan-windbreak",
+            "name": "Caravan Windbreak",
+            "type": "Screen",
+            "tags": [
+              "caravanning",
+              "defense"
+            ],
+            "effect": "Once per short rest, stretch the saddlecloth between two anchors in reach. Three camel silhouettes shelter up to four creatures behind it from wind and ordinary airborne dust until you move it or the scene ends.",
+            "description": "All three face away from the weather."
+          },
+          {
+            "id": "camel-red-sand-postmaster",
+            "name": "Red Sand Postmaster",
+            "type": "Satchel",
+            "tags": [
+              "caravanning",
+              "delivery"
+            ],
+            "effect": "Once per short rest, give a letter and the name of a creature you see within Far range to the embroidered camel. It trots across firm ground, delivers the letter and returns this scene.",
+            "description": "It will kneel at every threshold."
+          },
+          {
+            "id": "camel-blister-buyback",
+            "name": "Blister Buyback",
+            "type": "Salve pot",
+            "tags": [
+              "caravanning",
+              "support",
+              "stress"
+            ],
+            "effect": "Once per short rest, massage the camel fat onto a willing traveler's feet during a halt. They clear 1 Stress from travel and leave conspicuous oily tracks for the next hour.",
+            "description": "The drovers' guild takes payment in footprints."
+          },
+          {
+            "id": "camel-the-saddle-that-objects",
+            "name": "The Saddle That Objects",
+            "type": "Saddle horn",
+            "tags": [
+              "caravanning",
+              "defense"
+            ],
+            "effect": "Once per short rest, when an effect would throw you from a mount, grip the horn. The saddle spits you into a standing position beside the mount instead.",
+            "description": "No refund for bruised dignity."
+          },
+          {
+            "id": "camel-sunset-caravan-bell",
+            "name": "Sunset Caravan Bell",
+            "type": "Bell",
+            "tags": [
+              "caravanning",
+              "navigation"
+            ],
+            "effect": "Once per short rest, ring at a fork where camel traffic has passed today. Until you leave the fork each road sounds as many notes as camels that took it, up to ten.",
+            "description": "An eleventh camel is considered bad bookkeeping."
+          },
+          {
+            "id": "camel-four-knees-down",
+            "name": "Four Knees Down",
+            "type": "Brace",
+            "tags": [
+              "caravanning",
+              "stability",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and kneel. You and one willing creature holding you resist forced movement for one incoming effect while touching solid ground.",
+            "description": "Each hinge has a drover's prayer."
+          }
+        ],
+        [
+          {
+            "id": "camel-the-sixty-skin-hump",
+            "name": "The Sixty-Skin Hump",
+            "type": "Ewer",
+            "tags": [
+              "caravanning",
+              "survival",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and pour a cup of water into sand. A clay camel rises and issues a full day's drinking water for up to six travelers, then cracks.",
+            "description": "Its sides are tally marks all the way down."
+          },
+          {
+            "id": "camel-caravan-of-one",
+            "name": "Caravan of One",
+            "type": "Carpet",
+            "tags": [
+              "caravanning",
+              "transport",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and lay six unattended portable loads on the carpet. For an hour six wool camels carry them along a route you walk. They kneel and unload if danger reaches them.",
+            "description": "Every camel insists on bringing up the rear."
+          },
+          {
+            "id": "camel-dromedary-s-long-shadow",
+            "name": "Dromedary's Long Shadow",
+            "type": "Mantle",
+            "tags": [
+              "caravanning",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Once per long rest, when allies within Close range are buried by sand, mark 2 Stress. Your shadow dives like a camel kneeling and lifts up to four of them to the surface immediately.",
+            "description": "The shadow shakes itself out afterward."
+          },
+          {
+            "id": "camel-sultan-s-empty-saddle",
+            "name": "Sultan's Empty Saddle",
+            "type": "Saddle",
+            "tags": [
+              "caravanning",
+              "decoy",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 1 Hope and name a visible destination within Far range. A camel and mounted double of you ride there by a passable route, then collapse into blankets. Touch reveals cloth.",
+            "description": "Even the double complains about the fare."
+          },
+          {
+            "id": "camel-herd-at-the-needle-gate",
+            "name": "Herd at the Needle Gate",
+            "type": "Buckle",
+            "tags": [
+              "caravanning",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per long rest, touch a narrow opening and spend 2 Hope. Up to four willing travelers and their worn packs can fold like kneeling camels to pass through singly for a minute. The gap must admit a head.",
+            "description": "Customs officers detest the patent."
+          },
+          {
+            "id": "camel-the-unwatered-mile",
+            "name": "The Unwatered Mile",
+            "type": "Nose ring",
+            "tags": [
+              "caravanning",
+              "survival",
+              "risk",
+              "stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress while leading up to five companions on foot. For one hour the group can march normally through deep loose sand. Stopping together ends the effect early.",
+            "description": "The lead rope is always one mile long in dreams."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "glazier",
+      "name": "Glazier Crate",
+      "summary": "The cathedral pays by the saint installed and deducts for every holy nose broken in transit.",
+      "color": "#75b5cf",
+      "pools": [
+        [
+          {
+            "id": "glazier-grozing-mouse",
+            "name": "Grozing Mouse",
+            "type": "Pliers",
+            "tags": [
+              "fenestration",
+              "repair"
+            ],
+            "effect": "Once per scene, nibble a chipped edge of glass in reach with the pliers. Up to a handspan becomes smooth and safe to grasp.",
+            "description": "The teeth have been filed by generations of apprentices."
+          },
+          {
+            "id": "glazier-crown-glass-penny",
+            "name": "Crown Glass Penny",
+            "type": "Token",
+            "tags": [
+              "fenestration",
+              "inspection"
+            ],
+            "effect": "Once per scene, spin the token on a pane. Its wobble points toward the thinnest part until it stops.",
+            "description": "Worth more lying down."
+          },
+          {
+            "id": "glazier-putty-fingerstall",
+            "name": "Putty Fingerstall",
+            "type": "Fingerstall",
+            "tags": [
+              "fenestration",
+              "sealing"
+            ],
+            "effect": "Once per scene, trace a finger along a rattling window seam. It becomes draftproof and silent until opened or scene end.",
+            "description": "The fingerstall smells of linseed and boiled sweets."
+          },
+          {
+            "id": "glazier-offcut-cradle",
+            "name": "Offcut Cradle",
+            "type": "Case",
+            "tags": [
+              "fenestration",
+              "packing"
+            ],
+            "effect": "Once per scene, slot up to six loose glass fragments into the case. For an hour they ride separately in padded pockets regardless of shaking.",
+            "description": "The smallest pocket is for regret."
+          },
+          {
+            "id": "glazier-morning-lead",
+            "name": "Morning Lead",
+            "type": "Wire",
+            "tags": [
+              "fenestration",
+              "measurement"
+            ],
+            "effect": "Once per scene, press the lead wire along a window frame. It retains an exact scale outline in your palm until straightened.",
+            "description": "Palaces fit neatly in the waistcoat pocket."
+          },
+          {
+            "id": "glazier-diamond-s-apology",
+            "name": "Diamond's Apology",
+            "type": "Stylus",
+            "tags": [
+              "fenestration",
+              "marking"
+            ],
+            "effect": "Once per scene, score a word on an exposed pane. Only a person breathing on that spot can read it for the next hour.",
+            "description": "The guild uses it for rude invoices."
+          },
+          {
+            "id": "glazier-blister-finder",
+            "name": "Blister Finder",
+            "type": "Monocle",
+            "tags": [
+              "fenestration",
+              "detection"
+            ],
+            "effect": "Once per scene, sight along a glass vessel in reach. Hidden cracks and trapped bubbles shine amber to you for a minute.",
+            "description": "Perfect glass looks disappointingly dull."
+          },
+          {
+            "id": "glazier-shiver-cloth",
+            "name": "Shiver Cloth",
+            "type": "Cloth",
+            "tags": [
+              "fenestration",
+              "retrieval"
+            ],
+            "effect": "Once per scene, spread the cloth over a handspan of broken glass. When lifted it holds the loose splinters until shaken over a container.",
+            "description": "Its hem jingles even after washing."
+          }
+        ],
+        [
+          {
+            "id": "glazier-tin-bath-lifter",
+            "name": "Tin Bath Lifter",
+            "type": "Handle",
+            "tags": [
+              "fenestration",
+              "mobility"
+            ],
+            "effect": "Once per scene, press the handle to a clean flat pane. For a minute it holds one person's weight while you climb or steady yourself.",
+            "description": "The grip squeaks like a wet boot."
+          },
+          {
+            "id": "glazier-casement-wren",
+            "name": "Casement Wren",
+            "type": "Hinge",
+            "tags": [
+              "fenestration",
+              "warning"
+            ],
+            "effect": "Once per scene, clip the wren to a window in reach. Until scene end the first opening makes it fly to your shoulder within Close range and peck once.",
+            "description": "It winters in the toolbox."
+          },
+          {
+            "id": "glazier-rose-window-sampler",
+            "name": "Rose Window Sampler",
+            "type": "Tile",
+            "tags": [
+              "fenestration",
+              "light"
+            ],
+            "effect": "Once per scene, hold the tile over a lamp. For a scene cast one chosen color and a hand-sized heraldic design onto any wall within Close range.",
+            "description": "The sampler still carries a disgraced duke's pink."
+          },
+          {
+            "id": "glazier-pilgrim-s-quarry",
+            "name": "Pilgrim's Quarry",
+            "type": "Pane",
+            "tags": [
+              "fenestration",
+              "privacy"
+            ],
+            "effect": "Once per scene, set the diamond pane in any open frame smaller than a shield. For a scene it clouds when viewed from the side you designate.",
+            "description": "Each cloud has an apprentice's face."
+          },
+          {
+            "id": "glazier-hush-of-the-falling-light",
+            "name": "Hush of the Falling Light",
+            "type": "Apron",
+            "tags": [
+              "fenestration",
+              "stealth"
+            ],
+            "effect": "Once per scene, spread the apron beneath a window. The next pane that falls onto it this scene lands whole and silently if it fits within your armspan.",
+            "description": "The master deducted nothing that day."
+          },
+          {
+            "id": "glazier-lattice-clerk",
+            "name": "Lattice Clerk",
+            "type": "Ruler",
+            "tags": [
+              "fenestration",
+              "identification"
+            ],
+            "effect": "Once per scene, touch the ruler to one stained window. Glowing numbers show the order its individual pieces were installed for a minute.",
+            "description": "Saints resent being numbered from the feet."
+          },
+          {
+            "id": "glazier-hot-end-pontil",
+            "name": "Hot End Pontil",
+            "type": "Rod",
+            "tags": [
+              "fenestration",
+              "utility"
+            ],
+            "effect": "Once per scene, touch the rod to one empty ordinary bottle. For a minute its neck is soft enough to bend by hand, then hardens in its new shape.",
+            "description": "A local inn serves wine around corners."
+          },
+          {
+            "id": "glazier-borrowed-light-stopper",
+            "name": "Borrowed Light Stopper",
+            "type": "Stopper",
+            "tags": [
+              "fenestration",
+              "signal"
+            ],
+            "effect": "Once per scene, lift the stopper toward a lit window. Before scene end uncork it once to flash the window's colors at one visible creature within Far range.",
+            "description": "They say sunlight keeps better in green."
+          }
+        ],
+        [
+          {
+            "id": "glazier-guildmaster-s-red-came",
+            "name": "Guildmaster's Red Came",
+            "type": "Strip",
+            "tags": [
+              "fenestration",
+              "defense",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and outline a shield-sized gap in a barrier within reach. A red glass saint blocks one incoming projectile through the gap, then falls into lead ribbons. An intact saint lasts one scene.",
+            "description": "Every workshop insists it is their founder."
+          },
+          {
+            "id": "glazier-stippled-saint-s-sleeve",
+            "name": "Stippled Saint's Sleeve",
+            "type": "Sleeve",
+            "tags": [
+              "fenestration",
+              "support",
+              "stress"
+            ],
+            "effect": "Once per short rest, touch a wounded willing ally and mark 1 Stress. Their silhouette fills a pane on your sleeve. Until scene end you can see when they take damage anywhere within Far range.",
+            "description": "The sleeve has room for one saint at a time."
+          },
+          {
+            "id": "glazier-broken-light-dividend",
+            "name": "Broken Light Dividend",
+            "type": "Purse",
+            "tags": [
+              "fenestration",
+              "risk",
+              "hope"
+            ],
+            "effect": "Once per short rest, when a glass object you own breaks during danger, catch a shard in the purse and gain 1 Hope. The purse keeps the entire object and all its fragments.",
+            "description": "It pays strictly on surrender of the salvage."
+          },
+          {
+            "id": "glazier-glasswright-s-breathing-hole",
+            "name": "Glasswright's Breathing Hole",
+            "type": "Cutter",
+            "tags": [
+              "fenestration",
+              "rescue"
+            ],
+            "effect": "Once per short rest, touch a solid ordinary pane in reach. A fist-sized circle hinges open silently for a minute, then fuses shut when clear.",
+            "description": "A tiny brass knocker hangs on the inside."
+          },
+          {
+            "id": "glazier-silver-stain-ladder",
+            "name": "Silver Stain Ladder",
+            "type": "Brush",
+            "tags": [
+              "fenestration",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and paint a stripe up a glass surface. A line of glass footholds extends to Close range and holds one climber at a time for a scene.",
+            "description": "The yellow stain never leaves your thumb."
+          },
+          {
+            "id": "glazier-leaded-witness",
+            "name": "Leaded Witness",
+            "type": "Medallion",
+            "tags": [
+              "fenestration",
+              "investigation"
+            ],
+            "effect": "Once per short rest, fit a surviving shard to a broken frame in reach. For a minute its painted figure mimes the motion that broke the pane, from the pane's perspective.",
+            "description": "The witness has no eyebrows and overacts accordingly."
+          },
+          {
+            "id": "glazier-quarryman-s-false-bottom",
+            "name": "Quarryman's False Bottom",
+            "type": "Sheet",
+            "tags": [
+              "fenestration",
+              "concealment"
+            ],
+            "effect": "Once per short rest, place the sheet over a shallow recess no wider than a shield. Its painted glass imitates the surrounding surface for a scene or until lifted. Touch reveals a smooth pane.",
+            "description": "Made for a bishop with an extensive biscuit habit."
+          },
+          {
+            "id": "glazier-pane-of-many-mouths",
+            "name": "Pane of Many Mouths",
+            "type": "Panel",
+            "tags": [
+              "fenestration",
+              "communication"
+            ],
+            "effect": "Once per short rest, press up to three willing speakers' fingertips to the panel. For a scene their words appear as moving illuminated letters on the glass whenever they speak within Close range.",
+            "description": "The borders blush at profanity."
+          }
+        ],
+        [
+          {
+            "id": "glazier-cathedral-on-loan",
+            "name": "Cathedral on Loan",
+            "type": "Reliquary",
+            "tags": [
+              "fenestration",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and unfold the reliquary on firm ground. Six stained panels make a roofed booth for four until scene end. It keeps out weather and collapses after absorbing one damaging hit from outside.",
+            "description": "The saints face inward to check the guest list."
+          },
+          {
+            "id": "glazier-saint-of-reassembly",
+            "name": "Saint of Reassembly",
+            "type": "Halo",
+            "tags": [
+              "fenestration",
+              "restoration",
+              "stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and lay out all fragments of one shattered mundane object made chiefly of glass, no larger than a cart. The halo rejoins them in a minute, preserving painted details.",
+            "description": "Every restored face acquires a knowing smile."
+          },
+          {
+            "id": "glazier-the-glazier-s-indulgence",
+            "name": "The Glazier's Indulgence",
+            "type": "Writ",
+            "tags": [
+              "fenestration",
+              "escape",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and press the writ to a glass wall in reach. Up to four willing creatures may step through that pane over one minute. Each leaves a painted likeness until dawn.",
+            "description": "The church bills likenesses by the square foot."
+          },
+          {
+            "id": "glazier-wheel-of-the-west-rose",
+            "name": "Wheel of the West Rose",
+            "type": "Wheel",
+            "tags": [
+              "fenestration",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Once per long rest, spend 2 Hope in direct light and turn the wheel toward a visible creature within Close range. A rose pattern cages its shadow. It must stay in place until it marks 2 Stress to move, the light fails, or the scene ends.",
+            "description": "One petal is always the color of the prisoner's boots."
+          },
+          {
+            "id": "glazier-the-last-unbroken-light",
+            "name": "The Last Unbroken Light",
+            "type": "Locket",
+            "tags": [
+              "fenestration",
+              "defense",
+              "hope"
+            ],
+            "effect": "Once per long rest, when one blow would mark your last HP, spend 2 Hope. Seal 1 HP of that damage in the locket until scene end. Then you or a willing ally touching it must mark that HP.",
+            "description": "A crack travels slowly toward the clasp."
+          },
+          {
+            "id": "glazier-westering-masterpiece",
+            "name": "Westering Masterpiece",
+            "type": "Triptych",
+            "tags": [
+              "fenestration",
+              "scouting",
+              "stress"
+            ],
+            "effect": "Once per long rest, set the triptych against a window and mark 1 Stress. Its three panels replay the last minute seen through that window, once, in colored silhouettes without sound.",
+            "description": "The middle panel flatters the architecture."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket Crate",
+      "summary": "The hearth crickets award a purse to any fiddler who can make a whole county miss a beat.",
+      "color": "#aac46b",
+      "pools": [
+        [
+          {
+            "id": "cricket-hearth-tenant",
+            "name": "Hearth Tenant",
+            "type": "Figurine",
+            "tags": [
+              "stridulation",
+              "survival"
+            ],
+            "effect": "Once per scene, set the clay cricket on a cold hearth. It chirps once per hour since the last fire went out, up to twelve times.",
+            "description": "The thirteenth hour belongs to the landlord."
+          },
+          {
+            "id": "cricket-fiddler-s-kneecap",
+            "name": "Fiddler's Kneecap",
+            "type": "Button",
+            "tags": [
+              "stridulation",
+              "timing"
+            ],
+            "effect": "Once per scene, rub the button against your sleeve to set a tempo. Its cricket feet tap that pace against your wrist for a minute.",
+            "description": "Even the slow beats itch."
+          },
+          {
+            "id": "cricket-stubble-singer",
+            "name": "Stubble Singer",
+            "type": "Pin",
+            "tags": [
+              "stridulation",
+              "concealment"
+            ],
+            "effect": "Once per scene, plant the pin in grass within reach. One ordinary cricket song issues from that patch for ten minutes.",
+            "description": "Quite accomplished for a needle."
+          },
+          {
+            "id": "cricket-weather-tibia",
+            "name": "Weather Tibia",
+            "type": "Brooch",
+            "tags": [
+              "stridulation",
+              "forecast"
+            ],
+            "effect": "Once per scene, hold the cricket leg outside for a minute. Its pitch rises or falls to tell whether the local air is warming or cooling.",
+            "description": "A cold morning barely gets a squeak."
+          },
+          {
+            "id": "cricket-flour-bin-lodger",
+            "name": "Flour Bin Lodger",
+            "type": "Scoop",
+            "tags": [
+              "stridulation",
+              "inspection"
+            ],
+            "effect": "Once per scene, dip the scoop into stored grain. The carved cricket eats a kernel and clicks if insects have infested the sack.",
+            "description": "The pantry guild accepts its testimony."
+          },
+          {
+            "id": "cricket-hopper-s-chalk",
+            "name": "Hopper's Chalk",
+            "type": "Chalk",
+            "tags": [
+              "stridulation",
+              "measurement"
+            ],
+            "effect": "Once per scene, mark a takeoff point and name a visible landing. A tiny cricket hops along the chalk if the distance is within your ordinary running jump.",
+            "description": "The creature takes a practice hop first."
+          },
+          {
+            "id": "cricket-molt-collector",
+            "name": "Molt Collector",
+            "type": "Box",
+            "tags": [
+              "stridulation",
+              "tracking"
+            ],
+            "effect": "Once per scene, lay a shed insect skin inside. For a minute its shadow shows the living owner's approximate shape and size at the time of shedding.",
+            "description": "Largest entry in the guild ledger took two pages."
+          },
+          {
+            "id": "cricket-straw-antennae",
+            "name": "Straw Antennae",
+            "type": "Comb",
+            "tags": [
+              "stridulation",
+              "scouting"
+            ],
+            "effect": "Once per scene, wear the comb and stand still. For a minute its feelers brush your cheeks whenever an object moves within arm's reach in darkness.",
+            "description": "Never wear it at a crowded supper."
+          }
+        ],
+        [
+          {
+            "id": "cricket-the-musicians-curfew",
+            "name": "The Musicians' Curfew",
+            "type": "Baton",
+            "tags": [
+              "stridulation",
+              "stealth"
+            ],
+            "effect": "Once per scene, tap the baton on earth. Ordinary crickets within Close range continue singing through your group's passage for a minute.",
+            "description": "The little orchestra demands no encore."
+          },
+          {
+            "id": "cricket-coal-cricket-s-waistcoat",
+            "name": "Coal Cricket's Waistcoat",
+            "type": "Waistcoat",
+            "tags": [
+              "stridulation",
+              "survival"
+            ],
+            "effect": "Once per scene, button the waistcoat around one willing creature. For an hour it chirps faster when its wearer gets colder, audible within Very Close range.",
+            "description": "An unpopular gift among sleeping watchmen."
+          },
+          {
+            "id": "cricket-harvest-matchbox",
+            "name": "Harvest Matchbox",
+            "type": "Box",
+            "tags": [
+              "stridulation",
+              "lure"
+            ],
+            "effect": "Once per scene, open the box beside a visible small insect-eater within Close range. A spectral cricket hops to a spot you choose within Very Close range of it and chirps there for a minute.",
+            "description": "The cricket has won every bout against the lid."
+          },
+          {
+            "id": "cricket-wing-file",
+            "name": "Wing File",
+            "type": "Rasp",
+            "tags": [
+              "stridulation",
+              "communication"
+            ],
+            "effect": "Once per scene, rub two notches to record a short rhythm. Until scene end anyone holding its twin hears the next single replay if within Far range.",
+            "description": "The transmitted tune is invariably a little sharp."
+          },
+          {
+            "id": "cricket-jumping-jack-s-spur",
+            "name": "Jumping Jack's Spur",
+            "type": "Spur",
+            "tags": [
+              "stridulation",
+              "mobility"
+            ],
+            "effect": "Once per scene, tap the cricket spur before jumping from firm ground. Once before scene end you may pivot in midair to land facing any direction without losing balance.",
+            "description": "The maker forgot to patent the landing."
+          },
+          {
+            "id": "cricket-egg-bed-bodkin",
+            "name": "Egg Bed Bodkin",
+            "type": "Bodkin",
+            "tags": [
+              "stridulation",
+              "detection"
+            ],
+            "effect": "Once per scene, drive the cricket's egg-laying needle into loose earth. It trembles if it touches an empty pocket within an arm's depth beneath you.",
+            "description": "Soil surveyors call the tremor good news."
+          },
+          {
+            "id": "cricket-hearth-guest-s-due",
+            "name": "Hearth Guest's Due",
+            "type": "Bowl",
+            "tags": [
+              "stridulation",
+              "support"
+            ],
+            "effect": "Once per scene, leave a crust in the cricket bowl during a rest. A willing creature sharing the shelter can sleep through ordinary insect noise while still hearing voices and alarms for that rest.",
+            "description": "The crust vanishes at first snore."
+          },
+          {
+            "id": "cricket-thatch-runner",
+            "name": "Thatch Runner",
+            "type": "Cord",
+            "tags": [
+              "stridulation",
+              "retrieval"
+            ],
+            "effect": "Once per scene, clip a key-sized object to the cord's cricket. It walks underneath a door within reach and waits there until tugged back or scene end.",
+            "description": "Its tiny feet are wiped on both sides of the threshold."
+          }
+        ],
+        [
+          {
+            "id": "cricket-hindleg-escapement",
+            "name": "Hindleg Escapement",
+            "type": "Greaves",
+            "tags": [
+              "stridulation",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress when you land from a jump. Spring immediately to a second visible foothold within Very Close range without touching the first for more than a heartbeat.",
+            "description": "The second hop is always louder."
+          },
+          {
+            "id": "cricket-stridulator-s-dispute",
+            "name": "Stridulator's Dispute",
+            "type": "Clapper",
+            "tags": [
+              "stridulation",
+              "disruption",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope when a foe within Close range starts giving an audible order. A chorus of rasping wings drowns out that single sentence for all listeners except you.",
+            "description": "The first guild hearing lasted three weeks."
+          },
+          {
+            "id": "cricket-chorus-census",
+            "name": "Chorus Census",
+            "type": "Reed",
+            "tags": [
+              "stridulation",
+              "scouting"
+            ],
+            "effect": "Once per short rest, sound the reed outdoors. For a minute nearby crickets go quiet in sequence, tracing one moving ground creature's route through grass within Close range.",
+            "description": "Each witness insists on singing separately."
+          },
+          {
+            "id": "cricket-skin-left-at-supper",
+            "name": "Skin Left at Supper",
+            "type": "Vest",
+            "tags": [
+              "stridulation",
+              "escape",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress when someone grabs your worn clothing. Slip out through a seam and move one step away. The grabber keeps an empty cricket husk.",
+            "description": "The cuffs continue to fidget."
+          },
+          {
+            "id": "cricket-chirrup-exchange",
+            "name": "Chirrup Exchange",
+            "type": "Pendants",
+            "tags": [
+              "stridulation",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per short rest, give one pendant to a willing ally. Before scene end, chirp while within Close range to transfer 1 of your Hope to that ally immediately.",
+            "description": "The pair never quite agree on pitch."
+          },
+          {
+            "id": "cricket-underfloor-audience",
+            "name": "Underfloor Audience",
+            "type": "Stool",
+            "tags": [
+              "stridulation",
+              "listening"
+            ],
+            "effect": "Once per short rest, stand the cricket stool on wooden flooring. For one minute its legs reproduce the direction and rhythm of footsteps in the room immediately below.",
+            "description": "Nobody pays admission down there."
+          },
+          {
+            "id": "cricket-the-fifth-leg",
+            "name": "The Fifth Leg",
+            "type": "Brace",
+            "tags": [
+              "stridulation",
+              "rescue"
+            ],
+            "effect": "Once per short rest, clamp the cricket brace to a willing creature's injured leg. For a scene they can bear weight and move normally on it. Any wound still needs treatment.",
+            "description": "The spare leg insists on tapping to music."
+          },
+          {
+            "id": "cricket-field-fiddler-s-ovation",
+            "name": "Field Fiddler's Ovation",
+            "type": "Fiddle",
+            "tags": [
+              "stridulation",
+              "distraction"
+            ],
+            "effect": "Once per short rest, play a bar to a visible patch of grass within Far range. For a minute a wave of cricket applause follows a path you indicate through contiguous grass.",
+            "description": "One critic always stops early."
+          }
+        ],
+        [
+          {
+            "id": "cricket-the-hearth-that-follows",
+            "name": "The Hearth That Follows",
+            "type": "Brick",
+            "tags": [
+              "stridulation",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and set the cricket brick on bare ground. A warm dry hearth appears for six resting travelers for one hour. During danger its loud chorus reveals the camp within Far range.",
+            "description": "Every brick thinks it once lived in a palace."
+          },
+          {
+            "id": "cricket-the-great-boundsman",
+            "name": "The Great Boundsman",
+            "type": "Boots",
+            "tags": [
+              "stridulation",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to leap to a visible landing within Far range. You may carry one willing creature in reach. A cricket shadow tests the landing first and refuses unsafe ground without spending the use.",
+            "description": "The shadow is the sensible half of the partnership."
+          },
+          {
+            "id": "cricket-song-beneath-a-thousand-doors",
+            "name": "Song Beneath a Thousand Doors",
+            "type": "Key",
+            "tags": [
+              "stridulation",
+              "communication",
+              "stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and chirp a message of up to twelve words through a door. Every willing listener you name behind ordinary doors within Far range hears it once in your voice.",
+            "description": "Keyholes chirp in regional accents."
+          },
+          {
+            "id": "cricket-the-empty-summer",
+            "name": "The Empty Summer",
+            "type": "Brooch",
+            "tags": [
+              "stridulation",
+              "control",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and close the cricket's wings. Within Close range all insect sounds cease for one minute. The silence alerts your companions to every footfall. Each ally inside gains advantage on their first Instinct roll to locate an approaching creature by sound during that minute.",
+            "description": "The silence makes even hay look suspicious."
+          },
+          {
+            "id": "cricket-cricket-king-s-last-match",
+            "name": "Cricket King's Last Match",
+            "type": "Cage",
+            "tags": [
+              "stridulation",
+              "risk",
+              "hope"
+            ],
+            "effect": "Once per long rest, before an Agility action roll, put 1 Hope in the cage. On success the cricket returns it and you may carry a willing ally through your maneuver. On failure it keeps the Hope and chirps your location once.",
+            "description": "The cage contains last year's undefeated champion."
+          },
+          {
+            "id": "cricket-thousand-foot-threshing-floor",
+            "name": "Thousand-Foot Threshing Floor",
+            "type": "Mat",
+            "tags": [
+              "stridulation",
+              "terrain",
+              "stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and unroll the cricket mat over loose rubble. Spectral hindlegs kick a clear footpath up to Close range wide enough for two abreast. Dust settles after a minute, leaving the path clear.",
+            "description": "The smallest leg gets the last kick."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock Crate",
+      "summary": "The palace flock awards the best entrance. Leaving by the same door counts as a second entry.",
+      "color": "#59b6a8",
+      "pools": [
+        [
+          {
+            "id": "peacock-eyespot-abacus",
+            "name": "Eyespot Abacus",
+            "type": "Fan",
+            "tags": [
+              "courtship",
+              "inspection"
+            ],
+            "effect": "Once per scene, fan a pile of up to a hundred similar small objects in reach. One eyespot opens for every ten and a smaller feather counts the remainder.",
+            "description": "Its inventor was caught short seven pearls."
+          },
+          {
+            "id": "peacock-blue-train-tie",
+            "name": "Blue Train Tie",
+            "type": "Ribbon",
+            "tags": [
+              "courtship",
+              "packing"
+            ],
+            "effect": "Once per scene, tie a trailing hem or strap to your belt. For an hour it folds up like a peacock train when it would drag on the ground.",
+            "description": "It unfurls whenever anyone compliments it."
+          },
+          {
+            "id": "peacock-courtyard-screamer",
+            "name": "Courtyard Screamer",
+            "type": "Whistle",
+            "tags": [
+              "courtship",
+              "signal"
+            ],
+            "effect": "Once per scene, blow a single piercing peacock cry audible to Far range. Local birds answer according to their ordinary habits.",
+            "description": "The steward has banned it before breakfast."
+          },
+          {
+            "id": "peacock-barbule-needle",
+            "name": "Barbule Needle",
+            "type": "Needle",
+            "tags": [
+              "courtship",
+              "repair"
+            ],
+            "effect": "Once per scene, stroke one torn decorative feather in reach. Its barbs zip together and hold their shape for a day.",
+            "description": "A bald quill receives a very stern polish."
+          },
+          {
+            "id": "peacock-iridescent-witness",
+            "name": "Iridescent Witness",
+            "type": "Bead",
+            "tags": [
+              "courtship",
+              "inspection"
+            ],
+            "effect": "Once per scene, hold a dyed object beside the peacock bead in daylight. For a minute the bead shows the underlying material's color wherever the dye has worn thin.",
+            "description": "Useful in prosecuting counterfeit blue hens."
+          },
+          {
+            "id": "peacock-footman-s-three-toes",
+            "name": "Footman's Three Toes",
+            "type": "Stamp",
+            "tags": [
+              "courtship",
+              "marking"
+            ],
+            "effect": "Once per scene, press the stamp in soft earth. A single trail of peacock tracks circles a chosen nearby object once and remains as ordinary prints.",
+            "description": "The bird observes impeccable precedence."
+          },
+          {
+            "id": "peacock-crestpin-of-attendance",
+            "name": "Crestpin of Attendance",
+            "type": "Pin",
+            "tags": [
+              "courtship",
+              "social"
+            ],
+            "effect": "Once per scene, name a willing guest within reach and pin their hat. For the scene the crest bows toward you whenever you raise a cup within their sight.",
+            "description": "At formal dinners the feathers barely rest."
+          },
+          {
+            "id": "peacock-bronze-hen-s-egg",
+            "name": "Bronze Hen's Egg",
+            "type": "Egg",
+            "tags": [
+              "courtship",
+              "utility"
+            ],
+            "effect": "Once per scene, nest the egg in folded fabric. It rocks toward the lowest edge for one minute, revealing a tilted or unstable surface.",
+            "description": "Palace cooks roll it under suspect tables."
+          }
+        ],
+        [
+          {
+            "id": "peacock-mantle-of-the-drab-hen",
+            "name": "Mantle of the Drab Hen",
+            "type": "Mantle",
+            "tags": [
+              "courtship",
+              "concealment"
+            ],
+            "effect": "Once per scene, reverse the mantle. Its dull peahen weave hides all bright clothing underneath for a scene, including ordinary glints in torchlight.",
+            "description": "The lining is scandalously bright."
+          },
+          {
+            "id": "peacock-the-preener-s-purse",
+            "name": "The Preener's Purse",
+            "type": "Purse",
+            "tags": [
+              "courtship",
+              "retrieval"
+            ],
+            "effect": "Once per scene, brush the peacock clasp across an armful of loose feathers, ribbons or threads. It sorts them into pockets by color until emptied.",
+            "description": "It maintains a separate pocket for offensive mauves."
+          },
+          {
+            "id": "peacock-procession-tail",
+            "name": "Procession Tail",
+            "type": "Sash",
+            "tags": [
+              "courtship",
+              "navigation"
+            ],
+            "effect": "Once per scene, let willing companions touch one tail feather each. For an hour up to three can see your raised sash above an ordinary crowd within Close range.",
+            "description": "Children line up to salute it."
+          },
+          {
+            "id": "peacock-raised-crest-courtesy",
+            "name": "Raised Crest Courtesy",
+            "type": "Diadem",
+            "tags": [
+              "courtship",
+              "communication"
+            ],
+            "effect": "Once per scene, stand where a willing ally can see you. For a scene your crest rises whenever they silently signal yes and flattens for no, within Close range.",
+            "description": "A courtier once negotiated his entire lunch this way."
+          },
+          {
+            "id": "peacock-garden-watch-cock",
+            "name": "Garden Watch Cock",
+            "type": "Finial",
+            "tags": [
+              "courtship",
+              "warning"
+            ],
+            "effect": "Once per scene, put the bronze peacock on a low wall. Until scene end it cries out the first time a creature climbs across within Very Close range of it.",
+            "description": "It reserves judgment on creatures using the gate."
+          },
+          {
+            "id": "peacock-dropped-train",
+            "name": "Dropped Train",
+            "type": "Overskirt",
+            "tags": [
+              "courtship",
+              "escape"
+            ],
+            "effect": "Once per scene, when your train catches on a hazard, unhook the peacock clasp. The skirt remains caught and you take one free step clear of that snag.",
+            "description": "A splendid garment for a very brief engagement."
+          },
+          {
+            "id": "peacock-the-green-feather-list",
+            "name": "The Green Feather List",
+            "type": "Quill",
+            "tags": [
+              "courtship",
+              "social"
+            ],
+            "effect": "Once per scene, touch the peacock quill to an invitation. A green mark appears for a minute beside each name on that page that was written by a different hand than the signature.",
+            "description": "One baron's entire household turned green."
+          },
+          {
+            "id": "peacock-broody-fountain-hen",
+            "name": "Broody Fountain Hen",
+            "type": "Cup",
+            "tags": [
+              "courtship",
+              "preservation"
+            ],
+            "effect": "Once per scene, seat the copper hen over a cup of liquid. For an hour its spread plumage keeps out rain, ash and insects while leaving the drink accessible to you.",
+            "description": "It pecks fingers that arrive without a saucer."
+          }
+        ],
+        [
+          {
+            "id": "peacock-audience-of-eyes",
+            "name": "Audience of Eyes",
+            "type": "Collar",
+            "tags": [
+              "courtship",
+              "scouting",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope and spread the train. For a minute your eyespots see behind you while the fan is open. Narrow doorways require you to fold it.",
+            "description": "The tailor recommends backing into receptions."
+          },
+          {
+            "id": "peacock-thronebird-s-challenge",
+            "name": "Thronebird's Challenge",
+            "type": "Spurs",
+            "tags": [
+              "courtship",
+              "control",
+              "stress"
+            ],
+            "effect": "Once per short rest, fan the silver spurs at one foe within Close range who can see you. Until your next action its first attack against someone else costs it 1 Stress. It may attack you freely.",
+            "description": "Even a king must observe courtyard etiquette."
+          },
+          {
+            "id": "peacock-false-plumage-levy",
+            "name": "False Plumage Levy",
+            "type": "Brooch",
+            "tags": [
+              "courtship",
+              "social",
+              "risk",
+              "stress"
+            ],
+            "effect": "Once per short rest, before a Presence roll to pass as wealthy, mark 1 Stress. Gain advantage as a peacock train displays convincing heraldry. The false feathers fall out publicly after the roll.",
+            "description": "They are stamped with yesterday's date."
+          },
+          {
+            "id": "peacock-pinion-of-the-quiet-guest",
+            "name": "Pinion of the Quiet Guest",
+            "type": "Hairpin",
+            "tags": [
+              "courtship",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope when a willing ally within Very Close range fails to move unseen. Open your brilliant train. Observers notice you first and the ally may retreat to their starting cover immediately.",
+            "description": "The hairpin knows precisely who dressed for attention."
+          },
+          {
+            "id": "peacock-peacock-blue-dividend",
+            "name": "Peacock Blue Dividend",
+            "type": "Pouch",
+            "tags": [
+              "courtship",
+              "hope"
+            ],
+            "effect": "Once per short rest, when you give away a valuable ornament to a stranger during a scene with stakes, pluck one blue feather from the pouch to gain 1 Hope. The ornament must stay with its recipient.",
+            "description": "The sponsor funds extravagant departures."
+          },
+          {
+            "id": "peacock-eye-of-the-jealous-cock",
+            "name": "Eye of the Jealous Cock",
+            "type": "Ring",
+            "tags": [
+              "courtship",
+              "warning"
+            ],
+            "effect": "Once per short rest, touch one displayed treasure with the ring. Until your next rest its eyespot closes if that treasure leaves its resting place while within Far range of you.",
+            "description": "Sleeping on display duty is technically permitted."
+          },
+          {
+            "id": "peacock-queen-s-trainbearers",
+            "name": "Queen's Trainbearers",
+            "type": "Girdle",
+            "tags": [
+              "courtship",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Once per short rest, mark 1 Stress and invite two willing allies in reach to take a feather. While all three walk together for a scene, spectral pages lift your feet just clear of shallow mud and caltrops.",
+            "description": "The pages never lift a hem without bowing."
+          },
+          {
+            "id": "peacock-pavonine-parasol",
+            "name": "Pavonine Parasol",
+            "type": "Parasol",
+            "tags": [
+              "courtship",
+              "defense"
+            ],
+            "effect": "Once per short rest, open the tail fan as ordinary grit, embers or spray sweeps over you. You and one ally in reach ignore that one exposure; the soaked fan snaps shut.",
+            "description": "No two eyespots blink together."
+          }
+        ],
+        [
+          {
+            "id": "peacock-hundred-eyed-deposition",
+            "name": "Hundred-Eyed Deposition",
+            "type": "Tapestry",
+            "tags": [
+              "courtship",
+              "investigation",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and hang the peacock tapestry facing a room. For one hour its eyes embroider the likeness of everyone crossing its field of view within Close range. Take it down to keep the record until reused.",
+            "description": "The border supplies unflattering hats."
+          },
+          {
+            "id": "peacock-train-across-the-void",
+            "name": "Train Across the Void",
+            "type": "Cape",
+            "tags": [
+              "courtship",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and spread the cape across a gap within Close range. Four willing creatures may cross its stiff rainbow feathers in single file before it folds or one minute passes.",
+            "description": "The owner crosses last by ancient and inconvenient custom."
+          },
+          {
+            "id": "peacock-coronation-of-the-decoy",
+            "name": "Coronation of the Decoy",
+            "type": "Crown",
+            "tags": [
+              "courtship",
+              "decoy",
+              "stress"
+            ],
+            "effect": "Once per long rest, set the crown on an unattended chair and mark 2 Stress. A peacock monarch takes your likeness there for a scene, greeting passersby with one phrase you teach it. Touch scatters its feathers.",
+            "description": "It adds a royal plural to every greeting."
+          },
+          {
+            "id": "peacock-court-of-a-single-bird",
+            "name": "Court of a Single Bird",
+            "type": "Ruff",
+            "tags": [
+              "courtship",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and unfurl the ruff before up to three foes within Close range. Each must look at you or mark 1 Stress to look elsewhere until your next action. Attacking one releases that foe.",
+            "description": "Every eye in the room appears on the seating chart."
+          },
+          {
+            "id": "peacock-funeral-plume-in-full-color",
+            "name": "Funeral Plume in Full Color",
+            "type": "Plume",
+            "tags": [
+              "courtship",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Once per long rest, when a willing ally within Close range marks their last HP, spend 2 Hope. The plume carries them immediately to you in a swirl of eyespots before their death move resolves.",
+            "description": "Even the darkest feather flashes green in flight."
+          },
+          {
+            "id": "peacock-the-last-eye-open",
+            "name": "The Last Eye Open",
+            "type": "Mask",
+            "tags": [
+              "courtship",
+              "defense",
+              "stress"
+            ],
+            "effect": "Once per long rest, when an attack from a hidden foe would deal you damage, mark 2 Stress. A feather eye names its direction and you reduce the damage by one severity step. The feather turns white permanently.",
+            "description": "The reverse side keeps a tiny painted tally."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "leech",
+      "name": "Leech Crate",
+      "summary": "The marsh infirmary buys blood by the drop. An honest leech always offers a receipt.",
+      "color": "#cc8695",
+      "pools": [
+        [
+          {
+            "id": "leech-leechwife-s-lip",
+            "name": "Leechwife's Lip",
+            "type": "Stopper",
+            "tags": [
+              "hirudiculture",
+              "sealing"
+            ],
+            "effect": "Once per scene, press the soft stopper over a pinhole in a waterskin. It drinks the first drop and seals the hole until removed.",
+            "description": "It puckers at sour wine."
+          },
+          {
+            "id": "leech-pulse-penny",
+            "name": "Pulse Penny",
+            "type": "Token",
+            "tags": [
+              "hirudiculture",
+              "detection"
+            ],
+            "effect": "Once per scene, lay the copper leech on a willing or unconscious creature's wrist. It wriggles in time with a pulse for a minute if one is present.",
+            "description": "The mint refused to put a king on the other side."
+          },
+          {
+            "id": "leech-jar-census",
+            "name": "Jar Census",
+            "type": "Lid",
+            "tags": [
+              "hirudiculture",
+              "inspection"
+            ],
+            "effect": "Once per scene, cover a small vessel with the perforated lid. One painted leech uncurls for each living animal inside, up to twelve.",
+            "description": "Thirteen is considered poor husbandry."
+          },
+          {
+            "id": "leech-bog-doctor-s-sock",
+            "name": "Bog Doctor's Sock",
+            "type": "Sock",
+            "tags": [
+              "hirudiculture",
+              "survival"
+            ],
+            "effect": "Once per scene, pull the stocking over one boot and wade. Ordinary leeches collect harmlessly on the wool until you leave the water or an hour passes.",
+            "description": "Turn it inside out well away from breakfast."
+          },
+          {
+            "id": "leech-sucker-s-sampler",
+            "name": "Sucker's Sampler",
+            "type": "Patch",
+            "tags": [
+              "hirudiculture",
+              "inspection"
+            ],
+            "effect": "Once per scene, press the leech patch to a surface. Its twin on your wrist reproduces that spot's texture under your thumb for a minute.",
+            "description": "The apprentice's final exam involves six kinds of slime."
+          },
+          {
+            "id": "leech-leech-jar-sleepshade",
+            "name": "Leech Jar Sleepshade",
+            "type": "Sleeve",
+            "tags": [
+              "hirudiculture",
+              "preservation"
+            ],
+            "effect": "Once per scene, slip the woven shade over one clear jar. Its contents stay dark and comfortably cool for an hour even in direct sun.",
+            "description": "Tiny embroidered doctors draw the curtains."
+          },
+          {
+            "id": "leech-the-honest-bleeder",
+            "name": "The Honest Bleeder",
+            "type": "Dropper",
+            "tags": [
+              "hirudiculture",
+              "measurement"
+            ],
+            "effect": "Once per scene, touch the glass leech to a liquid in reach. It draws exactly one drop and releases it whole when squeezed within a minute.",
+            "description": "Its invoice is accurate to the tear."
+          },
+          {
+            "id": "leech-red-belly-register",
+            "name": "Red Belly Register",
+            "type": "Tile",
+            "tags": [
+              "hirudiculture",
+              "tracking"
+            ],
+            "effect": "Once per scene, touch a fresh spot of blood with the tile. For a minute a second sample in reach turns its leech red if from the same individual.",
+            "description": "It has settled more kennel disputes than murders."
+          }
+        ],
+        [
+          {
+            "id": "leech-two-mouthed-hem",
+            "name": "Two-Mouthed Hem",
+            "type": "Clasp",
+            "tags": [
+              "hirudiculture",
+              "repair"
+            ],
+            "effect": "Once per scene, press the two leech mouths onto the opposite edges of a tear in cloth. They clamp it closed until peeled off or scene end.",
+            "description": "The cloth gets matching dimples."
+          },
+          {
+            "id": "leech-apothecary-s-slow-draw",
+            "name": "Apothecary's Slow Draw",
+            "type": "Tube",
+            "tags": [
+              "hirudiculture",
+              "utility"
+            ],
+            "effect": "Once per scene, drop the leech tube between two open vessels within reach. It transfers up to a quart of ordinary liquid in a minute, even slightly uphill.",
+            "description": "The glass belly swells indecently during the ascent."
+          },
+          {
+            "id": "leech-the-silent-cupper",
+            "name": "The Silent Cupper",
+            "type": "Cup",
+            "tags": [
+              "hirudiculture",
+              "retrieval"
+            ],
+            "effect": "Once per scene, press the bell leech against a smooth unattended object within reach. Lift or lower it silently with one hand for a minute if you can bear its weight.",
+            "description": "Its favorite meal is a stuck platter."
+          },
+          {
+            "id": "leech-medic-s-red-thread",
+            "name": "Medic's Red Thread",
+            "type": "Bracelet",
+            "tags": [
+              "hirudiculture",
+              "support",
+              "stress"
+            ],
+            "effect": "Once per scene, fasten one end to yourself and one to a willing ally in reach. For a scene the bracelet pulses once whenever either marks Stress while within Close range.",
+            "description": "The two little leeches sleep tail to tail."
+          },
+          {
+            "id": "leech-the-sated-passenger",
+            "name": "The Sated Passenger",
+            "type": "Badge",
+            "tags": [
+              "hirudiculture",
+              "concealment"
+            ],
+            "effect": "Once per scene, touch the badge to a bloodstained garment. A fat garnet leech stores the visible stain until you squeeze it out or the scene ends.",
+            "description": "The badge gets noticeably harder to button."
+          },
+          {
+            "id": "leech-pondwife-s-coaxing-spoon",
+            "name": "Pondwife's Coaxing Spoon",
+            "type": "Spoon",
+            "tags": [
+              "hirudiculture",
+              "rescue"
+            ],
+            "effect": "Once per scene, touch the spoon to an ordinary parasite attached to a creature in reach. The parasite releases safely and stays in the spoon for a minute.",
+            "description": "The spoon hums the old marshwives' supper song."
+          },
+          {
+            "id": "leech-wading-cuff",
+            "name": "Wading Cuff",
+            "type": "Cuff",
+            "tags": [
+              "hirudiculture",
+              "stability"
+            ],
+            "effect": "Once per scene, press the cuff's suction disks to submerged stone in reach. Anchor yourself in an ordinary current for a minute while you keep that hand in place.",
+            "description": "Every disk leaves a little pink moon."
+          },
+          {
+            "id": "leech-fast-day-specimen",
+            "name": "Fast-Day Specimen",
+            "type": "Vial",
+            "tags": [
+              "hirudiculture",
+              "detection"
+            ],
+            "effect": "Once per scene, hold the fasting leech against a closed container within reach. It stretches toward fresh blood inside, if any, for a minute.",
+            "description": "Tavern sausages frequently disappoint it."
+          }
+        ],
+        [
+          {
+            "id": "leech-physicker-s-black-ribbon",
+            "name": "Physicker's Black Ribbon",
+            "type": "Ribbon",
+            "tags": [
+              "hirudiculture",
+              "support",
+              "stress"
+            ],
+            "effect": "Once per short rest, bind the leech ribbon around a willing ally in reach and mark 1 Stress. The next time this scene they would mark Stress from bleeding, the ribbon drinks that point and falls off.",
+            "description": "The black velvet blushes scarlet."
+          },
+          {
+            "id": "leech-borrowed-pulse-jar",
+            "name": "Borrowed Pulse Jar",
+            "type": "Jar",
+            "tags": [
+              "hirudiculture",
+              "deception",
+              "hope"
+            ],
+            "effect": "Once per short rest, spend 1 Hope as a willing creature touches the jar. For a scene a pulse examination finds no heartbeat on them while the jar beats audibly within Very Close range. They remain awake.",
+            "description": "The physician recommends leaving it in another room."
+          },
+          {
+            "id": "leech-bloodletter-s-arrears",
+            "name": "Bloodletter's Arrears",
+            "type": "Ledger",
+            "tags": [
+              "hirudiculture",
+              "risk",
+              "stress"
+            ],
+            "effect": "Once per short rest, before taking damage, mark 1 Stress and touch the ledger's leech. Set aside up to 3 points of incoming damage before thresholds. Add those points to the next hit you take this scene. Any unused debt then expires at scene end.",
+            "description": "The ink gets hungry toward closing time."
+          },
+          {
+            "id": "leech-suckerline-splint",
+            "name": "Suckerline Splint",
+            "type": "Splint",
+            "tags": [
+              "hirudiculture",
+              "rescue"
+            ],
+            "effect": "Once per short rest, wrap the splint around one willing injured ally in reach. For a scene its leeches keep a broken limb still while you carry the ally, leaving both their hands free if their arms are sound.",
+            "description": "Each sucker signs for its share of the work."
+          },
+          {
+            "id": "leech-ruby-gutted-hound",
+            "name": "Ruby-Gutted Hound",
+            "type": "Figurine",
+            "tags": [
+              "hirudiculture",
+              "tracking"
+            ],
+            "effect": "Once per short rest, feed a blood sample to the carved leech. For a minute it pulls toward the freshest other exposed blood from that creature within Close range, if present.",
+            "description": "It is admirably patient for a hound without legs."
+          },
+          {
+            "id": "leech-gorged-threshold",
+            "name": "Gorged Threshold",
+            "type": "Latch",
+            "tags": [
+              "hirudiculture",
+              "warning"
+            ],
+            "effect": "Once per short rest, set the bronze leech across a doorway in reach. Until your next rest it swells the first time a bleeding creature crosses, staying swollen until inspected.",
+            "description": "The latch is an atrocious gossip."
+          },
+          {
+            "id": "leech-wet-nurse-s-garnet",
+            "name": "Wet Nurse's Garnet",
+            "type": "Brooch",
+            "tags": [
+              "hirudiculture",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per short rest, give 1 Hope to the brooch while touching a willing ally. Until scene end they may squeeze its leech to spend that Hope as their own. Unused Hope drains away.",
+            "description": "The garnet wears a miniature feeding bib."
+          },
+          {
+            "id": "leech-mercy-of-the-salt-dish",
+            "name": "Mercy of the Salt Dish",
+            "type": "Dish",
+            "tags": [
+              "hirudiculture",
+              "rescue",
+              "stress"
+            ],
+            "effect": "Once per short rest, touch the dish to a willing ally and mark 1 Stress. End one Bleeding condition on them as a salt-white leech drops into the bowl and dissolves.",
+            "description": "The dish has a drain that leads nowhere good."
+          }
+        ],
+        [
+          {
+            "id": "leech-the-king-s-second-circulation",
+            "name": "The King's Second Circulation",
+            "type": "Chain",
+            "tags": [
+              "hirudiculture",
+              "support",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to link yourself to one willing ally in reach. Once this scene while within Close range, choose together to let either of you mark 1 HP that the other would mark instead.",
+            "description": "Court records call it a voluntary tax."
+          },
+          {
+            "id": "leech-abbess-of-the-red-pool",
+            "name": "Abbess of the Red Pool",
+            "type": "Crozier",
+            "tags": [
+              "hirudiculture",
+              "healing",
+              "hope",
+              "stress"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and touch up to three willing creatures within Very Close range with the leech crozier. Each may clear 1 HP by marking 1 Stress immediately.",
+            "description": "The crook bows lower with each confession."
+          },
+          {
+            "id": "leech-the-unfed-ward",
+            "name": "The Unfed Ward",
+            "type": "Gorget",
+            "tags": [
+              "hirudiculture",
+              "defense",
+              "stress"
+            ],
+            "effect": "Once per long rest, when struck by a damaging attack, mark 2 Stress. Spectral leeches drink its force, reducing your damage by one severity step. The attacker sees red mouthprints on its weapon or limb until dawn.",
+            "description": "The ward has never once asked for seconds politely."
+          },
+          {
+            "id": "leech-surgeon-s-reservoir",
+            "name": "Surgeon's Reservoir",
+            "type": "Flask",
+            "tags": [
+              "hirudiculture",
+              "rescue"
+            ],
+            "effect": "Once per long rest, at rest, one willing donor marks 1 HP into the leech flask. Before your next rest, touch it to a living creature at 1 or more marked HP to clear 1 HP. The flask holds one donation. Unused blood fades at your next rest.",
+            "description": "The label asks for the donor's best handwriting."
+          },
+          {
+            "id": "leech-procession-of-the-jar-saints",
+            "name": "Procession of the Jar Saints",
+            "type": "Reliquary",
+            "tags": [
+              "hirudiculture",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and set the jar against a wet wall. A line of huge spectral suckers carries up to four willing climbers along its surface to one spot within Close range, then releases them onto a foothold.",
+            "description": "Every sucker bears a different patron's seal."
+          },
+          {
+            "id": "leech-tithe-of-the-crimson-guest",
+            "name": "Tithe of the Crimson Guest",
+            "type": "Seal",
+            "tags": [
+              "hirudiculture",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and stamp the seal beside a doorway you touch. Until scene end the first hostile creature to cross chooses to mark 2 Stress or remain on the entry side until its next action. A leech recites the fee aloud.",
+            "description": "The wax receipt sticks to absolutely everything."
+          }
+        ]
+      ]
+    },
+    {
       "id": "potter",
       "name": "Potter Crate",
       "summary": "Living clay, borrowed heat and bargains struck in shards",
