@@ -37,6 +37,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Scribe Crate | Palimpsests, marginal witnesses and the dangerous privilege of revision |
 | Bellfounder Crate | Bell metal, cracked voices and civic alarms that demand an answer |
 | Shepherd Crate | Fold gates, stubborn strays and the bargains of lambing night |
+| Mole Crate | The miners pay a bounty for every collapse predicted before the foreman feels it. (search tag `burrowing`) |
+| Goose Crate | The abbey awards its silver goose to whoever gets the flock home with the rent money. (search tag `waterfowl`) |
+| Unicorn Crate | The white hart court pays its debts in shed horn, provided the bearer keeps the stated terms. (search tag `horncraft`) |
+| Netmaker Crate | The guild pays by the knot and charges extra for anything brought back alive. (search tag `meshwork`) |
+| Innkeeper Crate | The roadside guild honours any host who gets every guest through the night. (search tag `hospitality`) |
 | Knight Crate | Sworn service, shield walls and the tourney field |
 | Salt Crate | Pickling, salt roads and the price of crossing brine (search tag `halurgy`) |
 | Mirror Crate | Reflected witnesses, borrowed faces and doors behind the glass (search tag `silvering`) |

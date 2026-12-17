@@ -4355,6 +4355,1781 @@
       ]
     },
     {
+      "id": "mole",
+      "name": "Mole Crate",
+      "summary": "The miners pay a bounty for every collapse predicted before the foreman feels it.",
+      "color": "#ae8c72",
+      "pools": [
+        [
+          {
+            "id": "mole-clod-whiskers",
+            "name": "Clod Whiskers",
+            "type": "Charm",
+            "tags": [
+              "burrowing",
+              "scouting"
+            ],
+            "effect": "Once per scene, press these brass hairs to earth to learn whether the nearest footfall within Close is approaching or leaving.",
+            "description": "They twitch even in your pocket."
+          },
+          {
+            "id": "mole-pink-palm",
+            "name": "Pink Palm",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "excavation"
+            ],
+            "effect": "Once per scene, pat soft ground to scoop out one boot-sized hole instantly.",
+            "description": "Five little thumbs take a bow."
+          },
+          {
+            "id": "mole-velvet-reverse",
+            "name": "Velvet Reverse",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "mobility"
+            ],
+            "effect": "Once per scene, back out of a body-width earthen passage to move up to Close without turning around.",
+            "description": "The nap runs both ways."
+          },
+          {
+            "id": "mole-sod-saucer",
+            "name": "Sod Saucer",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "utility"
+            ],
+            "effect": "Once per scene, lift one armspan of turf intact and replace it over disturbed soil within ten minutes.",
+            "description": "Roots insist on their original neighbours."
+          },
+          {
+            "id": "mole-worm-sniffer",
+            "name": "Worm Sniffer",
+            "type": "Charm",
+            "tags": [
+              "burrowing",
+              "foraging"
+            ],
+            "effect": "Once per scene, touch loam to find the closest patch of edible grubs within Far.",
+            "description": "Guild cooks call it a tasting fork."
+          },
+          {
+            "id": "mole-tunnel-brow",
+            "name": "Tunnel Brow",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "defense"
+            ],
+            "effect": "Once per scene, when grit would blind you, blink away that grit before your next action.",
+            "description": "A second eyelid stitched in velvet."
+          },
+          {
+            "id": "mole-pawprint-mortar",
+            "name": "Pawprint Mortar",
+            "type": "Consumable",
+            "tags": [
+              "burrowing",
+              "tracking"
+            ],
+            "effect": "On use, sprinkle a fresh track in soil to harden its impression for a day, rain included. The item is consumed.",
+            "description": "The mould fits in a bread sack."
+          },
+          {
+            "id": "mole-hillock-pipe",
+            "name": "Hillock Pipe",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "communication"
+            ],
+            "effect": "Once per scene, put your ear to soil and speak ten words to a listener touching the same patch within Close.",
+            "description": "The listener hears a polite scratching."
+          }
+        ],
+        [
+          {
+            "id": "mole-root-comb",
+            "name": "Root Comb",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "support"
+            ],
+            "effect": "Once per scene, touch a creature snagged in roots to loosen one root restraint immediately.",
+            "description": "Ivory teeth part roots like hair."
+          },
+          {
+            "id": "mole-sidecut-spade",
+            "name": "Sidecut Spade",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "mobility"
+            ],
+            "effect": "Once per scene, dig a shoulder-wide niche into soft earth beside you, large enough for one crawler to take cover until they leave.",
+            "description": "Made for passing impatient neighbours."
+          },
+          {
+            "id": "mole-grub-larder",
+            "name": "Grub Larder",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "supplies"
+            ],
+            "effect": "Once per scene, bury a ration and touch the clasp to keep scavengers from smelling it until dawn.",
+            "description": "The lid looks delicious to everyone else."
+          },
+          {
+            "id": "mole-blindman-s-cuff",
+            "name": "Blindman's Cuff",
+            "type": "Charm",
+            "tags": [
+              "burrowing",
+              "scouting"
+            ],
+            "effect": "Once per scene, stand still on soil to sense how many grounded creatures move within Close until you move.",
+            "description": "A hundred whiskers count boots."
+          },
+          {
+            "id": "mole-spoil-apron",
+            "name": "Spoil Apron",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "stealth"
+            ],
+            "effect": "Once per scene, while digging, direct one barrow of loose spoil into an empty sack you touch, without a visible pile.",
+            "description": "Tailored for embarrassing renovations."
+          },
+          {
+            "id": "mole-digging-mitt",
+            "name": "Digging Mitt",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "rescue"
+            ],
+            "effect": "Once per scene, grasp a willing buried creature within reach to pull its head clear of loose soil immediately.",
+            "description": "The velvet fingertips seek breath."
+          },
+          {
+            "id": "mole-depth-button",
+            "name": "Depth Button",
+            "type": "Charm",
+            "tags": [
+              "burrowing",
+              "navigation"
+            ],
+            "effect": "Once per scene, touch a tunnel ceiling to learn the depth and direction of the nearest surface within Far.",
+            "description": "It rises on its thread to point."
+          },
+          {
+            "id": "mole-clay-lung",
+            "name": "Clay Lung",
+            "type": "Consumable",
+            "tags": [
+              "burrowing",
+              "survival"
+            ],
+            "effect": "On use, chew the lozenge while buried to breathe through packed dirt for three minutes. The item is consumed.",
+            "description": "Best taken before the shouting stops."
+          }
+        ],
+        [
+          {
+            "id": "mole-whisker-jury",
+            "name": "Whisker Jury",
+            "type": "Relic",
+            "tags": [
+              "burrowing",
+              "investigation",
+              "Hope"
+            ],
+            "effect": "Once per rest, press the fan to disturbed earth and spend 1 Hope to distinguish deliberate digging from a natural collapse and learn which happened first.",
+            "description": "The foreman hates expert witnesses."
+          },
+          {
+            "id": "mole-hill-swap",
+            "name": "Hill Swap",
+            "type": "Charm",
+            "tags": [
+              "burrowing",
+              "mobility",
+              "Stress"
+            ],
+            "effect": "Once per rest, touch a molehill and mark 1 Stress to emerge from another visible molehill within Close, carrying your gear.",
+            "description": "The resident demands a forwarding address."
+          },
+          {
+            "id": "mole-seismic-heel",
+            "name": "Seismic Heel",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "control"
+            ],
+            "effect": "Once per rest, stamp on loose soil to force one grounded creature within Close to choose between dropping a carried object or sinking ankle-deep until it spends an action pulling free.",
+            "description": "The sole bears a tiny eviction notice."
+          },
+          {
+            "id": "mole-diggers-cradle",
+            "name": "Diggers' Cradle",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "rescue"
+            ],
+            "effect": "Once per rest, touch a collapsing earthen roof to hold a cart-sized section for three actions, ending early if you let go.",
+            "description": "Its little arms never shake."
+          },
+          {
+            "id": "mole-worm-toll",
+            "name": "Worm Toll",
+            "type": "Consumable",
+            "tags": [
+              "burrowing",
+              "reconnaissance"
+            ],
+            "effect": "On use, bury the amber worm at a junction to learn which branch the last living burrower took. The item is consumed.",
+            "description": "The toll collector works underground."
+          },
+          {
+            "id": "mole-loam-mantle",
+            "name": "Loam Mantle",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "stealth"
+            ],
+            "effect": "Once per rest, lie flat on earth to fold a layer of sod over yourself until you move, concealing you from sight above.",
+            "description": "Even the daisies stand straight."
+          },
+          {
+            "id": "mole-claw-echo",
+            "name": "Claw Echo",
+            "type": "Tool",
+            "tags": [
+              "burrowing",
+              "distraction",
+              "Hope"
+            ],
+            "effect": "Once per rest, scratch a wall and spend 1 Hope to send the sound of digging to one point along that wall within Far for a minute.",
+            "description": "Every mine has a shift nobody remembers hiring."
+          },
+          {
+            "id": "mole-forepaw-seal",
+            "name": "Forepaw Seal",
+            "type": "Charm",
+            "tags": [
+              "burrowing",
+              "defense"
+            ],
+            "effect": "Once per rest, press both hands over a burrow mouth up to your width to compact it into solid earth until struck or dawn.",
+            "description": "Two pink prints sign the work."
+          }
+        ],
+        [
+          {
+            "id": "mole-underking-s-plough",
+            "name": "Underking's Plough",
+            "type": "Relic",
+            "tags": [
+              "burrowing",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to cut a walkable tunnel through Close range of ordinary soil. Its walls hold for one scene and tremble for a minute before closing.",
+            "description": "No crown ever sat closer to the ground."
+          },
+          {
+            "id": "mole-velvet-evacuation-bell",
+            "name": "Velvet Evacuation Bell",
+            "type": "Relic",
+            "tags": [
+              "burrowing",
+              "rescue",
+              "Stress"
+            ],
+            "effect": "Once per long rest, ring against earth and mark 1 Stress to raise up to three willing creatures buried within Close through loose soil to the surface.",
+            "description": "Rescuers hear it in their teeth."
+          },
+          {
+            "id": "mole-blind-surveyor-s-pelt",
+            "name": "Blind Surveyor's Pelt",
+            "type": "Gear",
+            "tags": [
+              "burrowing",
+              "scouting",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 1 Hope and lie still for a minute to trace all earth-walled chambers within Far on your pelt until dawn.",
+            "description": "The bald patches are bedrock."
+          },
+          {
+            "id": "mole-mound-parliament",
+            "name": "Mound Parliament",
+            "type": "Relic",
+            "tags": [
+              "burrowing",
+              "defense"
+            ],
+            "effect": "Once per long rest, strike soil three times to raise three person-high molehills within Close for cover until the scene ends. Each collapses after absorbing one hit meant for someone behind it.",
+            "description": "Every hill gets exactly one vote."
+          },
+          {
+            "id": "mole-amber-excavator",
+            "name": "Amber Excavator",
+            "type": "Consumable",
+            "tags": [
+              "burrowing",
+              "utility"
+            ],
+            "effect": "On use, plant the preserved claw and name a nonliving buried object you saw enter the ground within Far. It surfaces after a minute if it fits through a doorway. The item is consumed.",
+            "description": "It never digs for hearsay."
+          },
+          {
+            "id": "mole-first-burrow-deed",
+            "name": "First Burrow Deed",
+            "type": "Relic",
+            "tags": [
+              "burrowing",
+              "shelter",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope at an earthen bank to open a dry den for six until dawn. Its door stays visible and opens from either side.",
+            "description": "The mortgage predates the mountain."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "goose",
+      "name": "Goose Crate",
+      "summary": "The abbey awards its silver goose to whoever gets the flock home with the rent money.",
+      "color": "#c8c4a4",
+      "pools": [
+        [
+          {
+            "id": "goose-gander-s-hiss",
+            "name": "Gander's Hiss",
+            "type": "Charm",
+            "tags": [
+              "waterfowl",
+              "intimidation"
+            ],
+            "effect": "Once per scene, point your beak ring at a mundane dog within Close to make it back one pace and bark at you.",
+            "description": "Official voice of the poultry yard."
+          },
+          {
+            "id": "goose-oiled-pinion",
+            "name": "Oiled Pinion",
+            "type": "Consumable",
+            "tags": [
+              "waterfowl",
+              "survival"
+            ],
+            "effect": "On use, rub the feather on one garment to keep its wearer dry in rain for one scene. The item is consumed.",
+            "description": "Water dislikes arguing with geese."
+          },
+          {
+            "id": "goose-bread-compass",
+            "name": "Bread Compass",
+            "type": "Tool",
+            "tags": [
+              "waterfowl",
+              "foraging"
+            ],
+            "effect": "Once per scene, float a crumb in the little beak to learn the direction of the nearest edible grain within Far.",
+            "description": "Calibrated on stolen breakfast."
+          },
+          {
+            "id": "goose-webbed-pattens",
+            "name": "Webbed Pattens",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "mobility"
+            ],
+            "effect": "Once per scene, cross a Close stretch of slippery mud without losing your footing.",
+            "description": "Each print looks like a royal seal."
+          },
+          {
+            "id": "goose-nest-cup",
+            "name": "Nest Cup",
+            "type": "Tool",
+            "tags": [
+              "waterfowl",
+              "support"
+            ],
+            "effect": "Once per scene, tuck one egg-sized fragile object inside to cushion its next fall from hand height this scene.",
+            "description": "The down clucks reproachfully."
+          },
+          {
+            "id": "goose-quill-of-the-flock",
+            "name": "Quill of the Flock",
+            "type": "Tool",
+            "tags": [
+              "waterfowl",
+              "tracking"
+            ],
+            "effect": "Once per scene, mark a willing companion with chalk to leave a goose print pointing their direction at their next fork this scene.",
+            "description": "The rear guard gets the biggest print."
+          },
+          {
+            "id": "goose-gosling-whistle",
+            "name": "Gosling Whistle",
+            "type": "Tool",
+            "tags": [
+              "waterfowl",
+              "communication"
+            ],
+            "effect": "Once per scene, choose a willing listener within Close. Until you next meet, your next whistle sounds like your voice to them if audible.",
+            "description": "Others hear a gosling demanding soup."
+          },
+          {
+            "id": "goose-beak-tongs",
+            "name": "Beak Tongs",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "retrieval"
+            ],
+            "effect": "Once per scene, pinch a loose coin-sized object in water within Very Close and lift it into your palm.",
+            "description": "Anything shiny is presumed bread."
+          }
+        ],
+        [
+          {
+            "id": "goose-sentinel-egg",
+            "name": "Sentinel Egg",
+            "type": "Charm",
+            "tags": [
+              "waterfowl",
+              "alarm"
+            ],
+            "effect": "Once per scene, set the hollow egg in a doorway. It honks once when the next creature crosses before scene end.",
+            "description": "Guests have complained in writing."
+          },
+          {
+            "id": "goose-downwake",
+            "name": "Downwake",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "mobility"
+            ],
+            "effect": "Once per scene, when you start swimming, choose one willing ally within reach to follow your wake up to Close this action without a swim roll in calm water.",
+            "description": "The second swimmer does less paddling."
+          },
+          {
+            "id": "goose-gander-s-invoice",
+            "name": "Gander's Invoice",
+            "type": "Charm",
+            "tags": [
+              "waterfowl",
+              "social"
+            ],
+            "effect": "Once per scene, show a merchant the brass bill to learn which item on their counter they most fear losing. They hear a loud honk.",
+            "description": "The abbey insists this counts as an audit."
+          },
+          {
+            "id": "goose-nest-scramble",
+            "name": "Nest Scramble",
+            "type": "Consumable",
+            "tags": [
+              "waterfowl",
+              "distraction"
+            ],
+            "effect": "On use, crack the puff egg within Close to release harmless spectral goslings around one creature, imposing disadvantage on its next roll to spot movement this scene. The item is consumed.",
+            "description": "They all want the same shoelace."
+          },
+          {
+            "id": "goose-flight-captain-s-vane",
+            "name": "Flight Captain's Vane",
+            "type": "Tool",
+            "tags": [
+              "waterfowl",
+              "navigation"
+            ],
+            "effect": "Once per scene, hold the feather aloft to identify the most sheltered route to one visible landing place within Far.",
+            "description": "Its tip points into the easy wind."
+          },
+          {
+            "id": "goose-longneck-collar",
+            "name": "Longneck Collar",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "scouting"
+            ],
+            "effect": "Once per scene, stretch your neck an arm's length around one obstruction until you move. Your head can be seen and touched.",
+            "description": "The embroidery looks very curious."
+          },
+          {
+            "id": "goose-wing-slap",
+            "name": "Wing Slap",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "control"
+            ],
+            "effect": "Once per scene, when a creature within reach grabs your equipment, unfold the sleeve to knock its hand free before it takes the item.",
+            "description": "A goose regards all baggage as personal."
+          },
+          {
+            "id": "goose-brood-blanket",
+            "name": "Brood Blanket",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "support"
+            ],
+            "effect": "Once per scene, wrap two willing creatures together to keep both warm through a scene of ordinary cold while they stay touching.",
+            "description": "A third embroidered gosling looks left out."
+          }
+        ],
+        [
+          {
+            "id": "goose-migration-knot",
+            "name": "Migration Knot",
+            "type": "Charm",
+            "tags": [
+              "waterfowl",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per rest, spend 1 Hope when a willing ally within Close moves. Follow their exact route immediately up to Close if you can physically travel it.",
+            "description": "One bird always takes the wind."
+          },
+          {
+            "id": "goose-silver-crop",
+            "name": "Silver Crop",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "storage"
+            ],
+            "effect": "Once per rest, swallow a thumb-sized object using the silver beak to hide it in the charm until you honk it back out or dawn comes.",
+            "description": "Customs agents dislike poultry."
+          },
+          {
+            "id": "goose-whitewing-barrage",
+            "name": "Whitewing Barrage",
+            "type": "Relic",
+            "tags": [
+              "waterfowl",
+              "defense",
+              "Stress"
+            ],
+            "effect": "Once per rest, mark 1 Stress when a ranged attacker targets an ally within Close to fill its sight with white feathers, imposing disadvantage on that attack.",
+            "description": "Even archers duck."
+          },
+          {
+            "id": "goose-goose-green-charter",
+            "name": "Goose Green Charter",
+            "type": "Relic",
+            "tags": [
+              "waterfowl",
+              "social",
+              "Stress"
+            ],
+            "effect": "Once per rest, challenge one willing creature to a bread race over Close range. Both stake a ration, and the first to reach the bread clears 1 Stress and wins both stakes.",
+            "description": "Monks train all winter for this."
+          },
+          {
+            "id": "goose-flockshadow-shawl",
+            "name": "Flockshadow Shawl",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "stealth"
+            ],
+            "effect": "Once per rest, raise your arms outdoors to make your party's shadows look like passing geese for ten minutes while you travel.",
+            "description": "Hunters count the shadows twice."
+          },
+          {
+            "id": "goose-countess-s-brooding-stone",
+            "name": "Countess's Brooding Stone",
+            "type": "Charm",
+            "tags": [
+              "waterfowl",
+              "investigation",
+              "Hope"
+            ],
+            "effect": "Once per rest, sit on the stone for a minute and spend 1 Hope to learn whether a touched egg houses a living creature and when it will hatch under present conditions.",
+            "description": "She demands absolute quiet."
+          },
+          {
+            "id": "goose-ganderbones",
+            "name": "Ganderbones",
+            "type": "Tool",
+            "tags": [
+              "waterfowl",
+              "control"
+            ],
+            "effect": "Once per rest, shake the neck bones to scatter mundane birds within Far, revealing anyone or anything concealed solely by the flock.",
+            "description": "Only the geese walk away slowly."
+          },
+          {
+            "id": "goose-pinion-ferry",
+            "name": "Pinion Ferry",
+            "type": "Consumable",
+            "tags": [
+              "waterfowl",
+              "rescue"
+            ],
+            "effect": "On use, snap the feather over water to send a goose-shaped float to a willing swimmer within Close and tow them to you. The item is consumed.",
+            "description": "It bites the dock on arrival."
+          }
+        ],
+        [
+          {
+            "id": "goose-abbey-s-golden-layer",
+            "name": "Abbey's Golden Layer",
+            "type": "Relic",
+            "tags": [
+              "waterfowl",
+              "bargain"
+            ],
+            "effect": "Once per long rest, feed the statuette one ration before resting. At dawn it lays a gilt egg that one merchant may willingly accept as a handful of coin. Its value fades at sunset, a condition written plainly on the shell.",
+            "description": "The monks budget for thieves."
+          },
+          {
+            "id": "goose-winter-flight-cloak",
+            "name": "Winter Flight Cloak",
+            "type": "Gear",
+            "tags": [
+              "waterfowl",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to carry yourself and a willing passenger along a straight gliding descent up to Far from a height. Land together on solid ground or water.",
+            "description": "Two neck holes and one magnificent tail."
+          },
+          {
+            "id": "goose-guardian-of-the-clutch",
+            "name": "Guardian of the Clutch",
+            "type": "Relic",
+            "tags": [
+              "waterfowl",
+              "defense"
+            ],
+            "effect": "Once per long rest, name up to three willing allies within Close as goslings. Until scene end you may take one hit aimed at any one of them if you can reach them, moving beside them immediately.",
+            "description": "The wingspan fills a cloister."
+          },
+          {
+            "id": "goose-wildgoose-trumpet",
+            "name": "Wildgoose Trumpet",
+            "type": "Relic",
+            "tags": [
+              "waterfowl",
+              "distraction",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 1 Hope outdoors to send an illusory migrating flock carrying your voices along a visible route for ten minutes. Listeners on that route hear the conversation you spoke into the bell.",
+            "description": "A particularly talkative autumn."
+          },
+          {
+            "id": "goose-last-goose-home",
+            "name": "Last Goose Home",
+            "type": "Charm",
+            "tags": [
+              "waterfowl",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when all but one willing companion reach your bank of a river, spend 2 Hope to call the last one across on a white goose if they are within Far. The trip takes one action.",
+            "description": "The ferryman refunds nobody."
+          },
+          {
+            "id": "goose-gander-king-s-spoon",
+            "name": "Gander King's Spoon",
+            "type": "Relic",
+            "tags": [
+              "waterfowl",
+              "support",
+              "Hope"
+            ],
+            "effect": "Once per long rest, stir a communal meal for ten minutes. Up to four diners may each give 1 Hope to a different willing diner at that meal, within the usual Hope limit.",
+            "description": "The king keeps the crust."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "unicorn",
+      "name": "Unicorn Crate",
+      "summary": "The white hart court pays its debts in shed horn, provided the bearer keeps the stated terms.",
+      "color": "#c6b7da",
+      "pools": [
+        [
+          {
+            "id": "unicorn-hornmilk-drop",
+            "name": "Hornmilk Drop",
+            "type": "Consumable",
+            "tags": [
+              "horncraft",
+              "medicine"
+            ],
+            "effect": "On use, dissolve this pearl in a cup to reveal by colour whether the liquid is poisoned for its intended drinker. The item is consumed.",
+            "description": "The cup blushes on their behalf."
+          },
+          {
+            "id": "unicorn-white-hoofpick",
+            "name": "White Hoofpick",
+            "type": "Tool",
+            "tags": [
+              "horncraft",
+              "support"
+            ],
+            "effect": "Once per scene, touch a willing mount to remove a lodged stone or thorn without hurting or startling it.",
+            "description": "The handle smells of meadow rain."
+          },
+          {
+            "id": "unicorn-moon-mane-ribbon",
+            "name": "Moon Mane Ribbon",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "light"
+            ],
+            "effect": "Once per scene, braid the ribbon into hair to light one arm's length around the wearer until they speak.",
+            "description": "The court favours quiet guests."
+          },
+          {
+            "id": "unicorn-spiral-ladle",
+            "name": "Spiral Ladle",
+            "type": "Tool",
+            "tags": [
+              "horncraft",
+              "survival"
+            ],
+            "effect": "Once per scene, dip the ladle in muddy freshwater to draw one clean mouthful immediately.",
+            "description": "A single spiral keeps the silt below."
+          },
+          {
+            "id": "unicorn-pearl-forelock",
+            "name": "Pearl Forelock",
+            "type": "Charm",
+            "tags": [
+              "horncraft",
+              "social"
+            ],
+            "effect": "Once per scene, bow to a willing stranger and learn how they wish to be addressed, even without a shared language.",
+            "description": "Royal etiquette for those without titles."
+          },
+          {
+            "id": "unicorn-gentle-spur",
+            "name": "Gentle Spur",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "mobility"
+            ],
+            "effect": "Once per scene, touch a willing mount with the blunt silver tip to make its next landing this scene silent.",
+            "description": "The spur never pierces skin."
+          },
+          {
+            "id": "unicorn-unshod-token",
+            "name": "Unshod Token",
+            "type": "Charm",
+            "tags": [
+              "horncraft",
+              "tracking"
+            ],
+            "effect": "Once per scene, press the token to a hoofprint to learn whether the animal carried a rider when it passed.",
+            "description": "An honest hoof bears two weights."
+          },
+          {
+            "id": "unicorn-briar-comb",
+            "name": "Briar Comb",
+            "type": "Tool",
+            "tags": [
+              "horncraft",
+              "utility"
+            ],
+            "effect": "Once per scene, comb a handful of thorns aside to gather one fragile thing from a bramble without scratching it.",
+            "description": "A gift for berry thieves."
+          }
+        ],
+        [
+          {
+            "id": "unicorn-alicorn-needle",
+            "name": "Alicorn Needle",
+            "type": "Tool",
+            "tags": [
+              "horncraft",
+              "medicine"
+            ],
+            "effect": "Once per scene, touch one visible splinter or small foreign object in a willing creature's flesh to draw it painlessly into the needle.",
+            "description": "Each spiral turns outward."
+          },
+          {
+            "id": "unicorn-meadow-guest-bell",
+            "name": "Meadow Guest Bell",
+            "type": "Charm",
+            "tags": [
+              "horncraft",
+              "support"
+            ],
+            "effect": "Once per scene, offer a drink to a frightened mundane animal within reach. If it accepts, it lets you approach until harmed or scene end.",
+            "description": "The invitation rings underwater."
+          },
+          {
+            "id": "unicorn-horncast-dial",
+            "name": "Horncast Dial",
+            "type": "Tool",
+            "tags": [
+              "horncraft",
+              "investigation"
+            ],
+            "effect": "Once per scene, point at two touched samples of water to determine whether they came from the same spring or stream.",
+            "description": "The horn remembers its first drink."
+          },
+          {
+            "id": "unicorn-pale-gallop",
+            "name": "Pale Gallop",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "mobility"
+            ],
+            "effect": "Once per scene, run in a straight line up to Close through nonmagical thorn plants without being snagged this action.",
+            "description": "The hedge bows to a borrowed mane."
+          },
+          {
+            "id": "unicorn-mercy-braid",
+            "name": "Mercy Braid",
+            "type": "Charm",
+            "tags": [
+              "horncraft",
+              "support"
+            ],
+            "effect": "Once per scene, when you spare a defeated foe within reach, offer it your braid. If it takes it, both of you may speak one sentence that the other understands.",
+            "description": "Mercy has a very small vocabulary."
+          },
+          {
+            "id": "unicorn-ivory-watergate",
+            "name": "Ivory Watergate",
+            "type": "Tool",
+            "tags": [
+              "horncraft",
+              "utility"
+            ],
+            "effect": "Once per scene, lay the carved horn over a leaking vessel to close one hand-sized hole until removed or scene end.",
+            "description": "A royal bath once sank without it."
+          },
+          {
+            "id": "unicorn-colt-s-shadow",
+            "name": "Colt's Shadow",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "scouting"
+            ],
+            "effect": "Once per scene, touch a willing creature to send a silhouette of a white foal ahead along their next ten paces, visibly sinking where the ground fails to bear their weight.",
+            "description": "It has never learned to jump."
+          },
+          {
+            "id": "unicorn-courser-s-promise",
+            "name": "Courser's Promise",
+            "type": "Charm",
+            "tags": [
+              "horncraft",
+              "social"
+            ],
+            "effect": "Once per scene, pledge to deliver one touched object to a willing witness before dawn. Both of you feel the moment it leaves your possession until the pledge ends.",
+            "description": "The ribbon tightens by a hair."
+          }
+        ],
+        [
+          {
+            "id": "unicorn-moonwell-bridle",
+            "name": "Moonwell Bridle",
+            "type": "Relic",
+            "tags": [
+              "horncraft",
+              "medicine",
+              "Hope"
+            ],
+            "effect": "Once per rest, spend 1 Hope and dip the bridle in freshwater. The next willing drinker this scene suppresses a poison's symptoms for one hour. Its duration still elapses.",
+            "description": "The well lends time."
+          },
+          {
+            "id": "unicorn-unbroken-lance-rest",
+            "name": "Unbroken Lance Rest",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "control",
+              "Stress"
+            ],
+            "effect": "Once per rest, brace in place and mark 1 Stress when a charging creature reaches you. End its movement within your weapon's reach before resolving its attack.",
+            "description": "Even the horn has a blunt end."
+          },
+          {
+            "id": "unicorn-bride-of-the-glade-s-veil",
+            "name": "Bride of the Glade's Veil",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "stealth",
+              "Hope"
+            ],
+            "effect": "Once per rest, spend 1 Hope to conceal a willing stationary mount and its rider in flowering vines until either moves or scene end.",
+            "description": "Every blossom has a watchful eye."
+          },
+          {
+            "id": "unicorn-pearled-challenge",
+            "name": "Pearled Challenge",
+            "type": "Charm",
+            "tags": [
+              "horncraft",
+              "social"
+            ],
+            "effect": "Once per rest, offer one willing rival a formal race to a visible finish. Until either leaves course or finishes, both know whenever the other receives outside help.",
+            "description": "The court still debates tailwinds."
+          },
+          {
+            "id": "unicorn-silver-grazer",
+            "name": "Silver Grazer",
+            "type": "Consumable",
+            "tags": [
+              "horncraft",
+              "terrain"
+            ],
+            "effect": "On use, plant the sugar foal to have it graze a safe person-wide path through Close range of mundane stinging or poisonous vegetation in one minute. The item is consumed.",
+            "description": "It prefers nettles."
+          },
+          {
+            "id": "unicorn-horn-of-clear-intent",
+            "name": "Horn of Clear Intent",
+            "type": "Relic",
+            "tags": [
+              "horncraft",
+              "support",
+              "Hope"
+            ],
+            "effect": "Once per rest, when you offer aid to a creature within Close, spend 1 Hope to let it know one sincere intention you choose directly, across any language barrier.",
+            "description": "A hollow spiral carries no second meaning."
+          },
+          {
+            "id": "unicorn-crownless-reins",
+            "name": "Crownless Reins",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "rescue"
+            ],
+            "effect": "Once per rest, send these reins to a willing grounded ally within Close and pull them directly to your mount's side across passable ground.",
+            "description": "No monarch owns the bridle."
+          },
+          {
+            "id": "unicorn-purity-cup",
+            "name": "Purity Cup",
+            "type": "Relic",
+            "tags": [
+              "horncraft",
+              "investigation"
+            ],
+            "effect": "Once per rest, pour a dose of magical liquid into the cup to learn its intended effect and one cost of using it. The dose becomes plain water.",
+            "description": "The court pays its taster in secrets."
+          }
+        ],
+        [
+          {
+            "id": "unicorn-last-alicorn",
+            "name": "Last Alicorn",
+            "type": "Consumable",
+            "tags": [
+              "horncraft",
+              "medicine",
+              "Hope"
+            ],
+            "effect": "On use, break the horn over one living creature you touch and spend 2 Hope to end one poison affecting it immediately. The item is consumed.",
+            "description": "The broken halves grow grass."
+          },
+          {
+            "id": "unicorn-sevenfold-mane",
+            "name": "Sevenfold Mane",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when a willing ally within Close would take Severe damage, spend 2 Hope to lower it to Major. A bright streak marks both of you until dawn.",
+            "description": "The court can tell who paid."
+          },
+          {
+            "id": "unicorn-moonlit-paddock",
+            "name": "Moonlit Paddock",
+            "type": "Relic",
+            "tags": [
+              "horncraft",
+              "shelter"
+            ],
+            "effect": "Once per long rest, trace a circle in soil during a ten-minute rite. Until dawn, up to six sleepers inside wake immediately before a creature deliberately crosses the circle.",
+            "description": "Even sleeping foals raise one ear."
+          },
+          {
+            "id": "unicorn-chalice-of-the-first-spring",
+            "name": "Chalice of the First Spring",
+            "type": "Relic",
+            "tags": [
+              "horncraft",
+              "support",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to open a spring in touched earth for one minute. Up to four creatures that drink directly may each clear 1 Stress once.",
+            "description": "Unicorns queue by seniority."
+          },
+          {
+            "id": "unicorn-ivory-intercessor",
+            "name": "Ivory Intercessor",
+            "type": "Relic",
+            "tags": [
+              "horncraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when an ally within Close would mark HP from an attack you can see, spend 2 Hope to turn its force into pale light. The ally marks 1 fewer HP and shines like a torch until scene end.",
+            "description": "The horn points away from the fight."
+          },
+          {
+            "id": "unicorn-queen-s-single-stride",
+            "name": "Queen's Single Stride",
+            "type": "Gear",
+            "tags": [
+              "horncraft",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, mount a willing steed and spend 2 Hope for it to leap a visible gap up to Far with its usual load. Both banks must be solid and level enough for hooves.",
+            "description": "The moon keeps count as one stride."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "netmaker",
+      "name": "Netmaker Crate",
+      "summary": "The guild pays by the knot and charges extra for anything brought back alive.",
+      "color": "#90b9ad",
+      "pools": [
+        [
+          {
+            "id": "netmaker-shuttle-minnow",
+            "name": "Shuttle Minnow",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "utility"
+            ],
+            "effect": "Once per scene, push the little shuttle through a tangle of cord to untangle one arm's length without cutting it.",
+            "description": "It swims best in bad knots."
+          },
+          {
+            "id": "netmaker-mesh-gauge",
+            "name": "Mesh Gauge",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "investigation"
+            ],
+            "effect": "Once per scene, touch a gap and a carried object to learn whether the object can pass through the gap in any orientation.",
+            "description": "The guild appeals board uses the same gauge."
+          },
+          {
+            "id": "netmaker-float-cork",
+            "name": "Float Cork",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "retrieval"
+            ],
+            "effect": "Once per scene, tie the cork to a hand-sized item to keep it afloat until untied or dawn.",
+            "description": "Painted to resemble a surprised fish."
+          },
+          {
+            "id": "netmaker-leadline-bead",
+            "name": "Leadline Bead",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "scouting"
+            ],
+            "effect": "Once per scene, drop the bead on a cord to feel whether the bottom beneath you is soft, rocky or tangled, up to Close depth.",
+            "description": "A lead tongue tastes the bed."
+          },
+          {
+            "id": "netmaker-gudgeon-pocket",
+            "name": "Gudgeon Pocket",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "storage"
+            ],
+            "effect": "Once per scene, catch a live fish in the pocket to keep it breathing in air for ten minutes.",
+            "description": "The mesh always smells of the sea."
+          },
+          {
+            "id": "netmaker-netwife-s-thimble",
+            "name": "Netwife's Thimble",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "repair"
+            ],
+            "effect": "Once per scene, touch the two torn ends of one nonmagical net to mend a hand-sized hole instantly.",
+            "description": "The smallest knots have the longest marriages."
+          },
+          {
+            "id": "netmaker-catch-counter",
+            "name": "Catch Counter",
+            "type": "Charm",
+            "tags": [
+              "meshwork",
+              "investigation"
+            ],
+            "effect": "Once per scene, touch a closed net to learn the number of living things inside without opening it.",
+            "description": "One bead sulks at every miscount."
+          },
+          {
+            "id": "netmaker-fray-finch",
+            "name": "Fray Finch",
+            "type": "Charm",
+            "tags": [
+              "meshwork",
+              "alarm"
+            ],
+            "effect": "Once per scene, clip the woven bird to one tied rope. It chirps before the rope next parts under strain this scene.",
+            "description": "Its beak was tied on last."
+          }
+        ],
+        [
+          {
+            "id": "netmaker-slipmesh-glove",
+            "name": "Slipmesh Glove",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "mobility"
+            ],
+            "effect": "Once per scene, pass one empty hand through ordinary knotted mesh and back without disturbing the knots this action.",
+            "description": "The wrist remains very much your problem."
+          },
+          {
+            "id": "netmaker-purse-seine",
+            "name": "Purse Seine",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "retrieval"
+            ],
+            "effect": "Once per scene, cast over loose objects within Very Close to draw up to a dozen coin-sized pieces into your hand at once.",
+            "description": "The guild calls this gleaning."
+          },
+          {
+            "id": "netmaker-blue-buoy",
+            "name": "Blue Buoy",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "tracking"
+            ],
+            "effect": "Once per scene, fasten the buoy to a net or pack. For one scene its tiny twin points toward it while within Far.",
+            "description": "The twins quarrel over which is north."
+          },
+          {
+            "id": "netmaker-gullproof-veil",
+            "name": "Gullproof Veil",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "defense"
+            ],
+            "effect": "Once per scene, cover a meal or wounded creature within reach to keep mundane insects and scavenger birds off until the cover moves.",
+            "description": "No gull has signed the treaty."
+          },
+          {
+            "id": "netmaker-mist-gill",
+            "name": "Mist Gill",
+            "type": "Consumable",
+            "tags": [
+              "meshwork",
+              "survival"
+            ],
+            "effect": "On use, stretch the square across a vessel outdoors in fog to gather one waterskin of fresh water in ten minutes. The item is consumed.",
+            "description": "The catch tastes faintly of cloud."
+          },
+          {
+            "id": "netmaker-hammock-hitch",
+            "name": "Hammock Hitch",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "support"
+            ],
+            "effect": "Once per scene, cast your net between two fixed points within Close to make a hanging bed for one creature for the scene.",
+            "description": "One knot for the head and two for bad dreams."
+          },
+          {
+            "id": "netmaker-sardine-tripline",
+            "name": "Sardine Tripline",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "control"
+            ],
+            "effect": "Once per scene, when a creature crosses your laid net within reach, pull the corner to make it drop prone if it chooses to continue moving across it.",
+            "description": "The considerate may turn back."
+          },
+          {
+            "id": "netmaker-bycatch-shears",
+            "name": "Bycatch Shears",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "rescue"
+            ],
+            "effect": "Once per scene, touch a creature restrained by a mundane net to cut it free without breaking the rest of the net.",
+            "description": "A good crew can still sell the catch."
+          }
+        ],
+        [
+          {
+            "id": "netmaker-waterfall-screen",
+            "name": "Waterfall Screen",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per rest, spend 1 Hope to stretch the dripping mesh across a doorway. Until scene end the first flame to cross extinguishes if mundane or deals half damage if magical, then the screen falls.",
+            "description": "Some streams remember their old beds."
+          },
+          {
+            "id": "netmaker-seine-of-footsteps",
+            "name": "Seine of Footsteps",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "tracking"
+            ],
+            "effect": "Once per rest, drag the mesh across trampled soil for a minute to isolate the last set of tracks to cross and show their direction.",
+            "description": "Mud keeps whatever the knots discard."
+          },
+          {
+            "id": "netmaker-castaway-s-lift",
+            "name": "Castaway's Lift",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "rescue",
+              "Stress"
+            ],
+            "effect": "Once per rest, throw the bundled lift to a willing falling creature within Close and mark 1 Stress to catch it level with you. You must have a fixed anchor within reach.",
+            "description": "Their landing is somebody else's knot."
+          },
+          {
+            "id": "netmaker-echo-trawl",
+            "name": "Echo Trawl",
+            "type": "Relic",
+            "tags": [
+              "meshwork",
+              "scouting",
+              "Hope"
+            ],
+            "effect": "Once per rest, cast the net into darkness and spend 1 Hope. Pull it back to feel the outline of the nearest solid obstruction within Close in that direction.",
+            "description": "Its knots tighten around silence."
+          },
+          {
+            "id": "netmaker-quarrel-catcher",
+            "name": "Quarrel Catcher",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "defense"
+            ],
+            "effect": "Once per rest, when an arrow misses you or an ally within reach, catch it and sling it immediately to a willing ally within Close as usable ammunition.",
+            "description": "The guild returns all undamaged goods."
+          },
+          {
+            "id": "netmaker-divided-catch",
+            "name": "Divided Catch",
+            "type": "Charm",
+            "tags": [
+              "meshwork",
+              "support",
+              "Stress"
+            ],
+            "effect": "Once per rest, when two allies within Close pull the same rope or net, mark 1 Stress to give both advantage on their next roll this scene to haul that load.",
+            "description": "The braid has three strands."
+          },
+          {
+            "id": "netmaker-stowaway-mesh",
+            "name": "Stowaway Mesh",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "stealth"
+            ],
+            "effect": "Once per rest, spread a net over one stationary pile within reach. For ten minutes, loose objects slipped under it make no sound when they touch the pile.",
+            "description": "Packed for very delicate smuggling."
+          },
+          {
+            "id": "netmaker-knot-jury",
+            "name": "Knot Jury",
+            "type": "Tool",
+            "tags": [
+              "meshwork",
+              "investigation"
+            ],
+            "effect": "Once per rest, touch a bound captive's knot to learn whether its maker expected it to be opened from inside or outside, and which end releases it safely if either does.",
+            "description": "Knots give honest testimony under tension."
+          }
+        ],
+        [
+          {
+            "id": "netmaker-moon-trawler",
+            "name": "Moon Trawler",
+            "type": "Relic",
+            "tags": [
+              "meshwork",
+              "retrieval",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope beside water to draw one named lost object you personally saw sink within Far into your net after one minute, if one person can lift it.",
+            "description": "It hauls the reflection up first."
+          },
+          {
+            "id": "netmaker-storm-sweeper",
+            "name": "Storm Sweeper",
+            "type": "Relic",
+            "tags": [
+              "meshwork",
+              "terrain",
+              "Stress"
+            ],
+            "effect": "Once per long rest, raise the mast net and mark 2 Stress to catch mundane driving rain or hail over a Close area for one scene. Empty the net afterward as a harmless heap of wet ice.",
+            "description": "The guild sells weather by weight."
+          },
+          {
+            "id": "netmaker-king-s-escape-mesh",
+            "name": "King's Escape Mesh",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Once per long rest, unfold the silk under a group fall. Up to four falling creatures within Close land safely together if you spend 2 Hope and there are two anchor points within Close.",
+            "description": "The royal acrobats pay in advance."
+          },
+          {
+            "id": "netmaker-pearl-dragnet",
+            "name": "Pearl Dragnet",
+            "type": "Relic",
+            "tags": [
+              "meshwork",
+              "scouting",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 1 Hope to pull a net across one doorway. Until dawn or removed, it holds a pearl silhouette of the next creature to pass invisibly, which you can examine by touch.",
+            "description": "Invisible fish fetch poor prices."
+          },
+          {
+            "id": "netmaker-widow-s-final-cast",
+            "name": "Widow's Final Cast",
+            "type": "Relic",
+            "tags": [
+              "meshwork",
+              "control",
+              "Hope"
+            ],
+            "effect": "Once per long rest, throw the black net over one Large or smaller foe within Close and spend 2 Hope. It must spend its next action cutting itself free or remain in place until scene end. Allies can cut it out with an action.",
+            "description": "One cast for the monster that took the boat."
+          },
+          {
+            "id": "netmaker-mesh-of-many-hands",
+            "name": "Mesh of Many Hands",
+            "type": "Gear",
+            "tags": [
+              "meshwork",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, tie both ends to fixed points within Far and spend 1 Hope. For one scene the cast net becomes a walkable bridge for up to four at a time, sagging visibly at its limit.",
+            "description": "Every knot opens a little palm."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "innkeeper",
+      "name": "Innkeeper Crate",
+      "summary": "The roadside guild honours any host who gets every guest through the night.",
+      "color": "#c09a71",
+      "pools": [
+        [
+          {
+            "id": "innkeeper-last-crust-plate",
+            "name": "Last Crust Plate",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "supplies"
+            ],
+            "effect": "Once per scene, set one serving on this plate to keep it warm until its intended diner sits or the scene ends.",
+            "description": "A glaze worn thin by late arrivals."
+          },
+          {
+            "id": "innkeeper-guest-peg",
+            "name": "Guest Peg",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "utility"
+            ],
+            "effect": "Once per scene, hang a wet cloak on the peg and ring once to dry it in a minute.",
+            "description": "A little puddle appears under the brass boot."
+          },
+          {
+            "id": "innkeeper-mouse-rent",
+            "name": "Mouse Rent",
+            "type": "Consumable",
+            "tags": [
+              "hospitality",
+              "scouting"
+            ],
+            "effect": "On use, leave the crumb indoors and wait a minute. Mouse prints in flour point to the nearest opening a mouse could fit through within Close. The item is consumed.",
+            "description": "Rodents pay in directions."
+          },
+          {
+            "id": "innkeeper-taproom-wedge",
+            "name": "Taproom Wedge",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "alarm"
+            ],
+            "effect": "Once per scene, wedge an unlatched door ajar. The wedge coughs loudly when anyone next closes the door before dawn.",
+            "description": "The sound of the landlord clearing his throat."
+          },
+          {
+            "id": "innkeeper-bedbug-bailiff",
+            "name": "Bedbug Bailiff",
+            "type": "Charm",
+            "tags": [
+              "hospitality",
+              "investigation"
+            ],
+            "effect": "Once per scene, place this carved bug on a bed to learn whether anyone slept in it since sunset.",
+            "description": "Its warrant fits under a pillow."
+          },
+          {
+            "id": "innkeeper-bootroom-brush",
+            "name": "Bootroom Brush",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "tracking"
+            ],
+            "effect": "Once per scene, brush a boot sole over a saucer to separate the most recent layer of dirt from the older mud for inspection.",
+            "description": "Regulars wipe their feet twice."
+          },
+          {
+            "id": "innkeeper-soup-guest-s-spoon",
+            "name": "Soup Guest's Spoon",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "support"
+            ],
+            "effect": "Once per scene, offer a spoonful of food to a willing guest to learn whether they can safely swallow it now.",
+            "description": "The little spoon goes limp if the bite is too large."
+          },
+          {
+            "id": "innkeeper-quiet-tray",
+            "name": "Quiet Tray",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "stealth"
+            ],
+            "effect": "Once per scene, carry up to six vessels across a room without a clink or spill this action if you keep both hands on the handles.",
+            "description": "Perfected during a particularly long wake."
+          }
+        ],
+        [
+          {
+            "id": "innkeeper-cellar-coolstone",
+            "name": "Cellar Coolstone",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "supplies"
+            ],
+            "effect": "Once per scene, set the stone in a closed cupboard to keep its contents cellar-cold until dawn.",
+            "description": "Stamped with the landlord's favourite vintage."
+          },
+          {
+            "id": "innkeeper-vacancy-sign",
+            "name": "Vacancy Sign",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "scouting"
+            ],
+            "effect": "Once per scene, hang the sign on an ordinary guestroom door. It turns face up if the room currently contains a sleeping creature.",
+            "description": "The sign respects naps."
+          },
+          {
+            "id": "innkeeper-foldout-stool",
+            "name": "Foldout Stool",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "mobility"
+            ],
+            "effect": "Once per scene, tap the stool on level ground to grow a stable staircase up one person's height until moved or scene end.",
+            "description": "For guests who booked the loft."
+          },
+          {
+            "id": "innkeeper-common-pot",
+            "name": "Common Pot",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "support"
+            ],
+            "effect": "Once per scene, add two different rations to the pot and cook for ten minutes to feed three people for one meal.",
+            "description": "The third share is traditionally for a stranger."
+          },
+          {
+            "id": "innkeeper-cask-listener",
+            "name": "Cask Listener",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "investigation"
+            ],
+            "effect": "Once per scene, put your ear to a closed nonmagical barrel to hear its contents slosh, scuttle or scrape as if gently tilted.",
+            "description": "The barrel itself stays quite still."
+          },
+          {
+            "id": "innkeeper-floorboard-warden",
+            "name": "Floorboard Warden",
+            "type": "Charm",
+            "tags": [
+              "hospitality",
+              "stealth"
+            ],
+            "effect": "Once per scene, press the brass slipper to one room's floor to see which boards will creak under your weight for one minute.",
+            "description": "The night porter knows them by name."
+          },
+          {
+            "id": "innkeeper-spare-pillow",
+            "name": "Spare Pillow",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "rescue"
+            ],
+            "effect": "Once per scene, throw the pillow within Close as a hand-sized fragile object falls to cushion its landing before impact.",
+            "description": "The embroidery reads 'breakages charged'."
+          },
+          {
+            "id": "innkeeper-house-chalk",
+            "name": "House Chalk",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "navigation"
+            ],
+            "effect": "Once per scene, mark one door frame and name a willing guest. For the scene only you and that guest see the mark, even in darkness.",
+            "description": "Room numbers for discreet patrons."
+          }
+        ],
+        [
+          {
+            "id": "innkeeper-supper-truce",
+            "name": "Supper Truce",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "social",
+              "Hope"
+            ],
+            "effect": "Once per rest, seat two willing rivals at a meal and spend 1 Hope. Until either stands or strikes, each understands the other's spoken words.",
+            "description": "The gravy boat interprets badly told jokes correctly."
+          },
+          {
+            "id": "innkeeper-porter-s-ledger",
+            "name": "Porter's Ledger",
+            "type": "Tool",
+            "tags": [
+              "hospitality",
+              "storage"
+            ],
+            "effect": "Once per rest, enter a willing ally's name and a carried pack. For one hour that ally can lift the pack as if empty while carrying it toward the lodging where you signed.",
+            "description": "Return trips cost extra."
+          },
+          {
+            "id": "innkeeper-tavern-mat",
+            "name": "Tavern Mat",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "defense"
+            ],
+            "effect": "Once per rest, invite a willing creature within Close to step on the mat. The next time this scene it would be forcibly moved, the mat holds its feet in place instead.",
+            "description": "Wipe both feet before a brawl."
+          },
+          {
+            "id": "innkeeper-kitchen-hatch",
+            "name": "Kitchen Hatch",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "support",
+              "Stress"
+            ],
+            "effect": "Once per rest, mark 1 Stress and tap a wall shared with an adjacent room. Open a serving hatch for one action, just wide enough to pass a plate or small item through ordinary wood or plaster.",
+            "description": "A bell rings on both sides."
+          },
+          {
+            "id": "innkeeper-landlady-s-look",
+            "name": "Landlady's Look",
+            "type": "Charm",
+            "tags": [
+              "hospitality",
+              "control",
+              "Hope"
+            ],
+            "effect": "Once per rest, when a creature within Close breaks an object in your presence, spend 1 Hope to make the price in copper glow above it for the scene, visible even if the culprit hides behind furniture.",
+            "description": "The price includes sweeping up."
+          },
+          {
+            "id": "innkeeper-alewife-s-rest",
+            "name": "Alewife's Rest",
+            "type": "Consumable",
+            "tags": [
+              "hospitality",
+              "support",
+              "Stress"
+            ],
+            "effect": "On use, split the bottle with a willing ally during a ten-minute break. One of you may mark 1 Stress so the other clears 2 Stress. The item is consumed.",
+            "description": "The listener gets the bitter half."
+          },
+          {
+            "id": "innkeeper-turnkey-blanket",
+            "name": "Turnkey Blanket",
+            "type": "Gear",
+            "tags": [
+              "hospitality",
+              "defense"
+            ],
+            "effect": "Once per rest, wrap a willing resting creature and speak a waking word. Until dawn it wakes immediately if that word is spoken within Close, even through ordinary sleep or noise.",
+            "description": "The morning shift once learned the word by mistake."
+          },
+          {
+            "id": "innkeeper-guest-right-seal",
+            "name": "Guest Right Seal",
+            "type": "Charm",
+            "tags": [
+              "hospitality",
+              "social"
+            ],
+            "effect": "Once per rest, give a willing host your seal and name one guest. Until dawn, you sense if the host deliberately revokes that guest's welcome, wherever you are.",
+            "description": "The insult arrives piping hot."
+          }
+        ],
+        [
+          {
+            "id": "innkeeper-roadside-common-room",
+            "name": "Roadside Common Room",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "shelter",
+              "Hope"
+            ],
+            "effect": "Once per long rest, hang the inn sign on a freestanding tree and spend 2 Hope. Its hollow opens into a furnished common room for six until dawn, when all guests and belongings step out. Its door admits anyone.",
+            "description": "Even the oak insists on a public licence."
+          },
+          {
+            "id": "innkeeper-inn-at-the-last-mile",
+            "name": "Inn at the Last Mile",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, at dawn register one doorway. Until next dawn, spend 2 Hope while touching another ordinary door within Far to step alone through the registered doorway if it is open.",
+            "description": "Late checkout is a matter of distance."
+          },
+          {
+            "id": "innkeeper-bailiff-s-breakage-book",
+            "name": "Bailiff's Breakage Book",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "repair"
+            ],
+            "effect": "Once per long rest, record a nonmagical furnishing as it breaks within Close. Pay a handful of coin before dawn to restore it from its pieces after one minute of sweeping.",
+            "description": "The deposit was for exactly this."
+          },
+          {
+            "id": "innkeeper-supper-for-the-missing",
+            "name": "Supper for the Missing",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "scouting",
+              "Hope"
+            ],
+            "effect": "Once per long rest, set a place for a willing ally who shared your last meal and spend 1 Hope. Until the soup cools in ten minutes they can hear you speak across any distance and answer with one sentence.",
+            "description": "Bread is laid on the empty chair."
+          },
+          {
+            "id": "innkeeper-last-bed-token",
+            "name": "Last Bed Token",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "rescue",
+              "Stress"
+            ],
+            "effect": "Once per long rest, when an ally within reach would mark their final HP, break the token and mark 2 Stress to leave them at 1 HP asleep until an ally spends an action waking them or they take damage. The token reforms at dawn after a long rest.",
+            "description": "Nobody dies standing in the lobby."
+          },
+          {
+            "id": "innkeeper-house-on-the-house",
+            "name": "House on the House",
+            "type": "Relic",
+            "tags": [
+              "hospitality",
+              "support",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Once per long rest, offer a hot meal to up to four willing guests at a ten-minute sitting and spend 2 Hope. Each may clear 1 Stress or give their share to let another diner clear 1 additional Stress, at most 2 per diner.",
+            "description": "The guild pays only for clean plates."
+          }
+        ]
+      ]
+    },
+    {
       "id": "duelist",
       "name": "Duelist Crate",
       "summary": "Measured steel, seconds and first blood",
