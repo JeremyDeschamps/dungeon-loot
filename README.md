@@ -18,6 +18,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Crate | What fits the pool |
 | --- | --- |
 | Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
+| Beaver Crate | The lodge pays in heartwood for every dry bed downstream. (search tag `damcraft`) |
+| Cicada Crate | The brood grants back pay to anyone who sleeps through a siege. (search tag `ecdysis`) |
+| Griffin Crate | The high aerie lends out its treasure against a pledge of safe return. (search tag `aeriecraft`) |
+| Bailiff Crate | The hundred court accepts payment in seized curses and overdue miracles. (search tag `seizure`) |
+| Vinegar Crate | The sourhouse buys spoiled wine and sells the trouble by the spoonful. (search tag `acetification`) |
 | Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
 | Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |
 | Mycelium Crate | Spore prints, nurse logs and news carried underfoot (search tag `fungal`) |
