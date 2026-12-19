@@ -43,6 +43,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Troll Crate | Bridge tolls, spare limbs and bargains with the folk underneath (search tag `bridgecraft`) |
 | Orchard Crate | Grafted branches, disputed windfalls and the last harvest (search tag `pomology`) |
 | Chandler Crate | Borrowed fire, candle auctions and night watches paid in wax (search tag `wickcraft`) |
+| Crab Crate | Sideways salvage and ransoms payable in fish heads (search tag `shorecraft`) |
+| Hydra Crate | Severance pay from a court where every head gets a vote (search tag `polycephaly`) |
+| Wheelwright Crate | Living spokes, walking freight and disputed rights of way (search tag `waincraft`) |
+| Herald Crate | Safe conduct, troublesome titles and a right of reply (search tag `armorial`) |
+| Tortoise Crate | Mobile shelter and rewards for arriving in your own time (search tag `chelonian`) |
 | Oracle Crate | Omens, casting lots and questions with a price |
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
 | Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
