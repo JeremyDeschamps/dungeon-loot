@@ -9251,6 +9251,1803 @@
       ]
     },
     {
+      "id": "crab",
+      "name": "Crab Crate",
+      "summary": "Sideways salvage and ransoms payable in fish heads",
+      "color": "#d77866",
+      "pools": [
+        [
+          {
+            "id": "crab-tollclaw",
+            "name": "Tollclaw",
+            "type": "Purse",
+            "tags": [
+              "shorecraft",
+              "barter"
+            ],
+            "effect": "Once per scene, offer the open claw a handful of mixed coins. It pinches out the exact toll you name if the coins can pay it.",
+            "description": "Makes change. Takes umbrage."
+          },
+          {
+            "id": "crab-sand-supper",
+            "name": "Sand Supper",
+            "type": "Dish",
+            "tags": [
+              "shorecraft",
+              "foraging"
+            ],
+            "effect": "Once per scene, rake wet sand through its little legs. It sorts one handful of edible shellfish from ordinary grit and inedible shells.",
+            "description": "Dinner for one very small knight."
+          },
+          {
+            "id": "crab-borrowed-pincer",
+            "name": "Borrowed Pincer",
+            "type": "Tongs",
+            "tags": [
+              "shorecraft",
+              "handling"
+            ],
+            "effect": "Once per scene, point at a loose object smaller than a coin within Very Close range. A sand claw pinches it and holds it up for collection for one minute.",
+            "description": "Favoured by pearl sorters with stiff backs."
+          },
+          {
+            "id": "crab-shorewife-s-buttons",
+            "name": "Shorewife's Buttons",
+            "type": "Buttons",
+            "tags": [
+              "shorecraft",
+              "navigation"
+            ],
+            "effect": "Once per scene, drop one button in a tidal pool. Until dusk its painted legs point toward the last high-water line.",
+            "description": "Sewn upside down for the benefit of the wearer."
+          },
+          {
+            "id": "crab-scuttle-ink",
+            "name": "Scuttle Ink",
+            "type": "Stylus",
+            "tags": [
+              "shorecraft",
+              "secrecy"
+            ],
+            "effect": "Once per scene, write one line in damp sand. Until the tide erases it the words can only be read by someone walking sideways past them.",
+            "description": "An inconvenient alphabet for cavalry."
+          },
+          {
+            "id": "crab-shedskin-measure",
+            "name": "Shedskin Measure",
+            "type": "Tape",
+            "tags": [
+              "shorecraft",
+              "craft"
+            ],
+            "effect": "Once per scene, wrap the empty claw around a wrist. It molts into a stiff hollow copy of that wrist's dimensions for one hour.",
+            "description": "The guild fits manacles and mittens at the same counter."
+          },
+          {
+            "id": "crab-eyestalk-pin",
+            "name": "Eyestalk Pin",
+            "type": "Brooch",
+            "tags": [
+              "shorecraft",
+              "scouting"
+            ],
+            "effect": "Once per scene, set the pin on your shoulder. For one minute you can see directly behind you by closing one eye.",
+            "description": "Portrait painters charge extra."
+          },
+          {
+            "id": "crab-barnacle-pick",
+            "name": "Barnacle Pick",
+            "type": "Comb",
+            "tags": [
+              "shorecraft",
+              "cleaning"
+            ],
+            "effect": "Once per scene, draw the shell teeth over an armful of salvaged gear. Salt crust and ordinary shell growth fall away without damaging the surface.",
+            "description": "The barnacles leave in alphabetical order."
+          }
+        ],
+        [
+          {
+            "id": "crab-widow-s-nipper",
+            "name": "Widow's Nipper",
+            "type": "Gauntlet",
+            "tags": [
+              "shorecraft",
+              "rescue"
+            ],
+            "effect": "Once per scene, pinch the knot of a rope binding a willing creature within reach. The knot walks to the rope's end and falls off.",
+            "description": "She kept the rope after the wedding."
+          },
+          {
+            "id": "crab-sand-ledger",
+            "name": "Sand Ledger",
+            "type": "Tablet",
+            "tags": [
+              "shorecraft",
+              "tracking"
+            ],
+            "effect": "Once per scene, press the claw seal to a patch of beach. For a minute the sand raises tiny mounds along the freshest buried drag trail within Close range.",
+            "description": "Smugglers call it an unfair witness."
+          },
+          {
+            "id": "crab-eightpeg-belt",
+            "name": "Eightpeg Belt",
+            "type": "Belt",
+            "tags": [
+              "shorecraft",
+              "mobility"
+            ],
+            "effect": "Once per scene, turn sideways before entering a tight passage. For one move through it you and your worn gear fit wherever the width of your head fits.",
+            "description": "Breathe out. Apologise to the buckle."
+          },
+          {
+            "id": "crab-quarrelling-claws",
+            "name": "Quarrelling Claws",
+            "type": "Clasps",
+            "tags": [
+              "shorecraft",
+              "alarm"
+            ],
+            "effect": "Once per scene, clip the pair to opposite lips of a container. For the scene, opening it makes them argue loudly until they touch again.",
+            "description": "Neither admits to letting go first."
+          },
+          {
+            "id": "crab-stalk-lantern",
+            "name": "Stalk Lantern",
+            "type": "Lantern",
+            "tags": [
+              "shorecraft",
+              "visibility"
+            ],
+            "effect": "Once per scene, plant the lantern in wet sand. Two lights rise on stalks for the scene, illuminating only things beneath the surface within Very Close range.",
+            "description": "Good for dropped rings and bad engagements."
+          },
+          {
+            "id": "crab-tidepool-nursery",
+            "name": "Tidepool Nursery",
+            "type": "Bowl",
+            "tags": [
+              "shorecraft",
+              "support"
+            ],
+            "effect": "Once per scene, put a small aquatic creature in the bowl with a spoon of seawater. It has clean, breathable water for the next hour.",
+            "description": "The crablets get the best rooms."
+          },
+          {
+            "id": "crab-red-march-sabots",
+            "name": "Red March Sabots",
+            "type": "Clogs",
+            "tags": [
+              "shorecraft",
+              "mobility"
+            ],
+            "effect": "Once per scene, sidestep across a stretch of loose shingle. One ally following your sideways tracks this scene crosses that same stretch silently.",
+            "description": "Marching forward voids the guarantee."
+          },
+          {
+            "id": "crab-molt-receipt",
+            "name": "Molt Receipt",
+            "type": "Token",
+            "tags": [
+              "shorecraft",
+              "disguise"
+            ],
+            "effect": "Once per scene, press the token to your bare hand. It produces a thin shell glove bearing your exact handprint for one minute before it crumbles.",
+            "description": "Proof of presence sold separately."
+          }
+        ],
+        [
+          {
+            "id": "crab-castoff-pauldron",
+            "name": "Castoff Pauldron",
+            "type": "Pauldron",
+            "tags": [
+              "shorecraft",
+              "escape",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, when something grapples you, mark 1 Stress to shed the pauldron and step free to a space within Very Close range. It regrows at your next rest.",
+            "description": "Keep the clasp. The rest is mostly calcium."
+          },
+          {
+            "id": "crab-wreckpicker-s-yoke",
+            "name": "Wreckpicker's Yoke",
+            "type": "Harness",
+            "tags": [
+              "shorecraft",
+              "salvage",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and place both pincers on a submerged chest within reach. Crab legs carry it to the nearest bank within Far range over one minute.",
+            "description": "No dividends on empty chests."
+          },
+          {
+            "id": "crab-breakwater-brood",
+            "name": "Breakwater Brood",
+            "type": "Badge",
+            "tags": [
+              "shorecraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and scatter the shell badges at your feet. Spectral crabs catch the next wave or surge that would knock anyone within Very Close range prone this scene.",
+            "description": "Tiny claws. Excellent union."
+          },
+          {
+            "id": "crab-ransom-pincer",
+            "name": "Ransom Pincer",
+            "type": "Lock",
+            "tags": [
+              "shorecraft",
+              "control"
+            ],
+            "effect": "Once per short or long rest, clamp the claw on an unattended weapon. It crawls away with the weapon at walking speed for one minute or until someone feeds it a coin.",
+            "description": "A veteran of the cutlery wars."
+          },
+          {
+            "id": "crab-redcap-parade",
+            "name": "Redcap Parade",
+            "type": "Standard",
+            "tags": [
+              "shorecraft",
+              "distraction"
+            ],
+            "effect": "Once per short or long rest, wave the flag beside water. For one minute a procession of red crabs within Close range copies your gestures and makes enough noise to mask ordinary speech.",
+            "description": "Every captain outranks the drummer."
+          },
+          {
+            "id": "crab-foamgrip-bracers",
+            "name": "Foamgrip Bracers",
+            "type": "Bracers",
+            "tags": [
+              "shorecraft",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, when an ally within Very Close range is swept away, spend 1 Hope to catch them in a foam pincer. Pull them to your footing immediately.",
+            "description": "They always leave a little salt on the sleeve."
+          },
+          {
+            "id": "crab-kingclaw-vice",
+            "name": "Kingclaw Vice",
+            "type": "Vice",
+            "tags": [
+              "shorecraft",
+              "craft"
+            ],
+            "effect": "Once per short or long rest, set the vice on a mundane metal bar within reach. For one minute the bar bends like a crab leg at one joint you choose, then holds that angle.",
+            "description": "The armourer calls it a royal curtsy."
+          },
+          {
+            "id": "crab-lowtide-embassy",
+            "name": "Lowtide Embassy",
+            "type": "Shell",
+            "tags": [
+              "shorecraft",
+              "communication"
+            ],
+            "effect": "Once per short or long rest, offer a crab a morsel and listen through the shell. For ten minutes you and that crab understand each other's speech.",
+            "description": "The locals have strong views on buckets."
+          }
+        ],
+        [
+          {
+            "id": "crab-carapace-court",
+            "name": "Carapace Court",
+            "type": "Mantle",
+            "tags": [
+              "shorecraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope when a creature within Close range would take Severe physical damage. Shell plates form around it, reducing that hit to Minor and pinning its feet until its next action.",
+            "description": "The sentence is one moment of absolute stillness."
+          },
+          {
+            "id": "crab-red-shore-muster",
+            "name": "Red Shore Muster",
+            "type": "Horn",
+            "tags": [
+              "shorecraft",
+              "terrain",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and sound the horn on a shore. For ten minutes a host of crabs clears a cart-wide strip of loose stones and debris up to Far range along that shore.",
+            "description": "Payment comes due in fish heads."
+          },
+          {
+            "id": "crab-king-s-spare-limb",
+            "name": "King's Spare Limb",
+            "type": "Brace",
+            "tags": [
+              "shorecraft",
+              "support"
+            ],
+            "effect": "Once per long rest, touch a willing creature missing the use of a limb. For the scene a spectral crab limb lets it use that limb normally, including holding gear. The limb vanishes at scene end.",
+            "description": "Royal charity comes with impressive pincers."
+          },
+          {
+            "id": "crab-scuttlekeep",
+            "name": "Scuttlekeep",
+            "type": "Coffer",
+            "tags": [
+              "shorecraft",
+              "shelter",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope to unfold the coffer into a hut on crab legs for ten minutes. It carries up to four willing riders sideways over the bed of water up to Close depth, keeping its cabin dry.",
+            "description": "The door faces yesterday's direction of travel."
+          },
+          {
+            "id": "crab-duel-at-ebb",
+            "name": "Duel at Ebb",
+            "type": "Crown",
+            "tags": [
+              "shorecraft",
+              "control",
+              "Stress"
+            ],
+            "effect": "Once per long rest, challenge one foe within Close range and mark 2 Stress. Until your next action, whenever it moves sideways you may immediately move the same distance sideways, up to Close range, without crossing obstacles.",
+            "description": "The court judges footwork before blood."
+          },
+          {
+            "id": "crab-last-molt",
+            "name": "Last Molt",
+            "type": "Cape",
+            "tags": [
+              "shorecraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when a physical hit would mark your last HP, spend 2 Hope to leave a cracked shell in your place. Mark only enough HP to leave one unmarked and fall prone where you stood.",
+            "description": "The second shell fits rather tightly."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "hydra",
+      "name": "Hydra Crate",
+      "summary": "Severance pay from a court where every head gets a vote",
+      "color": "#8dc585",
+      "pools": [
+        [
+          {
+            "id": "hydra-forktongue-taster",
+            "name": "Forktongue Taster",
+            "type": "Spoon",
+            "tags": [
+              "polycephaly",
+              "detection"
+            ],
+            "effect": "Once per scene, dip the split spoon in two cups. Its tongues knot if the liquids share an ingredient other than water.",
+            "description": "Terrible at tasting soup alone."
+          },
+          {
+            "id": "hydra-chorus-reed",
+            "name": "Chorus Reed",
+            "type": "Pipe",
+            "tags": [
+              "polycephaly",
+              "performance"
+            ],
+            "effect": "Once per scene, play one note. For a minute it sounds like three voices of different pitch singing the same note at your location.",
+            "description": "Auditions counted by neck."
+          },
+          {
+            "id": "hydra-neckcount-cord",
+            "name": "Neckcount Cord",
+            "type": "Cord",
+            "tags": [
+              "polycephaly",
+              "scouting"
+            ],
+            "effect": "Once per scene, point the cord through an opening. It knots once for each awake head you can already see beyond it, even if the heads overlap.",
+            "description": "Issued to hydra census clerks."
+          },
+          {
+            "id": "hydra-scale-alphabet",
+            "name": "Scale Alphabet",
+            "type": "Tiles",
+            "tags": [
+              "polycephaly",
+              "communication"
+            ],
+            "effect": "Once per scene, arrange the tiles into one word. For the scene snapping off one tile makes a duplicate of that letter in your palm; the copy fades when read.",
+            "description": "Especially prized by scribes who run out of vowels."
+          },
+          {
+            "id": "hydra-twinjaw-peg",
+            "name": "Twinjaw Peg",
+            "type": "Peg",
+            "tags": [
+              "polycephaly",
+              "utility"
+            ],
+            "effect": "Once per scene, bite the peg into a wooden surface. A second peg sprouts a handspan beside it for the scene, each strong enough to hold a pack.",
+            "description": "Its brood always hangs together."
+          },
+          {
+            "id": "hydra-broth-of-seven-opinions",
+            "name": "Broth of Seven Opinions",
+            "type": "Cup",
+            "tags": [
+              "polycephaly",
+              "cooking"
+            ],
+            "effect": "Once per scene, swirl a spoonful of stew. For a minute each sip tastes of exactly one ingredient of your choice present in the stew.",
+            "description": "Six heads sent it back."
+          },
+          {
+            "id": "hydra-blinkchain-beads",
+            "name": "Blinkchain Beads",
+            "type": "Beads",
+            "tags": [
+              "polycephaly",
+              "signaling"
+            ],
+            "effect": "Once per scene, give one bead to a willing creature. For an hour blinking twice deliberately makes its bead blink, provided you are within Close range.",
+            "description": "An audience of two eyes apiece."
+          },
+          {
+            "id": "hydra-hatchling-s-yawn",
+            "name": "Hatchling's Yawn",
+            "type": "Hinge",
+            "tags": [
+              "polycephaly",
+              "storage"
+            ],
+            "effect": "Once per scene, fit the tooth hinge to a sack. For the scene the sack opens wide enough for any object that normally fits inside it, then shuts at a word.",
+            "description": "Feed the bag handle first."
+          }
+        ],
+        [
+          {
+            "id": "hydra-stumpwick",
+            "name": "Stumpwick",
+            "type": "Candle",
+            "tags": [
+              "polycephaly",
+              "lighting"
+            ],
+            "effect": "Once per scene, pinch off the burning tip to make two smaller flames. For ten minutes each lights a separate wick without heat and neither can be divided again.",
+            "description": "The wick drawer requires pruning."
+          },
+          {
+            "id": "hydra-second-swallow",
+            "name": "Second Swallow",
+            "type": "Flask",
+            "tags": [
+              "polycephaly",
+              "support"
+            ],
+            "effect": "Once per scene, pour one dose of a drink or potion into the flask and name one of two willing drinkers within reach. Both may taste it immediately, but only the named drinker gains its effects. Consume the original dose.",
+            "description": "The other head always complains."
+          },
+          {
+            "id": "hydra-disagreeing-jaws",
+            "name": "Disagreeing Jaws",
+            "type": "Brooch",
+            "tags": [
+              "polycephaly",
+              "social"
+            ],
+            "effect": "Once per scene, before speaking a promise, whisper a reservation into one jaw. For an hour the other jaw repeats that reservation when someone quotes your promise within reach.",
+            "description": "Popular with the younger heads of state."
+          },
+          {
+            "id": "hydra-neckweave-sling",
+            "name": "Neckweave Sling",
+            "type": "Sling",
+            "tags": [
+              "polycephaly",
+              "handling"
+            ],
+            "effect": "Once per scene, loop it around up to three fragile objects within reach. For the scene the straps independently keep each object upright as you carry them.",
+            "description": "Three stewpots. One trip."
+          },
+          {
+            "id": "hydra-spitebud-shears",
+            "name": "Spitebud Shears",
+            "type": "Shears",
+            "tags": [
+              "polycephaly",
+              "craft"
+            ],
+            "effect": "Once per scene, trim a living shoot within reach. Two pliable twig handles grow at its cut end and last for the scene, strong enough together to support one person.",
+            "description": "The guild advertises improved branch management."
+          },
+          {
+            "id": "hydra-manymouth-funnel",
+            "name": "Manymouth Funnel",
+            "type": "Funnel",
+            "tags": [
+              "polycephaly",
+              "utility"
+            ],
+            "effect": "Once per scene, pour a mundane liquid through it. For a minute its five necks divide the flow equally among up to five vessels within reach.",
+            "description": "A peace treaty for thirsty siblings."
+          },
+          {
+            "id": "hydra-arguing-collar",
+            "name": "Arguing Collar",
+            "type": "Collar",
+            "tags": [
+              "polycephaly",
+              "defense",
+              "Stress"
+            ],
+            "effect": "Once per scene, when someone uses a voice effect against you, mark 1 Stress to have the collar shout contradictory orders. Gain advantage on your reaction roll against that effect.",
+            "description": "Any motion requires a dissenting vote."
+          },
+          {
+            "id": "hydra-crown-of-naps",
+            "name": "Crown of Naps",
+            "type": "Nightcap",
+            "tags": [
+              "polycephaly",
+              "watch"
+            ],
+            "effect": "Once per scene, while resting, appoint one cloth head to listen for a named sound within Close range. For an hour it wakes you upon hearing that sound once.",
+            "description": "The other heads snore in shifts."
+          }
+        ],
+        [
+          {
+            "id": "hydra-hatchfork-visor",
+            "name": "Hatchfork Visor",
+            "type": "Mask",
+            "tags": [
+              "polycephaly",
+              "scouting",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress to send two illusory heads around opposite sides of an adjacent obstacle. For one minute you see through both while your own eyes stay shut.",
+            "description": "Two views of the same bad idea."
+          },
+          {
+            "id": "hydra-grafting-torc",
+            "name": "Grafting Torc",
+            "type": "Torc",
+            "tags": [
+              "polycephaly",
+              "support",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope as an ally within Very Close range loses speech. For the scene a small neck sprouts from your torc and speaks aloud whatever the ally chooses to say.",
+            "description": "The courtesy title is Visiting Head."
+          },
+          {
+            "id": "hydra-second-bite-bridle",
+            "name": "Second Bite Bridle",
+            "type": "Bridle",
+            "tags": [
+              "polycephaly",
+              "offense",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, after missing a target in Melee, mark 1 Stress. A spectral jaw keeps its scent until the end of the scene, giving advantage on your next attack against it.",
+            "description": "All seven teeth demand a recount."
+          },
+          {
+            "id": "hydra-cautery-veil",
+            "name": "Cautery Veil",
+            "type": "Veil",
+            "tags": [
+              "polycephaly",
+              "defense"
+            ],
+            "effect": "Once per short or long rest, when fire hits you, shed one of the veil's heads to reduce that hit by one damage threshold. Until your next action you can see only directly ahead.",
+            "description": "The blind side grows back first."
+          },
+          {
+            "id": "hydra-hydraling-chorusbook",
+            "name": "Hydraling Chorusbook",
+            "type": "Book",
+            "tags": [
+              "polycephaly",
+              "communication",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and assign up to three willing allies within Close range a paper head each. For ten minutes you hear whatever each head is told directly, one voice at a time.",
+            "description": "Turn the page to grant the floor."
+          },
+          {
+            "id": "hydra-necklace-of-last-words",
+            "name": "Necklace of Last Words",
+            "type": "Necklace",
+            "tags": [
+              "polycephaly",
+              "investigation"
+            ],
+            "effect": "Once per short or long rest, touch a freshly severed beast head. Its tiny twin grows from the necklace and mimics the last sound the beast heard once, then falls silent.",
+            "description": "The jeweller recommends washing behind the ears."
+          },
+          {
+            "id": "hydra-stumpskin-pouch",
+            "name": "Stumpskin Pouch",
+            "type": "Pouch",
+            "tags": [
+              "polycephaly",
+              "supply",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, place one mundane wooden peg or nail inside and mark 1 Stress. Withdraw six matching copies that last an hour and cannot themselves be copied.",
+            "description": "Cut price. Cut product. Same result."
+          },
+          {
+            "id": "hydra-sevenneck-sash",
+            "name": "Sevenneck Sash",
+            "type": "Sash",
+            "tags": [
+              "polycephaly",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope to extend the sash's necks to three handholds within Close range. Until your next action you may hang between them with both hands free.",
+            "description": "The knot is the only part that fears heights."
+          }
+        ],
+        [
+          {
+            "id": "hydra-council-of-teeth",
+            "name": "Council of Teeth",
+            "type": "Circlet",
+            "tags": [
+              "polycephaly",
+              "support",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope before up to three willing allies within Close range make a group action roll. One ally may reroll their supporting roll and must use the new result.",
+            "description": "The deciding vote tends to have the longest fangs."
+          },
+          {
+            "id": "hydra-unfinished-hydra",
+            "name": "Unfinished Hydra",
+            "type": "Idol",
+            "tags": [
+              "polycephaly",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when a mundane blow breaks a door within reach, spend 2 Hope. Two closed wooden doors sprout in its frame in succession, each requiring a separate successful action to break or open. Both fade after one minute.",
+            "description": "An especially unpopular architectural style."
+          },
+          {
+            "id": "hydra-last-head-standing",
+            "name": "Last Head Standing",
+            "type": "Helm",
+            "tags": [
+              "polycephaly",
+              "rescue",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Once per long rest, when an ally within Very Close range would mark their last HP, mark 2 Stress and spend 1 Hope. One helm head wilts; the ally marks only enough HP to leave one unmarked.",
+            "description": "Six polished crests. One plain stump."
+          },
+          {
+            "id": "hydra-forked-pursuit",
+            "name": "Forked Pursuit",
+            "type": "Greaves",
+            "tags": [
+              "polycephaly",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope as you set out on foot. For one minute a spectral second body walks an alternate clear route within Close range of you. At the end choose either body's location and dismiss the other. The double cannot act or carry things.",
+            "description": "Even the boots disagree about shortcuts."
+          },
+          {
+            "id": "hydra-throat-of-the-brood",
+            "name": "Throat of the Brood",
+            "type": "Gorget",
+            "tags": [
+              "polycephaly",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope when a gas cloud reaches you. For the scene the gorget's seven mouths inhale that cloud within Close range. You must remain still or all captured gas escapes at your feet.",
+            "description": "Do not invite this head to sing."
+          },
+          {
+            "id": "hydra-bickering-regalia",
+            "name": "Bickering Regalia",
+            "type": "Diadem",
+            "tags": [
+              "polycephaly",
+              "control",
+              "Stress"
+            ],
+            "effect": "Once per long rest, point two heads at one foe within Close range and mark 2 Stress. Until your next action the foe must choose between speaking and moving each time it acts; you are bound by the same choice.",
+            "description": "At last, a motion passed unanimously."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "wheelwright",
+      "name": "Wheelwright Crate",
+      "summary": "Living spokes, walking freight and disputed rights of way",
+      "color": "#cea975",
+      "pools": [
+        [
+          {
+            "id": "wheelwright-truewheel-chalk",
+            "name": "Truewheel Chalk",
+            "type": "Chalk",
+            "tags": [
+              "waincraft",
+              "inspection"
+            ],
+            "effect": "Once per scene, mark a wheel rim and turn it once. Any section running out of true leaves a red mark on the hub.",
+            "description": "A wheelwright's apprentice can blame the road exactly once."
+          },
+          {
+            "id": "wheelwright-axlethirst-cup",
+            "name": "Axlethirst Cup",
+            "type": "Cup",
+            "tags": [
+              "waincraft",
+              "maintenance"
+            ],
+            "effect": "Once per scene, touch the cup to a squeaking mundane axle. It measures the exact amount of grease needed for quiet travel for an hour.",
+            "description": "Always serves grease at room temperature."
+          },
+          {
+            "id": "wheelwright-spoke-harp",
+            "name": "Spoke Harp",
+            "type": "Fork",
+            "tags": [
+              "waincraft",
+              "detection"
+            ],
+            "effect": "Once per scene, tap a wheel's spokes. The weakest sounds one note below the rest, even when the fault is hidden inside the wood.",
+            "description": "The guild tune has no flat notes."
+          },
+          {
+            "id": "wheelwright-felloe-pattern",
+            "name": "Felloe Pattern",
+            "type": "Stencil",
+            "tags": [
+              "waincraft",
+              "craft"
+            ],
+            "effect": "Once per scene, lay the stencil against a broken rim. For one hour it holds the missing piece's curve and length for cutting a replacement.",
+            "description": "The pattern remembers the circle."
+          },
+          {
+            "id": "wheelwright-rutter-s-thimble",
+            "name": "Rutter's Thimble",
+            "type": "Thimble",
+            "tags": [
+              "waincraft",
+              "tracking"
+            ],
+            "effect": "Once per scene, press it into a wheel rut. A tiny raised model shows the width and tread of the wheel that last made that mark.",
+            "description": "A wagon's signature fits on a fingertip."
+          },
+          {
+            "id": "wheelwright-linchpin-chick",
+            "name": "Linchpin Chick",
+            "type": "Pin",
+            "tags": [
+              "waincraft",
+              "alarm"
+            ],
+            "effect": "Once per scene, tap the little brass beak against a fitted wheel pin. For the scene it chirps if that pin begins to slide free.",
+            "description": "Raised on a diet of road dust."
+          },
+          {
+            "id": "wheelwright-downhill-bead",
+            "name": "Downhill Bead",
+            "type": "Plumb line",
+            "tags": [
+              "waincraft",
+              "navigation"
+            ],
+            "effect": "Once per scene, lay the line inside a stationary wheel. The bead rolls to the side the cart would drift toward if unbraked, even on a nearly level floor.",
+            "description": "It has never voted uphill."
+          },
+          {
+            "id": "wheelwright-mudguard-fan",
+            "name": "Mudguard Fan",
+            "type": "Fan",
+            "tags": [
+              "waincraft",
+              "utility"
+            ],
+            "effect": "Once per scene, flick the fan beside a rolling wheel. For one minute mud thrown by that wheel lands in a neat ridge beside the rut.",
+            "description": "A luxury invented for parade marshals."
+          }
+        ],
+        [
+          {
+            "id": "wheelwright-riverfelloe",
+            "name": "Riverfelloe",
+            "type": "Rim",
+            "tags": [
+              "waincraft",
+              "mobility"
+            ],
+            "effect": "Once per scene, touch a loose wheel to calm water. For a minute it floats upright and supports one pack slung from its axle hole.",
+            "description": "The first customer demanded a refund for the missing boat."
+          },
+          {
+            "id": "wheelwright-patient-chock",
+            "name": "Patient Chock",
+            "type": "Chock",
+            "tags": [
+              "waincraft",
+              "defense"
+            ],
+            "effect": "Once per scene, wedge the chock beneath a stationary cart. For the scene it follows that wheel if jostled, keeping the cart still until you speak its name.",
+            "description": "Named Stay by generations of original thinkers."
+          },
+          {
+            "id": "wheelwright-rimrunner-bobbin",
+            "name": "Rimrunner Bobbin",
+            "type": "Bobbin",
+            "tags": [
+              "waincraft",
+              "measurement"
+            ],
+            "effect": "Once per scene, seat the bobbin on a hub. Until the scene ends its thread records distance actually rolled, ignoring any turns made with the wheel off the ground.",
+            "description": "Oxen distrust its bookkeeping."
+          },
+          {
+            "id": "wheelwright-tandem-key",
+            "name": "Tandem Key",
+            "type": "Key",
+            "tags": [
+              "waincraft",
+              "transport"
+            ],
+            "effect": "Once per scene, touch the key to two handcarts within reach. For ten minutes the unloaded rear cart follows the front cart's turns exactly while within Very Close range.",
+            "description": "Apprentices love it until they have to reverse."
+          },
+          {
+            "id": "wheelwright-tollhouse-washer",
+            "name": "Tollhouse Washer",
+            "type": "Washer",
+            "tags": [
+              "waincraft",
+              "concealment"
+            ],
+            "effect": "Once per scene, slip the washer onto an axle. For one crossing of a threshold this scene the wheel leaves the track of a narrow handcart instead of its true tread.",
+            "description": "Road tax assessed by the inch."
+          },
+          {
+            "id": "wheelwright-hollow-hub",
+            "name": "Hollow Hub",
+            "type": "Hubcap",
+            "tags": [
+              "waincraft",
+              "storage"
+            ],
+            "effect": "Once per scene, fit it to a wheel and hide a palm-sized object inside. For an hour the compartment opens only while that wheel is slowly turning backward.",
+            "description": "The inspector must walk behind the cart."
+          },
+          {
+            "id": "wheelwright-spare-turn",
+            "name": "Spare Turn",
+            "type": "Handle",
+            "tags": [
+              "waincraft",
+              "utility"
+            ],
+            "effect": "Once per scene, crank a wheel freely for one minute. Before the scene ends press the handle to a second stationary wheel to give it one full gentle revolution.",
+            "description": "The guild disallows fractional turns."
+          },
+          {
+            "id": "wheelwright-ferrule-fingers",
+            "name": "Ferrule Fingers",
+            "type": "Gloves",
+            "tags": [
+              "waincraft",
+              "repair"
+            ],
+            "effect": "Once per scene, wrap a hand around a loose wooden spoke. It swells to fit its hub for one journey of up to an hour without splitting.",
+            "description": "The swelling goes down before payday."
+          }
+        ],
+        [
+          {
+            "id": "wheelwright-switchback-hub",
+            "name": "Switchback Hub",
+            "type": "Hub",
+            "tags": [
+              "waincraft",
+              "mobility",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and touch the hub of a stationary wagon. Its wheels swivel sideways for one move up to Close range, then face forward again.",
+            "description": "Built for the alley behind the duke's stables."
+          },
+          {
+            "id": "wheelwright-unbroken-circuit",
+            "name": "Unbroken Circuit",
+            "type": "Hoop",
+            "tags": [
+              "waincraft",
+              "tracking",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and roll the hoop along a visible road. It returns after a minute with one notch for every wheel-blocking gap within Far range on that stretch.",
+            "description": "Bridges count even when missing."
+          },
+          {
+            "id": "wheelwright-lantern-axletree",
+            "name": "Lantern Axletree",
+            "type": "Axletree",
+            "tags": [
+              "waincraft",
+              "visibility",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and turn a fitted wheel. For the scene light falls only inside its wheel tracks up to Close range behind the cart, making a path for followers.",
+            "description": "Late pilgrims buy the rear seats."
+          },
+          {
+            "id": "wheelwright-roughroad-lute",
+            "name": "Roughroad Lute",
+            "type": "Instrument",
+            "tags": [
+              "waincraft",
+              "support",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, play beside a moving wagon for a minute. One willing passenger may clear 1 Stress if they let the rhythm of the wheels dictate the tune.",
+            "description": "Cobblestones favour a brisk jig."
+          },
+          {
+            "id": "wheelwright-rimshod-stair",
+            "name": "Rimshod Stair",
+            "type": "Tyre",
+            "tags": [
+              "waincraft",
+              "terrain",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and roll the iron tyre down steps within Close range. For a minute the steps inside its track slope smoothly for wheels and runners.",
+            "description": "The castle porter keeps one by the wine cellar."
+          },
+          {
+            "id": "wheelwright-broadfoot-spokes",
+            "name": "Broadfoot Spokes",
+            "type": "Spokes",
+            "tags": [
+              "waincraft",
+              "transport",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and touch a wheeled vehicle. Its rims unfold into broad wooden pads for ten minutes, letting it roll over mud that would support a walking person.",
+            "description": "The noise is officially described as a dignified waddle."
+          },
+          {
+            "id": "wheelwright-road-debt-wedge",
+            "name": "Road Debt Wedge",
+            "type": "Wedge",
+            "tags": [
+              "waincraft",
+              "control"
+            ],
+            "effect": "Once per short or long rest, set the wedge on a wheel track. The next mundane wheeled vehicle crossing it this scene rolls back exactly one wheel revolution before it can advance again.",
+            "description": "Collectors appreciate a second look at every axle."
+          },
+          {
+            "id": "wheelwright-freightwright-s-balance",
+            "name": "Freightwright's Balance",
+            "type": "Gauge",
+            "tags": [
+              "waincraft",
+              "handling",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and touch a tipped cart within reach. Its wheel becomes a counterweight for one minute, allowing one person to right it and its ordinary cargo.",
+            "description": "Mind the side marked UP, EVENTUALLY."
+          }
+        ],
+        [
+          {
+            "id": "wheelwright-saint-of-stranded-wheels",
+            "name": "Saint of Stranded Wheels",
+            "type": "Medallion",
+            "tags": [
+              "waincraft",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and spin the medallion beside an overturned vehicle. Up to six willing or unconscious occupants slide out along spectral spokes into safe adjacent spaces without shifting the wreck.",
+            "description": "The saint accepts bent nails in lieu of candles."
+          },
+          {
+            "id": "wheelwright-fifth-wheel-charter",
+            "name": "Fifth Wheel Charter",
+            "type": "Charter",
+            "tags": [
+              "waincraft",
+              "transport",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and nail the charter to a stationary cart. A spectral fifth wheel carries the cart and its usual load along one vertical wall within Close range for one minute. It needs a level landing.",
+            "description": "The guild reluctantly recognises walls as roads."
+          },
+          {
+            "id": "wheelwright-endless-felloe",
+            "name": "Endless Felloe",
+            "type": "Band",
+            "tags": [
+              "waincraft",
+              "terrain",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and roll the band over a visible gap within Close range. Its rim unrolls into a cart-wide bridge for one minute, then rolls itself up from the far end.",
+            "description": "Cross before the last spoke strikes noon."
+          },
+          {
+            "id": "wheelwright-king-s-right-of-rotation",
+            "name": "King's Right of Rotation",
+            "type": "Seal",
+            "tags": [
+              "waincraft",
+              "control",
+              "Stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and turn the seal beside an unoccupied mundane mechanism. One visible wheel up to wagon size within Close range makes one revolution in either direction with the strength of four oxen.",
+            "description": "No exceptions for millers."
+          },
+          {
+            "id": "wheelwright-mercy-of-the-hub",
+            "name": "Mercy of the Hub",
+            "type": "Pendant",
+            "tags": [
+              "waincraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when a vehicle within Close range would crush a creature, spend 2 Hope. The wheel parts into two rims that pass harmlessly on either side of every creature in its path for that move.",
+            "description": "The axle bows in apology."
+          },
+          {
+            "id": "wheelwright-procession-wheel",
+            "name": "Procession Wheel",
+            "type": "Standard",
+            "tags": [
+              "waincraft",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and choose up to four willing walkers beside your wagon. For ten minutes their steps turn its wheels from any footing within Close range, hauling its normal load without draft animals.",
+            "description": "A walking wage in the most literal sense."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "herald",
+      "name": "Herald Crate",
+      "summary": "Safe conduct, troublesome titles and a right of reply",
+      "color": "#c48ad7",
+      "pools": [
+        [
+          {
+            "id": "herald-blazon-primer",
+            "name": "Blazon Primer",
+            "type": "Primer",
+            "tags": [
+              "armorial",
+              "lore"
+            ],
+            "effect": "Once per scene, touch the primer to a visible coat of arms. For a minute its blank page labels the depicted animals and colours in your language.",
+            "description": "The rampant turnip gets a page of its own."
+          },
+          {
+            "id": "herald-quiet-introduction",
+            "name": "Quiet Introduction",
+            "type": "Badge",
+            "tags": [
+              "armorial",
+              "social"
+            ],
+            "effect": "Once per scene, whisper your name into the badge before entering a room. For a minute any willing listener within Very Close range hears it pronounced correctly once.",
+            "description": "No feast should begin with an apology."
+          },
+          {
+            "id": "herald-waxen-precedence",
+            "name": "Waxen Precedence",
+            "type": "Counters",
+            "tags": [
+              "armorial",
+              "organization"
+            ],
+            "effect": "Once per scene, give counters to up to six willing petitioners. For the scene each shows the order in which its holder arrived at your counter.",
+            "description": "The seventh petitioner usually invents a title."
+          },
+          {
+            "id": "herald-tabard-turner",
+            "name": "Tabard Turner",
+            "type": "Clasp",
+            "tags": [
+              "armorial",
+              "disguise"
+            ],
+            "effect": "Once per scene, touch two colours of cloth to the clasp. Your tabard bears those colours in plain halves for an hour, without any device or insignia.",
+            "description": "For occasions when neutrality needs a quick change."
+          },
+          {
+            "id": "herald-windcourtesy-pennon",
+            "name": "Windcourtesy Pennon",
+            "type": "Pennon",
+            "tags": [
+              "armorial",
+              "signaling"
+            ],
+            "effect": "Once per scene, raise the pennon indoors. For the scene its device faces one person you point to within Far range, even in still air.",
+            "description": "Nobody important ever sees the back."
+          },
+          {
+            "id": "herald-listkeeper-s-bead",
+            "name": "Listkeeper's Bead",
+            "type": "Bead",
+            "tags": [
+              "armorial",
+              "inspection"
+            ],
+            "effect": "Once per scene, press it to a tournament list. For one minute duplicate written names gleam, including those entered in different hands under the same spelling.",
+            "description": "Never again shall Sir Osric joust himself."
+          },
+          {
+            "id": "herald-cockcrow-trumpet",
+            "name": "Cockcrow Trumpet",
+            "type": "Trumpet",
+            "tags": [
+              "armorial",
+              "timing"
+            ],
+            "effect": "Once per scene, name a time within the next hour and hang the trumpet by its cord. It sounds a single soft note at that time, audible within Very Close range.",
+            "description": "Much easier to pack than a rooster."
+          },
+          {
+            "id": "herald-pale-of-mourning",
+            "name": "Pale of Mourning",
+            "type": "Ribbon",
+            "tags": [
+              "armorial",
+              "communication"
+            ],
+            "effect": "Once per scene, tie the ribbon to a doorway and name a deceased person. Until dusk anyone touching it learns that name and your chosen word of remembrance.",
+            "description": "Some families wear whole histories on their sleeves."
+          }
+        ],
+        [
+          {
+            "id": "herald-invitation-thorn",
+            "name": "Invitation Thorn",
+            "type": "Pin",
+            "tags": [
+              "armorial",
+              "access"
+            ],
+            "effect": "Once per scene, pin it through a willing host's written invitation. Until dusk it points toward that host while you are in the same building.",
+            "description": "Hosts dislike the privy clause."
+          },
+          {
+            "id": "herald-cadence-baton",
+            "name": "Cadence Baton",
+            "type": "Baton",
+            "tags": [
+              "armorial",
+              "coordination"
+            ],
+            "effect": "Once per scene, tap the baton three times. For a minute up to four willing allies within Close range feel your marching beat through their soles even in silence.",
+            "description": "The court musicians insist this counts as rehearsal."
+          },
+          {
+            "id": "herald-courtesy-partition",
+            "name": "Courtesy Partition",
+            "type": "Curtain",
+            "tags": [
+              "armorial",
+              "privacy"
+            ],
+            "effect": "Once per scene, announce a private audience and hang the curtain. For ten minutes listeners beyond it can hear voices within Very Close range but cannot distinguish the words.",
+            "description": "It lets scandalous laughter through perfectly well."
+          },
+          {
+            "id": "herald-counterseal-glass",
+            "name": "Counterseal Glass",
+            "type": "Lens",
+            "tags": [
+              "armorial",
+              "investigation"
+            ],
+            "effect": "Once per scene, compare two wax impressions within reach. The lens shows differences in the seals themselves separately from damage caused after stamping.",
+            "description": "Beware the duke with two left lions."
+          },
+          {
+            "id": "herald-badge-of-safe-delivery",
+            "name": "Badge of Safe Delivery",
+            "type": "Badge",
+            "tags": [
+              "armorial",
+              "support"
+            ],
+            "effect": "Once per scene, name one willing creature within Close range as your messenger. For the scene, if they drop your scroll, it flutters back into their free hand once.",
+            "description": "Only correspondence enjoys this privilege."
+          },
+          {
+            "id": "herald-stammerer-s-fan",
+            "name": "Stammerer's Fan",
+            "type": "Fan",
+            "tags": [
+              "armorial",
+              "social"
+            ],
+            "effect": "Once per scene, when a willing speaker within reach forgets a rehearsed line, open the fan. A phrase they told you this scene appears on its inner face for a minute.",
+            "description": "The audience sees only very tasteful peacocks."
+          },
+          {
+            "id": "herald-field-of-surrender",
+            "name": "Field of Surrender",
+            "type": "Kerchief",
+            "tags": [
+              "armorial",
+              "signaling"
+            ],
+            "effect": "Once per scene, raise the kerchief with empty hands. For a minute anyone seeing it understands your offer to surrender and whether it includes your companions, across any language.",
+            "description": "Acceptance requires a second party."
+          },
+          {
+            "id": "herald-herald-s-afterword",
+            "name": "Herald's Afterword",
+            "type": "Scroll tube",
+            "tags": [
+              "armorial",
+              "communication"
+            ],
+            "effect": "Once per scene, seal a written declaration inside and speak a correction of six words or fewer. The first person to open it before dusk hears the correction in your voice.",
+            "description": "The duke profoundly regrets the word geese."
+          }
+        ],
+        [
+          {
+            "id": "herald-trucecaller",
+            "name": "Trucecaller",
+            "type": "Horn",
+            "tags": [
+              "armorial",
+              "support",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope while two willing opponents within Close range can hear you. Each may take one move away from the other immediately before anyone else acts.",
+            "description": "A skilled herald leaves room for retreat."
+          },
+          {
+            "id": "herald-witness-mark",
+            "name": "Witness Mark",
+            "type": "Seal",
+            "tags": [
+              "armorial",
+              "investigation",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress to press the seal on a willing speaker's declaration. Until dawn the seal recites exactly what they said when touched, including any hesitation.",
+            "description": "An uncomfortable number of proclamations begin with erm."
+          },
+          {
+            "id": "herald-fanfare-of-arrival",
+            "name": "Fanfare of Arrival",
+            "type": "Trumpet",
+            "tags": [
+              "armorial",
+              "distraction",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and name a visible doorway within Far range. For a minute a royal entrance fanfare sounds from there. Anyone checking the doorway sees its actual occupants.",
+            "description": "The musicians invoice the doorway."
+          },
+          {
+            "id": "herald-borrowed-quartering",
+            "name": "Borrowed Quartering",
+            "type": "Sash",
+            "tags": [
+              "armorial",
+              "support",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, when you Help an Ally by displaying their badge, you may also mark 1 Stress. If their roll succeeds, one willing ally within Close range may immediately carry the same badge up to Very Close toward them.",
+            "description": "A generous amendment to the family tree."
+          },
+          {
+            "id": "herald-herald-of-the-fallen",
+            "name": "Herald of the Fallen",
+            "type": "Mantle",
+            "tags": [
+              "armorial",
+              "morale",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, when a willing ally within Close range marks Severe damage, speak their name and spend 1 Hope. Another ally who heard and moves to their side this scene clears 1 Stress on arrival.",
+            "description": "The bravest verse is usually a name."
+          },
+          {
+            "id": "herald-closed-list",
+            "name": "Closed List",
+            "type": "Cord",
+            "tags": [
+              "armorial",
+              "control",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope to stretch the cord between two posts within Very Close range. Until your next action it announces aloud the name or physical description of each creature crossing it, even if hidden.",
+            "description": "The cord has a dreadful eye for fashion."
+          },
+          {
+            "id": "herald-court-of-one",
+            "name": "Court of One",
+            "type": "Stool",
+            "tags": [
+              "armorial",
+              "social",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and seat a willing petitioner within reach. For ten minutes you understand their spoken grievance in your own language, and they understand your replies on that subject.",
+            "description": "Justice packs flat."
+          },
+          {
+            "id": "herald-right-of-reply",
+            "name": "Right of Reply",
+            "type": "Gorget",
+            "tags": [
+              "armorial",
+              "communication",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, when a magical effect cuts off your speech, spend 1 Hope. The gorget delivers one sentence of up to twelve words in your voice to a creature you can see within Close range.",
+            "description": "The thirteenth word is traditionally impolite."
+          }
+        ],
+        [
+          {
+            "id": "herald-convocation-cloth",
+            "name": "Convocation Cloth",
+            "type": "Banner",
+            "tags": [
+              "armorial",
+              "coordination",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and display the banner. Up to six willing allies who see it within Far range may each immediately move up to Very Close toward a point you name. Each must have a clear route.",
+            "description": "Everyone knows where to stand for the portrait."
+          },
+          {
+            "id": "herald-armistice-mantle",
+            "name": "Armistice Mantle",
+            "type": "Mantle",
+            "tags": [
+              "armorial",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and offer talks to a foe within Close range. If it accepts, each side's first physical hit against the other during the next minute deals no damage and ends the truce.",
+            "description": "The first broken promise lands softly."
+          },
+          {
+            "id": "herald-lost-house-roll",
+            "name": "Lost House Roll",
+            "type": "Roll",
+            "tags": [
+              "armorial",
+              "lore",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and touch an intact heraldic device. The roll depicts the last public ceremony at which this exact object was displayed, for one minute, from the object's viewpoint.",
+            "description": "Often an excellent view of the ceiling."
+          },
+          {
+            "id": "herald-royal-interruption",
+            "name": "Royal Interruption",
+            "type": "Mace of office",
+            "tags": [
+              "armorial",
+              "control",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when a foe within Close range begins a spoken command, spend 2 Hope to announce your title. For one action its listeners hear only your title in place of that command.",
+            "description": "Keep the middle names polished."
+          },
+          {
+            "id": "herald-succession-standard",
+            "name": "Succession Standard",
+            "type": "Standard",
+            "tags": [
+              "armorial",
+              "support",
+              "Hope"
+            ],
+            "effect": "Once per long rest, when a willing standard bearer within Close range falls unconscious, spend 2 Hope and name a willing successor within that range. Their held banner and one held item fly into the successor's free hands immediately.",
+            "description": "The office passes faster than the paperwork."
+          },
+          {
+            "id": "herald-edict-of-assembly",
+            "name": "Edict of Assembly",
+            "type": "Signet",
+            "tags": [
+              "armorial",
+              "communication",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and stamp five slips with a single meeting place you have visited on this floor. For one hour willing holders on the same floor see the direction and approximate distance to it whenever they unfold a slip.",
+            "description": "Invitations fold. Obligations linger."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "tortoise",
+      "name": "Tortoise Crate",
+      "summary": "Mobile shelter and rewards for arriving in your own time",
+      "color": "#9bb57d",
+      "pools": [
+        [
+          {
+            "id": "tortoise-basking-penny",
+            "name": "Basking Penny",
+            "type": "Coin",
+            "tags": [
+              "chelonian",
+              "survival"
+            ],
+            "effect": "Once per scene, lay the penny on bare stone. For a minute its tortoise turns toward the warmest sunlit resting spot within Close range.",
+            "description": "The mint calls this an investment in leisure."
+          },
+          {
+            "id": "tortoise-scute-rubbing",
+            "name": "Scute Rubbing",
+            "type": "Rubbing pad",
+            "tags": [
+              "chelonian",
+              "identification"
+            ],
+            "effect": "Once per scene, rub the pad over a patch of scales or shell. For an hour it preserves that pattern and fits against it exactly, like a matching tile.",
+            "description": "A portrait sitting takes one patient minute."
+          },
+          {
+            "id": "tortoise-plod-counter",
+            "name": "Plod Counter",
+            "type": "Anklet",
+            "tags": [
+              "chelonian",
+              "measurement"
+            ],
+            "effect": "Once per scene, fasten the anklet before walking. For an hour a tiny tortoise advances one notch per hundred walking steps, even underground.",
+            "description": "Running offends the counter."
+          },
+          {
+            "id": "tortoise-burrow-bonnet",
+            "name": "Burrow Bonnet",
+            "type": "Cap",
+            "tags": [
+              "chelonian",
+              "comfort"
+            ],
+            "effect": "Once per scene, pull the brim down around your face. For ten minutes loose dirt and sand slide away from your eyes and mouth while you remain still; you still need air.",
+            "description": "A nap is no excuse to eat grit."
+          },
+          {
+            "id": "tortoise-lettuce-locket",
+            "name": "Lettuce Locket",
+            "type": "Locket",
+            "tags": [
+              "chelonian",
+              "foraging"
+            ],
+            "effect": "Once per scene, hold a leaf under the tortoise's nose. It takes one tiny bite if the leaf is edible for ordinary grazing tortoises.",
+            "description": "Its opinion on seasoning is uncompromising."
+          },
+          {
+            "id": "tortoise-shellcup-saucer",
+            "name": "Shellcup Saucer",
+            "type": "Saucer",
+            "tags": [
+              "chelonian",
+              "survival"
+            ],
+            "effect": "Once per scene, leave the domed saucer out in dew or light rain. Within ten minutes its grooves collect a clean mouthful of drinking water.",
+            "description": "The smallest watershed in the county."
+          },
+          {
+            "id": "tortoise-hatchling-compass",
+            "name": "Hatchling Compass",
+            "type": "Egg",
+            "tags": [
+              "chelonian",
+              "navigation"
+            ],
+            "effect": "Once per scene, warm the clay egg in your hands at a campsite. Until dawn its hatchling points toward that camp whenever you set it down within Far range.",
+            "description": "Home is where the thumbprints are."
+          },
+          {
+            "id": "tortoise-slow-blink-hood",
+            "name": "Slow Blink Hood",
+            "type": "Hood",
+            "tags": [
+              "chelonian",
+              "stealth"
+            ],
+            "effect": "Once per scene, pull your head into the hood while lying still. For one minute your breath moves no grass or hanging thread around your face.",
+            "description": "A favourite of very patient birdwatchers."
+          }
+        ],
+        [
+          {
+            "id": "tortoise-tableback",
+            "name": "Tableback",
+            "type": "Stool",
+            "tags": [
+              "chelonian",
+              "utility"
+            ],
+            "effect": "Once per scene, place the little shell on uneven ground. Four legs extend to form a level knee-high work surface for the scene, supporting one person's weight.",
+            "description": "The carving beneath reads Soup is serious."
+          },
+          {
+            "id": "tortoise-recessed-buckle",
+            "name": "Recessed Buckle",
+            "type": "Buckle",
+            "tags": [
+              "chelonian",
+              "defense"
+            ],
+            "effect": "Once per scene, when someone tries to snatch a worn pouch within your reach, tap the buckle. The pouch retracts under a domed shell until your next action.",
+            "description": "Pickpockets hate a shy purse."
+          },
+          {
+            "id": "tortoise-brumation-mitt",
+            "name": "Brumation Mitt",
+            "type": "Mitt",
+            "tags": [
+              "chelonian",
+              "preservation"
+            ],
+            "effect": "Once per scene, cup a palm-sized living plant or insect in the mitt. It rests safely in slow torpor for an hour, waking immediately if removed.",
+            "description": "Winter by appointment."
+          },
+          {
+            "id": "tortoise-patient-porter-s-tack",
+            "name": "Patient Porter's Tack",
+            "type": "Harness",
+            "tags": [
+              "chelonian",
+              "transport"
+            ],
+            "effect": "Once per scene, set a pack on the tortoise harness. For ten minutes it crawls along level ground behind you at half walking speed carrying that single pack.",
+            "description": "Speed costs extra. Speed is unavailable."
+          },
+          {
+            "id": "tortoise-sunpatch-shawl",
+            "name": "Sunpatch Shawl",
+            "type": "Shawl",
+            "tags": [
+              "chelonian",
+              "survival"
+            ],
+            "effect": "Once per scene, bask in direct sunlight for a minute. Before your next rest wrap a willing creature in the shawl to keep it comfortably warm for an hour.",
+            "description": "Yesterday's noon, folded neatly."
+          },
+          {
+            "id": "tortoise-shellscribe-etcher",
+            "name": "Shellscribe Etcher",
+            "type": "Etcher",
+            "tags": [
+              "chelonian",
+              "secrecy"
+            ],
+            "effect": "Once per scene, etch ten words into your miniature shell and pull its head in. For an hour the words are visible only while a reader holds perfectly still for a breath.",
+            "description": "The slow read was the publisher's idea."
+          },
+          {
+            "id": "tortoise-low-door-greaves",
+            "name": "Low Door Greaves",
+            "type": "Greaves",
+            "tags": [
+              "chelonian",
+              "mobility"
+            ],
+            "effect": "Once per scene, kneel and tuck your arms in. For one move you can slide belly-down beneath a clearance that would fit your unarmoured body, with worn armour nested around you.",
+            "description": "An old campaigner's answer to a short doorway."
+          },
+          {
+            "id": "tortoise-rearing-wedge",
+            "name": "Rearing Wedge",
+            "type": "Wedge",
+            "tags": [
+              "chelonian",
+              "rescue"
+            ],
+            "effect": "Once per scene, slip the shell wedge beneath a loose object no heavier than a person. Its four feet raise one edge a handspan for one minute.",
+            "description": "The little face looks terribly serious."
+          }
+        ],
+        [
+          {
+            "id": "tortoise-caravan-carapace",
+            "name": "Caravan Carapace",
+            "type": "Pack frame",
+            "tags": [
+              "chelonian",
+              "defense",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and crouch beside a willing ally. Until either of you moves, or the scene ends, your pack unfolds as cover against missiles from one direction you choose.",
+            "description": "A very small fort with provisions inside."
+          },
+          {
+            "id": "tortoise-brumation-quilt",
+            "name": "Brumation Quilt",
+            "type": "Blanket",
+            "tags": [
+              "chelonian",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and wrap an unconscious ally within reach. For ten minutes an ongoing poison or bleeding effect on them pauses. Unwrapping ends the pause and resumes the effect.",
+            "description": "The embroidered tortoise sleeps with one eye open."
+          },
+          {
+            "id": "tortoise-uprighting-spur",
+            "name": "Uprighting Spur",
+            "type": "Spur",
+            "tags": [
+              "chelonian",
+              "mobility",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, when knocked prone, mark 1 Stress. A curved shell ridge rolls you upright into a free adjacent space before the next action.",
+            "description": "The inventor refused to spend another battle looking at clouds."
+          },
+          {
+            "id": "tortoise-old-road-plastron",
+            "name": "Old Road Plastron",
+            "type": "Breastplate",
+            "tags": [
+              "chelonian",
+              "tracking",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, press the plate to a worn road and spend 1 Hope. For a minute it projects the road's original edges within Close range, even where later soil covered them.",
+            "description": "It remembers the road when it was grass."
+          },
+          {
+            "id": "tortoise-tucked-head-charm",
+            "name": "Tucked Head Charm",
+            "type": "Charm",
+            "tags": [
+              "chelonian",
+              "defense",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, when a visible attacker within Close range targets you with a ranged attack, mark 1 Stress before the attack roll. A phantom shell hides your head until the roll resolves, giving the attack disadvantage.",
+            "description": "Mind the chin."
+          },
+          {
+            "id": "tortoise-clutchwarden-mat",
+            "name": "Clutchwarden Mat",
+            "type": "Mat",
+            "tags": [
+              "chelonian",
+              "protection",
+              "Hope"
+            ],
+            "effect": "Once per short or long rest, spend 1 Hope and cover up to six fragile objects within reach. For the scene each settles into a shell nest and survives one fall from up to Close height.",
+            "description": "The potter signed a lifetime subscription."
+          },
+          {
+            "id": "tortoise-sunbath-saddle",
+            "name": "Sunbath Saddle",
+            "type": "Saddle",
+            "tags": [
+              "chelonian",
+              "support",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, bask for ten minutes with a willing ally sharing the saddle. One of you may spend 1 Hope so the other clears 2 Stress at the end of that bask.",
+            "description": "All appointments are weather dependent."
+          },
+          {
+            "id": "tortoise-stillstep-slippers",
+            "name": "Stillstep Slippers",
+            "type": "Slippers",
+            "tags": [
+              "chelonian",
+              "stealth",
+              "Stress"
+            ],
+            "effect": "Once per short or long rest, mark 1 Stress and choose a pressure-sensitive floor tile you can see. For one move across that tile your weight rests in spectral tortoise feet on its two flanking solid surfaces, if both are within reach.",
+            "description": "One slow step over a very loud problem."
+          }
+        ],
+        [
+          {
+            "id": "tortoise-grandmother-s-back",
+            "name": "Grandmother's Back",
+            "type": "Shell plate",
+            "tags": [
+              "chelonian",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and place the plate in rising mud or sand. For the scene it becomes a broad tortoise shell carrying four people at the surface; it drifts but cannot steer.",
+            "description": "Grandmother always said to climb aboard first."
+          },
+          {
+            "id": "tortoise-walking-cairn",
+            "name": "Walking Cairn",
+            "type": "Carving",
+            "tags": [
+              "chelonian",
+              "transport",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope at a visible trailhead. For an hour a stone tortoise carries one willing or unconscious passenger at walking speed along that trail, stopping at forks until guided.",
+            "description": "It remembers every patient it ever carried."
+          },
+          {
+            "id": "tortoise-closed-world",
+            "name": "Closed World",
+            "type": "Shield",
+            "tags": [
+              "chelonian",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Once per long rest, before an impact, spend 2 Hope to tuck yourself and one willing adjacent ally under the shield. Ignore that single physical impact, then both fall prone and cannot move until your next action.",
+            "description": "The inside is painted with a small, hopeful sky."
+          },
+          {
+            "id": "tortoise-century-scute",
+            "name": "Century Scute",
+            "type": "Scute",
+            "tags": [
+              "chelonian",
+              "lore",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and press the scute against a rooted tree. For one minute its rings show the worst flood, fire or drought the tree survived and the direction it came from.",
+            "description": "A long life makes weather personal."
+          },
+          {
+            "id": "tortoise-burrow-under-winter",
+            "name": "Burrow Under Winter",
+            "type": "Spade",
+            "tags": [
+              "chelonian",
+              "shelter",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Once per long rest, mark 2 Stress and spend 1 Hope on bare earth. A dry, ventilated tortoise burrow opens for up to four willing creatures for an hour. When it closes they rise safely to its mouth.",
+            "description": "Leave the entrance tidier than you found it."
+          },
+          {
+            "id": "tortoise-the-long-race",
+            "name": "The Long Race",
+            "type": "Medal",
+            "tags": [
+              "chelonian",
+              "endurance",
+              "Hope"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and name a visible destination within Far range. For the scene up to four willing walkers beside you ignore slowing terrain while moving directly toward it at walking pace. Anyone who runs loses the benefit.",
+            "description": "The hare lodged an appeal. It arrived early."
+          }
+        ]
+      ]
+    },
+    {
       "id": "oracle",
       "name": "Oracle Crate",
       "summary": "Omens, casting lots and questions with a price",
