@@ -7987,6 +7987,1792 @@
       ]
     },
     {
+      "id": "eel",
+      "name": "Eel Crate",
+      "summary": "The weir pays in slippery silver for anything that comes back upstream.",
+      "color": "#75c4b2",
+      "pools": [
+        [
+          {
+            "id": "eel-supper-knot",
+            "name": "Supper Knot",
+            "type": "Cord",
+            "tags": [
+              "weircraft",
+              "foraging"
+            ],
+            "effect": "Loop the cord in a stream. For a minute its knots count edible eels passing beneath it. Once per scene.",
+            "description": "The cook pays by the knot."
+          },
+          {
+            "id": "eel-mudbed-plug",
+            "name": "Mudbed Plug",
+            "type": "Stopper",
+            "tags": [
+              "weircraft",
+              "concealment"
+            ],
+            "effect": "Press the stopper into soft mud. It buries one held coin a finger deep and raises it again when you whistle within reach this scene. Once per scene.",
+            "description": "A miser's idea of an eel bed."
+          },
+          {
+            "id": "eel-paling-peg",
+            "name": "Paling Peg",
+            "type": "Peg",
+            "tags": [
+              "weircraft",
+              "repair"
+            ],
+            "effect": "Tap a loose eel-weir stake. It roots in the streambed until sunset or until pulled by hand. Once per scene.",
+            "description": "Carved teeth grip the gravel."
+          },
+          {
+            "id": "eel-silver-elver",
+            "name": "Silver Elver",
+            "type": "Brooch",
+            "tags": [
+              "weircraft",
+              "navigation"
+            ],
+            "effect": "Wet the brooch with river water. Its tail points downstream for one minute, even on dry land. Once per scene.",
+            "description": "Even a spoonful remembers the sea."
+          },
+          {
+            "id": "eel-grease-gill",
+            "name": "Grease Gill",
+            "type": "Mitt",
+            "tags": [
+              "weircraft",
+              "handling"
+            ],
+            "effect": "Catch a slippery object within reach with the mitt. It sticks until you open your hand. Once per scene.",
+            "description": "Fishmongers swear by its terrible handshake."
+          },
+          {
+            "id": "eel-basket-listener",
+            "name": "Basket Listener",
+            "type": "Charm",
+            "tags": [
+              "weircraft",
+              "detection"
+            ],
+            "effect": "Hang it on a closed basket. It wriggles once per living creature inside, up to six. Once per scene.",
+            "description": "Seven eels once bankrupted the maker."
+          },
+          {
+            "id": "eel-reed-supper-bell",
+            "name": "Reed Supper Bell",
+            "type": "Whistle",
+            "tags": [
+              "weircraft",
+              "lure"
+            ],
+            "effect": "Blow underwater. Ordinary eels within Close swim toward the sound for one minute, stopping at danger. Once per scene.",
+            "description": "The note tastes of worms."
+          },
+          {
+            "id": "eel-silt-script",
+            "name": "Silt Script",
+            "type": "Stylus",
+            "tags": [
+              "weircraft",
+              "communication"
+            ],
+            "effect": "Write ten words in wet silt. They swim back into place after disturbance for one hour. Once per scene.",
+            "description": "Every letter has a tail."
+          }
+        ],
+        [
+          {
+            "id": "eel-gutway-sash",
+            "name": "Gutway Sash",
+            "type": "Sash",
+            "tags": [
+              "weircraft",
+              "mobility"
+            ],
+            "effect": "Exhale against a fixed gap at least as wide as your skull. Slip through up to one body length this turn, leaving rigid gear behind. Once per scene.",
+            "description": "Its buckle waits outside."
+          },
+          {
+            "id": "eel-weir-widow",
+            "name": "Weir Widow",
+            "type": "Figurine",
+            "tags": [
+              "weircraft",
+              "retrieval"
+            ],
+            "effect": "Float the carved eel downstream. It stops at the first deliberate obstruction within Far and returns carrying a fleck of its material. Once per scene.",
+            "description": "Always comes home with gossip."
+          },
+          {
+            "id": "eel-blue-twitch",
+            "name": "Blue Twitch",
+            "type": "Ring",
+            "tags": [
+              "weircraft",
+              "signal"
+            ],
+            "effect": "Touch a willing ally in water. Until either leaves that water or the scene ends, either may send the other a painless tingle. Once per scene.",
+            "description": "The marsh court uses it under the dinner table."
+          },
+          {
+            "id": "eel-slick-mortgage",
+            "name": "Slick Mortgage",
+            "type": "Purse",
+            "tags": [
+              "weircraft",
+              "escape"
+            ],
+            "effect": "When a foe grabs your worn pack, release the purse. The pack slips free immediately and one of your coins falls at their feet. Once per scene.",
+            "description": "Handling fee applies."
+          },
+          {
+            "id": "eel-eelskin-bladder",
+            "name": "Eelskin Bladder",
+            "type": "Flask",
+            "tags": [
+              "weircraft",
+              "survival"
+            ],
+            "effect": "Fill it underwater and squeeze. It releases ten breaths of air for one submerged creature in reach during this scene. Once per scene.",
+            "description": "Its stitching opens like gills."
+          },
+          {
+            "id": "eel-tailfirst-slider",
+            "name": "Tailfirst Slider",
+            "type": "Runner",
+            "tags": [
+              "weircraft",
+              "transport"
+            ],
+            "effect": "Strap it under a chest you can lift. For ten minutes the chest follows a wet furrow you draw within Close. Once per scene.",
+            "description": "The lid shivers at tight bends."
+          },
+          {
+            "id": "eel-smokehouse-hook",
+            "name": "Smokehouse Hook",
+            "type": "Hook",
+            "tags": [
+              "weircraft",
+              "preservation"
+            ],
+            "effect": "Hang one drowned book or bundle of papers on the hook. Its eel-shaped shadow drinks the moisture in one minute, preserving intact writing. Once per scene.",
+            "description": "Prefers a spicy sermon."
+          },
+          {
+            "id": "eel-fisher-s-slipwrit",
+            "name": "Fisher's Slipwrit",
+            "type": "Seal",
+            "tags": [
+              "weircraft",
+              "stealth"
+            ],
+            "effect": "Stamp a willing swimmer. For ten minutes their wake looks like a shoal of eels to observers above water. Once per scene.",
+            "description": "Legally a fish until dry."
+          }
+        ],
+        [
+          {
+            "id": "eel-shiver-chain",
+            "name": "Shiver Chain",
+            "type": "Bracelet",
+            "tags": [
+              "weircraft",
+              "support",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress when a submerged ally within Close goes limp. A ribbon of eels lifts their face above the surface immediately. Once per rest.",
+            "description": "Each link knows which end breathes."
+          },
+          {
+            "id": "eel-pondskin-cloak",
+            "name": "Pondskin Cloak",
+            "type": "Cloak",
+            "tags": [
+              "weircraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When lightning would damage you in water, spend 1 Hope to shed a shining eel skin and reduce the damage by one threshold. Once per rest.",
+            "description": "The old skin sparks until morning."
+          },
+          {
+            "id": "eel-blindwater-hood",
+            "name": "Blindwater Hood",
+            "type": "Hood",
+            "tags": [
+              "weircraft",
+              "scouting"
+            ],
+            "effect": "Lower the hood underwater. For a scene sense moving creatures in the same water within Close, including through silt. Once per rest.",
+            "description": "Its whiskers comb the current."
+          },
+          {
+            "id": "eel-gullet-shuttle",
+            "name": "Gullet Shuttle",
+            "type": "Shuttle",
+            "tags": [
+              "weircraft",
+              "delivery"
+            ],
+            "effect": "Feed a palm-sized object to this wicker eel at a connected drain. It carries it to a visible outlet within Far this scene if the passage is open. Once per rest.",
+            "description": "The delivery arrives damp and indignant."
+          },
+          {
+            "id": "eel-riverbed-dividend",
+            "name": "Riverbed Dividend",
+            "type": "Token",
+            "tags": [
+              "weircraft",
+              "recovery",
+              "Stress"
+            ],
+            "effect": "Bury a coin in wet river mud during a rest. A willing companion who digs it out before the rest ends clears 1 extra Stress. The coin becomes an eel scale. Once per rest.",
+            "description": "The river takes its cut."
+          },
+          {
+            "id": "eel-whipwake-belt",
+            "name": "Whipwake Belt",
+            "type": "Belt",
+            "tags": [
+              "weircraft",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope when you swim past an ally. Pull them willingly along to your destination up to Close without a second roll. Once per rest.",
+            "description": "Its silver tail counts two fares."
+          },
+          {
+            "id": "eel-eelwife-s-thimble",
+            "name": "Eelwife's Thimble",
+            "type": "Thimble",
+            "tags": [
+              "weircraft",
+              "repair"
+            ],
+            "effect": "Run the thimble along a split hull within reach. Living eels stitch one person-wide breach watertight for the scene. Once per rest.",
+            "description": "They bill the boatwright in minnows."
+          },
+          {
+            "id": "eel-bitter-coil",
+            "name": "Bitter Coil",
+            "type": "Torque",
+            "tags": [
+              "weircraft",
+              "control",
+              "Stress"
+            ],
+            "effect": "When a foe in reach pulls a rope you hold, mark 1 Stress. It coils about their wrist, binding that hand until they drop what it holds or use an action to unwind it. Once per rest.",
+            "description": "No angler has won an argument with it."
+          }
+        ],
+        [
+          {
+            "id": "eel-estuary-crown",
+            "name": "Estuary Crown",
+            "type": "Crown",
+            "tags": [
+              "weircraft",
+              "travel",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope at a river mouth. A current of silver eels carries you and three willing companions across open water to a visible bank within Far in one action. Once per long rest.",
+            "description": "Royal passage is paid in scales."
+          },
+          {
+            "id": "eel-queen-of-the-weir",
+            "name": "Queen of the Weir",
+            "type": "Mantle",
+            "tags": [
+              "weircraft",
+              "control",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope in flowing water. For the scene ordinary fish and loose floating objects within Close collect at a point you choose in that water. Once per long rest.",
+            "description": "Her subjects include six surprised boots."
+          },
+          {
+            "id": "eel-blackwater-sleeve",
+            "name": "Blackwater Sleeve",
+            "type": "Sleeve",
+            "tags": [
+              "weircraft",
+              "rescue",
+              "Stress"
+            ],
+            "effect": "Reach into river water and name a willing ally you can see within Far in the same river. Mark 2 Stress to draw them out beside you at once. Once per long rest.",
+            "description": "The cuff drips upriver."
+          },
+          {
+            "id": "eel-thunder-roe",
+            "name": "Thunder Roe",
+            "type": "Reliquary",
+            "tags": [
+              "weircraft",
+              "offense",
+              "Hope"
+            ],
+            "effect": "When lightning hits you, spend 1 Hope to store its echo after resolving damage. Before scene end hatch it beside a foe within Close for 2d8 magic damage. Once per long rest.",
+            "description": "Tiny storms nose at the shell."
+          },
+          {
+            "id": "eel-migration-gate",
+            "name": "Migration Gate",
+            "type": "Arch",
+            "tags": [
+              "weircraft",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Set the folding arch in a flooded passage. Spend 2 Hope. For one minute four willing travelers may flow through its first Close stretch as eels and emerge in their own forms with their gear. Once per long rest.",
+            "description": "The lintel tallies tails."
+          },
+          {
+            "id": "eel-last-elver",
+            "name": "Last Elver",
+            "type": "Locket",
+            "tags": [
+              "weircraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When incoming damage would mark your last HP, spend 2 Hope and empty your waterskin. Remain at 1 HP as a helpless eel in the puddle until your next action, then regain your form. Once per long rest.",
+            "description": "Every dynasty begins in a puddle."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ram",
+      "name": "Ram Crate",
+      "summary": "The mountain flock pays its siege pension by the gate.",
+      "color": "#caa783",
+      "pools": [
+        [
+          {
+            "id": "ram-curl-counter",
+            "name": "Curl Counter",
+            "type": "Ring",
+            "tags": [
+              "hornwork",
+              "measurement"
+            ],
+            "effect": "Fit the ring to a curved object. For ten minutes it retains that curve so you can match a horn, hook or arch. Once per scene.",
+            "description": "The ram's tailor insists on a fitting."
+          },
+          {
+            "id": "ram-hoof-clerk",
+            "name": "Hoof Clerk",
+            "type": "Stamp",
+            "tags": [
+              "hornwork",
+              "tracking"
+            ],
+            "effect": "Press it to an ungulate track. The imprint on its face shows which hoof made the print for one minute. Once per scene.",
+            "description": "Files everything under feet."
+          },
+          {
+            "id": "ram-tup-s-doorstop",
+            "name": "Tup's Doorstop",
+            "type": "Wedge",
+            "tags": [
+              "hornwork",
+              "utility"
+            ],
+            "effect": "Kick the wedge under an ordinary swinging door. Until you bleat or the scene ends it stops the door from closing completely. Once per scene.",
+            "description": "The latch is its oldest rival."
+          },
+          {
+            "id": "ram-crag-crumb",
+            "name": "Crag Crumb",
+            "type": "Dish",
+            "tags": [
+              "hornwork",
+              "foraging"
+            ],
+            "effect": "Tap it on a rocky slope. It rolls to the nearest patch of edible mountain grass within Close, then rights itself. Once per scene.",
+            "description": "A ram gave the menu one star."
+          },
+          {
+            "id": "ram-fleece-button",
+            "name": "Fleece Button",
+            "type": "Button",
+            "tags": [
+              "hornwork",
+              "comfort"
+            ],
+            "effect": "Fasten the button over wet underclothes. Its wool warms one wearer for an hour. Once per scene.",
+            "description": "Dry cleaning by imaginary sheep."
+          },
+          {
+            "id": "ram-brow-ruler",
+            "name": "Brow Ruler",
+            "type": "Gauge",
+            "tags": [
+              "hornwork",
+              "scouting"
+            ],
+            "effect": "Sight along the twin horns at a ledge within Close. They meet if the ledge is wider than your shoulders. Once per scene.",
+            "description": "Measures everything in stubbornness."
+          },
+          {
+            "id": "ram-bell-of-introductions",
+            "name": "Bell of Introductions",
+            "type": "Bell",
+            "tags": [
+              "hornwork",
+              "social"
+            ],
+            "effect": "Ring it in sight of an ordinary ram. For one minute it treats you as familiar unless you threaten its flock. Once per scene.",
+            "description": "An old friend with remarkably new boots."
+          },
+          {
+            "id": "ram-chalk-horn",
+            "name": "Chalk Horn",
+            "type": "Chalk",
+            "tags": [
+              "hornwork",
+              "navigation"
+            ],
+            "effect": "Scrape a rock in reach. A white ram's head remains visible through mountain mist from Close for one hour. Once per scene.",
+            "description": "Its nose points where you scratched."
+          }
+        ],
+        [
+          {
+            "id": "ram-bent-knee-spurs",
+            "name": "Bent Knee Spurs",
+            "type": "Spurs",
+            "tags": [
+              "hornwork",
+              "mobility"
+            ],
+            "effect": "Crouch at a ledge, then jump. Gain advantage on that jump if both feet land together on stone. Once per scene.",
+            "description": "The landing earns the applause."
+          },
+          {
+            "id": "ram-ewe-s-objection",
+            "name": "Ewe's Objection",
+            "type": "Clasp",
+            "tags": [
+              "hornwork",
+              "support"
+            ],
+            "effect": "When an ally within Very Close begins to slide, brace your forehead against them. Both stop immediately if you have solid footing. Once per scene.",
+            "description": "A dissent delivered in person."
+          },
+          {
+            "id": "ram-clash-cup",
+            "name": "Clash Cup",
+            "type": "Cup",
+            "tags": [
+              "hornwork",
+              "signal"
+            ],
+            "effect": "Strike two stones against its horns. One willing listener within Far hears the clash as if beside you even through wind. Once per scene.",
+            "description": "The others hear crockery."
+          },
+          {
+            "id": "ram-tollgate-brow",
+            "name": "Tollgate Brow",
+            "type": "Cap",
+            "tags": [
+              "hornwork",
+              "breaching"
+            ],
+            "effect": "Take three straight paces and butt a stuck ordinary door. Gain advantage on the roll to open it and sound a bleat audible within Far. Once per scene.",
+            "description": "The gate knows who paid."
+          },
+          {
+            "id": "ram-high-pasture-salt",
+            "name": "High Pasture Salt",
+            "type": "Salt horn",
+            "tags": [
+              "hornwork",
+              "lure"
+            ],
+            "effect": "Shake salt on bare rock. For ten minutes nearby mundane grazing beasts prefer that spot to unattended food or packs. Once per scene.",
+            "description": "Visitors must lick the guest book."
+          },
+          {
+            "id": "ram-rockstep-pair",
+            "name": "Rockstep Pair",
+            "type": "Sandals",
+            "tags": [
+              "hornwork",
+              "climbing"
+            ],
+            "effect": "Stand on a natural stone projection. For one minute it widens just enough for your two feet, then shrinks when you step off. Once per scene.",
+            "description": "Sold strictly by the ledge."
+          },
+          {
+            "id": "ram-hornlock-fork",
+            "name": "Hornlock Fork",
+            "type": "Fork",
+            "tags": [
+              "hornwork",
+              "defense"
+            ],
+            "effect": "When two adjacent carts or sleds start rolling apart, hook their rails together. They move as one until you pull the fork free or the scene ends. Once per scene.",
+            "description": "Inspired by two rams who missed supper."
+          },
+          {
+            "id": "ram-fleecefall-hood",
+            "name": "Fleecefall Hood",
+            "type": "Hood",
+            "tags": [
+              "hornwork",
+              "stealth"
+            ],
+            "effect": "Pull the hood down and stand still. From Far you resemble a grazing ram until you speak or move. Once per scene.",
+            "description": "Up close the boots spoil it."
+          }
+        ],
+        [
+          {
+            "id": "ram-broken-charge",
+            "name": "Broken Charge",
+            "type": "Buckle",
+            "tags": [
+              "hornwork",
+              "control",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress when a creature rushes straight at you from Close. Lock horns at Very Close and end its movement there. Its attack can still resolve in reach. Once per rest.",
+            "description": "An appointment is an appointment."
+          },
+          {
+            "id": "ram-peak-dividend",
+            "name": "Peak Dividend",
+            "type": "Coin",
+            "tags": [
+              "hornwork",
+              "Hope"
+            ],
+            "effect": "At scene start name a visible high point beyond Close. The first ally to reach it before you gains 1 Hope. Your boots bleat audibly until they do or the scene ends. Once per rest.",
+            "description": "Second place pays the purse."
+          },
+          {
+            "id": "ram-avalanche-fleece",
+            "name": "Avalanche Fleece",
+            "type": "Blanket",
+            "tags": [
+              "hornwork",
+              "defense",
+              "Stress"
+            ],
+            "effect": "When falling rubble hits an ally in reach, mark 1 Stress and throw the fleece over them. Reduce their physical damage by one threshold. Once per rest.",
+            "description": "Its wool combs gravel from the air."
+          },
+          {
+            "id": "ram-split-horn-yoke",
+            "name": "Split Horn Yoke",
+            "type": "Yoke",
+            "tags": [
+              "hornwork",
+              "support",
+              "Hope"
+            ],
+            "effect": "Touch horns with a willing ally before a Strength roll to shove something. Spend 1 Hope to let them use your Strength modifier for that roll. Once per rest.",
+            "description": "The credit goes to both foreheads."
+          },
+          {
+            "id": "ram-switchback-staff",
+            "name": "Switchback Staff",
+            "type": "Staff",
+            "tags": [
+              "hornwork",
+              "mobility",
+              "Stress"
+            ],
+            "effect": "Tap a steep stone face and mark 1 Stress. Hoof-sized steps unfold up to Close along it for ten minutes. Once per rest.",
+            "description": "Only a ram would call this a road."
+          },
+          {
+            "id": "ram-tup-s-challenge",
+            "name": "Tup's Challenge",
+            "type": "Pennant",
+            "tags": [
+              "hornwork",
+              "control"
+            ],
+            "effect": "Raise the curled standard and name a foe within Close. Until your next action its first attack against anyone else has disadvantage while it sees you. Once per rest.",
+            "description": "The embroidered horns point accusingly."
+          },
+          {
+            "id": "ram-wether-s-reversal",
+            "name": "Wether's Reversal",
+            "type": "Greaves",
+            "tags": [
+              "hornwork",
+              "positioning",
+              "Hope"
+            ],
+            "effect": "When you resist forced movement, spend 1 Hope to move up to Very Close toward its source immediately. Once per rest.",
+            "description": "The mountain calls this downhill."
+          },
+          {
+            "id": "ram-siege-lamb",
+            "name": "Siege Lamb",
+            "type": "Figurine",
+            "tags": [
+              "hornwork",
+              "breaching"
+            ],
+            "effect": "Set it before an unattended timber barrier within reach. In one minute it butts a crawl-sized hole through a single plank layer, loudly. Once per rest.",
+            "description": "The guild charges by the splinter."
+          }
+        ],
+        [
+          {
+            "id": "ram-crown-of-two-summits",
+            "name": "Crown of Two Summits",
+            "type": "Crown",
+            "tags": [
+              "hornwork",
+              "travel",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope while touching one stone peak. You and one willing ally leap to a visible stone perch within Far, landing safely if it can hold you. Once per long rest.",
+            "description": "Royal processions seldom take roads."
+          },
+          {
+            "id": "ram-great-horn-moot",
+            "name": "Great Horn Moot",
+            "type": "Drinking horn",
+            "tags": [
+              "hornwork",
+              "support",
+              "Stress"
+            ],
+            "effect": "Share water from the horn among up to four willing allies during a rest. Each may clear 1 extra Stress by naming one burden they will carry for another before the next rest. Once per long rest.",
+            "description": "The last sip tastes of granite."
+          },
+          {
+            "id": "ram-mountain-s-reply",
+            "name": "Mountain's Reply",
+            "type": "Shield",
+            "tags": [
+              "hornwork",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When a charging foe deals physical damage to you, spend 2 Hope. Reduce it by two thresholds and send the foe back along its path up to Close to open ground. Once per long rest.",
+            "description": "The mountain has heard enough."
+          },
+          {
+            "id": "ram-white-crag-sire",
+            "name": "White Crag Sire",
+            "type": "Idol",
+            "tags": [
+              "hornwork",
+              "rescue",
+              "Stress"
+            ],
+            "effect": "Mark 2 Stress and spill clean water on the idol. A spectral ram carries one helpless creature within Close to a safe visible ledge within Far, then drinks and vanishes. Once per long rest.",
+            "description": "It never asks the passenger's name."
+          },
+          {
+            "id": "ram-horn-of-the-last-gate",
+            "name": "Horn of the Last Gate",
+            "type": "Helm",
+            "tags": [
+              "hornwork",
+              "breaching",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope and charge one ordinary gate from Close in a straight line. Spring every mundane latch on it and swing it open. All creatures within Far hear the impact. Once per long rest.",
+            "description": "The porter retired early."
+          },
+          {
+            "id": "ram-royal-hornlock",
+            "name": "Royal Hornlock",
+            "type": "Gauntlets",
+            "tags": [
+              "hornwork",
+              "control",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope on hitting a foe no larger than a horse in Melee. Spectral horns lock you together until either takes damage or you release them, at most one scene. Neither can move away. Once per long rest.",
+            "description": "The referee recommends snacks."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "stork",
+      "name": "Stork Crate",
+      "summary": "The rooftop rookery guarantees delivery, even when the parcel is a passenger.",
+      "color": "#e5a699",
+      "pools": [
+        [
+          {
+            "id": "stork-bill-tongs",
+            "name": "Bill Tongs",
+            "type": "Tongs",
+            "tags": [
+              "rookery",
+              "retrieval"
+            ],
+            "effect": "Dip the long red tips into an opaque vessel. Pick out one loose object you can describe that fits between them. Once per scene.",
+            "description": "Especially good with pickles."
+          },
+          {
+            "id": "stork-nest-census",
+            "name": "Nest Census",
+            "type": "Tile",
+            "tags": [
+              "rookery",
+              "detection"
+            ],
+            "effect": "Hold the tile beneath a nest within Close. Its glaze shows how many unhatched eggs lie inside for one minute. Once per scene.",
+            "description": "The census taker stays downstairs."
+          },
+          {
+            "id": "stork-rush-parcel",
+            "name": "Rush Parcel",
+            "type": "Wrap",
+            "tags": [
+              "rookery",
+              "protection"
+            ],
+            "effect": "Swaddle a fragile handheld object. For one hour it survives a drop from the height of its bearer. Once per scene.",
+            "description": "The corners fold themselves into wings."
+          },
+          {
+            "id": "stork-wader-s-hem",
+            "name": "Wader's Hem",
+            "type": "Clasp",
+            "tags": [
+              "rookery",
+              "travel"
+            ],
+            "effect": "Fasten it to your clothes. As you wade for ten minutes the hem rises just above the water, up to your knees. Once per scene.",
+            "description": "Dignity costs extra past the knee."
+          },
+          {
+            "id": "stork-rafter-chatter",
+            "name": "Rafter Chatter",
+            "type": "Castanets",
+            "tags": [
+              "rookery",
+              "signal"
+            ],
+            "effect": "Click this pair beside a chimney. The sound emerges only from its far opening if within Close. Once per scene.",
+            "description": "The soot carries no accent."
+          },
+          {
+            "id": "stork-first-flight-plume",
+            "name": "First Flight Plume",
+            "type": "Feather",
+            "tags": [
+              "rookery",
+              "scouting"
+            ],
+            "effect": "Drop the plume above a ledge. For a minute it hovers at the height of the strongest updraft within Very Close below you. Once per scene.",
+            "description": "Flight school starts with dropping the pen."
+          },
+          {
+            "id": "stork-eggturn-spoon",
+            "name": "Eggturn Spoon",
+            "type": "Spoon",
+            "tags": [
+              "rookery",
+              "survival"
+            ],
+            "effect": "Touch an egg to learn which side was uppermost over the last hour. The bowl balances it in that position for ten minutes. Once per scene.",
+            "description": "A gift for the nervous apprentice."
+          },
+          {
+            "id": "stork-reedstride-sock",
+            "name": "Reedstride Sock",
+            "type": "Sock",
+            "tags": [
+              "rookery",
+              "stealth"
+            ],
+            "effect": "Balance on one foot in shallow water. For a minute your breathing makes no ripples while you remain still. Once per scene.",
+            "description": "The mate is traditionally lost."
+          }
+        ],
+        [
+          {
+            "id": "stork-midwife-s-sling",
+            "name": "Midwife's Sling",
+            "type": "Sling",
+            "tags": [
+              "rookery",
+              "rescue"
+            ],
+            "effect": "Settle a willing child or small companion in it. For the scene you can carry them hands-free while climbing or wading. Once per scene.",
+            "description": "The stork embroidered on it counts fingers."
+          },
+          {
+            "id": "stork-marsh-post",
+            "name": "Marsh Post",
+            "type": "Figurine",
+            "tags": [
+              "rookery",
+              "delivery"
+            ],
+            "effect": "Place a token in the carved bill and point to a visible willing recipient within Close. It walks the token to them over shallow water or level ground this turn. Once per scene.",
+            "description": "Postage is one polite nod."
+          },
+          {
+            "id": "stork-roof-claim",
+            "name": "Roof Claim",
+            "type": "Pennant",
+            "tags": [
+              "rookery",
+              "social"
+            ],
+            "effect": "Raise it beside an abandoned nest. Mundane nesting birds within Close let you share their roof peacefully for the scene unless harmed. Once per scene.",
+            "description": "The deed has room for a signature and a footprint."
+          },
+          {
+            "id": "stork-rushbone-stilts",
+            "name": "Rushbone Stilts",
+            "type": "Stilts",
+            "tags": [
+              "rookery",
+              "mobility"
+            ],
+            "effect": "Step onto marsh mud. For ten minutes these stork legs support your weight without sinking while you walk at an ordinary pace. Once per scene.",
+            "description": "Running voids the marsh warranty."
+          },
+          {
+            "id": "stork-cradle-gauge",
+            "name": "Cradle Gauge",
+            "type": "Scale",
+            "tags": [
+              "rookery",
+              "measurement"
+            ],
+            "effect": "Hang a bundle from its bill. For ten minutes the opposite wing points to any bundle in reach that weighs less. Once per scene.",
+            "description": "Competitive parents made these unfashionable."
+          },
+          {
+            "id": "stork-long-bill-latch",
+            "name": "Long Bill Latch",
+            "type": "Hook",
+            "tags": [
+              "rookery",
+              "utility"
+            ],
+            "effect": "Slide it through an opening at least a finger wide. It extends one arm's length to lift a simple latch you can see, then retracts. Once per scene.",
+            "description": "A bird with a long list of invitations."
+          },
+          {
+            "id": "stork-nest-egg-note",
+            "name": "Nest Egg Note",
+            "type": "Token",
+            "tags": [
+              "rookery",
+              "barter"
+            ],
+            "effect": "Seal one coin inside its clay egg. Name a willing recipient in reach. Until sunset only they can break it open, after which it crumbles. Once per scene.",
+            "description": "The bank prefers hard currency."
+          },
+          {
+            "id": "stork-chimney-compass",
+            "name": "Chimney Compass",
+            "type": "Compass",
+            "tags": [
+              "rookery",
+              "navigation"
+            ],
+            "effect": "Brush it with soot from a chimney. Until dawn it points to that chimney while within Far. Once per scene.",
+            "description": "Its needle always looks a little homesick."
+          }
+        ],
+        [
+          {
+            "id": "stork-return-flight-shawl",
+            "name": "Return Flight Shawl",
+            "type": "Shawl",
+            "tags": [
+              "rookery",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope when leaving a roof. Glide to an open spot you can see within Close at or below its height without falling damage. Once per rest.",
+            "description": "The fringe trails like red feet."
+          },
+          {
+            "id": "stork-quiet-hatch",
+            "name": "Quiet Hatch",
+            "type": "Shell",
+            "tags": [
+              "rookery",
+              "support",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress and cup the shell over a frightened willing creature's ear. Until your next action they can hear your voice clearly through any mundane noise. Once per rest.",
+            "description": "Inside every eggshell somebody is listening."
+          },
+          {
+            "id": "stork-foster-feather",
+            "name": "Foster Feather",
+            "type": "Quill",
+            "tags": [
+              "rookery",
+              "healing"
+            ],
+            "effect": "During a rest, tuck it into the bedding of a willing ally who carried someone to safety this scene. They clear 1 extra HP. Once per rest.",
+            "description": "The tip bends toward good hands."
+          },
+          {
+            "id": "stork-bill-of-delivery",
+            "name": "Bill of Delivery",
+            "type": "Seal",
+            "tags": [
+              "rookery",
+              "detection",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress and touch a hand-delivered parcel. Learn whether its contents changed between the giver letting go and you receiving it. Once per rest.",
+            "description": "Proof of tampering comes in red beak marks."
+          },
+          {
+            "id": "stork-marsh-nursery",
+            "name": "Marsh Nursery",
+            "type": "Mat",
+            "tags": [
+              "rookery",
+              "defense"
+            ],
+            "effect": "Unroll the mat on shallow water. For a scene it floats level and dry, supporting two prone creatures while you stand guard within Very Close. Once per rest.",
+            "description": "No muddy boots in the nursery."
+          },
+          {
+            "id": "stork-twin-flight-bands",
+            "name": "Twin Flight Bands",
+            "type": "Bracelets",
+            "tags": [
+              "rookery",
+              "support",
+              "Hope"
+            ],
+            "effect": "Give one to a willing ally. When either of you safely crosses a gap, spend 1 Hope for the other to follow the same route as a stork immediately if at the same starting edge. Once per rest.",
+            "description": "Pairs rarely agree on who led."
+          },
+          {
+            "id": "stork-cold-chimney-egg",
+            "name": "Cold Chimney Egg",
+            "type": "Egg",
+            "tags": [
+              "rookery",
+              "shelter"
+            ],
+            "effect": "Set it on a cold hearth. For one scene a great twig nest caps the chimney against rain and falling debris while letting air pass. Once per rest.",
+            "description": "The landlord objects to subletting."
+          },
+          {
+            "id": "stork-redleg-spearrest",
+            "name": "Redleg Spearrest",
+            "type": "Fork",
+            "tags": [
+              "rookery",
+              "offense",
+              "Stress"
+            ],
+            "effect": "Balance on one foot before a ranged attack against a target standing in water. Mark 1 Stress to gain advantage and ignore concealment from surface glare for that roll. Once per rest.",
+            "description": "Lunch seldom sees the point."
+          }
+        ],
+        [
+          {
+            "id": "stork-house-of-returning-wings",
+            "name": "House of Returning Wings",
+            "type": "Model nest",
+            "tags": [
+              "rookery",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope and set the nest down. For one scene, up to three willing allies who fall within Close float feet-first into open spaces beside it. Once per long rest.",
+            "description": "Every arrival gets counted."
+          },
+          {
+            "id": "stork-grandmother-longbill",
+            "name": "Grandmother Longbill",
+            "type": "Cane",
+            "tags": [
+              "rookery",
+              "retrieval",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope and point at one unattended object no larger than a cradle visible within Far. A spectral stork lifts it over obstacles and sets it beside you this turn. Once per long rest.",
+            "description": "She scolds whoever packed it."
+          },
+          {
+            "id": "stork-migrants-ledger",
+            "name": "Migrants' Ledger",
+            "type": "Ledger",
+            "tags": [
+              "rookery",
+              "navigation",
+              "Hope"
+            ],
+            "effect": "Record a visible landmark during a rest. Before your next rest, spend 1 Hope to summon a stork that leads your party along an existing walkable route there for up to one hour. Once per long rest.",
+            "description": "The margins are crowded with tiny maps."
+          },
+          {
+            "id": "stork-hundred-twig-covenant",
+            "name": "Hundred Twig Covenant",
+            "type": "Wreath",
+            "tags": [
+              "rookery",
+              "shelter",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope on an exposed roof. For the scene a woven canopy shelters four creatures in reach from wind and rain and grants cover against attacks from above. Once per long rest.",
+            "description": "Each twig comes from a different nest."
+          },
+          {
+            "id": "stork-cradle-in-the-clouds",
+            "name": "Cradle in the Clouds",
+            "type": "Cradle",
+            "tags": [
+              "rookery",
+              "healing",
+              "Hope"
+            ],
+            "effect": "Set a willing wounded ally inside and spend 2 Hope. It hovers in reach for one minute. If undisturbed they clear 2 HP, then it settles. Once per long rest.",
+            "description": "The rockers never quite touch the ground."
+          },
+          {
+            "id": "stork-white-wing-levy",
+            "name": "White Wing Levy",
+            "type": "Cloak",
+            "tags": [
+              "rookery",
+              "travel",
+              "Stress"
+            ],
+            "effect": "Mark 2 Stress and call across a flooded plain. For ten minutes four great storks ferry up to four willing travelers and worn gear to dry ground within Far. Once per long rest.",
+            "description": "The toll keeper weighs the luggage twice."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "thatcher",
+      "name": "Thatcher Crate",
+      "summary": "The ridge guild grants hazard pay for every tenant kept dry.",
+      "color": "#d6b967",
+      "pools": [
+        [
+          {
+            "id": "thatcher-eavescomb",
+            "name": "Eavescomb",
+            "type": "Comb",
+            "tags": [
+              "roofcraft",
+              "repair"
+            ],
+            "effect": "Draw it through a leaking handspan of thatch. The straws turn butt-down and shed rain there until sunset. Once per scene.",
+            "description": "Even roofs should comb before court."
+          },
+          {
+            "id": "thatcher-reedwife-s-rattle",
+            "name": "Reedwife's Rattle",
+            "type": "Rattle",
+            "tags": [
+              "roofcraft",
+              "inspection"
+            ],
+            "effect": "Shake a bundle of rushes beside it. One rotten stalk in the bundle rattles against its neighbors for a minute. Once per scene.",
+            "description": "The forewoman hears excuses in three dialects."
+          },
+          {
+            "id": "thatcher-pitch-mouse",
+            "name": "Pitch Mouse",
+            "type": "Figurine",
+            "tags": [
+              "roofcraft",
+              "measurement"
+            ],
+            "effect": "Put it on a roof. It slides to the shallowest slope within Very Close and stands on its hind legs. Once per scene.",
+            "description": "It likes the easy run."
+          },
+          {
+            "id": "thatcher-drip-saucer",
+            "name": "Drip Saucer",
+            "type": "Dish",
+            "tags": [
+              "roofcraft",
+              "detection"
+            ],
+            "effect": "Catch a falling roof drip. For one minute the wet pattern shows which direction it traveled from its entry point. Once per scene.",
+            "description": "Water takes the scenic route."
+          },
+          {
+            "id": "thatcher-spar-splitter",
+            "name": "Spar Splitter",
+            "type": "Wedge",
+            "tags": [
+              "roofcraft",
+              "craft"
+            ],
+            "effect": "Push the wedge through a cut hazel rod. It splits into two sound thatching spars in one stroke. Once per scene.",
+            "description": "A divided opinion makes excellent staples."
+          },
+          {
+            "id": "thatcher-bundle-girdle",
+            "name": "Bundle Girdle",
+            "type": "Belt",
+            "tags": [
+              "roofcraft",
+              "transport"
+            ],
+            "effect": "Wrap loose straw or reeds in the belt. Until unclasped or sunset they hold as one bundle even when lifted from one end. Once per scene.",
+            "description": "Its buckle is shaped like a clenched fist."
+          },
+          {
+            "id": "thatcher-finial-hen",
+            "name": "Finial Hen",
+            "type": "Figurine",
+            "tags": [
+              "roofcraft",
+              "weather"
+            ],
+            "effect": "Set it on a roof ridge. For ten minutes its straw tail points toward incoming rain within Far, if any. Once per scene.",
+            "description": "Never lays in wet weather."
+          },
+          {
+            "id": "thatcher-crook-needle",
+            "name": "Crook Needle",
+            "type": "Needle",
+            "tags": [
+              "roofcraft",
+              "retrieval"
+            ],
+            "effect": "Push it into thatch and name a small metal tool. It draws one matching loose tool within an arm's depth to your hand. Once per scene.",
+            "description": "The apprentice's best reference."
+          }
+        ],
+        [
+          {
+            "id": "thatcher-ridge-saddle",
+            "name": "Ridge Saddle",
+            "type": "Saddle",
+            "tags": [
+              "roofcraft",
+              "mobility"
+            ],
+            "effect": "Set it astride a sloped roof. For one scene you can sit there hands-free without slipping in ordinary wind. Once per scene.",
+            "description": "Better tempered than most ponies."
+          },
+          {
+            "id": "thatcher-hush-course",
+            "name": "Hush Course",
+            "type": "Pad",
+            "tags": [
+              "roofcraft",
+              "stealth"
+            ],
+            "effect": "Press the straw pad against a roof. For a minute footsteps on a person-wide patch are inaudible in the room below. Once per scene.",
+            "description": "Made for repairing roofs above sleeping babies."
+          },
+          {
+            "id": "thatcher-spar-ladder",
+            "name": "Spar Ladder",
+            "type": "Bundle",
+            "tags": [
+              "roofcraft",
+              "climbing"
+            ],
+            "effect": "Drive the bundle into thatch. For ten minutes six woven footholds unfold vertically from it over Very Close distance. Once per scene.",
+            "description": "Pull the last rung to collect your hedge."
+          },
+          {
+            "id": "thatcher-gable-whisk",
+            "name": "Gable Whisk",
+            "type": "Whisk",
+            "tags": [
+              "roofcraft",
+              "cleaning"
+            ],
+            "effect": "Sweep a roof underside within reach. For one minute loose soot and dust collect in the whisk without falling on those below. Once per scene.",
+            "description": "Black whiskers are a mark of seniority."
+          },
+          {
+            "id": "thatcher-sheaf-ferry",
+            "name": "Sheaf Ferry",
+            "type": "Sheaf",
+            "tags": [
+              "roofcraft",
+              "transport"
+            ],
+            "effect": "Lay the bound reeds in water with a pack atop. For ten minutes the pack floats high and dry while pulled by a cord. Once per scene.",
+            "description": "The knot is rated for one apprentice's lunch."
+          },
+          {
+            "id": "thatcher-spark-scold",
+            "name": "Spark Scold",
+            "type": "Brooch",
+            "tags": [
+              "roofcraft",
+              "warning"
+            ],
+            "effect": "Pin it inside a thatched room. Until dawn it crows loudly at the first ember to touch the roof within Close. Once per scene.",
+            "description": "Some owners prefer the fire."
+          },
+          {
+            "id": "thatcher-false-eave",
+            "name": "False Eave",
+            "type": "Roll",
+            "tags": [
+              "roofcraft",
+              "concealment"
+            ],
+            "effect": "Unroll the reed fringe over a wall recess within reach. For a scene it resembles solid thatch from outside and parts to a hand from inside. Once per scene.",
+            "description": "Smugglers tip in roof nails."
+          },
+          {
+            "id": "thatcher-gutter-pleat",
+            "name": "Gutter Pleat",
+            "type": "Apron",
+            "tags": [
+              "roofcraft",
+              "utility"
+            ],
+            "effect": "Spread the apron beneath flowing rainwater. For ten minutes its pleats direct the flow to as many as three vessels within Very Close. Once per scene.",
+            "description": "The guild drinks in shifts."
+          }
+        ],
+        [
+          {
+            "id": "thatcher-hayrick-parachute",
+            "name": "Hayrick Parachute",
+            "type": "Cape",
+            "tags": [
+              "roofcraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When you fall from a roof, spend 1 Hope. Your cape opens into a broad straw cone. Land upright without fall damage up to Close below. Once per rest.",
+            "description": "Roofers judge the landing by its rustle."
+          },
+          {
+            "id": "thatcher-oxeye-window",
+            "name": "Oxeye Window",
+            "type": "Ring",
+            "tags": [
+              "roofcraft",
+              "scouting",
+              "Stress"
+            ],
+            "effect": "Press it into a thatched roof and mark 1 Stress. For one minute it forms a fist-wide peephole that closes silently when you withdraw it. Once per rest.",
+            "description": "The eaves keep one eye open."
+          },
+          {
+            "id": "thatcher-widow-s-undercoat",
+            "name": "Widow's Undercoat",
+            "type": "Mantle",
+            "tags": [
+              "roofcraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When fire deals damage to you or a creature in reach, shed the wet inner rushes and spend 1 Hope to reduce that damage by one threshold. Once per rest.",
+            "description": "The lining smells of a rainy Monday."
+          },
+          {
+            "id": "thatcher-spar-jury",
+            "name": "Spar Jury",
+            "type": "Bracelet",
+            "tags": [
+              "roofcraft",
+              "support"
+            ],
+            "effect": "Drive three spars into a shaky shelter within reach. For the scene it creaks a full action before ordinary structural failure and holds until that action ends. Once per rest.",
+            "description": "Three witnesses beat one surveyor."
+          },
+          {
+            "id": "thatcher-borrowed-ridge",
+            "name": "Borrowed Ridge",
+            "type": "Yoke",
+            "tags": [
+              "roofcraft",
+              "travel",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress and lay the yoke across two supports within Very Close of one another. A woven ridge spans them for one minute and bears one traveler at a time. Once per rest.",
+            "description": "The bridge insists it is a roof."
+          },
+          {
+            "id": "thatcher-harvest-hat",
+            "name": "Harvest Hat",
+            "type": "Hat",
+            "tags": [
+              "roofcraft",
+              "shelter"
+            ],
+            "effect": "Plant the hat on a staff. For the scene its brim grows into a rainproof shelter for four seated travelers unless moved. Once per rest.",
+            "description": "The smallest cottage on the tax roll."
+          },
+          {
+            "id": "thatcher-reedbed-sutures",
+            "name": "Reedbed Sutures",
+            "type": "Awl",
+            "tags": [
+              "roofcraft",
+              "repair"
+            ],
+            "effect": "Stitch a damaged straw, wicker or reed object during a rest. It regrows one missing section up to the size of your arm permanently. Once per rest.",
+            "description": "Repairs grow in slightly greener."
+          },
+          {
+            "id": "thatcher-thatch-levy",
+            "name": "Thatch Levy",
+            "type": "Purse",
+            "tags": [
+              "roofcraft",
+              "Stress"
+            ],
+            "effect": "During a rest under a roof you helped repair, give a willing companion a reed penny. They clear 1 extra Stress. It sprouts into the roof at dawn. Once per rest.",
+            "description": "The house pays its debts overhead."
+          }
+        ],
+        [
+          {
+            "id": "thatcher-walking-gable",
+            "name": "Walking Gable",
+            "type": "Model roof",
+            "tags": [
+              "roofcraft",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope beneath a failing ceiling. A thatched canopy carries up to four willing creatures within Very Close to open ground within Close before the debris lands. Once per long rest.",
+            "description": "It leaves two rows of muddy spar prints."
+          },
+          {
+            "id": "thatcher-longhouse-in-a-sheaf",
+            "name": "Longhouse in a Sheaf",
+            "type": "Sheaf",
+            "tags": [
+              "roofcraft",
+              "shelter",
+              "Hope"
+            ],
+            "effect": "Untie the sheaf on open ground and spend 2 Hope. For one rest it unfolds into a dry thatched hall seating eight, with two exits and a cold hearth. Once per long rest.",
+            "description": "Bring your own gossip."
+          },
+          {
+            "id": "thatcher-reaper-s-ridgepole",
+            "name": "Reaper's Ridgepole",
+            "type": "Staff",
+            "tags": [
+              "roofcraft",
+              "control",
+              "Stress"
+            ],
+            "effect": "Plant it and mark 2 Stress. For a scene loose straw within Close weaves into a standing wall up to Close long with one door under your hand. It burns like straw. Once per long rest.",
+            "description": "The door remembers the field."
+          },
+          {
+            "id": "thatcher-crown-of-the-last-roofer",
+            "name": "Crown of the Last Roofer",
+            "type": "Crown",
+            "tags": [
+              "roofcraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope when a blast strikes a roof you touch. For that attack, up to four creatures beneath it reduce damage from the blast by one threshold. The roof sheds its outer covering. Once per long rest.",
+            "description": "Every monarch loses a layer eventually."
+          },
+          {
+            "id": "thatcher-skyhook-spar",
+            "name": "Skyhook Spar",
+            "type": "Hook",
+            "tags": [
+              "roofcraft",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Cast it at a visible roof edge within Far and spend 2 Hope. A straw ridge unrolls through the air for one minute, supporting four travelers as they cross. Once per long rest.",
+            "description": "Only the bravest roofer looks down."
+          },
+          {
+            "id": "thatcher-winter-thatch-deed",
+            "name": "Winter Thatch Deed",
+            "type": "Deed",
+            "tags": [
+              "roofcraft",
+              "recovery",
+              "Stress"
+            ],
+            "effect": "Mark 2 Stress and press the deed to a thatched shelter at the start of a rest. Up to three guests who finish that rest inside may each clear one additional HP. Once per long rest.",
+            "description": "The landlord collects in dreams of summer."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dyer",
+      "name": "Dyer Crate",
+      "summary": "The vat guild buys spectacular stains by the yard.",
+      "color": "#b8a3dd",
+      "pools": [
+        [
+          {
+            "id": "dyer-woad-ledger",
+            "name": "Woad Ledger",
+            "type": "Tablet",
+            "tags": [
+              "dyework",
+              "identification"
+            ],
+            "effect": "Press it to dyed cloth. For one minute it shows the original dye colour before wear, smoke or sun altered it. Once per scene.",
+            "description": "The blue entries outlast the accountant."
+          },
+          {
+            "id": "dyer-madder-root-rule",
+            "name": "Madder Root Rule",
+            "type": "Rule",
+            "tags": [
+              "dyework",
+              "craft"
+            ],
+            "effect": "Dip the rule in a dye bath. A red line marks how much plain cloth the bath can colour evenly. Once per scene.",
+            "description": "Customers always unfold another yard."
+          },
+          {
+            "id": "dyer-crooked-hank",
+            "name": "Crooked Hank",
+            "type": "Skein",
+            "tags": [
+              "dyework",
+              "retrieval"
+            ],
+            "effect": "Lower the skein into a vat. It knots around the first loose object that touches it and holds until lifted out. Once per scene.",
+            "description": "The dyer has lost her spoon for the last time."
+          },
+          {
+            "id": "dyer-indigo-nail",
+            "name": "Indigo Nail",
+            "type": "Thimble",
+            "tags": [
+              "dyework",
+              "communication"
+            ],
+            "effect": "Touch a cloth surface and trace one word. It appears blue when wet and vanishes when dry until sunset. Once per scene.",
+            "description": "Rain makes an indiscreet correspondent."
+          },
+          {
+            "id": "dyer-vat-sparrow",
+            "name": "Vat Sparrow",
+            "type": "Figurine",
+            "tags": [
+              "dyework",
+              "inspection"
+            ],
+            "effect": "Perch it on a vat or pot. Its tail dips once the contents reach the temperature you felt when you last touched its beak this scene. Once per scene.",
+            "description": "Its feet are thoroughly pickled."
+          },
+          {
+            "id": "dyer-swatch-twins",
+            "name": "Swatch Twins",
+            "type": "Patches",
+            "tags": [
+              "dyework",
+              "comparison"
+            ],
+            "effect": "Touch each patch to a sample. For ten minutes both show the colours side by side in the same neutral light. Once per scene.",
+            "description": "Ends quarrels over burgundy."
+          },
+          {
+            "id": "dyer-guildfinger",
+            "name": "Guildfinger",
+            "type": "Glove",
+            "tags": [
+              "dyework",
+              "cleaning"
+            ],
+            "effect": "Wipe one small surface. Loose dye transfers to the glove without removing fixed pigment, revealing the original finish. Once per scene.",
+            "description": "The thumb is a history of bad decisions."
+          },
+          {
+            "id": "dyer-woadwife-s-tally",
+            "name": "Woadwife's Tally",
+            "type": "Beads",
+            "tags": [
+              "dyework",
+              "measurement"
+            ],
+            "effect": "Dip the string in tinted liquid. A bead stains for each bucketful in the connected vessel, up to ten. Once per scene.",
+            "description": "Payment by the bucket discourages guesswork."
+          }
+        ],
+        [
+          {
+            "id": "dyer-batchmark-bobbin",
+            "name": "Batchmark Bobbin",
+            "type": "Bobbin",
+            "tags": [
+              "dyework",
+              "tracking"
+            ],
+            "effect": "Rub it over up to five cloth pieces in reach. Their selvages glow violet to you within Close for one hour. Once per scene.",
+            "description": "Lost laundry hates a paper trail."
+          },
+          {
+            "id": "dyer-mourning-hem",
+            "name": "Mourning Hem",
+            "type": "Ribbon",
+            "tags": [
+              "dyework",
+              "disguise"
+            ],
+            "effect": "Tie it to a garment. Until sunset or removal the garment takes on uniform funeral black while its cut and insignia stay intact. Once per scene.",
+            "description": "The guild keeps a bolt for emergencies."
+          },
+          {
+            "id": "dyer-dyer-s-second-bath",
+            "name": "Dyer's Second Bath",
+            "type": "Cup",
+            "tags": [
+              "dyework",
+              "craft"
+            ],
+            "effect": "Pour rinsewater over two palm-sized cloth scraps in reach. Their colours exchange permanently, preserving patterns and markings. Once per scene.",
+            "description": "An apprentice's accident sold as a service."
+          },
+          {
+            "id": "dyer-ochre-spindle",
+            "name": "Ochre Spindle",
+            "type": "Spindle",
+            "tags": [
+              "dyework",
+              "signal"
+            ],
+            "effect": "Unwind a thread between two willing holders within Close. For the scene a squeeze sends a pulse of yellow along it to the other hand. Once per scene.",
+            "description": "The night shift calls it bottled noon."
+          },
+          {
+            "id": "dyer-mordant-mitt",
+            "name": "Mordant Mitt",
+            "type": "Mitt",
+            "tags": [
+              "dyework",
+              "preservation"
+            ],
+            "effect": "Press a freshly painted or inked handspan with the mitt. For a day water cannot wash that mark away. Once per scene.",
+            "description": "Especially popular with unpaid signwriters."
+          },
+          {
+            "id": "dyer-vat-skater",
+            "name": "Vat Skater",
+            "type": "Tray",
+            "tags": [
+              "dyework",
+              "retrieval"
+            ],
+            "effect": "Float it on a vat and name a colour. For one minute it collects loose floating objects of that colour along its rim. Once per scene.",
+            "description": "It cannot be persuaded that beige is white."
+          },
+          {
+            "id": "dyer-scarlet-reserve",
+            "name": "Scarlet Reserve",
+            "type": "Wax cake",
+            "tags": [
+              "dyework",
+              "concealment"
+            ],
+            "effect": "Trace lines on cloth with the cake. For the scene those lines resist any mundane pigment and stand out when the surrounding cloth is stained. Once per scene.",
+            "description": "A white rose blooms in the wine spill."
+          },
+          {
+            "id": "dyer-litmus-cuff",
+            "name": "Litmus Cuff",
+            "type": "Cuff",
+            "tags": [
+              "dyework",
+              "detection"
+            ],
+            "effect": "Expose the cuff to air beside an open vessel. For a minute it displays a sharp zigzag if the contents give off harmful fumes. Once per scene.",
+            "description": "The zigzag saved more noses than perfume."
+          }
+        ],
+        [
+          {
+            "id": "dyer-double-dip",
+            "name": "Double Dip",
+            "type": "Scarf",
+            "tags": [
+              "dyework",
+              "support",
+              "Hope"
+            ],
+            "effect": "Touch two willing allies wearing fabric. Spend 1 Hope. Their clothes share a vivid dye pattern for the scene, and each can see the other through mundane smoke within Close. Once per rest.",
+            "description": "The bill lists one extremely long customer."
+          },
+          {
+            "id": "dyer-bleeding-banner",
+            "name": "Bleeding Banner",
+            "type": "Banner",
+            "tags": [
+              "dyework",
+              "control",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress and wave it after a foe within Close strikes you. Crimson dye outlines that foe until your next action, negating concealment from ordinary darkness. Once per rest.",
+            "description": "An injury the audience can follow."
+          },
+          {
+            "id": "dyer-dyehouse-dividend",
+            "name": "Dyehouse Dividend",
+            "type": "Pouch",
+            "tags": [
+              "dyework",
+              "Hope"
+            ],
+            "effect": "Before a risky action, stain your hands visibly blue and name an ally watching within Close. If you succeed with Fear, that ally gains 1 Hope. Your hands stay conspicuous until your next rest. Once per rest.",
+            "description": "The house bets on the stain."
+          },
+          {
+            "id": "dyer-indigo-lung",
+            "name": "Indigo Lung",
+            "type": "Mask",
+            "tags": [
+              "dyework",
+              "survival",
+              "Stress"
+            ],
+            "effect": "Wet the mask and mark 1 Stress. For ten minutes its blue turns white as it filters smoke and mundane fumes for the wearer. Once per rest.",
+            "description": "Leave the vat when your beard shows through."
+          },
+          {
+            "id": "dyer-purple-ransom",
+            "name": "Purple Ransom",
+            "type": "Mantle",
+            "tags": [
+              "dyework",
+              "social",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and drape the mantle over a willing negotiator. Until their next Presence roll this scene it takes the rarest local dye colour, granting advantage on that roll if the audience values fine cloth. Once per rest.",
+            "description": "It looks expensive in every port."
+          },
+          {
+            "id": "dyer-vatshadow",
+            "name": "Vatshadow",
+            "type": "Apron",
+            "tags": [
+              "dyework",
+              "stealth"
+            ],
+            "effect": "Turn the apron inside out beside a dyed hanging. For one minute you blend into its pattern while touching it and remaining still. Attacks or speech end the effect. Once per rest.",
+            "description": "The pocket waits on the other side."
+          },
+          {
+            "id": "dyer-dye-run-boots",
+            "name": "Dye Run Boots",
+            "type": "Boots",
+            "tags": [
+              "dyework",
+              "mobility",
+              "Stress"
+            ],
+            "effect": "Spill coloured water on a slope and mark 1 Stress. You may ride the running colour down to a visible spot within Close immediately, stopping upright. Once per rest.",
+            "description": "The cobbler refuses refunds for blue stairs."
+          },
+          {
+            "id": "dyer-eightfold-resist",
+            "name": "Eightfold Resist",
+            "type": "Stencil",
+            "tags": [
+              "dyework",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Stamp a willing ally's clothing before they enter a marked hazard. Spend 1 Hope. The first time that specific hazard damages them this scene reduce its damage by one threshold. Once per rest.",
+            "description": "The design leaves a blank for bad luck."
+          }
+        ],
+        [
+          {
+            "id": "dyer-royal-purple-vat",
+            "name": "Royal Purple Vat",
+            "type": "Folding vat",
+            "tags": [
+              "dyework",
+              "disguise",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope and unfold the vat around up to four willing travelers. For one hour their garments match a uniform you show it, including colour and cut. Equipment functions normally. Once per long rest.",
+            "description": "The vat knows every sumptuary law."
+          },
+          {
+            "id": "dyer-sleepless-indigo",
+            "name": "Sleepless Indigo",
+            "type": "Shroud",
+            "tags": [
+              "dyework",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope when an ally within reach marks their last HP. They make their usual death move. If they survive, the shroud carries them to a visible ally within Close and settles there. Once per long rest.",
+            "description": "The dyers escort their own home."
+          },
+          {
+            "id": "dyer-lake-of-madder",
+            "name": "Lake of Madder",
+            "type": "Basin",
+            "tags": [
+              "dyework",
+              "control",
+              "Stress"
+            ],
+            "effect": "Pour a cup of water into the basin and mark 2 Stress. A crimson stain spreads across a Close patch of floor for the scene. Anyone crossing it leaves visible red tracks for ten minutes. Once per long rest.",
+            "description": "The landlord charges by the footprint."
+          },
+          {
+            "id": "dyer-vowfast-mordant",
+            "name": "Vowfast Mordant",
+            "type": "Brooch",
+            "tags": [
+              "dyework",
+              "support",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "Two willing allies touch the brooch and spend 1 Hope each. Before scene end either may take 1 Stress the other would mark, up to three times total, while both wear the same colour. Once per long rest.",
+            "description": "Shared colours run together."
+          },
+          {
+            "id": "dyer-unravelling-blue",
+            "name": "Unravelling Blue",
+            "type": "Spool",
+            "tags": [
+              "dyework",
+              "retrieval",
+              "Hope"
+            ],
+            "effect": "Tie the blue thread to one fabric object in reach and spend 2 Hope. Before sunset pull the spool to draw the unattended object back from within Far through any finger-wide continuous opening. It resumes its shape in your hand. Once per long rest.",
+            "description": "The return postage is included."
+          },
+          {
+            "id": "dyer-banner-of-the-empty-vat",
+            "name": "Banner of the Empty Vat",
+            "type": "Banner",
+            "tags": [
+              "dyework",
+              "defense",
+              "Hope"
+            ],
+            "effect": "Spend 2 Hope when harmful magic targets you and allies within Very Close. Drain all colour from the banner. Up to four targets reduce that effect's magic damage by one threshold for this attack. Once per long rest.",
+            "description": "Victories fade to linen white."
+          }
+        ]
+      ]
+    },
+    {
       "id": "scribe",
       "name": "Scribe Crate",
       "summary": "Palimpsests, marginal witnesses and the dangerous privilege of revision",
