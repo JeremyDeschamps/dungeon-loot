@@ -34,6 +34,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Dream Crate | Pillow prophets, wandering sleepers and nightmares bought on credit |
 | Beekeeper Crate | Hive law, borrowed wings and the queen's share of the honey |
 | Miller Crate | Millstones, disputed measures and the stream that turns the wheel |
+| Eel Crate | The weir pays in slippery silver for anything that comes back upstream. Search by `weircraft`. |
+| Ram Crate | The mountain flock pays its siege pension by the gate. Search by `hornwork`. |
+| Stork Crate | The rooftop rookery guarantees delivery, even when the parcel is a passenger. Search by `rookery`. |
+| Thatcher Crate | The ridge guild grants hazard pay for every tenant kept dry. Search by `roofcraft`. |
+| Dyer Crate | The vat guild buys spectacular stains by the yard. Search by `dyework`. |
 | Scribe Crate | Palimpsests, marginal witnesses and the dangerous privilege of revision |
 | Bellfounder Crate | Bell metal, cracked voices and civic alarms that demand an answer |
 | Shepherd Crate | Fold gates, stubborn strays and the bargains of lambing night |
