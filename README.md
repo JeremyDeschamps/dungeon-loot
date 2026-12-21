@@ -19,6 +19,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | --- | --- |
 | Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
 | Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
+| Woodpecker Crate | The hollow-tree guild pays its carpenters by the knock. Tenants may still be sleeping. Search by `excavation`. |
+| Otter Crate | The river court awards its finest stones to swimmers who bring someone home. Search by `rivercraft`. |
+| Scorpion Crate | The dune empress keeps a gift in each claw and the receipt under her tail. Search by `arachnid`. |
+| Bagpiper Crate | The march pays double to any piper who brings the rear rank back in tune. Search by `reedmusic`. |
+| Lacemaker Crate | The dowager pays by the hole. Deliver the thread around it in good condition. Search by `bobbinwork`. |
 | Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |
 | Mycelium Crate | Spore prints, nurse logs and news carried underfoot (search tag `fungal`) |
 | Gargoyle Crate | Stone sentries, rain disputes and rescues from the eaves (search tag `roofwatch`) |

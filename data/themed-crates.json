@@ -745,6 +745,1773 @@
       ]
     },
     {
+      "id": "woodpecker",
+      "name": "Woodpecker Crate",
+      "summary": "The hollow-tree guild pays its carpenters by the knock. Tenants may still be sleeping.",
+      "color": "#c87970",
+      "pools": [
+        [
+          {
+            "id": "woodpecker-landlord-s-knuckle",
+            "name": "Landlord's Knuckle",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "scouting"
+            ],
+            "effect": "Tap a trunk. An answering knock gives the height of its nearest empty hollow. Once per scene.",
+            "description": "Rent comes due in hollow sounds."
+          },
+          {
+            "id": "woodpecker-grubfork-brooch",
+            "name": "Grubfork Brooch",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "foraging"
+            ],
+            "effect": "Press the little bill to deadwood. It extracts enough edible grubs to feed one small companion for a day. Once per scene.",
+            "description": "Even the fork has a forked tongue."
+          },
+          {
+            "id": "woodpecker-three-toed-spur",
+            "name": "Three-Toed Spur",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "mobility"
+            ],
+            "effect": "While climbing bark, hook one foot in place. You can use both hands freely until you move. Once per scene.",
+            "description": "Three toes, one free hand more than usual."
+          },
+          {
+            "id": "woodpecker-flicker-s-doorpin",
+            "name": "Flicker's Doorpin",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "utility"
+            ],
+            "effect": "Touch a jammed wooden door. The pin taps the precise point where pressure will release the jam. Once per scene.",
+            "description": "The locksmith hates this bird."
+          },
+          {
+            "id": "woodpecker-sapsucker-s-saucer",
+            "name": "Sapsucker's Saucer",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "support"
+            ],
+            "effect": "Press the saucer to a living tree. It fills with one cup of drinkable sap in a minute. Once per scene.",
+            "description": "A red feather floats in every serving."
+          },
+          {
+            "id": "woodpecker-drumming-post",
+            "name": "Drumming Post",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "communication"
+            ],
+            "effect": "Knock six beats on the post. A willing listener touching the same timber hears the pattern up to Far range. Once per scene.",
+            "description": "The forest has excellent acoustics and dreadful privacy."
+          },
+          {
+            "id": "woodpecker-crown-of-sawdust",
+            "name": "Crown of Sawdust",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "stealth"
+            ],
+            "effect": "Shake your crest after boring through wood. Loose chips within Melee turn back into bark on the cut for ten minutes, disguising your work. Once per scene.",
+            "description": "It sweeps up after itself, to the disappointment of trackers."
+          },
+          {
+            "id": "woodpecker-hollow-rent-token",
+            "name": "Hollow Rent Token",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "scouting"
+            ],
+            "effect": "Drop the token into a hollow. It calls out once for each sleeping creature inside, up to four. Once per scene.",
+            "description": "Occupancy is assessed per snore."
+          }
+        ],
+        [
+          {
+            "id": "woodpecker-blackwing-auger",
+            "name": "Blackwing Auger",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "access"
+            ],
+            "effect": "Wind the bird's tail against a wooden partition. Its bill opens a fist-wide hole through up to a handspan of wood. Once per scene.",
+            "description": "The tail clicks like a little ratchet."
+          },
+          {
+            "id": "woodpecker-chiselbill-mantle",
+            "name": "Chiselbill Mantle",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "defense",
+              "Stress"
+            ],
+            "effect": "When falling beside timber, catch it with your mantle's bill. End your fall safely there and mark 1 Stress. Once per scene.",
+            "description": "The lining is full of old nail holes."
+          },
+          {
+            "id": "woodpecker-nestling-s-cradle",
+            "name": "Nestling's Cradle",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "support"
+            ],
+            "effect": "Hang the cradle from a branch. A willing small pet inside has cover against ranged attacks until it leaves. Once per scene.",
+            "description": "Room and board, one chick maximum."
+          },
+          {
+            "id": "woodpecker-knockwood-litany",
+            "name": "Knockwood Litany",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "distraction"
+            ],
+            "effect": "Whisper to a wooden beam. For one minute, knocking footsteps travel along it in a direction you choose. Once per scene.",
+            "description": "The last footstep always trips."
+          },
+          {
+            "id": "woodpecker-rattlebeak-gauge",
+            "name": "Rattlebeak Gauge",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "scouting"
+            ],
+            "effect": "Tap two timber supports in reach. The gauge knocks twice on the one bearing more weight. Once per scene.",
+            "description": "The weaker post gets a sympathetic pat."
+          },
+          {
+            "id": "woodpecker-barkstitch-claws",
+            "name": "Barkstitch Claws",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "repair"
+            ],
+            "effect": "Peck around a split wooden haft or pole for one minute. Its edges knit together until your next rest. Once per scene.",
+            "description": "It learned surgery on a chair leg."
+          },
+          {
+            "id": "woodpecker-backbeat-locket",
+            "name": "Backbeat Locket",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "communication"
+            ],
+            "effect": "Knock a question against wood. One willing ally within Close touching that wood can answer in your ear with one sentence. Once per scene.",
+            "description": "The reply tickles your collarbone."
+          },
+          {
+            "id": "woodpecker-acorn-granary-belt",
+            "name": "Acorn Granary Belt",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "storage"
+            ],
+            "effect": "Press three handheld objects into a trunk. Bark conceals them for a scene and opens at your touch, then releases them. Once per scene.",
+            "description": "Each little cupboard smells of acorns."
+          }
+        ],
+        [
+          {
+            "id": "woodpecker-splinter-warden",
+            "name": "Splinter Warden",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When a wooden shield or door within Close takes a breaking blow, spend 1 Hope. A pale beak pins its splinters together until your next action. Once per rest.",
+            "description": "The ward has never forgiven an axe."
+          },
+          {
+            "id": "woodpecker-bill-of-the-red-auditor",
+            "name": "Bill of the Red Auditor",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "scouting"
+            ],
+            "effect": "Drum on a wooden floor. Each occupied hidden chamber immediately below it answers from its center. Once per rest.",
+            "description": "Nobody skips the census underground."
+          },
+          {
+            "id": "woodpecker-drumroll-stirrup",
+            "name": "Drumroll Stirrup",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "mobility"
+            ],
+            "effect": "Peck a rapid scale up a trunk. For a scene, footholds rise to Close height and hold two climbers at a time. Once per rest.",
+            "description": "The highest rung wears a red cap."
+          },
+          {
+            "id": "woodpecker-sapwell-collar",
+            "name": "Sapwell Collar",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "recovery",
+              "Stress"
+            ],
+            "effect": "Spend one minute drinking from a fresh pecked sapwell. Clear 2 Stress and leave a bright red crest visible until the scene ends. Once per rest.",
+            "description": "Sap stains your teeth the color of cherries."
+          },
+          {
+            "id": "woodpecker-widowmaker-s-listener",
+            "name": "Widowmaker's Listener",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "defense"
+            ],
+            "effect": "Clip the feather to a timber within Close. Until your next rest it warns everyone within Close one action before that timber collapses. Once per rest.",
+            "description": "The feather stands on end before the branch gives way."
+          },
+          {
+            "id": "woodpecker-ivorybill-s-tongue",
+            "name": "Ivorybill's Tongue",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "retrieval"
+            ],
+            "effect": "Feed the barbed tongue through a crack in wood. Draw one unattended handheld object you can see within Close back through if it fits. Once per rest.",
+            "description": "Someone taught this ivory bird to pick pockets."
+          },
+          {
+            "id": "woodpecker-hollow-guestbook",
+            "name": "Hollow Guestbook",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "tracking"
+            ],
+            "effect": "Scratch a date on a tree cavity. Its rim drums out the size and travel direction of the last creature to leave it that day. Once per rest.",
+            "description": "Departing guests sign with their feet."
+          },
+          {
+            "id": "woodpecker-heartwood-snare",
+            "name": "Heartwood Snare",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "control"
+            ],
+            "effect": "Strike wood beneath a foe within Close. On a successful Finesse roll splinters catch its boots until it spends an action pulling free. Once per rest.",
+            "description": "Each wooden claw wears a bootmaker's stamp."
+          }
+        ],
+        [
+          {
+            "id": "woodpecker-king-s-cavity-deed",
+            "name": "King's Cavity Deed",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "shelter",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and tap a living trunk. A dry chamber opens for four willing creatures for one hour. It gently deposits occupants outside when it closes. Once per long rest.",
+            "description": "The oldest tenant carved a tiny doorbell inside."
+          },
+          {
+            "id": "woodpecker-great-spotted-passage",
+            "name": "Great Spotted Passage",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "mobility",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress and peck two timbers you can touch in succession this scene. For one minute willing travelers may step between their marked faces if within Far of one another. Once per long rest.",
+            "description": "Both entrances have the same splinter beside the latch."
+          },
+          {
+            "id": "woodpecker-last-tree-s-pulse",
+            "name": "Last Tree's Pulse",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "repair"
+            ],
+            "effect": "Drum for a minute on a fallen wooden bridge up to Close long. Its planks beat back into place and carry the party until the end of the scene. Once per long rest.",
+            "description": "The bridge remembers every footstep it is owed."
+          },
+          {
+            "id": "woodpecker-redcrest-reprieve",
+            "name": "Redcrest Reprieve",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When a falling tree or beam would hit creatures within Close, spend 1 Hope. A giant beak holds it still until every threatened creature has had one chance to move. Once per long rest.",
+            "description": "Even a forest giant has to wait its turn."
+          },
+          {
+            "id": "woodpecker-royal-drumming-ground",
+            "name": "Royal Drumming Ground",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "communication"
+            ],
+            "effect": "Hammer the crest against a rooted tree. For a scene, up to five willing allies within Far may exchange short messages by touching any tree sharing its soil. Once per long rest.",
+            "description": "These roots gossip faster than ravens."
+          },
+          {
+            "id": "woodpecker-thunderpecker-mallet",
+            "name": "Thunderpecker Mallet",
+            "type": "Woodland implement",
+            "tags": [
+              "excavation",
+              "breaching",
+              "Stress"
+            ],
+            "effect": "Mark 2 Stress and drum three strokes on an ordinary wooden obstruction. Choose a doorway-sized section. It falls into neat chips on your side, leaving the far side unharmed. Once per long rest.",
+            "description": "The guild sells the shavings as bedding."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "otter",
+      "name": "Otter Crate",
+      "summary": "The river court awards its finest stones to swimmers who bring someone home.",
+      "color": "#85b9ae",
+      "pools": [
+        [
+          {
+            "id": "otter-raftmate-ribbon",
+            "name": "Raftmate Ribbon",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "support"
+            ],
+            "effect": "Tie the ribbon between two willing swimmers within Melee. It keeps them together through ordinary currents until either unties it. Once per scene.",
+            "description": "Neither ribbon end likes to swim alone."
+          },
+          {
+            "id": "otter-pocket-of-the-good-stone",
+            "name": "Pocket of the Good Stone",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "retrieval"
+            ],
+            "effect": "Stow a palm-sized stone in the fur pocket. Until your next rest, pat the pocket to recall that stone from water within Close. Once per scene.",
+            "description": "The lining has strong opinions about smooth pebbles."
+          },
+          {
+            "id": "otter-floatbelly-tray",
+            "name": "Floatbelly Tray",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "utility"
+            ],
+            "effect": "Set the carved belly on water. It carries one open book or meal upright beside you for ten minutes. Once per scene.",
+            "description": "It rocks gently whenever the soup gets hot."
+          },
+          {
+            "id": "otter-whiskerfork",
+            "name": "Whiskerfork",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "scouting"
+            ],
+            "effect": "Dip the fork in opaque water. Its whiskers point at the nearest moving creature underwater within Very Close for one breath. Once per scene.",
+            "description": "Its silver whiskers twitch before your own skin feels the current."
+          },
+          {
+            "id": "otter-groomer-s-shellcomb",
+            "name": "Groomer's Shellcomb",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "recovery"
+            ],
+            "effect": "Groom wet fur or hair for one minute. The recipient and one layer of clothing dry completely. Once per scene.",
+            "description": "The little teeth smell of sun-warmed rushes."
+          },
+          {
+            "id": "otter-bankroll-pebble",
+            "name": "Bankroll Pebble",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "tracking"
+            ],
+            "effect": "Roll the pebble down a riverbank. It stops above the nearest shallow entry within Close that can bear your weight. Once per scene.",
+            "description": "The pebble has tested every landing belly-first."
+          },
+          {
+            "id": "otter-cradlegrass-loop",
+            "name": "Cradlegrass Loop",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "storage"
+            ],
+            "effect": "Wrap one pack in the loop. It floats where you left it for a scene even if the water moves. Once per scene.",
+            "description": "The loop bobs like a sleeping muzzle."
+          },
+          {
+            "id": "otter-lutrine-earplugs",
+            "name": "Lutrine Earplugs",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "communication"
+            ],
+            "effect": "Twist the shell plugs shut underwater. You hear a willing swimmer within Close speaking into the matching shell for one minute. Once per scene.",
+            "description": "There is a tiny pawprint inside each plug."
+          }
+        ],
+        [
+          {
+            "id": "otter-skullcap-anvil",
+            "name": "Skullcap Anvil",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "utility"
+            ],
+            "effect": "Balance a mundane shell, nut or sealed earthenware pot on your chest. One tap parts it without disturbing the contents. Once per scene.",
+            "description": "Supper tastes better when opened with a flourish."
+          },
+          {
+            "id": "otter-river-romper-s-mitts",
+            "name": "River Romper's Mitts",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "mobility"
+            ],
+            "effect": "When a willing ally dives beside you, clasp hands. You both glide to the same visible underwater spot within Close. Once per scene.",
+            "description": "The mitts have webbing between the thumbs."
+          },
+          {
+            "id": "otter-pebble-cache-sash",
+            "name": "Pebble Cache Sash",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "storage"
+            ],
+            "effect": "Push one handheld object into wet river mud. An otter-shaped bubble marks it only to you until dawn. Once per scene.",
+            "description": "Even thieves see only a stretch of plain mud."
+          },
+          {
+            "id": "otter-bubble-pelt",
+            "name": "Bubble Pelt",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "defense"
+            ],
+            "effect": "Before entering cold water, rub the pelt briskly. It traps enough warmth for one swimmer for a scene. Once per scene.",
+            "description": "Thousands of tiny bubbles shine between the hairs."
+          },
+          {
+            "id": "otter-reedbed-decoy",
+            "name": "Reedbed Decoy",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "stealth"
+            ],
+            "effect": "Release the carved pup. It swims a winding wake up to Close for a minute while your own swimming leaves no surface wake. Once per scene.",
+            "description": "It pauses midstream to wash its imaginary face."
+          },
+          {
+            "id": "otter-shellter-skiff",
+            "name": "Shellter Skiff",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "support"
+            ],
+            "effect": "Tap an empty shell on water. It grows into a floating sling for one willing or unconscious creature until it reaches shore or ten minutes pass. Once per scene.",
+            "description": "A pink shell lip keeps the passenger's chin above water."
+          },
+          {
+            "id": "otter-slidewarden-s-greasepot",
+            "name": "Slidewarden's Greasepot",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "mobility"
+            ],
+            "effect": "Rub the stone otter along a bank. The next three creatures to sit there slide safely downhill up to Close, stopping at the bottom. Once per scene.",
+            "description": "The guild accepts payment in joyful shrieks."
+          },
+          {
+            "id": "otter-upstream-supperbell",
+            "name": "Upstream Supperbell",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "lure"
+            ],
+            "effect": "Submerge the bell. Ordinary fish within Close gather beneath it for a minute or until disturbed. Once per scene.",
+            "description": "The bell has never come home hungry."
+          }
+        ],
+        [
+          {
+            "id": "otter-matron-s-raft-clasp",
+            "name": "Matron's Raft Clasp",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When a wave would split your group, spend 1 Hope. Up to four willing swimmers within Close form a paw-linked raft and ride it to the same landing. Once per rest.",
+            "description": "A paw squeezes back when you close the clasp."
+          },
+          {
+            "id": "otter-lost-kit-s-lantern",
+            "name": "Lost Kit's Lantern",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "rescue"
+            ],
+            "effect": "Release the lantern onto water. For ten minutes it paddles toward the nearest creature struggling to breathe within Far, lighting the surface above it. Once per rest.",
+            "description": "The light has the color of a pup's open eye."
+          },
+          {
+            "id": "otter-clamcracker-s-prize",
+            "name": "Clamcracker's Prize",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "access",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and tap a hinged object within Melee with the prize stone. One mundane hinge opens like a clam for a minute, then closes intact. Once per rest.",
+            "description": "This stone has personally disappointed seven locksmiths."
+          },
+          {
+            "id": "otter-mudslide-waistcoat",
+            "name": "Mudslide Waistcoat",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "escape",
+              "Stress"
+            ],
+            "effect": "When grabbed beside water or mud, mark 1 Stress to slip out of your coat and slide free to a wet spot within Close. The coat stays behind. Once per rest.",
+            "description": "Its last owner is still looking for the left sleeve."
+          },
+          {
+            "id": "otter-deepwhisker-hood",
+            "name": "Deepwhisker Hood",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "scouting"
+            ],
+            "effect": "Dip your hood beneath a pool and close your eyes. For one minute you sense the outlines of submerged passages within Close. Once per rest.",
+            "description": "The longest whisker hums in narrow places."
+          },
+          {
+            "id": "otter-current-knot-stone",
+            "name": "Current-Knot Stone",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "control"
+            ],
+            "effect": "Drop the stone in running water within Melee. A Very Close eddy holds loose objects and willing swimmers in place for ten minutes. Once per rest.",
+            "description": "Twigs in its eddy travel nose to tail."
+          },
+          {
+            "id": "otter-supperstone-dividend",
+            "name": "Supperstone Dividend",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "hope",
+              "Hope"
+            ],
+            "effect": "Crack a shellfish you caught and share it with an ally. At the end of the meal, choose one diner to gain 1 Hope. Once per rest.",
+            "description": "The stone expects the first crack at dinner."
+          },
+          {
+            "id": "otter-riverbank-nursery",
+            "name": "Riverbank Nursery",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "shelter"
+            ],
+            "effect": "Pat the felt pup onto a soft bank. It digs a dry burrow for two people in a minute. The burrow lasts until dawn. Once per rest.",
+            "description": "Tiny mud boots stand outside the entrance."
+          }
+        ],
+        [
+          {
+            "id": "otter-pearl-of-the-last-breath",
+            "name": "Pearl of the Last Breath",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "rescue",
+              "Hope"
+            ],
+            "effect": "When a creature within Close runs out of air underwater, spend 1 Hope. A silver otter carries a bubble to its mouth and guides it up to Far toward air immediately. Once per long rest.",
+            "description": "One perfect breath rattles in the pearl."
+          },
+          {
+            "id": "otter-five-paw-flotilla",
+            "name": "Five-Paw Flotilla",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "transport"
+            ],
+            "effect": "Spread the pelt on water. Five spectral otters carry four riders and their packs up to Far across the surface each minute for ten minutes. Once per long rest.",
+            "description": "There is an extra paw for tipping the crew."
+          },
+          {
+            "id": "otter-kingflood-s-sleeve",
+            "name": "Kingflood's Sleeve",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "defense",
+              "Stress"
+            ],
+            "effect": "Mark 2 Stress as a surge enters a passage. A raft of silver paws splits the surge around a Very Close island at your feet for a minute. Once per long rest.",
+            "description": "Each wet paw leaves a brief print in the air."
+          },
+          {
+            "id": "otter-old-mother-s-holdfast",
+            "name": "Old Mother's Holdfast",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "support"
+            ],
+            "effect": "When a willing ally within Close would be swept out of reach, clasp the carved paws. You trade positions with the ally and can immediately grab a fixed object within Melee of your arrival. Once per long rest.",
+            "description": "One wooden paw has been worn smooth by nervous thumbs."
+          },
+          {
+            "id": "otter-sunken-hoard-apron",
+            "name": "Sunken Hoard Apron",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "retrieval"
+            ],
+            "effect": "Name a nonliving object you saw sink this scene. An otter dives for one minute and retrieves it from within Far if two people could lift it and it is free. Once per long rest.",
+            "description": "The diver accepts scratches behind the ears."
+          },
+          {
+            "id": "otter-moonlit-toboggan",
+            "name": "Moonlit Toboggan",
+            "type": "River charm",
+            "tags": [
+              "rivercraft",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope to unroll the river hide. A watery slide carries up to four willing creatures down a visible slope within Far, around one bend and safely past rough ground. Once per long rest.",
+            "description": "The hide curls up at the end like a delighted tail."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion Crate",
+      "summary": "The dune empress keeps a gift in each claw and the receipt under her tail.",
+      "color": "#ccaa71",
+      "pools": [
+        [
+          {
+            "id": "scorpion-sandwritten-warning",
+            "name": "Sandwritten Warning",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "tracking"
+            ],
+            "effect": "Press the tail tip into loose sand. For ten minutes it writes an arrow whenever a footfall approaches within Very Close. Once per scene.",
+            "description": "Each warning is written in eight tiny strokes."
+          },
+          {
+            "id": "scorpion-pectine-fan",
+            "name": "Pectine Fan",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "scouting"
+            ],
+            "effect": "Brush the toothed fan across dust. Its teeth tell you whether the freshest tracks cross toward you or away. Once per scene.",
+            "description": "The teeth comb gravel into tidy furrows."
+          },
+          {
+            "id": "scorpion-shadeclaw-brooch",
+            "name": "Shadeclaw Brooch",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "survival"
+            ],
+            "effect": "Pinch the brooch around a candle. Until you move it, its shadow points to the coolest spot within Close. Once per scene.",
+            "description": "Its shadow always looks a little thirsty."
+          },
+          {
+            "id": "scorpion-pebble-pincers",
+            "name": "Pebble Pincers",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "utility"
+            ],
+            "effect": "Use the two bronze claws to lift one hot or prickly handheld object within Melee safely for a minute. Once per scene.",
+            "description": "The left claw has a blister painted on it."
+          },
+          {
+            "id": "scorpion-eightstep-slippers",
+            "name": "Eightstep Slippers",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "stealth"
+            ],
+            "effect": "Cross up to Very Close of sand. Your footsteps resemble a cluster of tiny scorpion tracks until disturbed. Once per scene.",
+            "description": "A cobbler stitched four heels on each sole."
+          },
+          {
+            "id": "scorpion-amber-stingstop",
+            "name": "Amber Stingstop",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "defense"
+            ],
+            "effect": "Touch the amber to a small puncture. It draws out one mundane thorn, splinter or stinger without breaking it. Once per scene.",
+            "description": "The amber holds one impossibly small scowl."
+          },
+          {
+            "id": "scorpion-molting-purse",
+            "name": "Molting Purse",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "storage"
+            ],
+            "effect": "Peel the purse. Its dry outer shell keeps the shape and apparent weight of the full purse for ten minutes. Once per scene.",
+            "description": "The purse's old skin feels surprisingly wealthy."
+          },
+          {
+            "id": "scorpion-glowcarapace-lens",
+            "name": "Glowcarapace Lens",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "scouting"
+            ],
+            "effect": "Look through the blue shell at a surface within Melee. Scorpion shells and shed skins on it shine violet for one minute. Once per scene.",
+            "description": "The shed shells shine like little violet moons."
+          }
+        ],
+        [
+          {
+            "id": "scorpion-tremor-anklet",
+            "name": "Tremor Anklet",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "scouting"
+            ],
+            "effect": "Stand still on sand or stone. Until you step away, the anklet pinches when something larger than a mouse burrows beneath you within Close. Once per scene.",
+            "description": "Something beneath the sand keeps time."
+          },
+          {
+            "id": "scorpion-pincer-s-courtesy",
+            "name": "Pincer's Courtesy",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "disarm"
+            ],
+            "effect": "After you parry a Melee weapon, clamp its haft. Its wielder must release it or remain within Melee of you until your next action. Once per scene.",
+            "description": "The tiny pincers bow before they close."
+          },
+          {
+            "id": "scorpion-telson-hook",
+            "name": "Telson Hook",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "mobility"
+            ],
+            "effect": "Curl the jointed tail over a ledge within Very Close. It lifts you until your hands reach that ledge, then uncurls. Once per scene.",
+            "description": "Every joint has a tiny brass kneecap."
+          },
+          {
+            "id": "scorpion-scuttle-mantle",
+            "name": "Scuttle Mantle",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "movement",
+              "Stress"
+            ],
+            "effect": "When spotted while prone, mark 1 Stress to scuttle to cover within Close without standing. Once per scene.",
+            "description": "The lining sheds sand in whichever direction you fled."
+          },
+          {
+            "id": "scorpion-burrowmouth-plug",
+            "name": "Burrowmouth Plug",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "defense"
+            ],
+            "effect": "Seat the carved abdomen in a gap no wider than your shoulders. It expands into a solid stopper until pulled from your side or broken by an action. Once per scene.",
+            "description": "Its polished face still looks like a sleeping scorpion."
+          },
+          {
+            "id": "scorpion-sandlung-veil",
+            "name": "Sandlung Veil",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "support"
+            ],
+            "effect": "Fasten the veil's claws over a willing target's collar. It filters airborne sand and ash for a scene while leaving speech clear. Once per scene.",
+            "description": "The veil has learned to spit grit."
+          },
+          {
+            "id": "scorpion-stingreader-s-thimble",
+            "name": "Stingreader's Thimble",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "knowledge"
+            ],
+            "effect": "Touch the thimble to a venomous creature's shed skin. Learn whether its natural sting chiefly causes pain, paralysis or another effect named by the GM. Once per scene.",
+            "description": "Its little tail changes color with the answer."
+          },
+          {
+            "id": "scorpion-splitclaw-bookmark",
+            "name": "Splitclaw Bookmark",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "communication"
+            ],
+            "effect": "Give one claw to a willing ally. Until your next rest, squeezing either claw makes its mate twitch once if within Far. Once per scene.",
+            "description": "Neither half likes being the first to pinch."
+          }
+        ],
+        [
+          {
+            "id": "scorpion-empty-carapace-vest",
+            "name": "Empty Carapace Vest",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When a foe hits you from hiding, spend 1 Hope to shed the vest. Reduce the hit by one damage severity and leave a standing husk in your place as you move within Very Close. Once per rest.",
+            "description": "The husk looks braver than you felt."
+          },
+          {
+            "id": "scorpion-tailfeint-bracer",
+            "name": "Tailfeint Bracer",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "offense",
+              "Stress"
+            ],
+            "effect": "When your Melee attack misses, mark 1 Stress. Your false stinger hooks a loose item on the target's belt and drops it at their feet. Once per rest.",
+            "description": "The false stinger has a taste for jangling keys."
+          },
+          {
+            "id": "scorpion-gravel-dancer-s-crown",
+            "name": "Gravel Dancer's Crown",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "control"
+            ],
+            "effect": "Scrape the crown against the ground. A phantom scorpion churns a Very Close patch of sand within Close for a scene. Crossing it costs an extra action unless airborne. Once per rest.",
+            "description": "Its footsteps make the sand boil without heat."
+          },
+          {
+            "id": "scorpion-whiteclaw-reliquary",
+            "name": "Whiteclaw Reliquary",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "support"
+            ],
+            "effect": "Close the pincers around a willing ally's hand. One ongoing venom effect on them pauses until the end of the scene or until the pincers open. Once per rest.",
+            "description": "The reliquary keeps the poison as quiet as a sleeping egg."
+          },
+          {
+            "id": "scorpion-broodback-harness",
+            "name": "Broodback Harness",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "rescue"
+            ],
+            "effect": "Invite a willing ally in Melee to cling to the harness. You can carry them at full walking speed for a scene, with both your hands free. Once per rest.",
+            "description": "Eight straps leave your shoulders free."
+          },
+          {
+            "id": "scorpion-stinger-s-second-shadow",
+            "name": "Stinger's Second Shadow",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "offense",
+              "Hope",
+              "Stress"
+            ],
+            "effect": "After striking a foe with a Melee weapon, spend 1 Hope to leave a spectral tail poised over it. If it attacks you before your next action, it marks 2 Stress after attacking. Once per rest.",
+            "description": "Your shadow has grown an impatient joint."
+          },
+          {
+            "id": "scorpion-dunesting-diviner",
+            "name": "Dunesting Diviner",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "scouting"
+            ],
+            "effect": "Plant the curved barb in loose earth. For one minute it sketches tunnels within Close in the sand, including their approximate depths. Once per rest.",
+            "description": "The map looks best under a slanting moon."
+          },
+          {
+            "id": "scorpion-desert-vigil-seal",
+            "name": "Desert Vigil Seal",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "defense"
+            ],
+            "effect": "Set the seal on your chest and lie still. For an hour your breathing and heat blend with the sand. You may end the effect immediately by moving. Once per rest.",
+            "description": "The seal beats once an hour and calls it haste."
+          }
+        ],
+        [
+          {
+            "id": "scorpion-empress-of-eight-tracks",
+            "name": "Empress of Eight Tracks",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and stamp eight tracks. For a scene you and two willing allies may walk along one wall or ceiling within Far as the print of a giant scorpion passes beneath you. Once per long rest.",
+            "description": "Her Majesty never asks which way is up."
+          },
+          {
+            "id": "scorpion-court-of-claws",
+            "name": "Court of Claws",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "control"
+            ],
+            "effect": "Spread the crown's pincers around two foes in Melee of each other within Close. On a successful Presence roll their shadows interlock. Until either spends an action breaking free, neither can leave the other. Once per long rest.",
+            "description": "Even the shadows mind their court manners."
+          },
+          {
+            "id": "scorpion-widow-s-mercy-barb",
+            "name": "Widow's Mercy Barb",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "recovery",
+              "Stress"
+            ],
+            "effect": "Touch the barb to a poisoned creature within Melee and mark 2 Stress. End one ongoing venom effect on that creature. Its color stains the barb until dawn. Once per long rest.",
+            "description": "Yesterday the barb was the color of sour plums."
+          },
+          {
+            "id": "scorpion-moonmolt-shroud",
+            "name": "Moonmolt Shroud",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "escape",
+              "Hope"
+            ],
+            "effect": "When physically bound, shed the shroud and spend 1 Hope. The bindings remain around your empty outline while you emerge free at an adjacent open spot. Once per long rest.",
+            "description": "The empty shroud looks offended on your behalf."
+          },
+          {
+            "id": "scorpion-red-dune-palanquin",
+            "name": "Red Dune Palanquin",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "transport"
+            ],
+            "effect": "Set the eight-legged litter on sand. It carries up to four willing riders through loose sand, even uphill, at a running pace for one hour. Once per long rest.",
+            "description": "The rear pair of feet take shorter steps uphill."
+          },
+          {
+            "id": "scorpion-tail-over-the-threshold",
+            "name": "Tail over the Threshold",
+            "type": "Carapace relic",
+            "tags": [
+              "arachnid",
+              "defense",
+              "Stress"
+            ],
+            "effect": "Hang the golden tail above a doorway. For a scene the first hostile creature to cross must halt and mark 2 Stress or retreat before passing. The tail then drops inert. Once per long rest.",
+            "description": "Above the lintel, courtesy acquires a point."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "bagpiper",
+      "name": "Bagpiper Crate",
+      "summary": "The march pays double to any piper who brings the rear rank back in tune.",
+      "color": "#a89ccd",
+      "pools": [
+        [
+          {
+            "id": "bagpiper-shepherd-s-tuning-reed",
+            "name": "Shepherd's Tuning Reed",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "communication"
+            ],
+            "effect": "Sound the reed softly. One willing creature in sight within Far hears the note as clearly as if beside you. Once per scene.",
+            "description": "The reed only sulks when played to an empty field."
+          },
+          {
+            "id": "bagpiper-marcher-s-watertrap",
+            "name": "Marcher's Watertrap",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "utility"
+            ],
+            "effect": "Squeeze the tartan bag over one soaked handheld object. It draws out the water and expels it in a comic whistle. Once per scene.",
+            "description": "The bag whistles through its teeth."
+          },
+          {
+            "id": "bagpiper-grace-note-pin",
+            "name": "Grace Note Pin",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "distraction"
+            ],
+            "effect": "Pin the silver note to your sleeve. Your next finger snap sounds like a piper clearing their throat at a visible point within Close. Once per scene.",
+            "description": "A little cough is embroidered on the sleeve."
+          },
+          {
+            "id": "bagpiper-reedcase-cricket",
+            "name": "Reedcase Cricket",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "warning"
+            ],
+            "effect": "Set the reedcase beside a door. The first time it swings this scene, the case plays one squeaky note audible within Close. Once per scene.",
+            "description": "Even the hinge learns to dread rehearsal."
+          },
+          {
+            "id": "bagpiper-droner-s-thumbcap",
+            "name": "Droner's Thumbcap",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "support"
+            ],
+            "effect": "Press your thumb on a rattling object in reach. A low drone cancels its rattle for ten minutes or until it moves beyond Close. Once per scene.",
+            "description": "The cap smells faintly of beeswax and brass."
+          },
+          {
+            "id": "bagpiper-chanter-s-wax",
+            "name": "Chanter's Wax",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "utility"
+            ],
+            "effect": "Roll the wax over a keyhole or finger-sized leak in reach. It whistles when air or water presses from the other side for one hour. Once per scene.",
+            "description": "A flat note usually means a draft."
+          },
+          {
+            "id": "bagpiper-practice-goose",
+            "name": "Practice Goose",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "performance"
+            ],
+            "effect": "Squeeze the carved practice bag. It repeats the last six notes it heard at your chosen tempo for one minute. Once per scene.",
+            "description": "The goose holds grudges entirely in six notes."
+          },
+          {
+            "id": "bagpiper-ribbon-of-the-rear-rank",
+            "name": "Ribbon of the Rear Rank",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "navigation"
+            ],
+            "effect": "Tie the ribbon to a willing marcher. While you play, it points toward you for ten minutes if they remain within Far. Once per scene.",
+            "description": "The ribbon always knows who is out of step."
+          }
+        ],
+        [
+          {
+            "id": "bagpiper-nine-fingered-piper-s-glove",
+            "name": "Nine-Fingered Piper's Glove",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "support"
+            ],
+            "effect": "When a willing ally within Close must work by touch, play a steady scale. They gain advantage on their next Finesse roll before the tune ends in one minute. Once per scene.",
+            "description": "The missing finger conducts."
+          },
+          {
+            "id": "bagpiper-harebell-bourdon",
+            "name": "Harebell Bourdon",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "stealth"
+            ],
+            "effect": "Hold its low note. For one minute creatures within Melee can speak beneath it. Listeners farther away hear only music. Once per scene.",
+            "description": "The drone is remarkably discreet for something so loud."
+          },
+          {
+            "id": "bagpiper-bellows-of-borrowed-breath",
+            "name": "Bellows of Borrowed Breath",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "rescue"
+            ],
+            "effect": "Squeeze the bellows against a willing swimmer's lips. It supplies clean air for one minute while you keep pumping within Melee. Once per scene.",
+            "description": "The leather cheeks puff out like a proud father's."
+          },
+          {
+            "id": "bagpiper-stair-reel-buckle",
+            "name": "Stair Reel Buckle",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "mobility"
+            ],
+            "effect": "Play the four-bar reel. Up to three willing allies within Close can immediately skip one ordinary stair flight at walking speed without losing their footing. Once per scene.",
+            "description": "Four bars up, four bars down."
+          },
+          {
+            "id": "bagpiper-crooked-chanter",
+            "name": "Crooked Chanter",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "social"
+            ],
+            "effect": "Play a deliberately sour note to one willing listener. For the scene you both recognize that pitch as a private warning even in a crowded hall. Once per scene.",
+            "description": "Every band has a note it agrees to regret."
+          },
+          {
+            "id": "bagpiper-split-drone-cord",
+            "name": "Split Drone Cord",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "communication"
+            ],
+            "effect": "Tie one half to a willing ally's wrist. While you play within Far this scene, they can feel your beat even through walls. Once per scene.",
+            "description": "Two tassels twitch in time across the courtyard."
+          },
+          {
+            "id": "bagpiper-reedsman-s-palm",
+            "name": "Reedsman's Palm",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "repair"
+            ],
+            "effect": "Play over one cracked wooden wind instrument. Its cracks seal enough to play normally for a day. Once per scene.",
+            "description": "The palm smells like a well-used reed case."
+          },
+          {
+            "id": "bagpiper-hornpipe-haversack",
+            "name": "Hornpipe Haversack",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "utility"
+            ],
+            "effect": "Hum a marching tune into the bag and name one item stored inside it. The drone tosses that item into your free hand immediately. Once per scene.",
+            "description": "The bag spits out the downbeat too."
+          }
+        ],
+        [
+          {
+            "id": "bagpiper-countermarch-pipes",
+            "name": "Countermarch Pipes",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "When a foe charges you, spend 1 Hope and play the reverse march. Two willing allies in its path within Close may each sidestep to an adjacent clear space. Once per rest.",
+            "description": "The tune was banned at three cavalry schools."
+          },
+          {
+            "id": "bagpiper-wailing-drone",
+            "name": "Wailing Drone",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "control"
+            ],
+            "effect": "Aim the drone at one foe within Close and roll Presence. On success it cannot hear orders or spoken warnings until your next action. Once per rest.",
+            "description": "The lowest pipe has teeth marks from its maker."
+          },
+          {
+            "id": "bagpiper-lanternwake-lament",
+            "name": "Lanternwake Lament",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "recovery",
+              "Stress"
+            ],
+            "effect": "Play for a minute beside a willing ally who marked HP this scene. They clear 2 Stress and may name the memory your tune brought back. Once per rest.",
+            "description": "The melody leaves room for an absent voice."
+          },
+          {
+            "id": "bagpiper-skinbag-of-the-gale",
+            "name": "Skinbag of the Gale",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "utility"
+            ],
+            "effect": "Face a natural gust and fill the bag. Before scene end, release it down a Close passage to clear loose smoke or fog until your next action. Once per rest.",
+            "description": "The bag gets homesick on still days."
+          },
+          {
+            "id": "bagpiper-rest-between-bars",
+            "name": "Rest Between Bars",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "defense",
+              "Stress"
+            ],
+            "effect": "When an ally within Close takes sonic damage, mark 1 Stress and cut off the chanter. The sudden silence reduces that hit by one severity. Once per rest.",
+            "description": "Silence lands exactly on the bar line."
+          },
+          {
+            "id": "bagpiper-pibroch-of-the-empty-hall",
+            "name": "Pibroch of the Empty Hall",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "scouting"
+            ],
+            "effect": "Play a long phrase toward a dark passage. Its echoes reveal how many open side passages branch off within Far. Once per rest.",
+            "description": "A side corridor comes back a little flat."
+          },
+          {
+            "id": "bagpiper-ceilidh-heelplates",
+            "name": "Ceilidh Heelplates",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "support"
+            ],
+            "effect": "Play a lively measure after two willing allies within Close agree to dance. They may immediately exchange positions along a clear path up to Close long. Once per rest.",
+            "description": "The heels insist on a proper introduction."
+          },
+          {
+            "id": "bagpiper-drone-of-the-patient-sentry",
+            "name": "Drone of the Patient Sentry",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "defense"
+            ],
+            "effect": "Leave a sustained note at your camp. For one hour it wakes sleeping allies within Close if anyone crosses its Very Close circle without humming along. Once per rest.",
+            "description": "The sentry knows precisely one tune."
+          }
+        ],
+        [
+          {
+            "id": "bagpiper-hundredboot-warpipe",
+            "name": "Hundredboot Warpipe",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "distraction",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and play into an empty road. For ten minutes a phantom marching band follows it up to Far, audible around bends and visible as footprints in loose earth. Once per long rest.",
+            "description": "The quartermaster has never found the extra boots."
+          },
+          {
+            "id": "bagpiper-widow-s-unfinished-air",
+            "name": "Widow's Unfinished Air",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "support",
+              "Stress"
+            ],
+            "effect": "When an ally within Close falls unconscious, mark 2 Stress and begin the air. They may speak one sentence and hand one held object to someone in reach before losing consciousness. Once per long rest.",
+            "description": "There is a breath mark where the song should end."
+          },
+          {
+            "id": "bagpiper-giant-s-bass-drone",
+            "name": "Giant's Bass Drone",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "breaching"
+            ],
+            "effect": "Play three bass notes beside an unbarred stone slab or door. It vibrates aside by a person's width for one minute, then settles without crushing anyone. Once per long rest.",
+            "description": "The bass note rattles the buttons on your coat."
+          },
+          {
+            "id": "bagpiper-piper-at-both-gates",
+            "name": "Piper at Both Gates",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "communication",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and name a place within Far where you played today. For ten minutes your words and music emerge there, and replies come back through the bass drone. Once per long rest.",
+            "description": "There is always a little street noise in the drone."
+          },
+          {
+            "id": "bagpiper-ballad-of-the-missing-beat",
+            "name": "Ballad of the Missing Beat",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "control",
+              "Stress"
+            ],
+            "effect": "When a visible foe within Close begins a telegraphed action, mark 2 Stress and play an extra beat. Delay its resolution until one ally has had an opportunity to act. A given action can be delayed only once. Once per long rest.",
+            "description": "The score has one more bar than the dancers remember."
+          },
+          {
+            "id": "bagpiper-bag-of-the-last-exhale",
+            "name": "Bag of the Last Exhale",
+            "type": "Musical accessory",
+            "tags": [
+              "reedmusic",
+              "rescue"
+            ],
+            "effect": "Unstop the mouthpiece in an airless space. A swelling drone surrounds up to four willing creatures within Very Close with breathable air for ten minutes while one of them keeps squeezing. Once per long rest.",
+            "description": "The bag sounds like a chapel full of sleepers."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "lacemaker",
+      "name": "Lacemaker Crate",
+      "summary": "The dowager pays by the hole. Deliver the thread around it in good condition.",
+      "color": "#ccb1db",
+      "pools": [
+        [
+          {
+            "id": "lacemaker-pricker-s-constellation",
+            "name": "Pricker's Constellation",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "navigation"
+            ],
+            "effect": "Lay the pattern card over a map you can touch. A pinhole glimmers over the spot you last worked lace on that map. Once per scene.",
+            "description": "The pattern has a travel stain at every corner."
+          },
+          {
+            "id": "lacemaker-pillow-of-stubborn-pins",
+            "name": "Pillow of Stubborn Pins",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "storage"
+            ],
+            "effect": "Drive a pin through a small object into the lace pillow. It stays fast through jolts and falls until you pluck the pin. Once per scene.",
+            "description": "The pillow remembers the hand that set each pin."
+          },
+          {
+            "id": "lacemaker-pairing-bobbins",
+            "name": "Pairing Bobbins",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "retrieval"
+            ],
+            "effect": "Wind one end of a thread around each bobbin. For a scene, tugging either draws its unattended mate up to Very Close toward you. Once per scene.",
+            "description": "They came from opposite ends of the same spindle."
+          },
+          {
+            "id": "lacemaker-snowflake-edging",
+            "name": "Snowflake Edging",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "tracking"
+            ],
+            "effect": "Lay the edging across a threshold. The first creature over it this scene leaves a foot-shaped gap in the lace. Once per scene.",
+            "description": "The snowflakes mend themselves after a good night's sleep."
+          },
+          {
+            "id": "lacemaker-tatter-s-shuttle",
+            "name": "Tatter's Shuttle",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "utility"
+            ],
+            "effect": "Flick the shuttle beneath a door within Melee. It carries a note and a thread back and forth for a minute through any gap wide enough. Once per scene.",
+            "description": "The shuttle returns with lint from the far room."
+          },
+          {
+            "id": "lacemaker-spangle-counter",
+            "name": "Spangle Counter",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "scouting"
+            ],
+            "effect": "Hang the weighted bobbins above the floor. For ten minutes, the glass spangles click once for each distinct set of footsteps approaching within Very Close. Once per scene.",
+            "description": "The glass is cheap. Its sense of rhythm is exquisite."
+          },
+          {
+            "id": "lacemaker-rose-ground-cuff",
+            "name": "Rose Ground Cuff",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "support"
+            ],
+            "effect": "Fold the lace over a fragile handheld object. It survives one fall from your hand to the floor before the roses unravel. Once per scene.",
+            "description": "Each rose gives up a petal to soften the landing."
+          },
+          {
+            "id": "lacemaker-bridal-veil-sample",
+            "name": "Bridal Veil Sample",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "stealth"
+            ],
+            "effect": "Drape the sample over a handheld object in reach. It resembles an ordinary wedding favor until handled or the scene ends. Once per scene.",
+            "description": "The ribbon bears the names of two strangers."
+          }
+        ],
+        [
+          {
+            "id": "lacemaker-catchpin-collar",
+            "name": "Catchpin Collar",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "defense"
+            ],
+            "effect": "When a strap on your gear breaks, pluck a pin from the collar. Lace holds the broken ends together until your next rest. Once per scene.",
+            "description": "The collar makes a good living on broken buckles."
+          },
+          {
+            "id": "lacemaker-footside-braid",
+            "name": "Footside Braid",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "mobility"
+            ],
+            "effect": "Stretch the braid across loose gravel. The next two willing creatures following it up to Close leave the stones undisturbed. Once per scene.",
+            "description": "A narrow selvage lifts each pebble back into place."
+          },
+          {
+            "id": "lacemaker-false-join-sampler",
+            "name": "False Join Sampler",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "concealment"
+            ],
+            "effect": "Lay the lace over a visible seam up to an arm's length. It appears seamless for a scene or until touched. Once per scene.",
+            "description": "One end of the sample is impossible to find."
+          },
+          {
+            "id": "lacemaker-gimp-thread-guide",
+            "name": "Gimp Thread Guide",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "scouting"
+            ],
+            "effect": "Trace the raised thread against a relief in reach for one minute. The guide preserves a tactile copy of its outline until your next rest. Once per scene.",
+            "description": "A closed eye is stitched into the corner."
+          },
+          {
+            "id": "lacemaker-picot-ladder",
+            "name": "Picot Ladder",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "retrieval"
+            ],
+            "effect": "Hook the tiny loops onto a handheld object seen below you within Close. Reel it up if you can lift it with one hand. Once per scene.",
+            "description": "The smallest loop catches on a copper's milled edge."
+          },
+          {
+            "id": "lacemaker-widow-s-half-stitch",
+            "name": "Widow's Half Stitch",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "support",
+              "Stress"
+            ],
+            "effect": "Link two willing creatures in Melee with a loose stitch. Until they separate beyond Close, either can feel when the other marks Stress. Once per scene.",
+            "description": "The unfinished stitch trembles before either hand does."
+          },
+          {
+            "id": "lacemaker-honeycomb-wristlet",
+            "name": "Honeycomb Wristlet",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "defense"
+            ],
+            "effect": "Stretch the lace over a window within Melee. For a scene it catches falling glass on either side while admitting light and sound. Once per scene.",
+            "description": "Every pane gets its own tiny pocket."
+          },
+          {
+            "id": "lacemaker-lace-seller-s-yard",
+            "name": "Lace Seller's Yard",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "social"
+            ],
+            "effect": "Measure a lace or woven object you can touch. The yardstick whispers how many hours of handwork it took to make, aiding appraisal. Once per scene.",
+            "description": "The last inch has been worn down by haggling."
+          }
+        ],
+        [
+          {
+            "id": "lacemaker-bruges-bridge-bobbin",
+            "name": "Bruges Bridge Bobbin",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "mobility",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope and toss the bobbin across a gap up to Close. A lace walkway supports one person at a time for ten minutes if both ends rest on solid ground. Once per rest.",
+            "description": "The bobbin rolls back to collect the toll in compliments."
+          },
+          {
+            "id": "lacemaker-blackwork-listening-veil",
+            "name": "Blackwork Listening Veil",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "scouting"
+            ],
+            "effect": "Pin the veil against a wall. For one minute its stitches move like lips when anyone speaks immediately beyond it. A language you know can be read silently. Once per rest.",
+            "description": "The lace mouths its vowels with an old-fashioned accent."
+          },
+          {
+            "id": "lacemaker-cutwork-door",
+            "name": "Cutwork Door",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "access"
+            ],
+            "effect": "Snip a person-sized outline in an ordinary hanging textile. The cut edges hold open like a rigid doorway for a scene and rejoin afterward. Once per rest.",
+            "description": "A curtain is only a door with unfinished edges."
+          },
+          {
+            "id": "lacemaker-spidersilk-brides",
+            "name": "Spidersilk Brides",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "defense",
+              "Stress"
+            ],
+            "effect": "When a willing ally within Close drops a held item, mark 1 Stress. A thread catches it and swings it directly to another willing creature within Very Close of them. Once per rest.",
+            "description": "The little bars of thread are stronger than their name sounds."
+          },
+          {
+            "id": "lacemaker-goldworker-s-reprieve",
+            "name": "Goldworker's Reprieve",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "repair"
+            ],
+            "effect": "Spend a minute lacing over a damaged suit of worn armor. Its wearer clears 1 marked Armor Slot. The gold thread remains visible until the next rest. Once per rest.",
+            "description": "The repairer's fee is already stitched into the bill."
+          },
+          {
+            "id": "lacemaker-ravelproof-oath",
+            "name": "Ravelproof Oath",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "communication"
+            ],
+            "effect": "Two willing creatures each hold one end of the lace and agree on a signal. Until dawn, either can send that signal once to the other anywhere on this floor. Once per rest.",
+            "description": "The two ends always fray in the same place."
+          },
+          {
+            "id": "lacemaker-cordonnet-loop",
+            "name": "Cordonnet Loop",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "control"
+            ],
+            "effect": "On a successful Finesse roll, loop a foe's foot within Very Close to its own shadow. The foe can pivot and act but must spend an action to step away. Once per rest.",
+            "description": "The thick thread casts a remarkably thin shadow."
+          },
+          {
+            "id": "lacemaker-venetian-frost-collar",
+            "name": "Venetian Frost Collar",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "defense"
+            ],
+            "effect": "Spread the starched collar in front of a willing creature in Melee. It becomes a person-sized screen granting cover in one direction until moved or struck. Once per rest.",
+            "description": "Tiny pinpricks sparkle where the light hits."
+          }
+        ],
+        [
+          {
+            "id": "lacemaker-lace-of-the-missing-span",
+            "name": "Lace of the Missing Span",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "repair",
+              "Hope"
+            ],
+            "effect": "Pin the lace to two surviving ends of a broken structure within Close of each other and spend 1 Hope. It reconstructs the missing section in stiff white thread for one hour, bearing the original load. Once per long rest.",
+            "description": "The pattern leaves room for every missing nail."
+          },
+          {
+            "id": "lacemaker-queen-s-unpicking-scissors",
+            "name": "Queen's Unpicking Scissors",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "rescue",
+              "Stress"
+            ],
+            "effect": "Mark 1 Stress and snip the air beside a creature within Melee. All ordinary cords, webs and nets binding it unravel into tidy skeins immediately. Once per long rest.",
+            "description": "The skeins sort themselves by color."
+          },
+          {
+            "id": "lacemaker-midnight-mantilla",
+            "name": "Midnight Mantilla",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "stealth",
+              "Hope"
+            ],
+            "effect": "Spend 1 Hope to cover up to three willing creatures within Very Close. Stationary wearers look like the patterned shadow of a trellis for ten minutes or until one moves. Once per long rest.",
+            "description": "A narrow strip of embroidered moonlight lines the brow."
+          },
+          {
+            "id": "lacemaker-needlepoint-sanctuary",
+            "name": "Needlepoint Sanctuary",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "shelter"
+            ],
+            "effect": "Stretch the cloth between two fixed pins in reach. For one hour an alcove behind it shelters four people from rain, wind and ordinary vermin. Lifting its hem reveals the entrance. Once per long rest.",
+            "description": "There is a thimble on the mantel, stitched in white."
+          },
+          {
+            "id": "lacemaker-bobbin-of-the-long-way-home",
+            "name": "Bobbin of the Long Way Home",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "navigation"
+            ],
+            "effect": "Pin the free end at your feet. Until dawn it lays a thread only your party can see along your actual route, up to a mile. Tapping it shows the direction back at any crossing. Once per long rest.",
+            "description": "The thread remembers which way you hesitated."
+          },
+          {
+            "id": "lacemaker-dowager-s-ransom-veil",
+            "name": "Dowager's Ransom Veil",
+            "type": "Lacework",
+            "tags": [
+              "bobbinwork",
+              "defense",
+              "Hope"
+            ],
+            "effect": "When you or an ally within Melee would take Severe damage, spend 2 Hope and tear away the bridal border. Reduce that hit to Minor and give the damaged creature its choice of the remaining lace flowers. Once per long rest.",
+            "description": "The dowager saves a rose for whoever survives the fitting."
+          }
+        ]
+      ]
+    },
+    {
       "id": "falconer",
       "name": "Falconer Crate",
       "summary": "Hooded hunters, jesses and the price of a royal recall",
