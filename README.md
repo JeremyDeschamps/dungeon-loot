@@ -44,6 +44,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Orchard Crate | Grafted branches, disputed windfalls and the last harvest (search tag `pomology`) |
 | Chandler Crate | Borrowed fire, candle auctions and night watches paid in wax (search tag `wickcraft`) |
 | Oracle Crate | Omens, casting lots and questions with a price |
+| Mimic Crate | The cabinetmakers pay a bounty for furniture that comes when called. Search by `mimicry`. |
+| Centaur Crate | The steppe council outfits four-hoofed couriers and the people they carry. Search by `herdcraft`. |
+| Cartographer Crate | The survey guild pays by the mile, including miles folded into the map. Search by `surveycraft`. |
+| Dentist Crate | The tooth guild rewards crawlers who bring the patient and the tooth back separately. Search by `dentistry`. |
+| Eclipse Crate | The court astronomer has sold tickets to a minute of missing daylight. Search by `occultation`. |
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
 | Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
 | Dragon Crate | Hoard law, molten breath and the weight of wings |
