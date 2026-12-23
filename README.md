@@ -28,6 +28,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Giant Crate | Hill feasts, hurled stones and enormous footsteps |
 | Runewright Crate | Carved wards, copying errors and enchanted alphabets |
 | Frost Crate | Rime, black ice and bargains with the winter court |
+| Ant Crate | The queen pays her couriers by the crumb, with danger money for crossing a tablecloth. Search by `colonycraft`. |
+| Chameleon Crate | The vine court awards its brightest scales to the hunter nobody sees. Search by `vinewatch`. |
+| Swan Crate | The lake crown grants salvage rights to whoever brings both wingmates home. Search by `swanherding`. |
+| Basketweaver Crate | The willow guild pays double for bringing a broken hamper home with every apple. Search by `wickerwork`. |
+| Cutler Crate | The feast guild awards silver to the last guest who can account for every borrowed spoon. Search by `cutlery`. |
 | Phoenix Crate | Ash nests, ember plumage and the price of a second life |
 | Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
 | Slime Crate | Ooze husbandry, dungeon solvents and hungry living jelly |
