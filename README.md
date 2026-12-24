@@ -45,6 +45,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Chandler Crate | Borrowed fire, candle auctions and night watches paid in wax (search tag `wickcraft`) |
 | Oracle Crate | Omens, casting lots and questions with a price |
 | Apothecary Crate | Materia medica, salves and inconvenient cures |
+| Manticore Crate | The royal menagerie pays danger money to the keeper who counts every tail spine. Search by `barbcraft`. |
+| Walnut Crate | The orchard court awards its finest kernels to those who return a shell in two clean halves. Search by `nutwood`. |
+| Soapmaker Crate | The bathhouse guild rewards the apprentice who gets the mural clean and keeps the paint. Search by `sudscraft`. |
+| Sundew Crate | A bog abbess pays a bounty on every fly her garden reluctantly lets go. Search by `flytrapping`. |
+| Weathervane Crate | The steeple guild sponsors couriers who can tell the roof which way the wind went. Search by `windreading`. |
 | Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
 | Dragon Crate | Hoard law, molten breath and the weight of wings |
 
