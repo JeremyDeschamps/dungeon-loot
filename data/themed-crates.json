@@ -6983,6 +6983,1787 @@
       ]
     },
     {
+      "id": "sphinx",
+      "name": "Sphinx Crate",
+      "summary": "The basalt college pays the pupil who can get a straight answer out of a statue.",
+      "color": "#dbc38d",
+      "pools": [
+        [
+          {
+            "id": "sphinx-borrowed-question-mark",
+            "name": "Borrowed Question Mark",
+            "type": "Stylus",
+            "tags": [
+              "riddlecraft",
+              "investigation"
+            ],
+            "effect": "Trace a worn question on stone. Its missing punctuation and spaces glow for one minute. Once per scene.",
+            "description": "Even the dead forget their commas."
+          },
+          {
+            "id": "sphinx-lion-s-margin",
+            "name": "Lion's Margin",
+            "type": "Bookmark",
+            "tags": [
+              "riddlecraft",
+              "translation"
+            ],
+            "effect": "Slip the paw between two written pages. Matching proper names on both pages twitch their tails for one minute. Once per scene.",
+            "description": "Useful when every king signs himself the First."
+          },
+          {
+            "id": "sphinx-sand-jury",
+            "name": "Sand Jury",
+            "type": "Dish",
+            "tags": [
+              "riddlecraft",
+              "scouting"
+            ],
+            "effect": "Sprinkle dust from one threshold into the dish. Tiny paws count how many feet made the freshest set of prints, up to eight. Once per scene.",
+            "description": "A ninth foot is a matter for appeal."
+          },
+          {
+            "id": "sphinx-examiner-s-ear",
+            "name": "Examiner's Ear",
+            "type": "Earring",
+            "tags": [
+              "riddlecraft",
+              "communication"
+            ],
+            "effect": "Touch a closed door and whisper one question. A willing listener touching the other side can whisper one word back through the wood. Once per scene.",
+            "description": "Two syllables cost the school nothing."
+          },
+          {
+            "id": "sphinx-ivory-rebus",
+            "name": "Ivory Rebus",
+            "type": "Tile",
+            "tags": [
+              "riddlecraft",
+              "signaling"
+            ],
+            "effect": "Speak one noun into the tile. A simple picture of that noun appears until you erase it with your thumb. Once per scene.",
+            "description": "The picture for pride is always a cat."
+          },
+          {
+            "id": "sphinx-sphinx-s-blotter",
+            "name": "Sphinx's Blotter",
+            "type": "Pad",
+            "tags": [
+              "riddlecraft",
+              "utility"
+            ],
+            "effect": "Press this pad against a freshly written mundane sentence. Lift the ink intact and stamp it onto another surface within one minute. Once per scene.",
+            "description": "The copy has whiskers in the margin."
+          },
+          {
+            "id": "sphinx-pupil-of-basalt",
+            "name": "Pupil of Basalt",
+            "type": "Lens",
+            "tags": [
+              "riddlecraft",
+              "puzzles"
+            ],
+            "effect": "Study a tiled mosaic for one minute. One tile that was replaced more recently than its neighbors closes its painted eye. Once per scene.",
+            "description": "Repairmen call it a snitch."
+          },
+          {
+            "id": "sphinx-riddle-crumb",
+            "name": "Riddle Crumb",
+            "type": "Figurine",
+            "tags": [
+              "riddlecraft",
+              "memory"
+            ],
+            "effect": "Tell the little lion a question. When you next touch it within the hour, it recites the question exactly once. Once per scene.",
+            "description": "Answers give it indigestion."
+          }
+        ],
+        [
+          {
+            "id": "sphinx-claw-of-elimination",
+            "name": "Claw of Elimination",
+            "type": "Counter",
+            "tags": [
+              "riddlecraft",
+              "puzzles"
+            ],
+            "effect": "Set the claw on a mundane puzzle with moving pieces. The GM identifies one piece already in its correct position, if any. Once per scene.",
+            "description": "It rewards the rare student who stops fiddling."
+          },
+          {
+            "id": "sphinx-twin-tongue-tablet",
+            "name": "Twin Tongue Tablet",
+            "type": "Slate",
+            "tags": [
+              "riddlecraft",
+              "support"
+            ],
+            "effect": "Two willing creatures each write a word on opposite faces. For the scene either may tap its word to let the other feel a single tap anywhere within Far range. Once per scene.",
+            "description": "The examiner permits this much whispering."
+          },
+          {
+            "id": "sphinx-patient-haunches",
+            "name": "Patient Haunches",
+            "type": "Kneepad",
+            "tags": [
+              "riddlecraft",
+              "stealth"
+            ],
+            "effect": "Crouch motionless beside stone statuary for a minute. Gain advantage on your next roll this scene to pass as part of the sculpture while still. Once per scene.",
+            "description": "Sneezing is graded separately."
+          },
+          {
+            "id": "sphinx-vowel-thief",
+            "name": "Vowel Thief",
+            "type": "Bead",
+            "tags": [
+              "riddlecraft",
+              "deception"
+            ],
+            "effect": "Name a vowel and touch one willing speaker. For one minute their voice seems to come from the bead whenever they say a word starting with that vowel, within Close range. Once per scene.",
+            "description": "Excellent for throwing an occasional apple."
+          },
+          {
+            "id": "sphinx-lintel-scholar",
+            "name": "Lintel Scholar",
+            "type": "Brooch",
+            "tags": [
+              "riddlecraft",
+              "investigation"
+            ],
+            "effect": "Read an inscription beneath a lintel. The brooch scratches a line under the oldest surviving layer of writing until you leave. Once per scene.",
+            "description": "The oldest joke is often the worst."
+          },
+          {
+            "id": "sphinx-desert-dean-s-paw",
+            "name": "Desert Dean's Paw",
+            "type": "Glove",
+            "tags": [
+              "riddlecraft",
+              "mobility"
+            ],
+            "effect": "Touch one sun-warmed stone surface. For one climb of up to Very Close range your hands cling to it like a carved sphinx's paws. Once per scene.",
+            "description": "The dean discourages taking the stairs."
+          },
+          {
+            "id": "sphinx-unfinished-answer",
+            "name": "Unfinished Answer",
+            "type": "Cup",
+            "tags": [
+              "riddlecraft",
+              "support"
+            ],
+            "effect": "Ask a willing ally a question as they drink. They may reserve one word in the cup for you to hear later this scene by drinking from it. Once per scene.",
+            "description": "Tea makes the answer less bitter."
+          },
+          {
+            "id": "sphinx-riddlemaster-s-pause",
+            "name": "Riddlemaster's Pause",
+            "type": "Token",
+            "tags": [
+              "riddlecraft",
+              "social"
+            ],
+            "effect": "Offer the token before a willing stranger answers you. Both can silently consider the question for a minute while only a heartbeat passes outside your conversation. Neither can act during the pause. Once per scene.",
+            "description": "Silence is a credit course."
+          }
+        ],
+        [
+          {
+            "id": "sphinx-crossed-paws",
+            "name": "Crossed Paws",
+            "type": "Clasp",
+            "tags": [
+              "riddlecraft",
+              "defense",
+              "hope"
+            ],
+            "effect": "When a foe answers a question you put to them within Close range, spend 1 Hope. Gain +2 Evasion against their next attack this scene. Once per short rest.",
+            "description": "Even a rude answer counts."
+          },
+          {
+            "id": "sphinx-dust-examination",
+            "name": "Dust Examination",
+            "type": "Tray",
+            "tags": [
+              "riddlecraft",
+              "tracking"
+            ],
+            "effect": "Trace a footprint into sand. A lion of dust walks the maker's last three steps before that print, showing facing and gait, then collapses. Once per short rest.",
+            "description": "The tail awards points for balance."
+          },
+          {
+            "id": "sphinx-missing-premise",
+            "name": "Missing Premise",
+            "type": "Seal",
+            "tags": [
+              "riddlecraft",
+              "investigation",
+              "stress"
+            ],
+            "effect": "Touch a written mundane set of instructions and mark 1 Stress. The GM identifies the first step that depends on a missing tool or ingredient, if any. Once per short rest.",
+            "description": "Red ink beads on the omission."
+          },
+          {
+            "id": "sphinx-granite-interlocutor",
+            "name": "Granite Interlocutor",
+            "type": "Bust",
+            "tags": [
+              "riddlecraft",
+              "distraction"
+            ],
+            "effect": "Seat the bust within reach. Until your next action it counts as a creature for the first magical ward there that demands a spoken answer, and speaks one answer you supply. Once per short rest.",
+            "description": "It accepts the detention."
+          },
+          {
+            "id": "sphinx-scholar-s-second-mouth",
+            "name": "Scholar's Second Mouth",
+            "type": "Collar",
+            "tags": [
+              "riddlecraft",
+              "communication",
+              "hope"
+            ],
+            "effect": "When magic would silence your voice, spend 1 Hope. A stone lion on your collar can speak one sentence for you immediately, audible to Close range. Once per short rest.",
+            "description": "The lion insists on excellent diction."
+          },
+          {
+            "id": "sphinx-tail-of-the-proof",
+            "name": "Tail of the Proof",
+            "type": "Cord",
+            "tags": [
+              "riddlecraft",
+              "navigation"
+            ],
+            "effect": "Pass the cord through a maze entrance. Until scene end a knot forms whenever you personally return to a junction you already visited in that maze. Once per short rest.",
+            "description": "Even the knots look smug."
+          },
+          {
+            "id": "sphinx-questioner-s-shade",
+            "name": "Questioner's Shade",
+            "type": "Parasol",
+            "tags": [
+              "riddlecraft",
+              "shelter"
+            ],
+            "effect": "Pose a riddle beneath the open parasol. Until someone answers aloud or the scene ends, up to three creatures beneath it ignore exhaustion from mundane desert heat. Once per short rest.",
+            "description": "No one asks the easy ones at noon."
+          },
+          {
+            "id": "sphinx-examiner-s-quiet-die",
+            "name": "Examiner's Quiet Die",
+            "type": "Die",
+            "tags": [
+              "riddlecraft",
+              "scouting"
+            ],
+            "effect": "Tell the die two different ways you might open a visible mundane mechanism. The GM indicates which would be louder, or a tie, before you choose. Once per short rest.",
+            "description": "The quiet face is made of felt."
+          }
+        ],
+        [
+          {
+            "id": "sphinx-court-of-nine-tongues",
+            "name": "Court of Nine Tongues",
+            "type": "Diadem",
+            "tags": [
+              "riddlecraft",
+              "translation",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and convene up to nine willing creatures within Close range. For ten minutes each understands questions and direct answers spoken by another participant. Once per long rest.",
+            "description": "Speeches are pointedly ignored."
+          },
+          {
+            "id": "sphinx-sphinx-at-the-ford",
+            "name": "Sphinx at the Ford",
+            "type": "Statuette",
+            "tags": [
+              "riddlecraft",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Set the statuette at a doorway and spend 2 Hope. Until your next action the first enemy attempting to cross must either mark 2 Stress or stop on its original side. Once per long rest.",
+            "description": "It accepts payment in exasperation."
+          },
+          {
+            "id": "sphinx-half-a-true-name",
+            "name": "Half a True Name",
+            "type": "Cartouche",
+            "tags": [
+              "riddlecraft",
+              "rescue"
+            ],
+            "effect": "Write half a willing ally's name on each face. If they become magically disguised within Far range this scene, break the wax to let the whole party recognize them through that disguise until scene end. Once per long rest.",
+            "description": "The stone remembers the handwriting."
+          },
+          {
+            "id": "sphinx-last-oral-examination",
+            "name": "Last Oral Examination",
+            "type": "Mask",
+            "tags": [
+              "riddlecraft",
+              "recovery",
+              "hope",
+              "stress"
+            ],
+            "effect": "When an ally within reach would mark their last Stress, ask them to name one thing still worth learning. If they answer, spend 2 Hope to prevent that mark and clear one of their marked Stress. Once per long rest.",
+            "description": "Graduation may wait."
+          },
+          {
+            "id": "sphinx-impossible-glossary",
+            "name": "Impossible Glossary",
+            "type": "Folio",
+            "tags": [
+              "riddlecraft",
+              "investigation",
+              "stress"
+            ],
+            "effect": "After studying a sealed magical doorway for a minute, mark 2 Stress. The GM tells you one sufficient condition for its opening, if one exists. You must still satisfy it. Once per long rest.",
+            "description": "The answer takes exactly one page."
+          },
+          {
+            "id": "sphinx-procession-of-stone-students",
+            "name": "Procession of Stone Students",
+            "type": "Sash",
+            "tags": [
+              "riddlecraft",
+              "protection",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and lead up to four willing creatures in single file. Until your next action, statues take their places against pressure plates along the path, keeping each plate in its prior position. Once per long rest.",
+            "description": "The last student collects the chalk."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "drawbridge",
+      "name": "Drawbridge Crate",
+      "summary": "The tollhouse awards salvage rights to anyone who brings back a wagon with dry axles.",
+      "color": "#c6a088",
+      "pools": [
+        [
+          {
+            "id": "drawbridge-moat-penny",
+            "name": "Moat Penny",
+            "type": "Coin",
+            "tags": [
+              "basculework",
+              "survey"
+            ],
+            "effect": "Drop the penny from a bridge. A wet line appears on your palm showing the water depth beneath the impact, up to ten yards. Once per scene.",
+            "description": "The toll collector kept losing his sounding rope."
+          },
+          {
+            "id": "drawbridge-spanwife-s-crayon",
+            "name": "Spanwife's Crayon",
+            "type": "Chalk",
+            "tags": [
+              "basculework",
+              "inspection"
+            ],
+            "effect": "Stroke a load-bearing plank. A blue line traces the grain to the nearest knot that might split under a cart. Once per scene.",
+            "description": "A bridge signs its own confession."
+          },
+          {
+            "id": "drawbridge-squeak-tithe",
+            "name": "Squeak Tithe",
+            "type": "Flask",
+            "tags": [
+              "basculework",
+              "stealth"
+            ],
+            "effect": "Hold the empty flask to a hinge as you turn it. It bottles that one squeak until uncorked. Once per scene.",
+            "description": "Toll paid in kind."
+          },
+          {
+            "id": "drawbridge-dry-axle-button",
+            "name": "Dry Axle Button",
+            "type": "Button",
+            "tags": [
+              "basculework",
+              "maintenance"
+            ],
+            "effect": "Touch a wet pivot with the button. Water runs out of its bearing for one minute so you can inspect it. Once per scene.",
+            "description": "Even a gate catches cold."
+          },
+          {
+            "id": "drawbridge-keeper-s-pendulum",
+            "name": "Keeper's Pendulum",
+            "type": "Weight",
+            "tags": [
+              "basculework",
+              "survey"
+            ],
+            "effect": "Hang the weight from a raised deck. Its reflection marks where the outer edge would land if lowered now. Once per scene.",
+            "description": "Admire it from the side."
+          },
+          {
+            "id": "drawbridge-link-accountant",
+            "name": "Link Accountant",
+            "type": "Ring",
+            "tags": [
+              "basculework",
+              "appraisal"
+            ],
+            "effect": "Run a chain through the ring. It chimes at each link thinner than either neighbor. Once per scene.",
+            "description": "The duke pays by the sound link."
+          },
+          {
+            "id": "drawbridge-porter-s-heel",
+            "name": "Porter's Heel",
+            "type": "Heelplate",
+            "tags": [
+              "basculework",
+              "signaling"
+            ],
+            "effect": "Stamp on one continuous wooden span. A chosen ally touching the same span within Close range feels your rhythm for three beats. Once per scene.",
+            "description": "A good bridge knows its regulars."
+          },
+          {
+            "id": "drawbridge-toll-slot-tongue",
+            "name": "Toll Slot Tongue",
+            "type": "Shim",
+            "tags": [
+              "basculework",
+              "retrieval"
+            ],
+            "effect": "Slide the shim through a crack in a deck. It curls around one loose coin or key you can see immediately underneath and lifts it to your fingers. Once per scene.",
+            "description": "The keeper calls this back pay."
+          }
+        ],
+        [
+          {
+            "id": "drawbridge-waiting-wagon",
+            "name": "Waiting Wagon",
+            "type": "Wedge",
+            "tags": [
+              "basculework",
+              "control"
+            ],
+            "effect": "Set the wedge behind one wheel of a stationary cart. It holds the cart against a natural slope until deliberately removed or scene end. Once per scene.",
+            "description": "Teams may now take their oats."
+          },
+          {
+            "id": "drawbridge-keeper-s-courtesy-chain",
+            "name": "Keeper's Courtesy Chain",
+            "type": "Chain",
+            "tags": [
+              "basculework",
+              "mobility"
+            ],
+            "effect": "Loop the chain around a timber. For a minute its hanging end rises to meet the outstretched hand of any creature immediately below it. Once per scene.",
+            "description": "First crossing free."
+          },
+          {
+            "id": "drawbridge-waterline-apron",
+            "name": "Waterline Apron",
+            "type": "Apron",
+            "tags": [
+              "basculework",
+              "scouting"
+            ],
+            "effect": "Dip the hem into a moat. For a minute a stain traces the strongest local current around the bridge foot within Very Close range. Once per scene.",
+            "description": "The laundry bill belongs to the crown."
+          },
+          {
+            "id": "drawbridge-winchman-s-split-grip",
+            "name": "Winchman's Split Grip",
+            "type": "Handle",
+            "tags": [
+              "basculework",
+              "support"
+            ],
+            "effect": "Fit the handle to a hand winch. For one minute two willing operators can turn it from opposite sides without obstructing one another, gaining advantage on one joint lifting roll. Once per scene.",
+            "description": "The guild finally hired a left-hander."
+          },
+          {
+            "id": "drawbridge-loose-board-jury",
+            "name": "Loose Board Jury",
+            "type": "Mallet",
+            "tags": [
+              "basculework",
+              "detection"
+            ],
+            "effect": "Tap a plank road. For a minute each unfastened board within Very Close range lifts one corner as you approach. Once per scene.",
+            "description": "A show of hands, if you please."
+          },
+          {
+            "id": "drawbridge-reed-tollhouse",
+            "name": "Reed Tollhouse",
+            "type": "Whistle",
+            "tags": [
+              "basculework",
+              "communication"
+            ],
+            "effect": "Blow across water to a visible ally within Far range. They hear your next five words through the water beside them if both banks meet the same stream. Once per scene.",
+            "description": "The fish hear all five."
+          },
+          {
+            "id": "drawbridge-hinge-knuckle",
+            "name": "Hinge Knuckle",
+            "type": "Gauntlet",
+            "tags": [
+              "basculework",
+              "utility"
+            ],
+            "effect": "Grip two loose boards together. They pivot on a temporary joint where your fingers meet until you release them, bearing one packed sack. Once per scene.",
+            "description": "A folding table for an impecunious duke."
+          },
+          {
+            "id": "drawbridge-counterpoise-purse",
+            "name": "Counterpoise Purse",
+            "type": "Purse",
+            "tags": [
+              "basculework",
+              "handling"
+            ],
+            "effect": "Hang the purse opposite a bucket on a beam. For a minute it exactly balances that bucket while you add or remove water, up to a person's weight. Once per scene.",
+            "description": "An honest purse weighs what it owes."
+          }
+        ],
+        [
+          {
+            "id": "drawbridge-drawman-s-crook",
+            "name": "Drawman's Crook",
+            "type": "Hook",
+            "tags": [
+              "basculework",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When an ally drops below a bridge you stand on, spend 1 Hope to catch them on a spectral chain within Close range. They hang safely until your next action. Once per short rest.",
+            "description": "The keeper bills the river."
+          },
+          {
+            "id": "drawbridge-bascule-shield",
+            "name": "Bascule Shield",
+            "type": "Shield",
+            "tags": [
+              "basculework",
+              "defense"
+            ],
+            "effect": "Plant the shield at your feet. Its face tilts up into cover for one creature behind it until that creature moves or the scene ends. You cannot wield it meanwhile. Once per short rest.",
+            "description": "Half the heraldry goes underground."
+          },
+          {
+            "id": "drawbridge-twin-drum-ratchet",
+            "name": "Twin Drum Ratchet",
+            "type": "Ratchet",
+            "tags": [
+              "basculework",
+              "mobility"
+            ],
+            "effect": "Attach the ratchet to a pair of taut ropes across a gap. A willing passenger holding each end can trade banks in one action if the gap is within Close range. Once per short rest.",
+            "description": "Two travelers, one fare apiece."
+          },
+          {
+            "id": "drawbridge-moatwife-s-table",
+            "name": "Moatwife's Table",
+            "type": "Platter",
+            "tags": [
+              "basculework",
+              "salvage"
+            ],
+            "effect": "Lower the platter from a bank. For a minute one unattended object you see on the bottom within Close range rises to it, up to a loaded pack in weight. Once per short rest.",
+            "description": "Set a place for the missing luggage."
+          },
+          {
+            "id": "drawbridge-siege-toll",
+            "name": "Siege Toll",
+            "type": "Token",
+            "tags": [
+              "basculework",
+              "control",
+              "stress"
+            ],
+            "effect": "When a Large or smaller foe steps onto the same wooden bridge as you, mark 1 Stress. A toll chain catches their ankle, ending that movement. They can act normally afterward. Once per short rest.",
+            "description": "The second step costs extra."
+          },
+          {
+            "id": "drawbridge-ropewalker-s-mortgage",
+            "name": "Ropewalker's Mortgage",
+            "type": "Indenture",
+            "tags": [
+              "basculework",
+              "support",
+              "stress"
+            ],
+            "effect": "Name a willing ally before they cross a narrow span. If they fail a balance roll this scene, you may mark 1 Stress to give them a reroll. Keep the new result. Once per short rest.",
+            "description": "The fine print is a safety net."
+          },
+          {
+            "id": "drawbridge-span-of-elbows",
+            "name": "Span of Elbows",
+            "type": "Brace",
+            "tags": [
+              "basculework",
+              "utility"
+            ],
+            "effect": "Fit the brace to one broken mundane bridge joint. It bears the weight of one wagon at a time until scene end, then rings a warning before releasing. Once per short rest.",
+            "description": "The bridge has agreed to overtime."
+          },
+          {
+            "id": "drawbridge-gatekeeper-s-blind",
+            "name": "Gatekeeper's Blind",
+            "type": "Shutter",
+            "tags": [
+              "basculework",
+              "stealth"
+            ],
+            "effect": "Hang the shutter under a bridge. For ten minutes people directly above cannot see up to three motionless creatures clinging to its underside. Once per short rest.",
+            "description": "They can certainly hear the sneezing."
+          }
+        ],
+        [
+          {
+            "id": "drawbridge-walking-drawspan",
+            "name": "Walking Drawspan",
+            "type": "Model",
+            "tags": [
+              "basculework",
+              "mobility",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and unfold a wooden bridge between two visible firm supports within Close range of each other. It lasts ten minutes and carries one loaded wagon at a time. Once per long rest.",
+            "description": "Its little toll booth is purely ceremonial."
+          },
+          {
+            "id": "drawbridge-counterweight-funeral",
+            "name": "Counterweight Funeral",
+            "type": "Bell",
+            "tags": [
+              "basculework",
+              "rescue",
+              "stress"
+            ],
+            "effect": "When a structure collapses within Close range, mark 2 Stress. Falling debris there hangs like a raised bridge until your next action, giving creatures time to move. Once per long rest.",
+            "description": "The bell tolls before the stones do."
+          },
+          {
+            "id": "drawbridge-sovereign-hinge",
+            "name": "Sovereign Hinge",
+            "type": "Pin",
+            "tags": [
+              "basculework",
+              "terrain",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and touch an unworked slab no larger than a wagon. For one minute it pivots around one edge under your hand even if embedded in earth. Releasing it settles it safely in place. Once per long rest.",
+            "description": "A royal privilege granted to geology."
+          },
+          {
+            "id": "drawbridge-last-bank-charter",
+            "name": "Last Bank Charter",
+            "type": "Charter",
+            "tags": [
+              "basculework",
+              "protection",
+              "hope"
+            ],
+            "effect": "Name up to four allies before crossing a bridge. Until scene end each may once ignore forced movement that would carry them off that bridge. Spend 2 Hope when issuing the charter. Once per long rest.",
+            "description": "The ink dries on both banks."
+          },
+          {
+            "id": "drawbridge-the-unwound-moat",
+            "name": "The Unwound Moat",
+            "type": "Spool",
+            "tags": [
+              "basculework",
+              "control",
+              "stress"
+            ],
+            "effect": "From a bridge mark 2 Stress and unwind the spool. For one minute the current within Close range circles one pier, keeping floating creatures and debris there until they swim or climb clear. Once per long rest.",
+            "description": "The river will hear petitions in turn."
+          },
+          {
+            "id": "drawbridge-tollkeeper-s-night-shift",
+            "name": "Tollkeeper's Night Shift",
+            "type": "Effigy",
+            "tags": [
+              "basculework",
+              "shelter"
+            ],
+            "effect": "Set the effigy at one end of a narrow crossing at rest. For an hour it announces the direction and number of creatures entering from either end to sleepers you designate within Close range, waking only them. Once per long rest.",
+            "description": "It never charges for the return journey."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate Crate",
+      "summary": "The winter court serves wagers by the spoonful. Keep an eye on who gets the last seed.",
+      "color": "#ec93a6",
+      "pools": [
+        [
+          {
+            "id": "pomegranate-aril-abacus",
+            "name": "Aril Abacus",
+            "type": "Counter",
+            "tags": [
+              "manyseeded",
+              "appraisal"
+            ],
+            "effect": "Press the fruit-shaped counter to one closed pouch. Its red beads show the number of loose coins inside, up to twenty. Once per scene.",
+            "description": "The fruit seller prefers full dozens."
+          },
+          {
+            "id": "pomegranate-calyx-candle",
+            "name": "Calyx Candle",
+            "type": "Candleholder",
+            "tags": [
+              "manyseeded",
+              "lighting"
+            ],
+            "effect": "Stand the five-pointed crown in a splash of juice. It makes the juice glow like embers for ten minutes without heat. Once per scene.",
+            "description": "A night market staple."
+          },
+          {
+            "id": "pomegranate-rind-compass",
+            "name": "Rind Compass",
+            "type": "Peel",
+            "tags": [
+              "manyseeded",
+              "navigation"
+            ],
+            "effect": "Hold the rind beside a split pomegranate. For one hour the rind's white side faces that fruit while within Close range. Once per scene.",
+            "description": "A stubborn piece of homesickness."
+          },
+          {
+            "id": "pomegranate-pipclaimer-s-pick",
+            "name": "Pipclaimer's Pick",
+            "type": "Pick",
+            "tags": [
+              "manyseeded",
+              "retrieval"
+            ],
+            "effect": "Tap a scatter of tiny beads or seeds. Up to twenty within arm's reach roll into your free hand. Once per scene.",
+            "description": "The poorest gleaner still gets the corners."
+          },
+          {
+            "id": "pomegranate-white-pith-slip",
+            "name": "White Pith Slip",
+            "type": "Paper",
+            "tags": [
+              "manyseeded",
+              "concealment"
+            ],
+            "effect": "Write on the pith in red juice. The message vanishes when dry and reappears once when wetted before dawn. Once per scene.",
+            "description": "The grocer stocks extremely literate fruit."
+          },
+          {
+            "id": "pomegranate-splitproof-scarf",
+            "name": "Splitproof Scarf",
+            "type": "Scarf",
+            "tags": [
+              "manyseeded",
+              "preservation"
+            ],
+            "effect": "Wrap one ripe fruit or fragile egg. Until unwrapped or dawn its shell resists the pressure of a packed satchel. Once per scene.",
+            "description": "No more purple homework."
+          },
+          {
+            "id": "pomegranate-ruby-tongue-spoon",
+            "name": "Ruby Tongue Spoon",
+            "type": "Spoon",
+            "tags": [
+              "manyseeded",
+              "detection"
+            ],
+            "effect": "Taste a drop of fruit juice from the spoon. It names the fruit aloud, even in a mixture, naming only the largest share. Once per scene.",
+            "description": "One vote per mouthful."
+          },
+          {
+            "id": "pomegranate-orchard-widow-s-stain",
+            "name": "Orchard Widow's Stain",
+            "type": "Vial",
+            "tags": [
+              "manyseeded",
+              "tracking"
+            ],
+            "effect": "Dab the juice onto an object. For one hour its first transfer to another surface makes a bright red six-pointed print. Once per scene.",
+            "description": "Widows remember who borrowed the ladder."
+          }
+        ],
+        [
+          {
+            "id": "pomegranate-rattle-of-empty-chambers",
+            "name": "Rattle of Empty Chambers",
+            "type": "Charm",
+            "tags": [
+              "manyseeded",
+              "inspection"
+            ],
+            "effect": "Shake the charm against a wooden box. It taps once for each enclosed empty compartment, up to six. Once per scene.",
+            "description": "The seeds refuse to count the occupied rooms."
+          },
+          {
+            "id": "pomegranate-aril-ferry",
+            "name": "Aril Ferry",
+            "type": "Ladle",
+            "tags": [
+              "manyseeded",
+              "transport"
+            ],
+            "effect": "Float the ladle on still water. Six buoyant arils carry one palm-sized object to a point you indicate within Close range in a minute. Once per scene.",
+            "description": "There is a strict limit on jam."
+          },
+          {
+            "id": "pomegranate-crowned-stainbib",
+            "name": "Crowned Stainbib",
+            "type": "Bib",
+            "tags": [
+              "manyseeded",
+              "disguise"
+            ],
+            "effect": "Wipe a fresh mundane stain from one garment onto the bib. The stain stays there until the next wash or dawn. Once per scene.",
+            "description": "An admirable way to inherit a scandal."
+          },
+          {
+            "id": "pomegranate-peelback-buckle",
+            "name": "Peelback Buckle",
+            "type": "Buckle",
+            "tags": [
+              "manyseeded",
+              "support"
+            ],
+            "effect": "Break a fruit into quarters and fasten the buckle to a shared pack. Each of four people holding a quarter can open that pack's mundane buckle by touch this scene even with bound fingers. Once per scene.",
+            "description": "It likes a family picnic."
+          },
+          {
+            "id": "pomegranate-pomegranate-court-favor",
+            "name": "Pomegranate Court Favor",
+            "type": "Brooch",
+            "tags": [
+              "manyseeded",
+              "social"
+            ],
+            "effect": "Offer half a pomegranate to a willing stranger. For ten minutes each can tell whether the other is attempting a toast or an insult across a language barrier. Once per scene.",
+            "description": "Some toasts qualify as both."
+          },
+          {
+            "id": "pomegranate-pith-partition",
+            "name": "Pith Partition",
+            "type": "Screen",
+            "tags": [
+              "manyseeded",
+              "utility"
+            ],
+            "effect": "Pull the white membrane from the screen across one open container. For an hour two liquids poured into opposite halves remain separate even if the container is shaken. Once per scene.",
+            "description": "A treaty between broth and ink."
+          },
+          {
+            "id": "pomegranate-manyseed-anklet",
+            "name": "Manyseed Anklet",
+            "type": "Anklet",
+            "tags": [
+              "manyseeded",
+              "stealth"
+            ],
+            "effect": "Step into a patch of loose gravel. For your next movement to Very Close range this turn, rolling stones sound like scattered pips at your starting point. Once per scene.",
+            "description": "The orchard mice applaud."
+          },
+          {
+            "id": "pomegranate-ruby-pomander",
+            "name": "Ruby Pomander",
+            "type": "Pomander",
+            "tags": [
+              "manyseeded",
+              "survival"
+            ],
+            "effect": "Crush its wax aril around a spoiled ration. For one minute a fresh scent outlines precisely which portions are still safe to eat, if any. Once per scene.",
+            "description": "Optimism varies by cheese."
+          }
+        ],
+        [
+          {
+            "id": "pomegranate-persevering-kernel",
+            "name": "Persevering Kernel",
+            "type": "Bead",
+            "tags": [
+              "manyseeded",
+              "recovery",
+              "hope",
+              "stress"
+            ],
+            "effect": "After an ally within reach fails a roll with Fear, offer the bead. If they describe how they will try differently, spend 1 Hope to let them clear 1 Stress. Once per short rest.",
+            "description": "The orchard grows on second attempts."
+          },
+          {
+            "id": "pomegranate-thief-of-six-seeds",
+            "name": "Thief of Six Seeds",
+            "type": "Purse",
+            "tags": [
+              "manyseeded",
+              "control"
+            ],
+            "effect": "Scatter six pips around a dropped portable object within reach. The first creature besides you to lift it this scene leaves a luminous red palmprint visible through gloves for an hour. Once per short rest.",
+            "description": "The guild prosecuted a surprisingly tidy bear."
+          },
+          {
+            "id": "pomegranate-split-crown-salver",
+            "name": "Split Crown Salver",
+            "type": "Platter",
+            "tags": [
+              "manyseeded",
+              "support",
+              "hope"
+            ],
+            "effect": "Share one ration between two willing creatures at a rest. Spend 1 Hope. Either diner may give the other 1 of their own Hope once before the next rest, while within Close range. Once per short rest.",
+            "description": "Nobody agrees who got the larger half."
+          },
+          {
+            "id": "pomegranate-ruby-orchard-teeth",
+            "name": "Ruby Orchard Teeth",
+            "type": "Comb",
+            "tags": [
+              "manyseeded",
+              "terrain"
+            ],
+            "effect": "Rake soft earth within reach. A Very Close strip sprouts ripe thorny pomegranate shrubs until scene end, providing concealment for crouching creatures on either side. Once per short rest.",
+            "description": "Picking rights belong to the gardener."
+          },
+          {
+            "id": "pomegranate-winter-guest-s-seed",
+            "name": "Winter Guest's Seed",
+            "type": "Locket",
+            "tags": [
+              "manyseeded",
+              "navigation"
+            ],
+            "effect": "Plant one seed where you accept shelter. Until your next rest the locket reports whether that exact spot is above, below or level with you anywhere on this floor. Once per short rest.",
+            "description": "A poor map and an excellent memory."
+          },
+          {
+            "id": "pomegranate-rindwall-satchel",
+            "name": "Rindwall Satchel",
+            "type": "Satchel",
+            "tags": [
+              "manyseeded",
+              "defense",
+              "stress"
+            ],
+            "effect": "When your pack takes a blow or falls, mark 1 Stress. Its lining seals around every fragile object inside, preventing breakage from that impact. Once per short rest.",
+            "description": "The lining bruises dramatically."
+          },
+          {
+            "id": "pomegranate-sour-dividend",
+            "name": "Sour Dividend",
+            "type": "Goblet",
+            "tags": [
+              "manyseeded",
+              "risk",
+              "hope",
+              "stress"
+            ],
+            "effect": "Before a dangerous action roll, drink and wager 1 Hope. On success regain the wager and clear 1 Stress. On failure the goblet keeps it. Once per short rest.",
+            "description": "The cup does its own bookkeeping."
+          },
+          {
+            "id": "pomegranate-calyx-cradle",
+            "name": "Calyx Cradle",
+            "type": "Cradle",
+            "tags": [
+              "manyseeded",
+              "rescue"
+            ],
+            "effect": "Place the cradle under a falling unattended object within Very Close range. A giant fruit closes around it and rolls to your feet intact, up to the size of a barrel. Once per short rest.",
+            "description": "A soft landing by royal appointment."
+          }
+        ],
+        [
+          {
+            "id": "pomegranate-banquet-of-a-hundred-arils",
+            "name": "Banquet of a Hundred Arils",
+            "type": "Bowl",
+            "tags": [
+              "manyseeded",
+              "recovery",
+              "hope",
+              "stress"
+            ],
+            "effect": "At rest spend 2 Hope and divide the fruit between up to five willing diners. Each may clear 1 Stress, or clear 2 Stress and dye their teeth bright red until dawn. Once per long rest.",
+            "description": "The second helping is visible from the gallery."
+          },
+          {
+            "id": "pomegranate-orchard-below",
+            "name": "Orchard Below",
+            "type": "Stone",
+            "tags": [
+              "manyseeded",
+              "shelter",
+              "stress"
+            ],
+            "effect": "Bury the stone and mark 2 Stress. For an hour a hollow fruit the size of a tent shelters four underground, with a breathable stem and a rind door opening back onto the surface. Once per long rest.",
+            "description": "The rent is one good seed."
+          },
+          {
+            "id": "pomegranate-six-seats-at-supper",
+            "name": "Six Seats at Supper",
+            "type": "Tablecloth",
+            "tags": [
+              "manyseeded",
+              "communication",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and share six arils among willing creatures in reach. Until the scene ends each diner may send one sentence silently to all other diners on this floor by biting their aril. Once per long rest.",
+            "description": "Manners require chewing before replying."
+          },
+          {
+            "id": "pomegranate-cracked-queen-s-coronation",
+            "name": "Cracked Queen's Coronation",
+            "type": "Crown",
+            "tags": [
+              "manyseeded",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a willing ally within Close range would fall into a mundane pit, spend 2 Hope. A rind closes around them, bounces once, and deposits them on the nearest safe lip. Once per long rest.",
+            "description": "The court calls it a dignified rebound."
+          },
+          {
+            "id": "pomegranate-red-chamber-exchange",
+            "name": "Red Chamber Exchange",
+            "type": "Casket",
+            "tags": [
+              "manyseeded",
+              "utility",
+              "hope"
+            ],
+            "effect": "Put two unattended objects no larger than a fist in separate chambers. Spend 2 Hope and give the objects to willing bearers. Within the hour, while within Far range, the bearers can simultaneously consent to swap the objects instantly. Once per long rest.",
+            "description": "The stones come out wearing each other's juice."
+          },
+          {
+            "id": "pomegranate-dowry-of-the-last-tree",
+            "name": "Dowry of the Last Tree",
+            "type": "Branch",
+            "tags": [
+              "manyseeded",
+              "survival",
+              "stress"
+            ],
+            "effect": "Plant the branch at a rest and mark 2 Stress. By rest's end six fruits grow, each providing a day's food and water for one creature and spoiling at the following dawn. Once per long rest.",
+            "description": "The tree will not negotiate a second harvest."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "walrus",
+      "name": "Walrus Crate",
+      "summary": "The shellbank matron rewards the last diver ashore, provided every calf is accounted for.",
+      "color": "#91cdd1",
+      "pools": [
+        [
+          {
+            "id": "walrus-whisker-thimble",
+            "name": "Whisker Thimble",
+            "type": "Thimble",
+            "tags": [
+              "pinniped",
+              "salvage"
+            ],
+            "effect": "Sweep muddy shallows with the thimble. For a minute its whiskers stiffen over intact buried shells within a handspan. Once per scene.",
+            "description": "The old bull orders supper by touch."
+          },
+          {
+            "id": "walrus-basking-stone",
+            "name": "Basking Stone",
+            "type": "Stone",
+            "tags": [
+              "pinniped",
+              "comfort"
+            ],
+            "effect": "Lay the stone in daylight for one minute. It stays pleasantly warm enough to thaw one pair of mittens for an hour. Once per scene.",
+            "description": "It grunts if sat upon."
+          },
+          {
+            "id": "walrus-tusk-rest",
+            "name": "Tusk Rest",
+            "type": "Hook",
+            "tags": [
+              "pinniped",
+              "handling"
+            ],
+            "effect": "Hook the small tusk over an ice edge. One waterskin or lantern hung from it stays level until lifted or scene end. Once per scene.",
+            "description": "Everything deserves a haul-out."
+          },
+          {
+            "id": "walrus-flipper-print",
+            "name": "Flipper Print",
+            "type": "Stamp",
+            "tags": [
+              "pinniped",
+              "tracking"
+            ],
+            "effect": "Stamp a soft bank beside water. The next splash to reach it this hour leaves an arrow pointing back along the incoming ripple. Once per scene.",
+            "description": "The arrow tends to accuse ducks."
+          },
+          {
+            "id": "walrus-bull-s-breath-button",
+            "name": "Bull's Breath Button",
+            "type": "Button",
+            "tags": [
+              "pinniped",
+              "signaling"
+            ],
+            "effect": "Blow on the button underwater. One bubble surfaces directly overhead and bursts with a recognizable walrus snort. Once per scene.",
+            "description": "Hard to mistake for a distressing frog."
+          },
+          {
+            "id": "walrus-blubberwick-cap",
+            "name": "Blubberwick Cap",
+            "type": "Cap",
+            "tags": [
+              "pinniped",
+              "lighting"
+            ],
+            "effect": "Fit the fat-lined cap over a lit candle. It stays lit through one immersion of up to a minute and sheds light within arm's reach underwater. Once per scene.",
+            "description": "The chandlers recommend a nose clip."
+          },
+          {
+            "id": "walrus-moustache-measure",
+            "name": "Moustache Measure",
+            "type": "Comb",
+            "tags": [
+              "pinniped",
+              "inspection"
+            ],
+            "effect": "Comb one handful of silt. Different textures cling to separate bristles for a minute so you can distinguish sand, shell and filings by touch. Once per scene.",
+            "description": "It takes pride in parting the sea floor."
+          },
+          {
+            "id": "walrus-calf-s-chin-cushion",
+            "name": "Calf's Chin Cushion",
+            "type": "Pad",
+            "tags": [
+              "pinniped",
+              "utility"
+            ],
+            "effect": "Set the pad on wet stone and rest one fragile load upon it. It grips until lifted, even if the stone tilts as far as a steep ramp this scene. Once per scene.",
+            "description": "Every ledge is somebody's nursery."
+          }
+        ],
+        [
+          {
+            "id": "walrus-icehole-collar",
+            "name": "Icehole Collar",
+            "type": "Collar",
+            "tags": [
+              "pinniped",
+              "survival"
+            ],
+            "effect": "Set the collar around a hand-wide hole in thin ice. It keeps the opening ice-free for an hour. Once per scene.",
+            "description": "The sea appreciates a buttonhole."
+          },
+          {
+            "id": "walrus-haulout-slippers",
+            "name": "Haulout Slippers",
+            "type": "Slippers",
+            "tags": [
+              "pinniped",
+              "mobility"
+            ],
+            "effect": "When prone on wet ground, slap the slippers together. Slide up to Very Close range along that ground before standing. Once per scene.",
+            "description": "Grace is measured from the waist up."
+          },
+          {
+            "id": "walrus-tusk-twin-gauge",
+            "name": "Tusk Twin Gauge",
+            "type": "Gauge",
+            "tags": [
+              "pinniped",
+              "scouting"
+            ],
+            "effect": "Touch one tusk to floating ice. The other tilts toward the nearest edge of that same sheet within Close range for one minute. Once per scene.",
+            "description": "The carver left the worrying to the ivory."
+          },
+          {
+            "id": "walrus-nursery-rumble",
+            "name": "Nursery Rumble",
+            "type": "Drum",
+            "tags": [
+              "pinniped",
+              "communication"
+            ],
+            "effect": "Press the drum against a hull. One willing swimmer touching that hull within Close range hears a sentence you drum with your fingertips. Once per scene.",
+            "description": "Calves know the supper rhythm first."
+          },
+          {
+            "id": "walrus-shellbed-pillow",
+            "name": "Shellbed Pillow",
+            "type": "Pillow",
+            "tags": [
+              "pinniped",
+              "shelter"
+            ],
+            "effect": "Lay your ear on the pillow at rest. It wakes you if the ground or deck directly beneath you begins to flood within the next hour. Once per scene.",
+            "description": "It dreams of a higher beach."
+          },
+          {
+            "id": "walrus-ice-bull-s-saddle",
+            "name": "Ice Bull's Saddle",
+            "type": "Saddle",
+            "tags": [
+              "pinniped",
+              "transport"
+            ],
+            "effect": "Strap the flippered saddle to a floating log. For one minute a single rider can steer its drift by leaning, without altering its speed. Once per scene.",
+            "description": "The log outperformed three trained bulls."
+          },
+          {
+            "id": "walrus-calfkeeper-s-bib",
+            "name": "Calfkeeper's Bib",
+            "type": "Bib",
+            "tags": [
+              "pinniped",
+              "support"
+            ],
+            "effect": "Tie the bib around a willing creature in reach before a dive. Their first exhalation paints an unmistakable yellow trail in the water for a minute. Once per scene.",
+            "description": "A parent's second favorite color."
+          },
+          {
+            "id": "walrus-tusker-s-false-tooth",
+            "name": "Tusker's False Tooth",
+            "type": "Peg",
+            "tags": [
+              "pinniped",
+              "utility"
+            ],
+            "effect": "Push the peg between two pieces of floating wood. They move as one for ten minutes unless deliberately pulled apart. Once per scene.",
+            "description": "The bull always wanted to be a shipwright."
+          }
+        ],
+        [
+          {
+            "id": "walrus-breathing-hole-bequest",
+            "name": "Breathing Hole Bequest",
+            "type": "Medallion",
+            "tags": [
+              "pinniped",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a creature within Close range is trapped under normal ice, spend 1 Hope. A breathing hole opens immediately overhead, arm-wide for a minute. Once per short rest.",
+            "description": "The ice owes the old bull a favor."
+          },
+          {
+            "id": "walrus-bullskin-fenders",
+            "name": "Bullskin Fenders",
+            "type": "Pads",
+            "tags": [
+              "pinniped",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a moving boat you touch strikes rock, mark 1 Stress. Spectral blubber absorbs the collision, preventing hull damage from that impact at rowing speed. Once per short rest.",
+            "description": "The bruise looks remarkably nautical."
+          },
+          {
+            "id": "walrus-matron-s-headcount",
+            "name": "Matron's Headcount",
+            "type": "Rosary",
+            "tags": [
+              "pinniped",
+              "scouting"
+            ],
+            "effect": "Name up to six willing swimmers touching the rosary. For ten minutes one whiskered bead per swimmer sinks into your palm when that swimmer submerges and rises when they surface within Far range. Once per short rest.",
+            "description": "Six calves is plenty."
+          },
+          {
+            "id": "walrus-long-dive-lung",
+            "name": "Long Dive Lung",
+            "type": "Bladder",
+            "tags": [
+              "pinniped",
+              "survival",
+              "hope"
+            ],
+            "effect": "Before you dive, spend 1 Hope to bank one breath in the bladder. A willing swimmer can inhale it by touch within ten minutes and breathe normally underwater for one minute. Once per short rest.",
+            "description": "It tastes of clams and patience."
+          },
+          {
+            "id": "walrus-shore-bull-s-challenge",
+            "name": "Shore Bull's Challenge",
+            "type": "Mask",
+            "tags": [
+              "pinniped",
+              "control",
+              "stress"
+            ],
+            "effect": "Bellow at a foe within Close range while standing between them and water. Until your next action their first move toward the water costs them 1 Stress or ends at its edge, their choice. Once per short rest.",
+            "description": "The shore has a complaints department."
+          },
+          {
+            "id": "walrus-glacier-scrimshaw",
+            "name": "Glacier Scrimshaw",
+            "type": "Plaque",
+            "tags": [
+              "pinniped",
+              "navigation"
+            ],
+            "effect": "Rub the plaque against glacial ice. For ten minutes engraved tusks show the direction of the nearest opening to air connected through water within Far range, if any. Once per short rest.",
+            "description": "Read from the blunt end."
+          },
+          {
+            "id": "walrus-raft-rookery",
+            "name": "Raft Rookery",
+            "type": "Belt",
+            "tags": [
+              "pinniped",
+              "rescue"
+            ],
+            "effect": "When two willing creatures within Very Close range of you are treading water, inflate the belt. For one minute all three can float together hands free while remaining adjacent. Once per short rest.",
+            "description": "A little crowding is traditional."
+          },
+          {
+            "id": "walrus-mollusk-supper-mitt",
+            "name": "Mollusk Supper Mitt",
+            "type": "Mitt",
+            "tags": [
+              "pinniped",
+              "salvage"
+            ],
+            "effect": "Press the mitt against a submerged jammed hatch. Spectral whiskers draw loose shell, silt and gravel out of its hinges within a minute, clearing debris-only jams. Once per short rest.",
+            "description": "The mitt keeps the clams."
+          }
+        ],
+        [
+          {
+            "id": "walrus-grand-bull-s-haul",
+            "name": "Grand Bull's Haul",
+            "type": "Harness",
+            "tags": [
+              "pinniped",
+              "transport",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and hook the harness to a grounded small boat. A spectral walrus drags it and up to six passengers over level mud or ice to open water within Far range in a minute. Once per long rest.",
+            "description": "Passengers must supply applause."
+          },
+          {
+            "id": "walrus-ivory-parliament",
+            "name": "Ivory Parliament",
+            "type": "Circlet",
+            "tags": [
+              "pinniped",
+              "communication",
+              "hope"
+            ],
+            "effect": "At a shore spend 2 Hope to address a gathering of ordinary walruses. For ten minutes you understand their replies and may ask them to vote on one favor. Each animal chooses freely. Once per long rest.",
+            "description": "Abstentions usually smell of fish."
+          },
+          {
+            "id": "walrus-the-great-roll",
+            "name": "The Great Roll",
+            "type": "Mantle",
+            "tags": [
+              "pinniped",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a wave or slide would scatter your group, mark 2 Stress. Up to five willing creatures touching the mantle roll together inside spectral blubber and come to rest together, reducing physical damage from that event by one severity step. Once per long rest.",
+            "description": "The landing is communal."
+          },
+          {
+            "id": "walrus-rookery-beneath-the-ice",
+            "name": "Rookery Beneath the Ice",
+            "type": "Tusk",
+            "tags": [
+              "pinniped",
+              "shelter",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and drive the tusk into floating ice at least a cart across. A dry pocket below it with a water entrance holds six air-breathing creatures for an hour and rises to the surface as it expires. Once per long rest.",
+            "description": "It smells like home to precisely one species."
+          },
+          {
+            "id": "walrus-milk-of-the-grey-matron",
+            "name": "Milk of the Grey Matron",
+            "type": "Horn",
+            "tags": [
+              "pinniped",
+              "recovery",
+              "stress"
+            ],
+            "effect": "After a cold-water rescue, share the horn between up to three creatures in reach. Mark 2 Stress. Each drinker clears 1 HP and warms to a safe temperature immediately. Once per long rest.",
+            "description": "No one who has seen the matron asks for seconds."
+          },
+          {
+            "id": "walrus-king-of-the-shellbank",
+            "name": "King of the Shellbank",
+            "type": "Scepter",
+            "tags": [
+              "pinniped",
+              "terrain",
+              "hope"
+            ],
+            "effect": "Plant the scepter in shallow water and spend 2 Hope. An island of shells rises within Very Close range, large enough for six to stand on, for ten minutes. It settles slowly afterward. Once per long rest.",
+            "description": "The rent is paid in barnacles."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "stilts",
+      "name": "Stilts Crate",
+      "summary": "The marsh fair pays double for a procession that brings every pair of socks home dry.",
+      "color": "#b8cb85",
+      "pools": [
+        [
+          {
+            "id": "stilts-reedwalker-s-anklebell",
+            "name": "Reedwalker's Anklebell",
+            "type": "Bell",
+            "tags": [
+              "polewalking",
+              "signaling"
+            ],
+            "effect": "Tie the bell above your ankle. It rings once if water reaches it during the next hour, even while you sleep. Once per scene.",
+            "description": "The marsh pays by the dry sock."
+          },
+          {
+            "id": "stilts-market-pair",
+            "name": "Market Pair",
+            "type": "Stilts",
+            "tags": [
+              "polewalking",
+              "mobility"
+            ],
+            "effect": "Buckle on the short stilts. For ten minutes walk normally across ankle-deep muck or hot sand while keeping your feet and hems clear. Once per scene.",
+            "description": "An extra handspan of social standing."
+          },
+          {
+            "id": "stilts-stilter-s-hem-clip",
+            "name": "Stilter's Hem Clip",
+            "type": "Clip",
+            "tags": [
+              "polewalking",
+              "utility"
+            ],
+            "effect": "Clip one trailing garment to a stilt. It shortens or lengthens itself to keep the hem one finger above the current footing for an hour. Once per scene.",
+            "description": "The guild has very strong views on hems."
+          },
+          {
+            "id": "stilts-longleg-plumb",
+            "name": "Longleg Plumb",
+            "type": "Weight",
+            "tags": [
+              "polewalking",
+              "survey"
+            ],
+            "effect": "Dangle the plumb beside a stilt on uneven ground. For a minute it points out the flattest foot-sized patch within one stride. Once per scene.",
+            "description": "The weight has never missed a step personally."
+          },
+          {
+            "id": "stilts-practice-peg",
+            "name": "Practice Peg",
+            "type": "Peg",
+            "tags": [
+              "polewalking",
+              "training"
+            ],
+            "effect": "Drive the peg into soil beside a willing beginner. For ten minutes it clicks when their weight is centered over their stilt tips while within reach. Once per scene.",
+            "description": "Positive reinforcement sounds like a cricket."
+          },
+          {
+            "id": "stilts-crowdreader-s-hat",
+            "name": "Crowdreader's Hat",
+            "type": "Hat",
+            "tags": [
+              "polewalking",
+              "observation"
+            ],
+            "effect": "Raise the hat on a stilt above a crowd. For one heartbeat see from beneath its brim as though standing there. Once per scene.",
+            "description": "No one ever looks up at millinery."
+          },
+          {
+            "id": "stilts-siltshoe-cap",
+            "name": "Siltshoe Cap",
+            "type": "Footplate",
+            "tags": [
+              "polewalking",
+              "tracking"
+            ],
+            "effect": "Stamp the footplate into a stilt hole. Its soft face takes an impression of the original tip and keeps it until your next rest. Once per scene.",
+            "description": "The marsh constable collects signatures."
+          },
+          {
+            "id": "stilts-fairground-knee-ribbon",
+            "name": "Fairground Knee Ribbon",
+            "type": "Ribbon",
+            "tags": [
+              "polewalking",
+              "performance"
+            ],
+            "effect": "Tie the ribbon over one stilt peg. For a minute it leaves a colored streak in the air tracing that foot's last stride. Once per scene.",
+            "description": "Most beginners draw question marks."
+          }
+        ],
+        [
+          {
+            "id": "stilts-patter-tutor",
+            "name": "Patter Tutor",
+            "type": "Anklet",
+            "tags": [
+              "polewalking",
+              "support"
+            ],
+            "effect": "Tap a walking rhythm on a willing ally's boot. For a scene their next roll to keep pace with a stiltwalker on rough ground gains advantage. Once per scene.",
+            "description": "A good tutor minds the tempo."
+          },
+          {
+            "id": "stilts-window-visitor",
+            "name": "Window Visitor",
+            "type": "Stilts",
+            "tags": [
+              "polewalking",
+              "mobility"
+            ],
+            "effect": "Plant both poles on firm ground. They extend smoothly until you can reach a second-story sill and stay that height until you step off or a minute passes. Once per scene.",
+            "description": "Knock before looking in."
+          },
+          {
+            "id": "stilts-marshfloor-pattens",
+            "name": "Marshfloor Pattens",
+            "type": "Shoes",
+            "tags": [
+              "polewalking",
+              "terrain"
+            ],
+            "effect": "Fix the pattens to your poles. For one crossing to Close range, broad woven feet spread your weight over soft mud that would trap a boot. Once per scene.",
+            "description": "The mud complains about the smaller serving."
+          },
+          {
+            "id": "stilts-procession-pennon",
+            "name": "Procession Pennon",
+            "type": "Pennon",
+            "tags": [
+              "polewalking",
+              "coordination"
+            ],
+            "effect": "Fix the pennon to a pole. For ten minutes willing followers in a crowd within Far range see it above intervening heads while you hold it upright. Once per scene.",
+            "description": "The parade never loses the person with lunch."
+          },
+          {
+            "id": "stilts-pole-vaulter-s-tip",
+            "name": "Pole Vaulter's Tip",
+            "type": "Ferrule",
+            "tags": [
+              "polewalking",
+              "mobility"
+            ],
+            "effect": "Plant the tip at a waist-high barrier. Carry one willing passenger over with you on your next vault this turn without a penalty for their weight. Once per scene.",
+            "description": "Fare payable on the far side."
+          },
+          {
+            "id": "stilts-crooked-step-sleeve",
+            "name": "Crooked Step Sleeve",
+            "type": "Sleeve",
+            "tags": [
+              "polewalking",
+              "repair"
+            ],
+            "effect": "Slip the sleeve over a cracked mundane walking pole. It bears a single walker's weight for an hour even if the wood splits completely inside. Once per scene.",
+            "description": "The splinters finish their argument later."
+          },
+          {
+            "id": "stilts-highwater-pocket",
+            "name": "Highwater Pocket",
+            "type": "Pouch",
+            "tags": [
+              "polewalking",
+              "retrieval"
+            ],
+            "effect": "Tie the pouch to a pole. Lower it to a willing creature within Very Close range. At a tug it climbs back into your hand with one fist-sized gift. Once per scene.",
+            "description": "Even the poorest audience can pass up an onion."
+          },
+          {
+            "id": "stilts-festival-stooper",
+            "name": "Festival Stooper",
+            "type": "Hinge",
+            "tags": [
+              "polewalking",
+              "stealth"
+            ],
+            "effect": "Bend this stilt hinge to crouch. For one minute your paired stilts fold and extend silently with your knees, letting you move behind cover your normal height. Once per scene.",
+            "description": "The best giants know when to duck."
+          }
+        ],
+        [
+          {
+            "id": "stilts-ditch-dancer",
+            "name": "Ditch Dancer",
+            "type": "Stilts",
+            "tags": [
+              "polewalking",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Mark 1 Stress and name three firm landing spots each within Very Close range of the last. Cross them in one continuous stride sequence this turn without touching the intervening ground. Once per short rest.",
+            "description": "The fourth beat is for bowing."
+          },
+          {
+            "id": "stilts-audience-of-ankles",
+            "name": "Audience of Ankles",
+            "type": "Buckle",
+            "tags": [
+              "polewalking",
+              "distraction"
+            ],
+            "effect": "Beat a stilt on a floor. Until your next action six pairs of phantom pole tips march away to Close range, audible through that floor and visible below knee height. Once per short rest.",
+            "description": "The orchestra could only afford the bottom half."
+          },
+          {
+            "id": "stilts-carnival-catcher",
+            "name": "Carnival Catcher",
+            "type": "Fork",
+            "tags": [
+              "polewalking",
+              "rescue",
+              "hope"
+            ],
+            "effect": "When a willing creature falls past you within Very Close range, spend 1 Hope. A padded stilt fork catches their belt and lowers them safely to your footing. Once per short rest.",
+            "description": "They are now billed as a double act."
+          },
+          {
+            "id": "stilts-high-seat-of-arbitration",
+            "name": "High Seat of Arbitration",
+            "type": "Seat",
+            "tags": [
+              "polewalking",
+              "social"
+            ],
+            "effect": "Brace the seat between two upright poles. Two willing speakers within Close range can hear each other's voices plainly over any mundane crowd noise for ten minutes while you occupy it. Once per short rest.",
+            "description": "The judge hears every heckle too."
+          },
+          {
+            "id": "stilts-mudlark-s-courtesy-steps",
+            "name": "Mudlark's Courtesy Steps",
+            "type": "Spurs",
+            "tags": [
+              "polewalking",
+              "support",
+              "hope"
+            ],
+            "effect": "As you cross mud on stilts, spend 1 Hope. For a minute your last six pole holes become firm little steps supporting one follower at a time. Once per short rest.",
+            "description": "The audience always asks for an encore."
+          },
+          {
+            "id": "stilts-rafter-knocker",
+            "name": "Rafter Knocker",
+            "type": "Knob",
+            "tags": [
+              "polewalking",
+              "inspection"
+            ],
+            "effect": "Tap a ceiling within stilt reach. For one minute ghostly pegs show where the timbers behind it could safely support a person's weight. Once per short rest.",
+            "description": "The guild accepts no bookings under plaster alone."
+          },
+          {
+            "id": "stilts-springheel-bail",
+            "name": "Springheel Bail",
+            "type": "Strap",
+            "tags": [
+              "polewalking",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a melee attack hits you on stilts, mark 1 Stress to shed the poles. Land prone within Very Close range and reduce the hit by one damage severity step. Once per short rest.",
+            "description": "The stilts stay behind to accept criticism."
+          },
+          {
+            "id": "stilts-twin-horizon-glass",
+            "name": "Twin Horizon Glass",
+            "type": "Lens",
+            "tags": [
+              "polewalking",
+              "scouting"
+            ],
+            "effect": "Hold a lens on each stilt tip. For one minute you can compare views on opposite sides of a wall you can reach over, spotting which objects appear on only one side. Once per short rest.",
+            "description": "The fair charges admission twice."
+          }
+        ],
+        [
+          {
+            "id": "stilts-march-of-the-unwetted",
+            "name": "March of the Unwetted",
+            "type": "Standard",
+            "tags": [
+              "polewalking",
+              "transport",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and lead up to five willing walkers. Spectral stilts keep each walker above waist-deep water or bog for ten minutes while they remain within Close range of the standard. Once per long rest.",
+            "description": "The toll is a round of clean socks."
+          },
+          {
+            "id": "stilts-giant-s-borrowed-knees",
+            "name": "Giant's Borrowed Knees",
+            "type": "Braces",
+            "tags": [
+              "polewalking",
+              "handling",
+              "stress"
+            ],
+            "effect": "Stand on both poles and mark 2 Stress. For one minute you can raise a load as heavy as a provisioned cart to a second-story window. Your feet must stay planted while lifting. Once per long rest.",
+            "description": "The giant expects the knees back before dancing."
+          },
+          {
+            "id": "stilts-cloudstep-trestle",
+            "name": "Cloudstep Trestle",
+            "type": "Crossbar",
+            "tags": [
+              "polewalking",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and throw the crossbar under a falling ally within Close range. Two impossibly long stilts plant on solid ground below, holding a platform for up to three people for one minute. Once per long rest.",
+            "description": "Please exit in order of astonishment."
+          },
+          {
+            "id": "stilts-walking-watchtower",
+            "name": "Walking Watchtower",
+            "type": "Harness",
+            "tags": [
+              "polewalking",
+              "scouting",
+              "hope"
+            ],
+            "effect": "Buckle the harness around a willing ally and spend 2 Hope. For ten minutes they ride in a stable lookout above you, can see over a cottage roof, and can use both hands while you walk. Once per long rest.",
+            "description": "The upper bunk takes first watch."
+          },
+          {
+            "id": "stilts-last-procession-shoes",
+            "name": "Last Procession Shoes",
+            "type": "Stilts",
+            "tags": [
+              "polewalking",
+              "protection",
+              "stress"
+            ],
+            "effect": "When a floor gives way beneath your party, mark 2 Stress. Up to four willing creatures within Very Close range stand on spectral stilts braced against the nearest remaining floor edge until your next action, able to step onto that edge. Once per long rest.",
+            "description": "The show has acquired a balcony."
+          },
+          {
+            "id": "stilts-league-of-long-shadows",
+            "name": "League of Long Shadows",
+            "type": "Cloak",
+            "tags": [
+              "polewalking",
+              "deception",
+              "hope"
+            ],
+            "effect": "At dusk or in torchlight, spend 2 Hope and stride on your poles. For a scene your shadow walks a parallel route on a visible surface within Far range, matching your gestures at giant scale. It cannot move objects. Once per long rest.",
+            "description": "The shadow receives half the billing."
+          }
+        ]
+      ]
+    },
+    {
       "id": "dream",
       "name": "Dream Crate",
       "summary": "Pillow prophets, wandering sleepers and nightmares bought on credit",

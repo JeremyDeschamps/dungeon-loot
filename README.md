@@ -31,6 +31,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Phoenix Crate | Ash nests, ember plumage and the price of a second life |
 | Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
 | Slime Crate | Ooze husbandry, dungeon solvents and hungry living jelly |
+| Sphinx Crate | The basalt college pays the pupil who can get a straight answer out of a statue. (search tag `riddlecraft`) |
+| Drawbridge Crate | The tollhouse awards salvage rights to anyone who brings back a wagon with dry axles. (search tag `basculework`) |
+| Pomegranate Crate | The winter court serves wagers by the spoonful. Keep an eye on who gets the last seed. (search tag `manyseeded`) |
+| Walrus Crate | The shellbank matron rewards the last diver ashore, provided every calf is accounted for. (search tag `pinniped`) |
+| Stilts Crate | The marsh fair pays double for a procession that brings every pair of socks home dry. (search tag `polewalking`) |
 | Dream Crate | Pillow prophets, wandering sleepers and nightmares bought on credit |
 | Beekeeper Crate | Hive law, borrowed wings and the queen's share of the honey |
 | Miller Crate | Millstones, disputed measures and the stream that turns the wheel |
