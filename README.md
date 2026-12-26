@@ -25,6 +25,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Thief Crate | Burglars, cutpurses and the guild's share |
 | Mason Crate | Quarry craft, keystones and stubborn mortar |
 | Mariner Crate | Soundings, shipwrecks and bargains with the tide |
+| Pangolin Crate | The burrow guild pays by the dent in a rescued porter’s scales. (search tag `scaleweaving`) |
+| Skunk Crate | The perfume court prizes the guest who can clear a ballroom with one bow. (search tag `muskcraft`) |
+| Turnip Crate | The tithe barn awards its fattest root to the village with the emptiest cellar. (search tag `rootcrop`) |
+| Harp Crate | The string guild pays a silver penny for every snapped string returned under oath. (search tag `chordophone`) |
+| Cairn Crate | The hill wardens count a traveler home when their stone returns to the pile. (search tag `waymarking`) |
 | Giant Crate | Hill feasts, hurled stones and enormous footsteps |
 | Runewright Crate | Carved wards, copying errors and enchanted alphabets |
 | Frost Crate | Rime, black ice and bargains with the winter court |
