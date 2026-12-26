@@ -5253,6 +5253,1786 @@
       ]
     },
     {
+      "id": "pangolin",
+      "name": "Pangolin Crate",
+      "summary": "The burrow guild pays by the dent in a rescued porter’s scales.",
+      "color": "#bb905f",
+      "pools": [
+        [
+          {
+            "id": "pangolin-telltale-flake",
+            "name": "Telltale Flake",
+            "type": "Scale",
+            "tags": [
+              "scaleweaving",
+              "scouting"
+            ],
+            "effect": "Press the flake into loose soil. It curls toward the nearest hollow within a spear's length. Once per scene.",
+            "description": "The little shiver travels from tip to root."
+          },
+          {
+            "id": "pangolin-antlick-ribbon",
+            "name": "Antlick Ribbon",
+            "type": "Tool",
+            "tags": [
+              "scaleweaving",
+              "retrieval"
+            ],
+            "effect": "Touch the ribbon to a visible loose object lighter than a coin within Very Close range. It sticks and reels back into your hand. Once per scene.",
+            "description": "The spool smacks its lips."
+          },
+          {
+            "id": "pangolin-underbelly-pad",
+            "name": "Underbelly Pad",
+            "type": "Gear",
+            "tags": [
+              "scaleweaving",
+              "mobility"
+            ],
+            "effect": "Strap the pad on before crawling. For one minute you can crawl over sharp gravel at walking speed without cuts. Once per scene.",
+            "description": "Soft as the one spot a pangolin keeps hidden."
+          },
+          {
+            "id": "pangolin-scritch-comb",
+            "name": "Scritch Comb",
+            "type": "Comb",
+            "tags": [
+              "scaleweaving",
+              "grooming"
+            ],
+            "effect": "Comb a willing creature for a minute. All ordinary burrs and ticks slide free into the teeth. Once per scene.",
+            "description": "The burrowers keep one by every guest bed."
+          },
+          {
+            "id": "pangolin-dust-pocket-scale",
+            "name": "Dust Pocket Scale",
+            "type": "Pouch",
+            "tags": [
+              "scaleweaving",
+              "storage"
+            ],
+            "effect": "Tuck a fistful of dry earth under the flap. It stays dry until removed, even underwater. Once per scene.",
+            "description": "Mud on the outside is perfectly respectable."
+          },
+          {
+            "id": "pangolin-burrower-s-nail",
+            "name": "Burrower's Nail",
+            "type": "Claw",
+            "tags": [
+              "scaleweaving",
+              "utility"
+            ],
+            "effect": "Scratch a handhold in packed earth. The hold supports one climber until the end of the scene. Once per scene.",
+            "description": "Five parallel scratches are the guild signature."
+          },
+          {
+            "id": "pangolin-overlapping-purse",
+            "name": "Overlapping Purse",
+            "type": "Purse",
+            "tags": [
+              "scaleweaving",
+              "defense"
+            ],
+            "effect": "Curl this purse around a palm-sized fragile object. It survives one fall from shoulder height before the scales relax. Once per scene.",
+            "description": "Egg merchants order them by the dozen."
+          },
+          {
+            "id": "pangolin-nestling-loop",
+            "name": "Nestling Loop",
+            "type": "Sling",
+            "tags": [
+              "scaleweaving",
+              "support"
+            ],
+            "effect": "Wrap a willing small pet in the loop. Its weight rests evenly across your back for one hour and both hands stay free. Once per scene.",
+            "description": "An engraved tail ticks when the passenger snores."
+          }
+        ],
+        [
+          {
+            "id": "pangolin-rainback-cape",
+            "name": "Rainback Cape",
+            "type": "Cloak",
+            "tags": [
+              "scaleweaving",
+              "survival"
+            ],
+            "effect": "Crouch in heavy rain. Water running off your scales fills one drinking cup per minute for ten minutes. Once per scene.",
+            "description": "The last drop always hangs from the tail."
+          },
+          {
+            "id": "pangolin-coil-gauge",
+            "name": "Coil Gauge",
+            "type": "Instrument",
+            "tags": [
+              "scaleweaving",
+              "investigation"
+            ],
+            "effect": "Feed a scale ball into a visible gap. It expands to the largest width that fits and keeps that shape when retrieved for one minute. Once per scene.",
+            "description": "The guild sizes its tunnels in knuckles."
+          },
+          {
+            "id": "pangolin-heel-scutes",
+            "name": "Heel Scutes",
+            "type": "Boots",
+            "tags": [
+              "scaleweaving",
+              "mobility"
+            ],
+            "effect": "Before sliding downhill on loose ground, set your heel scales. Stop upright at any visible point along the slide within Close range. Once per scene.",
+            "description": "The brakes chatter like crockery."
+          },
+          {
+            "id": "pangolin-antbank-ladle",
+            "name": "Antbank Ladle",
+            "type": "Utensil",
+            "tags": [
+              "scaleweaving",
+              "foraging"
+            ],
+            "effect": "Tap an inhabited ant mound. The ladle draws out a handful of edible eggs without disturbing the queen, once per mound. Once per scene.",
+            "description": "A very small breakfast for two."
+          },
+          {
+            "id": "pangolin-bramble-roll",
+            "name": "Bramble Roll",
+            "type": "Mantle",
+            "tags": [
+              "scaleweaving",
+              "defense"
+            ],
+            "effect": "Before entering a thorn hedge, wrap the mantle around yourself. Pass one Close stretch without getting snagged or leaving cloth behind. Once per scene.",
+            "description": "Turn your nose in first."
+          },
+          {
+            "id": "pangolin-backplate-ledger",
+            "name": "Backplate Ledger",
+            "type": "Tablet",
+            "tags": [
+              "scaleweaving",
+              "memory"
+            ],
+            "effect": "Let a willing porter lean against the plate. Its scales record the outline of their pack until sundown for comparison with its later contents. Once per scene.",
+            "description": "A missing kettle leaves a magnificent dent."
+          },
+          {
+            "id": "pangolin-borrowed-tailstand",
+            "name": "Borrowed Tailstand",
+            "type": "Brace",
+            "tags": [
+              "scaleweaving",
+              "support",
+              "stress"
+            ],
+            "effect": "Brace your tail against the floor and mark 1 Stress. For one minute you can hold a heavy door ajar while keeping both hands free. Once per scene.",
+            "description": "Sit down very carefully afterward."
+          },
+          {
+            "id": "pangolin-clattering-decoy",
+            "name": "Clattering Decoy",
+            "type": "Figurine",
+            "tags": [
+              "scaleweaving",
+              "distraction"
+            ],
+            "effect": "Set the curled figurine rolling. For one minute it taps against the farthest reachable wall within Close range at irregular intervals. Once per scene.",
+            "description": "The little feet are for winding."
+          }
+        ],
+        [
+          {
+            "id": "pangolin-quarryback-girdle",
+            "name": "Quarryback Girdle",
+            "type": "Belt",
+            "tags": [
+              "scaleweaving",
+              "defense",
+              "hope"
+            ],
+            "effect": "When rubble would knock you prone, spend 1 Hope to curl around one willing creature in Melee. Both remain upright under the first impact. Once per short rest.",
+            "description": "Its buckle disappears under the final plate."
+          },
+          {
+            "id": "pangolin-nestwright-s-trowel",
+            "name": "Nestwright's Trowel",
+            "type": "Claw",
+            "tags": [
+              "scaleweaving",
+              "shelter"
+            ],
+            "effect": "Work loose earth for ten minutes. Shape a dry sleeping hollow for two that holds its shape until dawn. Once per short rest.",
+            "description": "There is a neat recess for muddy boots."
+          },
+          {
+            "id": "pangolin-scale-escalier",
+            "name": "Scale Escalier",
+            "type": "Armor",
+            "tags": [
+              "scaleweaving",
+              "mobility"
+            ],
+            "effect": "Kneel beside a wall. For one minute your back scales rise into steps that let one ally climb your height without a roll. Once per short rest.",
+            "description": "Even the smallest plate has a boot notch."
+          },
+          {
+            "id": "pangolin-termite-threader",
+            "name": "Termite Threader",
+            "type": "Charm",
+            "tags": [
+              "scaleweaving",
+              "scouting"
+            ],
+            "effect": "Lower its sticky tongue into a narrow shaft. Taste the tip to learn whether the shaft meets wood, water or open air within Close range. Once per short rest.",
+            "description": "Air tastes faintly of pear."
+          },
+          {
+            "id": "pangolin-uncurling-buckler",
+            "name": "Uncurling Buckler",
+            "type": "Shield",
+            "tags": [
+              "scaleweaving",
+              "rescue",
+              "stress"
+            ],
+            "effect": "When a willing ally is pinned within Melee, mark 1 Stress and uncurl the shield beneath a loose obstruction. Raise it a handspan for one action. Once per short rest.",
+            "description": "A breath of room is sometimes enough."
+          },
+          {
+            "id": "pangolin-pangopup-bell",
+            "name": "Pangopup Bell",
+            "type": "Brooch",
+            "tags": [
+              "scaleweaving",
+              "signaling"
+            ],
+            "effect": "Touch a willing ally's shoulder. Until the scene ends your scales click when that ally curls into a ball within Far range. Once per short rest.",
+            "description": "An old den signal for come find me."
+          },
+          {
+            "id": "pangolin-hinged-hide",
+            "name": "Hinged Hide",
+            "type": "Mantle",
+            "tags": [
+              "scaleweaving",
+              "stealth",
+              "hope"
+            ],
+            "effect": "When you curl motionless against a stone bank, spend 1 Hope. Until you move or the scene ends, casual visual inspection takes you for scree. Once per short rest.",
+            "description": "A sneeze ruins everything."
+          },
+          {
+            "id": "pangolin-gutterball-cradle",
+            "name": "Gutterball Cradle",
+            "type": "Carrier",
+            "tags": [
+              "scaleweaving",
+              "transport"
+            ],
+            "effect": "Wrap one unattended pack in the scutes and push. It rolls intact around one visible bend within Close range and opens when stopped. Once per short rest.",
+            "description": "Porters stamp their initials on the nose."
+          }
+        ],
+        [
+          {
+            "id": "pangolin-mother-s-armadure",
+            "name": "Mother's Armadure",
+            "type": "Armor",
+            "tags": [
+              "scaleweaving",
+              "protection",
+              "hope"
+            ],
+            "effect": "When a willing ally in Melee would take physical damage, spend 2 Hope and curl around them. Take the hit in their place and reduce its severity one step. Once per long rest.",
+            "description": "The inside carries tiny claw marks."
+          },
+          {
+            "id": "pangolin-deepcoil-stair",
+            "name": "Deepcoil Stair",
+            "type": "Relic",
+            "tags": [
+              "scaleweaving",
+              "escape",
+              "stress"
+            ],
+            "effect": "Press the curled idol into natural soil and mark 2 Stress. It spirals a walkable stair one floor down or up, stopping at stone, and holds it for ten minutes. Once per long rest.",
+            "description": "The stairs have a warm stone belly."
+          },
+          {
+            "id": "pangolin-thousandplate-mantlet",
+            "name": "Thousandplate Mantlet",
+            "type": "Shield",
+            "tags": [
+              "scaleweaving",
+              "defense",
+              "hope"
+            ],
+            "effect": "Plant three scales and spend 2 Hope. A curved, body-high screen shelters up to three creatures from ordinary missiles from one direction until anyone moves it or the scene ends. Once per long rest.",
+            "description": "The scales overlap like hands around a candle."
+          },
+          {
+            "id": "pangolin-antroad-diadem",
+            "name": "Antroad Diadem",
+            "type": "Crown",
+            "tags": [
+              "scaleweaving",
+              "navigation"
+            ],
+            "effect": "Touch a worker ant to the crown. For one hour see its colony's foraging paths as bright lines wherever they cross your sight. Once per long rest.",
+            "description": "The queen signs every map with six feet."
+          },
+          {
+            "id": "pangolin-returnroll-harness",
+            "name": "Returnroll Harness",
+            "type": "Harness",
+            "tags": [
+              "scaleweaving",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Set the empty harness at a slope's foot. Before the scene ends a willing wearer uphill within Far range can spend 1 Hope to roll safely down a clear route to that spot with one passenger. Once per long rest.",
+            "description": "The guild recommends tying down hats."
+          },
+          {
+            "id": "pangolin-sleeping-mountain-scale",
+            "name": "Sleeping Mountain Scale",
+            "type": "Relic",
+            "tags": [
+              "scaleweaving",
+              "fortification",
+              "hope"
+            ],
+            "effect": "Curl the scale around a tent peg and spend 2 Hope. Over a minute it wraps one small tent in rigid plates until dawn. Occupants can uncurl the entrance from inside. Once per long rest.",
+            "description": "In the morning the mountain fits in a palm."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "skunk",
+      "name": "Skunk Crate",
+      "summary": "The perfume court prizes the guest who can clear a ballroom with one bow.",
+      "color": "#c6b4cf",
+      "pools": [
+        [
+          {
+            "id": "skunk-stripetail-swatch",
+            "name": "Stripetail Swatch",
+            "type": "Cloth",
+            "tags": [
+              "muskcraft",
+              "signaling"
+            ],
+            "effect": "Wave the swatch at dusk. Its pale stripe remains visible to ordinary sight at Far range for one minute. Once per scene.",
+            "description": "A warning before the warning."
+          },
+          {
+            "id": "skunk-onion-apology",
+            "name": "Onion Apology",
+            "type": "Soap",
+            "tags": [
+              "muskcraft",
+              "cleanup"
+            ],
+            "effect": "Rub the bar on one hand-sized surface. Remove one mundane odor immediately. Once per scene.",
+            "description": "The court accepts apologies in writing or lather."
+          },
+          {
+            "id": "skunk-last-guest-cork",
+            "name": "Last Guest Cork",
+            "type": "Stopper",
+            "tags": [
+              "muskcraft",
+              "containment"
+            ],
+            "effect": "Stop a small jar. No scent escapes it for one hour, even if the jar is warm. Once per scene.",
+            "description": "The cellarer insists on two for fish."
+          },
+          {
+            "id": "skunk-backward-dance-shoes",
+            "name": "Backward Dance Shoes",
+            "type": "Boots",
+            "tags": [
+              "muskcraft",
+              "mobility"
+            ],
+            "effect": "Stamp twice and take up to three steps backward. For those steps you leave prints pointing the opposite way. Once per scene.",
+            "description": "Court etiquette calls this a graceful withdrawal."
+          },
+          {
+            "id": "skunk-sniffing-whisker",
+            "name": "Sniffing Whisker",
+            "type": "Charm",
+            "tags": [
+              "muskcraft",
+              "detection"
+            ],
+            "effect": "Dip the whisker into a drink. It stiffens if the drink carries a fragrance added within the last hour. Once per scene.",
+            "description": "It bristles at rosewater with particular conviction."
+          },
+          {
+            "id": "skunk-boundary-dauber",
+            "name": "Boundary Dauber",
+            "type": "Tool",
+            "tags": [
+              "muskcraft",
+              "navigation"
+            ],
+            "effect": "Mark a threshold. For one hour a creature crossing it smells violets on one side and onions on the other. Once per scene.",
+            "description": "Useful in a hall full of identical doors."
+          },
+          {
+            "id": "skunk-piff-pillow",
+            "name": "Piff Pillow",
+            "type": "Cushion",
+            "tags": [
+              "muskcraft",
+              "distraction"
+            ],
+            "effect": "Squeeze this cushion and toss it within Close range. After ten heartbeats it releases a loud squeak and the smell of boiled cabbage. Once per scene.",
+            "description": "The velvet bears a ducal crest."
+          },
+          {
+            "id": "skunk-polite-distance-fan",
+            "name": "Polite Distance Fan",
+            "type": "Fan",
+            "tags": [
+              "muskcraft",
+              "survival"
+            ],
+            "effect": "Fan a willing creature in Melee. Ordinary gnats and biting flies keep away from their face for ten minutes. Once per scene.",
+            "description": "It comes with an invitation to stand elsewhere."
+          }
+        ],
+        [
+          {
+            "id": "skunk-stripe-parting-brush",
+            "name": "Stripe Parting Brush",
+            "type": "Brush",
+            "tags": [
+              "muskcraft",
+              "identification"
+            ],
+            "effect": "Draw the brush across two overlapping scent trails. For one minute you can smell each trail separately where you stand. Once per scene.",
+            "description": "Two stripes for two stories."
+          },
+          {
+            "id": "skunk-pewter-skunkling",
+            "name": "Pewter Skunkling",
+            "type": "Figurine",
+            "tags": [
+              "muskcraft",
+              "alarm"
+            ],
+            "effect": "Set the figurine by a closed shutter. The first time the shutter moves within the hour, it scents your matching glove with mustard. Once per scene.",
+            "description": "No noise to wake the baby."
+          },
+          {
+            "id": "skunk-blame-ribbon",
+            "name": "Blame Ribbon",
+            "type": "Ribbon",
+            "tags": [
+              "muskcraft",
+              "deception"
+            ],
+            "effect": "Rub the ribbon on a mundane odor source and tie it to a loose object. For ten minutes that object smells exactly like the source. Once per scene.",
+            "description": "Banned from three cheese fairs."
+          },
+          {
+            "id": "skunk-downwind-bib",
+            "name": "Downwind Bib",
+            "type": "Scarf",
+            "tags": [
+              "muskcraft",
+              "defense"
+            ],
+            "effect": "Tie the bib over your nose before entering a foul space. Ignore gagging from mundane smells for one minute. Once per scene.",
+            "description": "Its embroidery reads breathe through the bad part."
+          },
+          {
+            "id": "skunk-scent-toll",
+            "name": "Scent Toll",
+            "type": "Vial",
+            "tags": [
+              "muskcraft",
+              "tracking"
+            ],
+            "effect": "Dab the vial on a willing traveler's boot. For one hour you can follow that boot by smell across one crowded street or hall. Once per scene.",
+            "description": "A toll payable in old cabbage."
+          },
+          {
+            "id": "skunk-empty-ballroom-sachet",
+            "name": "Empty Ballroom Sachet",
+            "type": "Sachet",
+            "tags": [
+              "muskcraft",
+              "control"
+            ],
+            "effect": "Break the seal in a human-sized space. Ordinary vermin abandon that space for ten minutes. Once per scene.",
+            "description": "The perfumer calls this one Solitude."
+          },
+          {
+            "id": "skunk-warning-rattle",
+            "name": "Warning Rattle",
+            "type": "Bracelet",
+            "tags": [
+              "muskcraft",
+              "support"
+            ],
+            "effect": "When a scent you recognize enters Close range, tap the rattle. One willing ally touching you recognizes that scent for this scene. Once per scene.",
+            "description": "The beads are tiny raised tails."
+          },
+          {
+            "id": "skunk-reek-receipt",
+            "name": "Reek Receipt",
+            "type": "Paper",
+            "tags": [
+              "muskcraft",
+              "investigation"
+            ],
+            "effect": "Wave the paper over a fresh spill. For the next hour rubbing a corner releases the spill's odor once for comparison. Once per scene.",
+            "description": "The clerk always files these outdoors."
+          }
+        ],
+        [
+          {
+            "id": "skunk-royal-pardon-pomander",
+            "name": "Royal Pardon Pomander",
+            "type": "Amulet",
+            "tags": [
+              "muskcraft",
+              "stealth",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and clasp the pomander to a willing creature. For ten minutes they leave no scent trail while walking. Once per short rest.",
+            "description": "A faint perfume hangs where they stopped being someone."
+          },
+          {
+            "id": "skunk-tailstand-banner",
+            "name": "Tailstand Banner",
+            "type": "Banner",
+            "tags": [
+              "muskcraft",
+              "intimidation",
+              "stress"
+            ],
+            "effect": "Plant the banner and stamp. A mundane beast within Close range that relies on smell must retreat one range band or mark 1 Stress. The GM chooses. Once per short rest.",
+            "description": "The painted tail goes up very slowly."
+          },
+          {
+            "id": "skunk-miasma-bellows",
+            "name": "Miasma Bellows",
+            "type": "Tool",
+            "tags": [
+              "muskcraft",
+              "control"
+            ],
+            "effect": "Point the bellows at one pocket of mundane stink or smoke within Close range. Draw a person-wide clear breathing lane through it for one action. Once per short rest.",
+            "description": "The exhaust smells considerably worse."
+          },
+          {
+            "id": "skunk-stinkbank-gloves",
+            "name": "Stinkbank Gloves",
+            "type": "Gloves",
+            "tags": [
+              "muskcraft",
+              "utility"
+            ],
+            "effect": "Hold a smelly object for one action. Bank its odor in the left glove for one hour and release it once from the right glove. Once per short rest.",
+            "description": "Never scratch your nose with the right."
+          },
+          {
+            "id": "skunk-whiteflash-ruff",
+            "name": "Whiteflash Ruff",
+            "type": "Collar",
+            "tags": [
+              "muskcraft",
+              "escape",
+              "stress"
+            ],
+            "effect": "When a sighted foe strikes you from behind, flash the ruff and mark 1 Stress. Move to Very Close range from that foe immediately after resolving the hit. Once per short rest.",
+            "description": "Every hair has a white underside."
+          },
+          {
+            "id": "skunk-dusk-forager-mask",
+            "name": "Dusk Forager Mask",
+            "type": "Mask",
+            "tags": [
+              "muskcraft",
+              "scouting"
+            ],
+            "effect": "Spend a minute sniffing undisturbed soil. Locate the nearest buried food or decaying animal within Close range, if either is present. Once per short rest.",
+            "description": "It considers truffles and mice equally fine dining."
+          },
+          {
+            "id": "skunk-double-stripe-veil",
+            "name": "Double Stripe Veil",
+            "type": "Veil",
+            "tags": [
+              "muskcraft",
+              "deception",
+              "hope"
+            ],
+            "effect": "Sniff two willing targets and spend 1 Hope. Exchange their scents for the scene or until either washes. Once per short rest.",
+            "description": "A hound may start demanding explanations."
+          },
+          {
+            "id": "skunk-merciful-musketel",
+            "name": "Merciful Musketel",
+            "type": "Flask",
+            "tags": [
+              "muskcraft",
+              "recovery",
+              "stress"
+            ],
+            "effect": "After a willing ally escapes a foul hazard, share a sip in Melee. Both clear 1 Stress. The aftertaste lasts until rest. Once per short rest.",
+            "description": "The vineyard is permanently downwind."
+          }
+        ],
+        [
+          {
+            "id": "skunk-perfumer-s-ultimatum",
+            "name": "Perfumer's Ultimatum",
+            "type": "Relic",
+            "tags": [
+              "muskcraft",
+              "control",
+              "hope",
+              "stress"
+            ],
+            "effect": "Spend 2 Hope to mark a doorway with the lifted tail. For the scene, the first enemy crossing must stop just beyond it and mark 2 Stress as their eyes stream. Once per long rest.",
+            "description": "The brass plaque says knock first."
+          },
+          {
+            "id": "skunk-funeral-of-a-fragrance",
+            "name": "Funeral of a Fragrance",
+            "type": "Urn",
+            "tags": [
+              "muskcraft",
+              "concealment",
+              "stress"
+            ],
+            "effect": "Seal an odor sample in the urn and mark 1 Stress. For one hour that specific odor vanishes throughout one room. Opening the urn ends the effect. Once per long rest.",
+            "description": "The lid wears a small black veil."
+          },
+          {
+            "id": "skunk-skunk-king-s-escort",
+            "name": "Skunk King's Escort",
+            "type": "Mantle",
+            "tags": [
+              "muskcraft",
+              "protection",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and lead up to four willing companions single file. For ten minutes ordinary predators relying on smell give the procession a Close berth unless attacked. Once per long rest.",
+            "description": "Tradition places the bravest nose last."
+          },
+          {
+            "id": "skunk-last-laugh-gland",
+            "name": "Last Laugh Gland",
+            "type": "Charm",
+            "tags": [
+              "muskcraft",
+              "retaliation",
+              "stress"
+            ],
+            "effect": "When an enemy inflicts Severe damage on you in Melee, mark 1 Stress. They carry a stinging musk until the scene ends and cannot become Hidden by scent or sight while it makes them cough. Once per long rest.",
+            "description": "The laugh is rarely yours at first."
+          },
+          {
+            "id": "skunk-scentwright-s-tribunal",
+            "name": "Scentwright's Tribunal",
+            "type": "Bowl",
+            "tags": [
+              "muskcraft",
+              "investigation"
+            ],
+            "effect": "Present three objects and one scent sample. After one minute the bowl stamps each object that touched the source of the sample in the last hour. Once per long rest.",
+            "description": "The black stamp resembles a tiny paw."
+          },
+          {
+            "id": "skunk-windfall-of-fresh-air",
+            "name": "Windfall of Fresh Air",
+            "type": "Relic",
+            "tags": [
+              "muskcraft",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and wring the striped pelt over a room. For one minute it holds ordinary airborne fumes in its fur, releasing them outdoors when you next shake it. Once per long rest.",
+            "description": "The laundress charges by the breath."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "turnip",
+      "name": "Turnip Crate",
+      "summary": "The tithe barn awards its fattest root to the village with the emptiest cellar.",
+      "color": "#abbe85",
+      "pools": [
+        [
+          {
+            "id": "turnip-cellar-nose",
+            "name": "Cellar Nose",
+            "type": "Root",
+            "tags": [
+              "rootcrop",
+              "detection"
+            ],
+            "effect": "Set the carved root on a shelf for a minute. Its nose wrinkles toward the nearest rotting vegetable within Very Close range. Once per scene.",
+            "description": "Even the likeness knows its enemies."
+          },
+          {
+            "id": "turnip-tithe-scoop",
+            "name": "Tithe Scoop",
+            "type": "Spoon",
+            "tags": [
+              "rootcrop",
+              "measurement"
+            ],
+            "effect": "Scoop loose food twice. The spoon taps if the second helping weighs less than the first. Once per scene.",
+            "description": "The peasants commissioned it."
+          },
+          {
+            "id": "turnip-purple-crown-wick",
+            "name": "Purple Crown Wick",
+            "type": "Lantern",
+            "tags": [
+              "rootcrop",
+              "lighting"
+            ],
+            "effect": "Light the wick in its hollow turnip. For ten minutes only its carved eyeholes cast light, in two narrow beams. Once per scene.",
+            "description": "An economical stare."
+          },
+          {
+            "id": "turnip-greenskeeper-wrap",
+            "name": "Greenskeeper Wrap",
+            "type": "Cloth",
+            "tags": [
+              "rootcrop",
+              "preservation"
+            ],
+            "effect": "Wrap a handful of fresh leaves. They stay crisp until next dawn. Once per scene.",
+            "description": "Sewn from last winter's prize leaves."
+          },
+          {
+            "id": "turnip-root-hair-needle",
+            "name": "Root Hair Needle",
+            "type": "Needle",
+            "tags": [
+              "rootcrop",
+              "utility"
+            ],
+            "effect": "Touch the needle to a torn grain sack. A rootlet closes one handspan of seam for one hour. Once per scene.",
+            "description": "For repairs between harvest and dinner."
+          },
+          {
+            "id": "turnip-slow-stew-stone",
+            "name": "Slow Stew Stone",
+            "type": "Utensil",
+            "tags": [
+              "rootcrop",
+              "cooking"
+            ],
+            "effect": "Stir a bowl of hot broth with the turnip-shaped stone. It cools to drinking temperature immediately. Once per scene.",
+            "description": "The carver burned his tongue only once."
+          },
+          {
+            "id": "turnip-heavy-end-plumb",
+            "name": "Heavy End Plumb",
+            "type": "Tool",
+            "tags": [
+              "rootcrop",
+              "surveying"
+            ],
+            "effect": "Dangle the root by its greens over soil. It twists toward the easiest spot within arm's reach to dig a planting hole. Once per scene.",
+            "description": "A turnip has opinions about lodging."
+          },
+          {
+            "id": "turnip-gleaner-s-marble",
+            "name": "Gleaner's Marble",
+            "type": "Seed",
+            "tags": [
+              "rootcrop",
+              "retrieval"
+            ],
+            "effect": "Roll the seed under a low obstacle. It nudges the first loose seed, bead or coin it touches back along its route. Once per scene.",
+            "description": "Nothing small gets left at harvest."
+          }
+        ],
+        [
+          {
+            "id": "turnip-rabbit-s-share",
+            "name": "Rabbit's Share",
+            "type": "Charm",
+            "tags": [
+              "rootcrop",
+              "lure"
+            ],
+            "effect": "Plant the charm in soft ground. Ordinary rabbits within Close range approach to nibble it for one minute unless threatened. Once per scene.",
+            "description": "A bite is missing from the contract."
+          },
+          {
+            "id": "turnip-frost-collar",
+            "name": "Frost Collar",
+            "type": "Gear",
+            "tags": [
+              "rootcrop",
+              "preservation"
+            ],
+            "effect": "Fit the collar around a bucket of produce or water. Its contents stay above freezing for the night. Once per scene.",
+            "description": "The frost settles on the purple rim."
+          },
+          {
+            "id": "turnip-rootpull-mittens",
+            "name": "Rootpull Mittens",
+            "type": "Gloves",
+            "tags": [
+              "rootcrop",
+              "support"
+            ],
+            "effect": "Pull alongside a willing ally on one stuck object. Your grip cannot slip during that attempt. Once per scene.",
+            "description": "The palms are embroidered with a whole family tugging."
+          },
+          {
+            "id": "turnip-tithe-notcher",
+            "name": "Tithe Notcher",
+            "type": "Knife",
+            "tags": [
+              "rootcrop",
+              "accounting"
+            ],
+            "effect": "Cut a notch in a turnip and split it. Until dawn the halves warm when held by two people who can see each other. Once per scene.",
+            "description": "The root is both tally and receipt."
+          },
+          {
+            "id": "turnip-barrow-prop",
+            "name": "Barrow Prop",
+            "type": "Wedge",
+            "tags": [
+              "rootcrop",
+              "transport"
+            ],
+            "effect": "Jam this wooden turnip beneath one stationary cartwheel. For ten minutes that wheel cannot roll until you tug the leaves. Once per scene.",
+            "description": "The painted greens are for visibility."
+          },
+          {
+            "id": "turnip-poorhouse-trencher",
+            "name": "Poorhouse Trencher",
+            "type": "Dish",
+            "tags": [
+              "rootcrop",
+              "support"
+            ],
+            "effect": "Mash a turnip in the trencher. Divide it into three portions that each satisfy ordinary hunger for an hour. Once per scene.",
+            "description": "A fourth helping tastes of crockery."
+          },
+          {
+            "id": "turnip-mudprint-root",
+            "name": "Mudprint Root",
+            "type": "Stamp",
+            "tags": [
+              "rootcrop",
+              "tracking"
+            ],
+            "effect": "Press the root into one clear track. For ten minutes its flesh takes a relief of the track that can be shown or compared. Once per scene.",
+            "description": "Store sole side up."
+          },
+          {
+            "id": "turnip-neep-skittles",
+            "name": "Neep Skittles",
+            "type": "Toy",
+            "tags": [
+              "rootcrop",
+              "distraction"
+            ],
+            "effect": "Set three carved roots on a slope and clap. They wobble downhill for one minute, ringing like dropped pans. Once per scene.",
+            "description": "The harvest game has no quiet version."
+          }
+        ],
+        [
+          {
+            "id": "turnip-turnip-jack-s-grin",
+            "name": "Turnip Jack's Grin",
+            "type": "Lantern",
+            "tags": [
+              "rootcrop",
+              "revelation",
+              "hope"
+            ],
+            "effect": "Spend 1 Hope and shine the jack across a wall. For one minute covered peepholes glow through paint or paper. Once per short rest.",
+            "description": "It resents anyone else peeking out."
+          },
+          {
+            "id": "turnip-winter-clamp-cloth",
+            "name": "Winter Clamp Cloth",
+            "type": "Tarp",
+            "tags": [
+              "rootcrop",
+              "shelter"
+            ],
+            "effect": "Cover a bed of straw and soil with the cloth. For one night two sleepers underneath ignore mundane cold from the ground. Once per short rest.",
+            "description": "Farmers store their best roots the same way."
+          },
+          {
+            "id": "turnip-bargainer-s-bushel",
+            "name": "Bargainer's Bushel",
+            "type": "Basket",
+            "tags": [
+              "rootcrop",
+              "appraisal"
+            ],
+            "effect": "Place one sack of root crops in the basket. It whispers how many days they will keep under the present storage conditions. Once per short rest.",
+            "description": "Its advice always begins with a sigh."
+          },
+          {
+            "id": "turnip-taproot-brake",
+            "name": "Taproot Brake",
+            "type": "Boots",
+            "tags": [
+              "rootcrop",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a shove would move you on soil, mark 1 Stress. Roots anchor your boots and cancel that movement, then wither. Once per short rest.",
+            "description": "Take small steps until the tingling stops."
+          },
+          {
+            "id": "turnip-sprouthead-cap",
+            "name": "Sprouthead Cap",
+            "type": "Cap",
+            "tags": [
+              "rootcrop",
+              "scouting"
+            ],
+            "effect": "Bury the matching turnip up to its crown within Close range. For the scene you can feel footsteps within Melee of that root while wearing the cap. Once per short rest.",
+            "description": "Heavy boots make your scalp itch."
+          },
+          {
+            "id": "turnip-twinned-harvest-fork",
+            "name": "Twinned Harvest Fork",
+            "type": "Tool",
+            "tags": [
+              "rootcrop",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Drive the fork into earth beside a willing ally buried in loose soil. Spend 1 Hope to lift them gently to the surface if they are within Very Close range. Once per short rest.",
+            "description": "The second tine always finds a sleeve."
+          },
+          {
+            "id": "turnip-cellar-dividend",
+            "name": "Cellar Dividend",
+            "type": "Purse",
+            "tags": [
+              "rootcrop",
+              "provisioning"
+            ],
+            "effect": "At a rest, plant a whole edible root in the purse with a handful of soil. After one hour pull out two equivalent roots. Neither can feed the purse again. Once per short rest.",
+            "description": "Its interest is paid in vegetables."
+          },
+          {
+            "id": "turnip-old-peeler-s-spiral",
+            "name": "Old Peeler's Spiral",
+            "type": "Peeler",
+            "tags": [
+              "rootcrop",
+              "mobility"
+            ],
+            "effect": "Peel one turnip without breaking the skin. The strip becomes a Close-length handline for one minute and supports one climber at a time. Once per short rest.",
+            "description": "Stop peeling when it reaches the floor."
+          }
+        ],
+        [
+          {
+            "id": "turnip-great-pull-harness",
+            "name": "Great Pull Harness",
+            "type": "Harness",
+            "tags": [
+              "rootcrop",
+              "strength",
+              "hope"
+            ],
+            "effect": "Link up to four willing pullers and spend 2 Hope. For one action their combined pull uproots a cart-sized object embedded in mud or earth. Once per long rest.",
+            "description": "The mouse at the end gets an equal share."
+          },
+          {
+            "id": "turnip-lantern-of-the-last-supper",
+            "name": "Lantern of the Last Supper",
+            "type": "Lantern",
+            "tags": [
+              "rootcrop",
+              "recovery",
+              "stress"
+            ],
+            "effect": "At a rest light the hollow root and give away your own ration. Up to three willing recipients sharing it each clear 1 additional Stress. Once per long rest.",
+            "description": "The face smiles widest at an empty plate."
+          },
+          {
+            "id": "turnip-turnip-sovereign",
+            "name": "Turnip Sovereign",
+            "type": "Crown",
+            "tags": [
+              "rootcrop",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and plant the crown. A cart-sized turnip rises over one action, lifting loose earth and occupants gently by one story. It stays until dawn. Once per long rest.",
+            "description": "Contest judges insist the soil be weighed separately."
+          },
+          {
+            "id": "turnip-seed-tithe-coffer",
+            "name": "Seed Tithe Coffer",
+            "type": "Chest",
+            "tags": [
+              "rootcrop",
+              "storage",
+              "hope"
+            ],
+            "effect": "Bury a bushel of unattended goods with a turnip seed. Spend 2 Hope to shrink the goods into the seed until you plant and water it for one minute. Once per long rest.",
+            "description": "The receipt includes watering instructions."
+          },
+          {
+            "id": "turnip-stubborn-root-throne",
+            "name": "Stubborn Root Throne",
+            "type": "Seat",
+            "tags": [
+              "rootcrop",
+              "defense",
+              "stress"
+            ],
+            "effect": "Set the throne on soil and mark 1 Stress. Until you stand or the scene ends you resist forced movement and can anchor one willing ally holding your hand. Once per long rest.",
+            "description": "Its legs are all the same root."
+          },
+          {
+            "id": "turnip-spring-in-the-clamp",
+            "name": "Spring in the Clamp",
+            "type": "Relic",
+            "tags": [
+              "rootcrop",
+              "survival",
+              "hope"
+            ],
+            "effect": "Crack the purple root over frozen soil and spend 2 Hope. A Close patch thaws for one hour, freeing trapped wheels and making the ground diggable. Once per long rest.",
+            "description": "Steam smells like the first kitchen of spring."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "harp",
+      "name": "Harp Crate",
+      "summary": "The string guild pays a silver penny for every snapped string returned under oath.",
+      "color": "#e0bb77",
+      "pools": [
+        [
+          {
+            "id": "harp-humming-tuning-peg",
+            "name": "Humming Tuning Peg",
+            "type": "Tool",
+            "tags": [
+              "chordophone",
+              "detection"
+            ],
+            "effect": "Press the peg to a shut chest. For one minute it hums while anything inside moves. Once per scene.",
+            "description": "A mouse can spoil a grand introduction."
+          },
+          {
+            "id": "harp-thumbrest-thimble",
+            "name": "Thumbrest Thimble",
+            "type": "Gear",
+            "tags": [
+              "chordophone",
+              "support"
+            ],
+            "effect": "Fit the thimble to one sore finger. For ten minutes that finger can pluck, write or sew painlessly. Once per scene.",
+            "description": "The guild sells them singly for good reason."
+          },
+          {
+            "id": "harp-quiet-string-bag",
+            "name": "Quiet String Bag",
+            "type": "Pouch",
+            "tags": [
+              "chordophone",
+              "stealth"
+            ],
+            "effect": "Place one rattling handful of hardware inside. For one hour its contents make no sound while carried. Once per scene.",
+            "description": "Lined with an apprentice's rejected felt dampers."
+          },
+          {
+            "id": "harp-pitch-pip",
+            "name": "Pitch Pip",
+            "type": "Whistle",
+            "tags": [
+              "chordophone",
+              "communication"
+            ],
+            "effect": "Match one sustained note. The whistle remembers and repeats its pitch until next dawn. Once per scene.",
+            "description": "The instructor has perfect pitch and very little patience."
+          },
+          {
+            "id": "harp-resonance-dust",
+            "name": "Resonance Dust",
+            "type": "Powder",
+            "tags": [
+              "chordophone",
+              "investigation"
+            ],
+            "effect": "Scatter a pinch on a flat surface and hum. Loose boards or tiles within a handspan show trembling rings for one minute. Once per scene.",
+            "description": "The dust settles in little staves."
+          },
+          {
+            "id": "harp-rosette-lattice",
+            "name": "Rosette Lattice",
+            "type": "Charm",
+            "tags": [
+              "chordophone",
+              "retrieval"
+            ],
+            "effect": "Place the carved soundhole cover over a drain. For ten minutes small dropped objects lodge safely in the lattice while water passes. Once per scene.",
+            "description": "A gold ring once financed an entire orchestra."
+          },
+          {
+            "id": "harp-harpist-s-knee",
+            "name": "Harpist's Knee",
+            "type": "Stand",
+            "tags": [
+              "chordophone",
+              "utility"
+            ],
+            "effect": "Balance a fragile instrument or tool on the folding knee. For an hour it stays level on a rocking surface. Once per scene.",
+            "description": "The joint creaks only after the applause."
+          },
+          {
+            "id": "harp-catgut-measure",
+            "name": "Catgut Measure",
+            "type": "Cord",
+            "tags": [
+              "chordophone",
+              "measurement"
+            ],
+            "effect": "Stretch the string between two points within Very Close range. It holds that length until you sound its note. Once per scene.",
+            "description": "It measures curtains in B flat."
+          }
+        ],
+        [
+          {
+            "id": "harp-listening-soundboard",
+            "name": "Listening Soundboard",
+            "type": "Board",
+            "tags": [
+              "chordophone",
+              "scouting"
+            ],
+            "effect": "Touch the board to a timber beam. For one minute hear which end carries the louder footsteps. Once per scene.",
+            "description": "The varnish is worn thin at one ear."
+          },
+          {
+            "id": "harp-bridge-pin-promise",
+            "name": "Bridge Pin Promise",
+            "type": "Pin",
+            "tags": [
+              "chordophone",
+              "repair"
+            ],
+            "effect": "Wedge the pin into one broken string instrument. It plays in tune for a single performance of up to ten minutes. Once per scene.",
+            "description": "The repair guild calls this a temporary miracle."
+          },
+          {
+            "id": "harp-mute-palm",
+            "name": "Mute Palm",
+            "type": "Glove",
+            "tags": [
+              "chordophone",
+              "stealth"
+            ],
+            "effect": "Lay the palm on one ringing metal object within Melee. Its current ringing stops immediately. Once per scene.",
+            "description": "For the bell that answered the wrong cue."
+          },
+          {
+            "id": "harp-hollow-frame-cradle",
+            "name": "Hollow Frame Cradle",
+            "type": "Case",
+            "tags": [
+              "chordophone",
+              "transport"
+            ],
+            "effect": "Place a delicate object inside the harp frame. Until the scene ends its strings tighten before the object can touch either side. Once per scene.",
+            "description": "Do not tune while occupied."
+          },
+          {
+            "id": "harp-rest-between-notes",
+            "name": "Rest Between Notes",
+            "type": "Pick",
+            "tags": [
+              "chordophone",
+              "signaling"
+            ],
+            "effect": "Pluck one audible note and choose a willing listener within Close range. They hear its echo once when you snap the pick within the next minute. Once per scene.",
+            "description": "A conductor's second chance."
+          },
+          {
+            "id": "harp-seventh-string-snare",
+            "name": "Seventh String Snare",
+            "type": "Cord",
+            "tags": [
+              "chordophone",
+              "alarm"
+            ],
+            "effect": "String the cord across a gap no wider than Very Close. For one hour the first creature brushing it sounds a note only you hear within Far range. Once per scene.",
+            "description": "It prefers a low, accusatory plunk."
+          },
+          {
+            "id": "harp-listening-bench",
+            "name": "Listening Bench",
+            "type": "Stool",
+            "tags": [
+              "chordophone",
+              "communication"
+            ],
+            "effect": "Two willing creatures sit touching the stool. For ten minutes a tune hummed by either is audible through the wood to the other in a noisy room. Once per scene.",
+            "description": "The stool knows every rehearsal secret."
+          },
+          {
+            "id": "harp-string-weather-vane",
+            "name": "String Weather Vane",
+            "type": "Brooch",
+            "tags": [
+              "chordophone",
+              "navigation"
+            ],
+            "effect": "Hold the miniature harp upright. For one minute only the string facing the strongest draft hums. Once per scene.",
+            "description": "It plays wonderfully off key in stairwells."
+          }
+        ],
+        [
+          {
+            "id": "harp-pedal-of-second-breath",
+            "name": "Pedal of Second Breath",
+            "type": "Pedal",
+            "tags": [
+              "chordophone",
+              "support",
+              "hope"
+            ],
+            "effect": "When a willing ally within Close range pauses for breath during a strenuous sustained task, spend 1 Hope. Hold their load steady for one action while they let go. Once per short rest.",
+            "description": "Everyone forgets the harpist has feet."
+          },
+          {
+            "id": "harp-octave-ladder",
+            "name": "Octave Ladder",
+            "type": "Relic",
+            "tags": [
+              "chordophone",
+              "mobility",
+              "stress"
+            ],
+            "effect": "Play eight ascending notes and mark 1 Stress. Eight taut strings appear up a wall within Melee as footholds for one climber for one minute. Once per short rest.",
+            "description": "The descent is in a different key."
+          },
+          {
+            "id": "harp-crossstrung-courier",
+            "name": "Crossstrung Courier",
+            "type": "Charm",
+            "tags": [
+              "chordophone",
+              "communication"
+            ],
+            "effect": "Touch two harp pins together and give one to a willing ally. Until rest, pluck one short rhythm through the pin to the other bearer anywhere within Far range. Once per short rest.",
+            "description": "Dispatches cost one tune apiece."
+          },
+          {
+            "id": "harp-harmonic-seamfinder",
+            "name": "Harmonic Seamfinder",
+            "type": "Fork",
+            "tags": [
+              "chordophone",
+              "investigation"
+            ],
+            "effect": "Sweep the fork across a stone surface for one minute. A hidden hollow within arm's depth makes the matching harp string sing. Once per short rest.",
+            "description": "The mason blames the soprano."
+          },
+          {
+            "id": "harp-tensioner-s-mercy",
+            "name": "Tensioner's Mercy",
+            "type": "Wrench",
+            "tags": [
+              "chordophone",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Touch a taut rope supporting a willing creature and spend 1 Hope. For one minute it pays out smoothly by up to Very Close range without cutting or untying it. Once per short rest.",
+            "description": "A tuning key the size of a thumb."
+          },
+          {
+            "id": "harp-duelist-s-dampers",
+            "name": "Duelist's Dampers",
+            "type": "Cuffs",
+            "tags": [
+              "chordophone",
+              "defense",
+              "stress"
+            ],
+            "effect": "When sound would inflict Stress on you, clap the dampers and mark one fewer Stress, minimum zero. Once per short rest.",
+            "description": "Black felt lined with old recital bills."
+          },
+          {
+            "id": "harp-rosewood-refrain",
+            "name": "Rosewood Refrain",
+            "type": "Brooch",
+            "tags": [
+              "chordophone",
+              "memory"
+            ],
+            "effect": "Listen to a willing speaker for one minute with their permission. The brooch can play their exact words back once before dawn as a sung recitative. Once per short rest.",
+            "description": "An excellent witness with terrible timing."
+          },
+          {
+            "id": "harp-unison-pegbox",
+            "name": "Unison Pegbox",
+            "type": "Instrument",
+            "tags": [
+              "chordophone",
+              "teamwork"
+            ],
+            "effect": "Before two allies within Close range lift or lower something together, play a chord. For one minute each feels the instant the other's grip changes. Once per short rest.",
+            "description": "Porters are its most generous patrons."
+          }
+        ],
+        [
+          {
+            "id": "harp-harp-of-the-divided-hall",
+            "name": "Harp of the Divided Hall",
+            "type": "Instrument",
+            "tags": [
+              "chordophone",
+              "communication",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and strum beside a doorway. For the scene willing speakers on opposite sides of that closed door can converse through the strings within Close range of it. Once per long rest.",
+            "description": "The instrument gets a seat at negotiations."
+          },
+          {
+            "id": "harp-resonant-drawline",
+            "name": "Resonant Drawline",
+            "type": "Relic",
+            "tags": [
+              "chordophone",
+              "transport",
+              "hope"
+            ],
+            "effect": "String the frame between two fixed points within Close range and spend 2 Hope. One unattended wagon-sized load slides across the taut line in one minute. Once per long rest.",
+            "description": "The bass strings do the heavy work."
+          },
+          {
+            "id": "harp-ballad-in-abeyance",
+            "name": "Ballad in Abeyance",
+            "type": "Instrument",
+            "tags": [
+              "chordophone",
+              "support",
+              "hope",
+              "stress"
+            ],
+            "effect": "When a willing ally within Close range would mark Stress, spend 1 Hope to store up to 2 of that Stress in a chord. At scene end you and that ally divide the stored Stress by agreement. Once per long rest.",
+            "description": "Every suspended chord eventually resolves."
+          },
+          {
+            "id": "harp-choirmaster-s-sweep",
+            "name": "Choirmaster's Sweep",
+            "type": "Glove",
+            "tags": [
+              "chordophone",
+              "control",
+              "hope"
+            ],
+            "effect": "Spend 2 Hope and rake a visible set of taut nonmagical cords within Close range with one gesture. Choose up to six to slacken for one action, then retighten. Once per long rest.",
+            "description": "The stage riggers stand well clear."
+          },
+          {
+            "id": "harp-golden-column-harp",
+            "name": "Golden Column Harp",
+            "type": "Instrument",
+            "tags": [
+              "chordophone",
+              "fortification",
+              "stress"
+            ],
+            "effect": "Brace its column against a sagging lintel and mark 2 Stress. As long as you keep playing, up to ten minutes, the lintel supports the roof above that doorway. Once per long rest.",
+            "description": "A steady tempo is a structural necessity."
+          },
+          {
+            "id": "harp-final-string-ferry",
+            "name": "Final String Ferry",
+            "type": "Instrument",
+            "tags": [
+              "chordophone",
+              "rescue",
+              "hope"
+            ],
+            "effect": "Break the lowest string and spend 2 Hope. A willing ally who can hear it within Far range may cross one open gap up to Close width on a vibrating strand before it fades. Once per long rest.",
+            "description": "A replacement string grows at next dawn."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cairn",
+      "name": "Cairn Crate",
+      "summary": "The hill wardens count a traveler home when their stone returns to the pile.",
+      "color": "#adb8ba",
+      "pools": [
+        [
+          {
+            "id": "cairn-summit-thumbstone",
+            "name": "Summit Thumbstone",
+            "type": "Token",
+            "tags": [
+              "waymarking",
+              "navigation"
+            ],
+            "effect": "Set it atop three stones. For one hour its notch points in the direction you last walked uphill. Once per scene.",
+            "description": "Thousands of thumbs have polished the notch."
+          },
+          {
+            "id": "cairn-loose-cap-listener",
+            "name": "Loose Cap Listener",
+            "type": "Charm",
+            "tags": [
+              "waymarking",
+              "detection"
+            ],
+            "effect": "Lay it on a stone pile and tap once. A loose top stone answers with a second tap. Once per scene.",
+            "description": "Experienced wardens tap from the side."
+          },
+          {
+            "id": "cairn-hill-guest-pebble",
+            "name": "Hill Guest Pebble",
+            "type": "Token",
+            "tags": [
+              "waymarking",
+              "signaling"
+            ],
+            "effect": "Leave the pebble at a trail fork and breathe on it. For one hour it warms in a companion's hand when pointed down the fork you took. Once per scene.",
+            "description": "A handshake delivered late."
+          },
+          {
+            "id": "cairn-dry-foot-slab",
+            "name": "Dry Foot Slab",
+            "type": "Gear",
+            "tags": [
+              "waymarking",
+              "survival"
+            ],
+            "effect": "Lay the flat slab on boggy ground. For a minute it supports one standing traveler at the surface. Once per scene.",
+            "description": "Its underside is eternally muddy."
+          },
+          {
+            "id": "cairn-rainletter-stone",
+            "name": "Rainletter Stone",
+            "type": "Tablet",
+            "tags": [
+              "waymarking",
+              "communication"
+            ],
+            "effect": "Trace a message with a wet finger. Until dawn it appears only when rain or water runs over the tablet. Once per scene.",
+            "description": "Hill wardens read their post in foul weather."
+          },
+          {
+            "id": "cairn-stacker-s-knuckle",
+            "name": "Stacker's Knuckle",
+            "type": "Glove",
+            "tags": [
+              "waymarking",
+              "utility"
+            ],
+            "effect": "Grip one hand-sized rock for a minute. Learn which face gives it the most stable base. Once per scene.",
+            "description": "The answer is occasionally a pointed insult."
+          },
+          {
+            "id": "cairn-summit-parcel",
+            "name": "Summit Parcel",
+            "type": "Pouch",
+            "tags": [
+              "waymarking",
+              "storage"
+            ],
+            "effect": "Wedge the pouch under a capstone. Its contents stay dry until you lift that stone or until dawn. Once per scene.",
+            "description": "The post never promised promptness."
+          },
+          {
+            "id": "cairn-milecrumb",
+            "name": "Milecrumb",
+            "type": "Chalk",
+            "tags": [
+              "waymarking",
+              "measurement"
+            ],
+            "effect": "Rub it on a mile cairn then carry it. It sheds a layer after you travel one mile on foot. Once per scene.",
+            "description": "A very small reward for honest mileage."
+          }
+        ],
+        [
+          {
+            "id": "cairn-pilestone-wedge",
+            "name": "Pilestone Wedge",
+            "type": "Tool",
+            "tags": [
+              "waymarking",
+              "repair"
+            ],
+            "effect": "Press the wedge into a rocking stack of masonry. It holds up to a person-sized stack still until removed or the scene ends. Once per scene.",
+            "description": "Patient as the bottom stone."
+          },
+          {
+            "id": "cairn-whitecap-hood",
+            "name": "Whitecap Hood",
+            "type": "Hood",
+            "tags": [
+              "waymarking",
+              "signaling"
+            ],
+            "effect": "Stand motionless and pull up the hood. For ten minutes willing allies within Far range can pick out its cairn silhouette in falling snow. Once per scene.",
+            "description": "Its tassel resembles a tuft of lichen."
+          },
+          {
+            "id": "cairn-witness-pair",
+            "name": "Witness Pair",
+            "type": "Tokens",
+            "tags": [
+              "waymarking",
+              "investigation"
+            ],
+            "effect": "Stack the pair over a closed lid. If the lid opens in the next hour the two stones swap colors, even if replaced. Once per scene.",
+            "description": "The wardens call it an honest accident."
+          },
+          {
+            "id": "cairn-path-debt-chip",
+            "name": "Path Debt Chip",
+            "type": "Token",
+            "tags": [
+              "waymarking",
+              "memory"
+            ],
+            "effect": "Carry the chip past a landmark and scratch it once. Before dusk you may touch it and recall exactly what you saw from that spot. Once per scene.",
+            "description": "Most chips remember a great many boots."
+          },
+          {
+            "id": "cairn-mourner-s-niche",
+            "name": "Mourner's Niche",
+            "type": "Relic",
+            "tags": [
+              "waymarking",
+              "support",
+              "stress"
+            ],
+            "effect": "Place a keepsake in the niche and name someone you miss. A willing listener in Melee may speak a memory of their own and clear 1 Stress once per day. Once per scene.",
+            "description": "The niche fits nothing that can be spent."
+          },
+          {
+            "id": "cairn-borrowed-capstone",
+            "name": "Borrowed Capstone",
+            "type": "Stone",
+            "tags": [
+              "waymarking",
+              "mobility"
+            ],
+            "effect": "Lay the stone across two narrow ledges within arm's reach. It stretches to bridge them for one traveler at a time for one minute. Once per scene.",
+            "description": "The middle bows politely."
+          },
+          {
+            "id": "cairn-cairn-terrier",
+            "name": "Cairn Terrier",
+            "type": "Figurine",
+            "tags": [
+              "waymarking",
+              "retrieval"
+            ],
+            "effect": "Give it a loose stone and point at scree within Close range. In one minute it returns with another stone of roughly matching shape if available. Once per scene.",
+            "description": "It wags its chip of a tail."
+          },
+          {
+            "id": "cairn-three-peak-shuttle",
+            "name": "Three Peak Shuttle",
+            "type": "Charm",
+            "tags": [
+              "waymarking",
+              "scouting"
+            ],
+            "effect": "Line up its three tiny summits with a distant visible landmark. For one hour it clicks when aimed along that same bearing. Once per scene.",
+            "description": "The middle peak is always crooked."
+          }
+        ],
+        [
+          {
+            "id": "cairn-traveler-s-counting-stack",
+            "name": "Traveler's Counting Stack",
+            "type": "Relic",
+            "tags": [
+              "waymarking",
+              "tracking"
+            ],
+            "effect": "Stack five stones by a narrow path. For one hour a stone turns over for each creature larger than a rabbit passing, counting the first five. Once per short rest.",
+            "description": "Sheep use up the count quickly."
+          },
+          {
+            "id": "cairn-last-light-cap",
+            "name": "Last Light Cap",
+            "type": "Lantern",
+            "tags": [
+              "waymarking",
+              "navigation",
+              "hope"
+            ],
+            "effect": "Touch the cap at sunset and spend 1 Hope. Until dawn its glow is visible through fog to your chosen group within Far range. Once per short rest.",
+            "description": "Each bearer remembers a different sunset."
+          },
+          {
+            "id": "cairn-bivouac-skirt",
+            "name": "Bivouac Skirt",
+            "type": "Tarp",
+            "tags": [
+              "waymarking",
+              "shelter"
+            ],
+            "effect": "Pin its hem to a cairn with three stones. For one night wind passes around two resting creatures beneath, leaving the air still. Once per short rest.",
+            "description": "A tent cut to the pattern of a mountain."
+          },
+          {
+            "id": "cairn-scree-debt-ledger",
+            "name": "Scree Debt Ledger",
+            "type": "Tablet",
+            "tags": [
+              "waymarking",
+              "detection"
+            ],
+            "effect": "Place the tablet on a slope and listen for a minute. It points to the nearest unstable stretch within Far range, if present. Once per short rest.",
+            "description": "The hill always collects downhill."
+          },
+          {
+            "id": "cairn-porter-s-rest-stone",
+            "name": "Porter's Rest Stone",
+            "type": "Relic",
+            "tags": [
+              "waymarking",
+              "support",
+              "stress"
+            ],
+            "effect": "Build the stone into a knee-high cairn and mark 1 Stress. A willing creature touching it may lower one heavy carried load gently even with one hand occupied. Once per short rest.",
+            "description": "The bottom stone has done this before."
+          },
+          {
+            "id": "cairn-passwarden-s-loan",
+            "name": "Passwarden's Loan",
+            "type": "Token",
+            "tags": [
+              "waymarking",
+              "navigation",
+              "hope"
+            ],
+            "effect": "Leave the token at a junction and spend 1 Hope. For one hour you can tell its compass direction while on the same floor. Once per short rest.",
+            "description": "It never says how far."
+          },
+          {
+            "id": "cairn-crooked-cairn-clasp",
+            "name": "Crooked Cairn Clasp",
+            "type": "Brooch",
+            "tags": [
+              "waymarking",
+              "communication"
+            ],
+            "effect": "Choose up to three willing allies within Melee and tilt the clasp. For the scene they recognize any trail cairn you deliberately tilted as your warning whenever they see one. Once per short rest.",
+            "description": "Never straighten a warden's work."
+          },
+          {
+            "id": "cairn-moundshadow-blanket",
+            "name": "Moundshadow Blanket",
+            "type": "Cloak",
+            "tags": [
+              "waymarking",
+              "stealth"
+            ],
+            "effect": "Crouch against a stone pile and cover one willing companion with the blanket. For ten minutes while motionless, both blend into its outline at Far range. Once per short rest.",
+            "description": "The pattern includes a convincing bird dropping."
+          }
+        ],
+        [
+          {
+            "id": "cairn-cairn-of-returned-names",
+            "name": "Cairn of Returned Names",
+            "type": "Relic",
+            "tags": [
+              "waymarking",
+              "recovery",
+              "hope",
+              "stress"
+            ],
+            "effect": "Spend 2 Hope and have up to three willing travelers each place a stone and name someone who helped them here. Each clears 2 Stress after ten quiet minutes. Once per long rest.",
+            "description": "The hill keeps the names after the stones fall."
+          },
+          {
+            "id": "cairn-hillward-relay",
+            "name": "Hillward Relay",
+            "type": "Relic",
+            "tags": [
+              "waymarking",
+              "signaling",
+              "hope"
+            ],
+            "effect": "Touch a trail cairn and spend 2 Hope. Send a ten-word message to a willing creature you know touching another cairn on the same floor within one mile. Once per long rest.",
+            "description": "Loose stones knock out every syllable."
+          },
+          {
+            "id": "cairn-avalanche-s-last-word",
+            "name": "Avalanche's Last Word",
+            "type": "Capstone",
+            "tags": [
+              "waymarking",
+              "defense",
+              "stress"
+            ],
+            "effect": "When a slide of loose earth or rock reaches you, plant the capstone and mark 2 Stress. Debris parts around a stationary group of up to four within Melee for one minute. Once per long rest.",
+            "description": "One stubborn stone gets the last word."
+          },
+          {
+            "id": "cairn-summit-in-a-satchel",
+            "name": "Summit in a Satchel",
+            "type": "Bag",
+            "tags": [
+              "waymarking",
+              "surveying",
+              "hope"
+            ],
+            "effect": "Stack its stones and spend 2 Hope. For one minute see the surrounding terrain as if standing one hundred feet above your spot, subject to ordinary visibility. Once per long rest.",
+            "description": "Cloudy days are expressly excluded from the warranty."
+          },
+          {
+            "id": "cairn-lost-road-cairn",
+            "name": "Lost Road Cairn",
+            "type": "Relic",
+            "tags": [
+              "waymarking",
+              "rescue"
+            ],
+            "effect": "Build the three-stone cairn and name a willing traveler you met today. For one hour they see a pale marker at every fork along the shortest walkable route back within one mile. Once per long rest.",
+            "description": "The arrows point home even when home is temporary."
+          },
+          {
+            "id": "cairn-burden-of-the-last-stone",
+            "name": "Burden of the Last Stone",
+            "type": "Harness",
+            "tags": [
+              "waymarking",
+              "transport",
+              "hope"
+            ],
+            "effect": "Set the capstone on a cairn and spend 2 Hope. Until dawn one willing bearer can carry an injured ally on level ground as easily as that single stone. Lifting the capstone ends the effect. Once per long rest.",
+            "description": "At dawn someone else takes a turn."
+          }
+        ]
+      ]
+    },
+    {
       "id": "giant",
       "name": "Giant Crate",
       "summary": "Hill feasts, hurled stones and enormous footsteps",
