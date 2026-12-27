@@ -6,53 +6,32 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 
 ## Features
 
-- **Loot Boxes** offer Weapon, Armor, Adventurer’s, Arcane and Ability boxes, eight specialized boxes (Guardian, Assassin, Controller, Berserker, Healer, Endurance, Sadistic and Goblin), and Medical and Consumables boxes. Boss Boxes award stat-boosting gear and survival consumables. The Item Compendium has searchable custom gear and consumables.
-- **Themed crates** each have 30 distinct rewards. Bard rewards performance and public wagers. Druid draws on grove rites and wild growth. Illusionist uses stagecraft and false appearances. Necromancer bargains with bones and shades. Duelist rewards formal challenges and measured bladework.
+- **Loot Boxes** brings every playable box and crate into one searchable picker. Filter by Core, Playstyles, Creatures or Magic. Search for a name or tactic such as `explosives`, `stealth` or `healing`. Expand the list to browse the complete set. Selecting a crate shows its full name and reward count. DM mode adds the odds and pool.
 - **Crawler Profiles** track XP, progression across 100 crawler levels, and major Daggerheart milestones. Players manage Mana, spells, mastery, weighted ability loadouts, and Domain Affinity. Companion profiles track independent levels, combat stats, and growth. Each companion receives 50% of positive XP its owner earns.
 - **DM encounter tools** search 302 monster templates across 16 families and generate encounters from 47 curated groups. Filter by family, group or level, hide 1-HP minions, customize the roster, and estimate per-crawler XP. The DM XP Reward Terminal awards combat, accomplishment and manual XP to selected crawlers.
 - **DM Discovery Terminal** suggests rewards across 92 abilities and 138 spells using behavior tags and the selected crawler’s learned rewards and slot capacity.
 - **Player and DM views** share the loot, crawler, companion, and spell tools. DM view exposes odds, loot pools, and encounter and reward controls. Browser storage keeps progress on the current device, and JSON backup/import transfers crawler data.
 
-## Themed crates
+## Crate picker
 
-| Crate | What fits the pool |
+Filters describe how the loot is used. The selected box still determines how many rewards to draw and which table to use. Changing a filter or typing in the search field keeps your current selection. Press Enter on a single match to select it.
+
+| Filter | Examples |
 | --- | --- |
-| Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
-| Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
-| Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |
-| Mycelium Crate | Spore prints, nurse logs and news carried underfoot (search tag `fungal`) |
-| Gargoyle Crate | Stone sentries, rain disputes and rescues from the eaves (search tag `roofwatch`) |
-| Thief Crate | Burglars, cutpurses and the guild's share |
-| Mason Crate | Quarry craft, keystones and stubborn mortar |
-| Mariner Crate | Soundings, shipwrecks and bargains with the tide |
-| Giant Crate | Hill feasts, hurled stones and enormous footsteps |
-| Runewright Crate | Carved wards, copying errors and enchanted alphabets |
-| Frost Crate | Rime, black ice and bargains with the winter court |
-| Phoenix Crate | Ash nests, ember plumage and the price of a second life |
-| Tailor Crate | Enchanted hems, royal fittings and debts paid by the yard |
-| Slime Crate | Ooze husbandry, dungeon solvents and hungry living jelly |
-| Dream Crate | Pillow prophets, wandering sleepers and nightmares bought on credit |
-| Beekeeper Crate | Hive law, borrowed wings and the queen's share of the honey |
-| Miller Crate | Millstones, disputed measures and the stream that turns the wheel |
-| Scribe Crate | Palimpsests, marginal witnesses and the dangerous privilege of revision |
-| Bellfounder Crate | Bell metal, cracked voices and civic alarms that demand an answer |
-| Shepherd Crate | Fold gates, stubborn strays and the bargains of lambing night |
-| Knight Crate | Sworn service, shield walls and the tourney field |
-| Salt Crate | Pickling, salt roads and the price of crossing brine (search tag `halurgy`) |
-| Mirror Crate | Reflected witnesses, borrowed faces and doors behind the glass (search tag `silvering`) |
-| Troll Crate | Bridge tolls, spare limbs and bargains with the folk underneath (search tag `bridgecraft`) |
-| Orchard Crate | Grafted branches, disputed windfalls and the last harvest (search tag `pomology`) |
-| Chandler Crate | Borrowed fire, candle auctions and night watches paid in wax (search tag `wickcraft`) |
-| Oracle Crate | Omens, casting lots and questions with a price |
-| Apothecary Crate | Materia medica, salves and inconvenient cures |
-| Fey Crate | Fairy hospitality, borrowed names and thorn bargains |
-| Dragon Crate | Hoard law, molten breath and the weight of wings |
+| Core | Weapon, Armor, Adventurer, Arcane, Ability, Boss, Medical, Consumables |
+| Playstyles | Guardian, Assassin, Bard, Duelist, Healer, Knight |
+| Creatures | Goblin, Dragon, Fey, Giant, Slime, Mycelium, Phoenix |
+| Magic | Druid, Dream, Frost, Illusionist, Necromancer, Oracle, Runewright |
 
-The [crate catalog](data/themed-crates.json) lists each pool by rarity, with full homebrew effects and references to existing rewards. Use `rimecraft`, `rebirth`, `needlework`, `oozecraft`, or `oneiromancy` in the Item Compendium to find the new gear.
+### Archived sources
 
-Search the Item Compendium for `apiculture`, `grist`, `penmanship`, `campanology`, or `flockkeeping` to browse original rewards from these five trades. Each item also has functional tags such as `rescue` and `support`.
+The picker omits Beekeeper, Bellfounder, Chandler, Falconer, Gargoyle, Mason, Miller, Mirror, Orchard, Potter, Ratcatcher, Salt, Scribe, Shepherd, Tailor and Troll. Their 446 original items remain in the Item Compendium. Search `(archived)` to see them together or use an original source name or tag. Shared rewards remain available through their other pools.
 
-Each crate has 30 possible rewards across Common (8), Uncommon (8), Rare (8), and Legendary (6). Pools combine original items with thematic rewards already in the terminal, including Ability Cards and Spell Scrolls. A reward can appear in multiple crates. Its effect and learning rules stay the same.
+The `compendiumOnly` set in [loot-terminal.js](assets/js/loot-terminal.js) controls visibility without deleting any catalog entries. The [picker](assets/js/crate-picker.js) owns presentation. New pools are included automatically. Supply a matching ID in its `cards` table for a custom accent, short caption, filter and 24 × 24 SVG emblem. A new pool without a custom entry uses its own color and summary with a default chest emblem. It can supply `group` and `iconPath` directly.
+
+### Themed crate rolls
+
+The [crate catalog](data/themed-crates.json) lists each 30-reward pool by rank. New pools use 8 Common, 8 Uncommon, 8 Rare and 6 Legendary slots. Some older pools use a slightly different split. Existing Ability Cards and Spell Scrolls retain their learning rules. Boss, specialized and core tables keep their own odds.
 
 Roll d100 for quantity. **01–80** gives one reward, **81–95** gives two, and **96–100** gives three. For each reward, roll item rarity and pick uniformly from the remaining rewards in that pool. Reroll a rarity if its pool runs out. DM mode lists the odds and all 30 possibilities for each crate. Homebrew items are searchable in the Item Compendium by name, source crate, and tags such as `chivalry`, `divination`, `herbalism`, `fairy-lore`, `dragonlore`, `burglary`, `stonework`, `seafaring`, `giantkin`, and `inscription`.
 
