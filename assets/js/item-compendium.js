@@ -37,7 +37,7 @@
         return ranks[item.tier - 1] + ' • ' + type;
     }
     function itemSource(item) {
-        if (item.crateSource) return item.crateSource;
+        if (item.crateSource) return item.crateSource + (item.archivedSource ? ' (archived)' : '');
         if (item.source === 'Special reward') return 'Special reward (manual award)';
         return (item.origin || 'Arcane') + ' Box';
     }

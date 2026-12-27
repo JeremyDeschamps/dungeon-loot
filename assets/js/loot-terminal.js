@@ -2516,7 +2516,12 @@ const crateCatalogs = {
     adventurerConsumable: new Map(adventurerItems.filter(reward => reward.c === 5).map(reward => [reward.name, reward])),
     zergit: new Map(zergitLoot.map(reward => [reward.id, reward]))
 };
-const themedCrates = new Map(themedCrateData.crates.map(crate => {
+// Archived pools keep their original item IDs, source names and tags in the compendium.
+const compendiumOnly = new Set([
+    'beekeeper', 'bellfounder', 'chandler', 'falconer', 'gargoyle', 'mason', 'miller', 'mirror',
+    'orchard', 'potter', 'ratcatcher', 'salt', 'scribe', 'shepherd', 'tailor', 'troll'
+]);
+const crateCatalog = new Map(themedCrateData.crates.map(crate => {
     const pools = crate.pools.map((pool, index) => pool.map(reward => {
         if (reward.catalog) {
             const entry = crateCatalogs[reward.catalog].get(reward.ref);
@@ -2524,11 +2529,12 @@ const themedCrates = new Map(themedCrateData.crates.map(crate => {
             return entry;
         }
         return { ...reward, tier: index + 1, c: reward.type === 'Consumable' ? 9 : 8,
-            homebrew: true, crateSource: crate.name };
+            homebrew: true, crateSource: crate.name, archivedSource: compendiumOnly.has(crate.id) };
     }));
     return [crate.id, { ...crate, pools }];
 }));
-const themedCrateItems = [...themedCrates.values()].flatMap(crate => crate.pools.flat())
+const themedCrates = new Map([...crateCatalog].filter(([id]) => !compendiumOnly.has(id)));
+const themedCrateItems = [...crateCatalog.values()].flatMap(crate => crate.pools.flat())
     .filter(reward => reward.crateSource);
 function drawThemedReward(crate, odds, won) {
     const remaining = crate.pools.map(pool => pool.filter(reward => !won.includes(reward)));
@@ -2567,31 +2573,6 @@ function renderThemedPools(crate) {
     });
     $('pooltitle').textContent = 'Browse ' + crate.name + ' rewards';
 }
-function buildThemedPicker() {
-    const heading = document.createElement('div');
-    heading.className = 'picker-label rarity-heading';
-    const title = document.createElement('h3');
-    title.textContent = 'Themed crates';
-    heading.append(title);
-    const group = document.createElement('div');
-    group.className = 'box-categories specialized-categories';
-    group.setAttribute('role', 'group');
-    group.setAttribute('aria-label', title.textContent);
-    for (const crate of themedCrates.values()) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.id = crate.id + 'Type';
-        button.className = 'category-card';
-        button.style.setProperty('--category', crate.color);
-        button.innerHTML = '<span aria-hidden="true">⬡</span><span><strong></strong><small></small></span><span class="category-check" aria-hidden="true">✓</span>';
-        button.querySelector('strong').textContent = crate.name;
-        button.querySelector('small').textContent = crate.summary;
-        button.addEventListener('click', () => chooseType(crate.id));
-        group.append(button);
-    }
-    document.querySelector('.specialized-categories').after(heading, group);
-}
-
 let kind = "Weapon";
 const activeCrate = () => themedCrates.get(kind);
 const activePools = () => kind === "Adventurer" ? adventurerPools : kind === "Armor" ? armorPools : pools;
@@ -2610,7 +2591,7 @@ const themedRarities = boxes.map(([name, color]) =>
     [name, color, 1, themedCrateData.rewardCountOdds.length, themedCrateData.rarityOdds[name]]);
 const activeBox = (i) => activeCrate() ? themedRarities[i] : kind === 'Boss' ? bossRarities[i] : isSpecialized() && specializedBoxes.get(kind).resourceGroups ? [boxes[i][0],boxes[i][1],i+1,i+2,adventurerOdds[i]] : isSpecialized() ? [boxes[i][0],boxes[i][1],1,1,specializedOdds(i,specializedBoxes.get(kind))] : kind === 'Ability' ? [boxes[i][0], boxes[i][1], 1, 1, abilityLevelOdds[i]] : kind === 'Adventurer' ? [boxes[i][0], boxes[i][1], ...adventurerQty[i], adventurerOdds[i]] : boxes[i];
 const tierLabel = w => w.c >= 4 ? lootRanks[w.tier - 1] : 'Tier ' + w.tier;
-const boxLabel = () => activeCrate()?.name || (kind === 'Adventurer' ? 'Adventurer’s' : kind) + ' Box';
+const boxLabel = () => crateLabel(kind);
 const types = ['Physical primary', 'Magical primary', 'Secondary', 'Armor', 'Reusable item', 'Consumable'], colors = ['#aab5c2', '#71c998', '#79aaff', '#c49aff'];
 const $ = id => document.getElementById(id);
 let selected = 2, last = '', history = [];
@@ -2641,8 +2622,8 @@ function choose(i) {
     let [n, col, min, max, p] = activeBox(i);
     $('hero').style.setProperty('--accent', col);
     $('boxname').textContent = n + ' ' + boxLabel();
-    $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + ' reward(s)';
-    $('odds').textContent = (min === max ? min : min + '–' + max) + ' reward(s) • ' + (isSpecialized() && specializedBoxes.get(kind).resourceGroups ? resourceOdds(i,specializedBoxes.get(kind)).map((v,j)=>specializedBoxes.get(kind).resourceGroups[j].label+': '+spPercent(v)).join(' / ') : isSpecialized() ? spCategoryOdds(i,specializedBoxes.get(kind)).map((v,j)=>spCategoryLabels[j]+': '+spPercent(v)).join(' / ') : kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
+    $('playerQuantity').textContent = (min === max ? min : min + '–' + max) + (max === 1 ? ' reward' : ' rewards');
+    $('odds').textContent = (min === max ? min : min + '–' + max) + (max === 1 ? ' reward • ' : ' rewards • ') + (isSpecialized() && specializedBoxes.get(kind).resourceGroups ? resourceOdds(i,specializedBoxes.get(kind)).map((v,j)=>specializedBoxes.get(kind).resourceGroups[j].label+': '+spPercent(v)).join(' / ') : isSpecialized() ? spCategoryOdds(i,specializedBoxes.get(kind)).map((v,j)=>spCategoryLabels[j]+': '+spPercent(v)).join(' / ') : kind === 'Ability' ? p.map((v,j)=>v ? 'L'+(j+1)+': '+v+'%' : '').filter(Boolean).join(' / ') : kind === 'Arcane' ? arcaneMix[i].map((v, j) => v ? arcaneCategories[j] + ': ' + v + '%' : '').filter(Boolean).join(' / ') : p.map((v, j) => v ? 'T' + (j + 1) + ': ' + v + '%' : '').filter(Boolean).join(' / ') + (kind === 'Adventurer' ? ' • ' + reusableOdds[i] + '% reusable / ' + (100 - reusableOdds[i]) + '% consumable' : ''));
     if (kind === 'Boss') $('odds').textContent = '1–3 rewards · ' + bossSummary(bossBoxData.tiers[i]) + ' · Guaranteed boss exclusive';
     if (activeCrate()) {
         const odds = p.flatMap((chance, index) => chance ? [lootRanks[index] + ' ' + chance + '%'] : []);
@@ -2850,24 +2831,26 @@ function renderPools() {
     });
     $('pooltitle').textContent = 'Browse ' + activePools().flat().length + ' ' + kind.toLowerCase() + ' entries';
 }
-function chooseType(k) {
-    kind = k;
-    for (const v of ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability', ...specializedBoxes.keys(), ...themedCrates.keys()]) {
-        let b = $(v.toLowerCase() + 'Type');
-        b.classList.toggle('active', v === k);
-        b.setAttribute('aria-pressed', v === k);
-    }
+function crateLabel(key) {
+    return themedCrates.get(key)?.name || (key === 'Adventurer' ? 'Adventurer’s' : key) + ' Box';
+}
+
+const cratePicker = buildCratePicker({
+    core: ['Boss', 'Weapon', 'Armor', 'Adventurer', 'Arcane', 'Ability'],
+    specialized: specializedBoxes,
+    themed: themedCrates,
+    label: crateLabel,
+    onSelect: chooseType
+});
+
+function chooseType(key) {
+    if (!cratePicker.has(key)) return;
+    kind = key;
+    cratePicker.select(key);
     renderPools();
     renderRules();
     choose(selected);
 }
-$('bossType').onclick = () => chooseType('Boss');
-$('weaponType').onclick = () => chooseType('Weapon');
-$('armorType').onclick = () => chooseType('Armor');
-$('adventurerType').onclick = () => chooseType('Adventurer');
-$('abilityType').onclick = () => chooseType('Ability');
-$('arcaneType').onclick = () => chooseType('Arcane');
-for(const name of specializedBoxes.keys()) $(name.toLowerCase()+'Type').onclick=()=>chooseType(name);
-buildThemedPicker();
+
 chooseType('Weapon');
 showHistory();
