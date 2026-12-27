@@ -18,6 +18,11 @@ A Daggerheart homebrew campaign tool for opening loot boxes, managing crawlers a
 | Crate | What fits the pool |
 | --- | --- |
 | Ratcatcher Crate | Pied pipes, spring traps and the rent owed to rats (search tag `vermincraft`) |
+| Cuckoo Crate | The fosterers award one egg for returning the wrong chick to the right tree. Search tag `nestcraft`. |
+| Parasol Crate | The summer court pays its canopy bearers by the unfreckled nose. Search tag `shadework`. |
+| Abacus Crate | The countinghouse sponsors any porter who can carry the one. Search tag `beadwork`. |
+| Barnacle Crate | The harbor guild gives salvage rights to whoever stays stuck longest. Search tag `hullfouling`. |
+| Custard Crate | The pudding court grants a purse to the last guest whose dessert still stands. Search tag `confectionery`. |
 | Potter Crate | Living clay, borrowed heat and bargains struck in shards (search tag `kilncraft`) |
 | Falconer Crate | Hooded hunters, jesses and the price of a royal recall (search tag `hawking`) |
 | Mycelium Crate | Spore prints, nurse logs and news carried underfoot (search tag `fungal`) |
