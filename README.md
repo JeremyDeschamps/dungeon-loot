@@ -45,6 +45,19 @@ Roll d100 for quantity. **01–80** gives one reward, **81–95** gives two, and
 
 Track original item effects and limits at the table. Copies of the same reusable item share its usage limit for each crawler. Each consumable is expended on use.
 
+### Proof Crate
+
+You earned this because you put a theory to a dangerous test and changed the party’s plan with the answer. The dungeon wants to see you do it again, so it gave you tools to isolate a trigger, record what happened and act on the result.
+
+- **At the crossing.** With pursuit gaining, a crawler hangs a loaded pack from each of two bridge spans in turn. The second span strains at its anchor. The party crosses the first one single file, abandoning the cart to make time. Consider Bronze for a local risk or Silver if choosing the wrong span would strand a companion.
+- **Under fire.** A crawler risks two runs past a sentinel, first with a hooded lantern and then with the shutter open. Its head stays still on the first pass and follows the beam on the second. The party sends the light down a side aisle while the last captive slips free. Consider Gold when the test exposes the crawler to a real attack, Platinum when it saves a group at lasting cost, and Legendary for an ingenious test that changes a floor-scale outcome.
+
+Award at the GM’s discretion when the answer changes a consequential choice. Repeating a known test or arranging safe danger earns nothing. These are possible scenes for play.
+
+**Zergit AI:** “Your friends suggested throwing a rock. You insisted on a control group and volunteered as the rock. Same time tomorrow? Bring a second helmet.”
+
+A Common Tilt Beetle can warn a crawler when a loaded floor starts to tip. A Rare Ash Hem shows the safe gaps left by a blast. A Legendary Mill’s Memory can work a portcullis through a sequence one crawler has already performed while both their hands are busy elsewhere. The three shared rewards are Speaking Orbs, Elven Spyglass and the existing Know Thy Enemy Ability Card. The other 27 appear in the Item Compendium under Proof Crate.
+
 ## Boss Box loot tables
 
 Roll a d100 for the reward count. **01–80** gives one main reward, **81–95** gives one main and one bonus, and **96–100** gives one main, one bonus and another main.
