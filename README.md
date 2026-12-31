@@ -23,6 +23,19 @@ Filters describe how the loot is used. The selected box still determines how man
 | Creatures | Goblin, Dragon, Fey, Giant, Slime, Mycelium, Phoenix |
 | Magic | Druid, Dream, Frost, Illusionist, Necromancer, Oracle, Runewright |
 
+### Boarding Crate
+
+You earned this because you broke a hostile surround and won a landing for your crew. The dungeon wants to see you do it again, so it gave you tools to cross under pressure, make room on the far side and bring the last crawler over.
+
+- **At the ferry.** A Pirate Tough knocks the first boarder back. A crawler takes the outside rail, draws the Tough away from the gangway and gets the passengers across before the Captain can surround them. Consider Bronze for a single threatened crossing, Silver for extracting someone pinned, or Gold for breaking the crew’s coordinated attack.
+- **On dry land.** A quarry lift is climbing past a broken gallery. A crawler swings aboard, brakes the lift level with the gallery and gives up their own escape rope to bring the stranded workers across. Consider Platinum if failure would cost the whole group its way out. Reserve Legendary for an ingenious landing that changes a floor-scale outcome.
+
+The GM can also recognize defeating a pirate crew that brought its boarding tactics into play. Judge the danger and the crawler’s choices. A staged crossing or another lap of an already secured route earns nothing.
+
+**Zergit AI** — “Six feet of gangplank and you boarded by way of the chandelier. The carpenter would like a word. We’d like a second take.”
+
+Even in a dry dungeon, a Common Breadbasket Gull can deliver a key to an ally across a gap. A Rare Deadweight Penny buys a minute at a moving winch. A Legendary Queen’s Drawspan lets the last evacuee fold the empty gangway behind them. The pool contains 24 original rewards and six existing catalog references.
+
 ### Archived sources
 
 The picker omits Beekeeper, Bellfounder, Chandler, Falconer, Gargoyle, Mason, Miller, Mirror, Orchard, Potter, Ratcatcher, Salt, Scribe, Shepherd, Tailor and Troll. Their 446 original items remain in the Item Compendium. Search `(archived)` to see them together or use an original source name or tag. Shared rewards remain available through their other pools.

@@ -4994,6 +4994,360 @@
       ]
     },
     {
+      "id": "boarding",
+      "name": "Boarding Crate",
+      "summary": "Take a contested landing or break a pirate surround. Find gap-crossing gear, deck brakes and crew rescue tools.",
+      "group": "Creatures",
+      "color": "#db936e",
+      "iconPath": "M2 16l5 4h10l5-4M4 14h16M7 14l9-10m-7 8 4 3m-1-6 4 3m-1-6 4 3M3 22q3-2 6 0t6 0 6 0",
+      "pools": [
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Speaking Orbs"
+          },
+          {
+            "catalog": "adventurerItem",
+            "ref": "Suspended Rod"
+          },
+          {
+            "id": "boarding-lip-bell",
+            "name": "Lip Bell",
+            "type": "Stud",
+            "rarity": "Common",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "warning",
+              "perimeter"
+            ],
+            "effect": "Once per scene, press the stud beneath a ledge in reach. Until you leave Close range or the scene ends, the first weight heavier than a boot to cross that lip makes the stud ring against your teeth. All copies share this limit per crawler.",
+            "description": "The stud leaves a little bell-shaped dent in fresh timber."
+          },
+          {
+            "id": "boarding-sixth-finger",
+            "name": "Sixth Finger",
+            "type": "Ring",
+            "rarity": "Common",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "climbing",
+              "recovery"
+            ],
+            "effect": "Once per scene, when you miss a handhold by a handspan, the copper finger curls around it. You hang by that hand until your next action. Resolve any other consequences of the miss. All copies share this limit per crawler.",
+            "description": "Its knuckle is green where other rings have rubbed it."
+          },
+          {
+            "id": "boarding-breadbasket-gull",
+            "name": "Breadbasket Gull",
+            "type": "Consumable",
+            "rarity": "Common",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "delivery",
+              "supply"
+            ],
+            "effect": "Fold this wafer around an unattended object small enough for one hand. Name a willing creature you see within Close range. The gull carries the parcel to their free hand along an open path, then molts into crumbs. If the way is blocked it drops the parcel there. Spent on use.",
+            "description": "Someone has picked the raisins out of both wings."
+          },
+          {
+            "id": "boarding-pitch-sole",
+            "name": "Pitch Sole",
+            "type": "Consumable",
+            "rarity": "Common",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "traction",
+              "terrain"
+            ],
+            "effect": "Rub the black pitch on a reachable boot-length of slick surface. One creature can plant a foot there securely until it steps away or the scene ends. The patch smells like burnt pears and works upside down only if the creature has another handhold. Spent on use.",
+            "description": "A single boot print is stamped into the tin."
+          },
+          {
+            "id": "boarding-bail-knot",
+            "name": "Bail Knot",
+            "type": "Clasp",
+            "rarity": "Common",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "release",
+              "escape"
+            ],
+            "effect": "Once per scene, clasp one reachable rope around an object. Until scene end, speaking the object's name within Close range opens the clasp even under load. The released end falls normally with a hiss like an indrawn breath. All copies share this limit per crawler.",
+            "description": "The maker tied her signature in cord around the hinge."
+          },
+          {
+            "id": "boarding-underlip-mirror",
+            "name": "Underlip Mirror",
+            "type": "Mirror",
+            "rarity": "Common",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "scouting",
+              "cover"
+            ],
+            "effect": "Once per scene, press the tin mirror flat against the underside of a reachable lip no thicker than your forearm. For one breath you see the view from its top as though your eye were flush with the surface. The glass fogs when the breath ends. All copies share this limit per crawler.",
+            "description": "A tiny eyebrow arches above the glass."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerItem",
+            "ref": "Gecko Gloves"
+          },
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Jumping Root"
+          },
+          {
+            "id": "boarding-heel-of-the-mule",
+            "name": "Heel of the Mule",
+            "type": "Spur",
+            "rarity": "Uncommon",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "knockback",
+              "defense"
+            ],
+            "effect": "Once per scene when a hit would push you, mark 1 Stress and stamp the spur against solid footing. Keep your position. Take the hit's other effects. Two hoofprints smoke where you stood. All copies share this limit per crawler.",
+            "description": "The rowel hangs straight down even when the boot is tilted."
+          },
+          {
+            "id": "boarding-fourth-elbow",
+            "name": "Fourth Elbow",
+            "type": "Buckle",
+            "rarity": "Uncommon",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "escape",
+              "positioning"
+            ],
+            "effect": "Once per scene while two or more adversaries are in Melee with you, turn the buckle and roll Agility against the highest of their Difficulties. On success, slip between them to an open space within Very Close range. On failure you stay put. The buckle chuckles in both cases. All copies share this limit per crawler.",
+            "description": "A tailor has mended both bends of the elbow."
+          },
+          {
+            "id": "boarding-cradle-sash",
+            "name": "Cradle Sash",
+            "type": "Sash",
+            "rarity": "Uncommon",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "evacuation",
+              "carrying"
+            ],
+            "effect": "Once per short rest, wrap the sash around one willing or unconscious creature your size or smaller in Melee range. For one minute it bears their weight against your back, leaving your hands free. When you set them down the woven arms unclasp. All copies share this limit per crawler.",
+            "description": "Small embroidered hands take turns testing the stitches."
+          },
+          {
+            "id": "boarding-twin-limpets",
+            "name": "Twin Limpets",
+            "type": "Clasps",
+            "rarity": "Uncommon",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "stability",
+              "boarding"
+            ],
+            "effect": "Once per short rest, press one brass shell to each of two adjacent moving surfaces in reach. For one round the surfaces stay the same distance apart at that point. If either would collide with a solid obstacle both shells let go with a pop. Each surface must be cart-sized or smaller. All copies share this limit per crawler.",
+            "description": "The shells fret against each other when stored apart."
+          },
+          {
+            "id": "boarding-ladle-of-last-resort",
+            "name": "Ladle of Last Resort",
+            "type": "Ladle",
+            "rarity": "Uncommon",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "retrieval",
+              "objective"
+            ],
+            "effect": "Once per scene as an unattended hand-sized object begins to slide or fall within Very Close range, point the ladle at it. A tongue of pewter scoops it into your free hand along an unobstructed path. All copies share this limit per crawler.",
+            "description": "The bowl has a dent the size of a ferry token."
+          },
+          {
+            "id": "boarding-low-fog-biscuit",
+            "name": "Low Fog Biscuit",
+            "type": "Consumable",
+            "rarity": "Uncommon",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "concealment",
+              "approach"
+            ],
+            "effect": "Crush the biscuit against a ledge in reach. Until the end of your next action, fog clings to the underside out to Very Close range. Those looking down from above cannot see through it. Sound and attacks pass normally. The mist tastes of cold salt. Spent on use.",
+            "description": "It comes wrapped in a damp map of an unnamed harbor."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Featherbone"
+          },
+          {
+            "id": "boarding-passing-place",
+            "name": "Passing Place",
+            "type": "Brooch",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "exchange",
+              "mobility"
+            ],
+            "effect": "Once per short rest, spend 1 Hope when you meet a willing ally in Melee on a narrow footing. The enamel dancers bow. You exchange positions including carried gear without either of you leaving the footing, even where there is room for only one abreast. All copies share this limit per crawler.",
+            "description": "The dancers always make room for a third figure between them."
+          },
+          {
+            "id": "boarding-deadweight-penny",
+            "name": "Deadweight Penny",
+            "type": "Consumable",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "braking",
+              "mechanism"
+            ],
+            "effect": "Drop the penny into the reachable moving gears of a nonmagical lift or winch. A lead king swells between the teeth, braking the mechanism for one minute or until a creature in reach pulls him free. The brake holds the current load but fails if another loaded cart is added. Spent on use.",
+            "description": "The king on the coin covers his ears."
+          },
+          {
+            "id": "boarding-guests-privilege",
+            "name": "Guest's Privilege",
+            "type": "Ribbon",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "extraction",
+              "teamwork"
+            ],
+            "effect": "Once per short rest after you cross a gap, offer the ribbon to one willing creature within Very Close on the side you left. If they grasp it, mark 1 Stress to pull them along your open path into Melee with you. Its red fringe stretches like spun sugar. All copies share this limit per crawler.",
+            "description": "Its invitation is embroidered on the side facing the guest."
+          },
+          {
+            "id": "boarding-widows-apron",
+            "name": "Widow's Apron",
+            "type": "Apron",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "salvage",
+              "interception"
+            ],
+            "effect": "Once per short rest, spread the apron beneath one falling unattended object within Close range, up to the size of a chest. A white pocket appears immediately below it and deposits it at your feet intact. The pocket admits no creatures. All copies share this limit per crawler.",
+            "description": "The apron strings tie themselves in a parcel bow."
+          },
+          {
+            "id": "boarding-parting-comb",
+            "name": "Parting Comb",
+            "type": "Consumable",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "control",
+              "formation"
+            ],
+            "effect": "Snap the comb on solid ground in reach. A line of blunt ivory teeth, up to Very Close long and waist-high, rises along clear ground for one minute. Crossing takes an action to climb or a Strength action roll against Difficulty 14 to break a passage. The teeth never grow through a creature. Spent on use.",
+            "description": "The missing first tooth is tucked behind the handle."
+          },
+          {
+            "id": "boarding-salt-in-the-cuff",
+            "name": "Salt in the Cuff",
+            "type": "Cuff",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "stress",
+              "counterplay"
+            ],
+            "effect": "Once per short rest, when your successful Melee attack would cause you to mark Stress from the target's reaction or passive feature, spend 1 Hope to prevent 1 of that Stress. A white salt handprint blooms on your cuff. Other consequences apply. All copies share this limit per crawler.",
+            "description": "The cuff is dry until someone draws a blade."
+          },
+          {
+            "id": "boarding-porters-rudder",
+            "name": "Porter's Rudder",
+            "type": "Handle",
+            "rarity": "Rare",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "steering",
+              "terrain"
+            ],
+            "effect": "Once per short rest, bolt this handle to a moving riderless cart, raft or suspended load you are riding. Roll Finesse against Difficulty 14. On success steer it sideways up to Very Close range as it travels, following a clear path along its existing support. On failure it keeps its course. The handle squeals on every turn. All copies share this limit per crawler.",
+            "description": "The wood has worn smooth under a dozen different grips."
+          }
+        ],
+        [
+          {
+            "catalog": "adventurerConsumable",
+            "ref": "Bridge Seed"
+          },
+          {
+            "id": "boarding-the-net-below",
+            "name": "The Net Below",
+            "type": "Mantle",
+            "rarity": "Legendary",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "rescue",
+              "falling"
+            ],
+            "effect": "Once per long rest, spend 2 Hope as creatures begin falling within Close range. Shake out the mantle. A silver net catches up to four willing creatures within that range and hangs from the air for one minute. Its hems knot into climbable cords reaching the nearest solid edge within Very Close range, if any. All copies share this limit per crawler.",
+            "description": "Small silver fish swim through the empty mesh."
+          },
+          {
+            "id": "boarding-turntable-crown",
+            "name": "Turntable Crown",
+            "type": "Circlet",
+            "rarity": "Legendary",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "rotation",
+              "formation"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and touch a solid level surface. A disk of Very Close radius turns half a revolution beneath the creatures and loose objects on it, carrying them to opposite positions. If adversaries occupy the disk, make a Strength action roll against the highest of their Difficulties. On failure the disk stalls and nobody moves. Fixed structures stay put and blocked passengers stop at the first obstruction. The disk grinds like a millstone. All copies share this limit per crawler.",
+            "description": "Every point of the crown faces a different way."
+          },
+          {
+            "id": "boarding-last-fare",
+            "name": "Last Fare",
+            "type": "Token",
+            "rarity": "Legendary",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "retreat",
+              "movement"
+            ],
+            "effect": "Once per long rest, set this bone token on solid footing before leaping across a gap within Close range. If you fail the crossing roll, spend 1 Hope to land back at the token with what you carried. The failed roll's other costs stand. If you succeed or decline, the token goes cold until your next long rest. All copies share this limit per crawler.",
+            "description": "One face bears a ticket window, the other a boot heel."
+          },
+          {
+            "id": "boarding-queens-drawspan",
+            "name": "Queen's Drawspan",
+            "type": "Key",
+            "rarity": "Legendary",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "isolation",
+              "reinforcements"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and turn the key against a freestanding mundane plank, ladder or gangway within reach and no longer than Close range. Once empty, it folds into the key for up to one minute. Turn the key again in reach of its original supports to restore it early. At expiry it returns or falls there if unsupported. A small brass queen peers down at anyone left behind. All copies share this limit per crawler.",
+            "description": "The key has a hinge where its teeth ought to be."
+          },
+          {
+            "id": "boarding-chalice-of-the-still-deck",
+            "name": "Chalice of the Still Deck",
+            "type": "Chalice",
+            "rarity": "Legendary",
+            "crateSource": "Boarding Crate",
+            "tags": [
+              "stabilization",
+              "evacuation"
+            ],
+            "effect": "Once per long rest, spend 2 Hope and pour water from the chalice onto a tilting platform you stand on, up to Close range across. For one minute the surface stays level even if its supports break. It can travel or descend normally. When the last silver droplet evaporates, gravity takes over. All copies share this limit per crawler.",
+            "description": "Water lies level in the cup even when you turn it sideways."
+          }
+        ]
+      ]
+    },
+    {
       "id": "mariner",
       "name": "Mariner Crate",
       "summary": "Soundings, shipwrecks and bargains with the tide",
