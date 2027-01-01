@@ -1174,6 +1174,360 @@ const themedCrateData = {
             ]
         },
         {
+            "id": "parley",
+            "name": "Parley Crate",
+            "summary": "Win a ceasefire or exchange by risking something first. Draw speaking tools, escrow scales and gear for getting both sides home.",
+            "group": "Playstyles",
+            "color": "#e2b860",
+            "iconPath": "M3 4h12v7H8l-4 3v-3H3zM17 8h4v9h-2v3l-4-3h-5v-4M6 7h6M13 14h5",
+            "pools": [
+                [
+                    {
+                        "catalog": "adventurerItem",
+                        "ref": "Speaking Orbs"
+                    },
+                    {
+                        "id": "parley-flag-of-two-hemlines",
+                        "name": "Flag of Two Hemlines",
+                        "type": "Pennant",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "signaling",
+                            "visibility"
+                        ],
+                        "effect": "Once per scene, knot this pennant to a point in reach and choose one simple sign. Until moved or the scene ends, the sign stands out against fog or smoke to anyone looking its way within Far range. It reveals only the pennant. Copies share this limit per crawler.",
+                        "description": "One hem trails chalk dust. The other leaves soot."
+                    },
+                    {
+                        "id": "parley-pilgrim-s-crust",
+                        "name": "Pilgrim’s Crust",
+                        "type": "Consumable",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "inspection",
+                            "custody"
+                        ],
+                        "effect": "Press the wafer over the seam of a closed container in reach. Until dawn it bakes hard. Opening the container breaks it and leaves indelible red crumbs on that seam until dawn. Spent on use.",
+                        "description": "The crust smells of caraway and wet clay."
+                    },
+                    {
+                        "id": "parley-thumbprint-slate",
+                        "name": "Thumbprint Slate",
+                        "type": "Slate",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "communication",
+                            "illustration"
+                        ],
+                        "effect": "Once per scene, touch a place or object in reach and press your thumb to the slate. It holds a still image of what you saw there until wiped or dawn. Anyone who sees it can point out a route, flaw or feature. Copies share this limit per crawler.",
+                        "description": "Cold blue dust gathers under the thumbnail."
+                    },
+                    {
+                        "id": "parley-fair-shares",
+                        "name": "Fair Shares",
+                        "type": "Knife",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "supply",
+                            "distribution"
+                        ],
+                        "effect": "Once per scene, name up to twelve shares and touch the blade to a single pile of mundane food in reach. It partitions the food into that many equal portions by weight, bones and wrapping included. The amount of food stays the same. Copies share this limit per crawler.",
+                        "description": "Its crooked edge straightens at the smell of bread."
+                    },
+                    {
+                        "id": "parley-candleglass-sleeves",
+                        "name": "Candleglass Sleeves",
+                        "type": "Cuffs",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "inspection",
+                            "disarmament"
+                        ],
+                        "effect": "Once per scene, fasten these over your own wrists and open both hands. Until you close either fist or the scene ends, everything carried inside either sleeve casts its silhouette through the cloth for onlookers within Close range. Copies share this limit per crawler.",
+                        "description": "Buttons of yellow glass click like tiny teeth."
+                    },
+                    {
+                        "id": "parley-last-grain",
+                        "name": "Last Grain",
+                        "type": "Consumable",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "timing",
+                            "warning"
+                        ],
+                        "effect": "Crack it in reach and name an interval of up to ten minutes. At the appointed instant both halves chirp once, even if carried apart. Each chirp is audible within Very Close range of its half. Spent on use.",
+                        "description": "A grain of black barley rattles inside its amber shell."
+                    },
+                    {
+                        "id": "parley-porter-s-ear",
+                        "name": "Porter’s Ear",
+                        "type": "Brooch",
+                        "rarity": "Common",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "authentication",
+                            "courier"
+                        ],
+                        "effect": "Once per scene, let a willing creature whisper a nonsense word into the brooch in reach. Until dawn it flicks its lobe when that same living voice repeats the word within Very Close range. It never repeats the word itself. Copies share this limit per crawler.",
+                        "description": "A bronze ear juts from the pin, pierced with a poppy seed."
+                    }
+                ],
+                [
+                    {
+                        "catalog": "adventurerItem",
+                        "ref": "Homing Compasses"
+                    },
+                    {
+                        "catalog": "adventurerConsumable",
+                        "ref": "Replication Parchment"
+                    },
+                    {
+                        "catalog": "ability",
+                        "ref": "splendor-voice-of-reason"
+                    },
+                    {
+                        "id": "parley-thunder-spoon",
+                        "name": "Thunder Spoon",
+                        "type": "Spoon",
+                        "rarity": "Uncommon",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "communication",
+                            "noise"
+                        ],
+                        "effect": "Once per scene, speak one sentence into the spoon. A visible willing listener within Far range hears it clearly over ambient noise, provided an open air path connects you. Everyone else hears your natural voice. Copies share this limit per crawler.",
+                        "description": "The bowl quivers against your tongue."
+                    },
+                    {
+                        "id": "parley-threshold-flour",
+                        "name": "Threshold Flour",
+                        "type": "Consumable",
+                        "rarity": "Uncommon",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "perimeter",
+                            "detection"
+                        ],
+                        "effect": "Dust one doorway in reach no wider than Very Close range. Until the scene ends, each physical crossing briefly raises a hand-sized print on your palm. Count each creature once per crossing, even in darkness. The print gives no identity. Spent on use.",
+                        "description": "Cold footprints rise in the dust like loaves."
+                    },
+                    {
+                        "id": "parley-widow-s-earnest",
+                        "name": "Widow’s Earnest",
+                        "type": "Clasp",
+                        "rarity": "Uncommon",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "custody",
+                            "safekeeping"
+                        ],
+                        "effect": "Once per rest, close the clasp on your own pouch and name a visible person within Close range. For ten minutes only that person can open the clasp by hand. The pouch can still be cut or stolen. When time expires the hand relaxes. Copies share this limit per crawler.",
+                        "description": "A tiny pewter hand holds fast to the hinge."
+                    },
+                    {
+                        "id": "parley-tabletop-country",
+                        "name": "Tabletop Country",
+                        "type": "Consumable",
+                        "rarity": "Uncommon",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "planning",
+                            "terrain"
+                        ],
+                        "effect": "Crush it on a flat surface in reach. Trace a route you have personally traveled. The grit rises into a tabletop relief of the slopes, crossings and shelters you remember along that route. Everyone in reach can rearrange it to plan until scene end. Errors in your memory appear in the model. Spent on use.",
+                        "description": "An acorn hull rattles with a handful of green grit."
+                    },
+                    {
+                        "id": "parley-borrowed-keyhole",
+                        "name": "Borrowed Keyhole",
+                        "type": "Fitting",
+                        "rarity": "Uncommon",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "release",
+                            "extraction"
+                        ],
+                        "effect": "Once per rest, fit it over a mundane lock in reach using the matching key. Give a willing creature the key. Until scene end they may turn it in the air within Far range of the fitting to open that lock once. The fitting then drops off. Copies share this limit per crawler.",
+                        "description": "Its brass eyelid opens when someone says yes."
+                    }
+                ],
+                [
+                    {
+                        "catalog": "ability",
+                        "ref": "grace-endless-charisma"
+                    },
+                    {
+                        "id": "parley-the-honest-scales",
+                        "name": "The Honest Scales",
+                        "type": "Balance",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "exchange",
+                            "escrow"
+                        ],
+                        "effect": "Once per rest, detach the pans and give them to two willing holders within Close range of each other. Each places one visible hand-sized unattended object in their pan. If both say “even” before scene end, the objects trade places. Either can take their own object back first and cancel. Copies share this limit per crawler.",
+                        "description": "Two iron pans hang from a beam of rabbit bone."
+                    },
+                    {
+                        "id": "parley-mercy-litter",
+                        "name": "Mercy Litter",
+                        "type": "Stretcher",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "evacuation",
+                            "transport"
+                        ],
+                        "effect": "Once per rest, lay a willing or unconscious creature on the litter in reach. Name a visible empty spot within Close range. The litter carries them there at walking pace while you keep both hands raised. It stops if struck, obstructed or you lower a hand. It provides no protection from attacks. Copies share this limit per crawler.",
+                        "description": "The wicker feet wear four little felt shoes."
+                    },
+                    {
+                        "id": "parley-purse-of-closed-offers",
+                        "name": "Purse of Closed Offers",
+                        "type": "Purse",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "privacy",
+                            "bargaining"
+                        ],
+                        "effect": "Once per scene, up to six willing creatures in reach each whisper a number and a unit into the purse. When all have spoken, it announces the highest offer and how many matched it. It keeps the bidders anonymous and creates no obligation to pay. Empty it to erase the bids. Copies share this limit per crawler.",
+                        "description": "Small beads run down the drawstring like counting fingers."
+                    },
+                    {
+                        "id": "parley-third-chair",
+                        "name": "Third Chair",
+                        "type": "Folding stool",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "testimony",
+                            "evidence"
+                        ],
+                        "effect": "Once per rest, unfold the stool in reach. For one minute its three legs glow and record words plainly audible at the seat. Before your next rest, tap it to replay that minute once at its original volume. It records voices as heard, including mistakes and imitations. Copies share this limit per crawler.",
+                        "description": "Its seat creaks in the accent of its last occupant."
+                    },
+                    {
+                        "id": "parley-meal-under-seal",
+                        "name": "Meal Under Seal",
+                        "type": "Consumable",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "sustenance",
+                            "preservation"
+                        ],
+                        "effect": "Rub the wax around one open pot in reach containing up to six portions of safe food or water. Until dawn its contents stay fresh and visibly turn violet if any substance is added after sealing. The wax neither purifies the original contents nor identifies an addition. Spent on use.",
+                        "description": "The wax smells of onions frying in winter."
+                    },
+                    {
+                        "id": "parley-mantle-of-the-aside",
+                        "name": "Mantle of the Aside",
+                        "type": "Mantle",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "privacy",
+                            "consultation"
+                        ],
+                        "effect": "Once per rest, two willing creatures in Melee range may each wear a hood. For one minute their voices carry only between the hoods. Both still hear their surroundings. Removing either hood or moving apart ends the effect. Copies share this limit per crawler.",
+                        "description": "Two hoods share a lining of soft lambswool."
+                    },
+                    {
+                        "id": "parley-retiring-curtain",
+                        "name": "Retiring Curtain",
+                        "type": "Consumable",
+                        "rarity": "Rare",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "withdrawal",
+                            "concealment"
+                        ],
+                        "effect": "Snap the tassel as you step away from a creature in Melee range. A freestanding opaque curtain unrolls between your starting positions, up to Very Close range wide and a doorway high. It lasts until the end of your next action. Anyone can pass through it or attack through it using the normal rules for visibility. Spent on use.",
+                        "description": "Charcoal tassels smell of rain on a cold hearth."
+                    }
+                ],
+                [
+                    {
+                        "catalog": "ability",
+                        "ref": "grace-notorious"
+                    },
+                    {
+                        "id": "parley-council-of-empty-coats",
+                        "name": "Council of Empty Coats",
+                        "type": "Vestments",
+                        "rarity": "Legendary",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "projection",
+                            "negotiation"
+                        ],
+                        "effect": "Once per long rest, spend 1 Hope and hang the central coat in reach. For ten minutes, willing wearers of the other two coats anywhere within Very Far range can each see and hear from its collar and speak from its left or right cuff. Their bodies stay where they are. Any wearer can withdraw. Taking down the central coat ends the meeting. Copies share this limit per crawler.",
+                        "description": "Three moth-eaten coats bow when nobody is wearing them."
+                    },
+                    {
+                        "id": "parley-gate-of-two-thumbs",
+                        "name": "Gate of Two Thumbs",
+                        "type": "Latch",
+                        "rarity": "Legendary",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "access",
+                            "cooperation"
+                        ],
+                        "effect": "Once per long rest, attach the latch to a closed mundane gate in reach with the permission of whoever controls it. Give its two thumbstones to different willing holders. Until dawn the gate opens on its hinges when both press together within Far range and closes when both press again, provided the opening is clear. Other locks, bars and broken hinges must be dealt with normally. Copies share this limit per crawler.",
+                        "description": "Two dents in the latch fit thumbs of any size."
+                    },
+                    {
+                        "id": "parley-embassy-carpet",
+                        "name": "Embassy Carpet",
+                        "type": "Rug",
+                        "rarity": "Legendary",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "rescue",
+                            "terrain"
+                        ],
+                        "effect": "Once per long rest, spread the rug in reach on solid ground. Until scene end, if the ground beneath it falls away, the rug holds position for one minute with up to six creatures and their carried gear aboard. A creature aboard can spend 1 Hope to steer the rug once to a visible stable foothold within Close range, ending the effect on landing. Copies share this limit per crawler.",
+                        "description": "Faded stitching shows four figures carrying a fifth."
+                    },
+                    {
+                        "id": "parley-guesthouse-hinge",
+                        "name": "Guesthouse Hinge",
+                        "type": "Hinge",
+                        "rarity": "Legendary",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "shelter",
+                            "handover"
+                        ],
+                        "effect": "Once per long rest, fix it to the entrance of a tent or single-room hut in reach. Name a willing new keeper touching the door and a visible empty site within Far range. With the consent of every occupant, spend 2 Hope to move the shelter, its contents and up to six willing creatures inside to that site. The ground must fit its footprint. Foundations, attached rooms and contested cargo prevent the move. Copies share this limit per crawler.",
+                        "description": "A tiny chimney on the hinge exhales woodsmoke."
+                    },
+                    {
+                        "id": "parley-twin-sunset",
+                        "name": "Twin Sunset",
+                        "type": "Consumable",
+                        "rarity": "Legendary",
+                        "crateSource": "Parley Crate",
+                        "tags": [
+                            "coordination",
+                            "signaling"
+                        ],
+                        "effect": "Give the crescents to two willing bearers at separate positions. Before dawn, if both raise theirs under open sky within Very Far range of each other, each projects the same towering gold hand for one minute. Everyone with a line of sight within Very Far range can see that both bearers signaled. Lowering either changes both hands to red fists until the minute ends. Spent on use.",
+                        "description": "A copper disk splits into two warm crescents."
+                    }
+                ]
+            ]
+        },
+        {
             "id": "druid",
             "name": "Druid Crate",
             "summary": "Grove rites, wild shapes and the debts of spring",
