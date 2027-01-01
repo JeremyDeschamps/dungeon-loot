@@ -528,3 +528,16 @@ Unofficial homebrew tool, not affiliated with Darrington Press or Dungeon Crawle
 ### Opening a themed crate
 
 Choose a theme and box rarity in Loot Boxes. Each opening gives one, two, or three different rewards (80%, 15%, and 5%). Each draw rolls the item rarity shown in the DM odds, then selects uniformly from the remaining entries at that rank. Card and scroll entries keep their existing learning rules. Look up original items in the Item Compendium by crate, name, or tag, such as `minstrelsy`, `grovekeeping`, `glamourcraft`, `gravecraft`, or `swordplay`. Track spent items and limited uses at the table.
+
+### Parley Crate
+
+You earned this because you put something of yours at risk to get two armed sides to accept a ceasefire or an exchange. The dungeon wants to see you do it again, so it gave you tools to make contact, trade safely and get people home if the talks collapse.
+
+- **The banner in the mud.** Two wounded porters lie between rival crews. A crawler plants the captured banner where its owners can retrieve it, steps back empty-handed and asks for time to carry the porters out. The other crew can take the banner and refuse. Consider Bronze for one endangered person, Silver for a costly concession or Gold if the crawler finds terms both crews will honor after the wounded are clear.
+- **The last dry gallery.** A flood is rising. One group holds the winch key and another has the only dry map. Neither dares hand theirs over first. A crawler stakes their own escape rope as collateral and arranges a simultaneous exchange so both groups can leave. Consider Platinum when losing the stake would strand the party. Reserve Legendary for an ingenious agreement that changes who can escape a floor.
+
+Award at GM discretion when someone had a credible reason to refuse and a crawler's choice changed the outcome. Routine trades, staged threats and repeating a settled negotiation earn nothing.
+
+**Zergit AI** — “You gave them the banner before you asked for your people. Our odds clerk bit through his pencil. He has another. Do it again.”
+
+A Common Thumbprint Slate lets a porter point out the wounded on a picture of the gallery. The Rare Honest Scales can swap the key and folded map together once both holders agree. The Legendary Embassy Carpet can keep six people above the flood if the meeting floor gives way. Each of the 30 drops works independently.
