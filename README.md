@@ -525,6 +525,19 @@ Script tags load in dependency order and stylesheet links follow the CSS cascade
 Unofficial homebrew tool, not affiliated with Darrington Press or Dungeon Crawler Carl. Game rules and item/spell references: [Daggerheart SRD](https://daggerheartsrd.com/).
 
 
+### Awarding the Breakout Crate
+
+You earned this because you went back for a captive and got them past their captors. The dungeon wants to see you do it again, so it gave you tools to slip restraints, break sightlines and get someone home.
+
+- **Inside the Gaoler.** A Vault Guardian Gaoler has a crawler locked inside. The rescuers must decide who works on the release and who gets the Turret-marked escapee into hiding. Resolve Lock Up at its printed Strength Difficulty 18. The Turret's mark clears when its target becomes Hidden or the Turret is destroyed.
+- **The moving cage.** A prisoner wants out. Offer them a choice of exits before the wagon reaches a guarded gate. One crawler can buy time at the checkpoint while another frees the prisoner. The party still has to get them through the cordon. Ask where they want to go once clear.
+
+The GM can offer Bronze for a clever release under immediate pressure, Silver for getting someone through active pursuit, or Gold for beating layered containment with a coordinated plan. Reserve Platinum for rescuing several people at serious personal cost and Legendary for an exceptional extraction that changes the floor's stakes. Staged captures and repeated practice do not qualify. These are possible scenes and discretionary awards.
+
+**Zergit AI** — “We counted you out. Then you went back in. Accounting would like the next rescue in triplicate.”
+
+A Common Crooked Saint can fetch a dropped key through a grate. A Rare Hollow Rib gives trapped crawlers a way to get someone else out on the same successful roll. A Legendary Martyr's Exchange frees someone immediately and leaves the rescuer in their place. Track printed limits at the table.
+
 ### Opening a themed crate
 
 Choose a theme and box rarity in Loot Boxes. Each opening gives one, two, or three different rewards (80%, 15%, and 5%). Each draw rolls the item rarity shown in the DM odds, then selects uniformly from the remaining entries at that rank. Card and scroll entries keep their existing learning rules. Look up original items in the Item Compendium by crate, name, or tag, such as `minstrelsy`, `grovekeeping`, `glamourcraft`, `gravecraft`, or `swordplay`. Track spent items and limited uses at the table.

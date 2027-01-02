@@ -1128,6 +1128,387 @@ const themedCrateData = {
             ]
         },
         {
+            "id": "breakout",
+            "name": "Breakout Crate",
+            "group": "Creatures",
+            "color": "#e3a46f",
+            "iconPath": "M3 3h18M3 21h18M5 3v18m5-18v6l-2 3 3 2-1 7m5-18v5l3 2-2 3 1 8m3-18v18",
+            "summary": "Free a captive and get them clear under pursuit. Draw quiet tools, false trails and escape routes.",
+            "pools": [
+                [
+                    {
+                        "catalog": "adventurerItem",
+                        "ref": "Speaking Orbs"
+                    },
+                    {
+                        "id": "breakout-tin-ear",
+                        "name": "Tin Ear",
+                        "type": "Cup",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "reconnaissance",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, press the rim against a closed ordinary door in reach. For one minute you can hear speech on the other side as if the door were open. Anyone there can hear you just as clearly. Copies share this limit per crawler.",
+                        "description": "Two small ears serve as handles."
+                    },
+                    {
+                        "id": "breakout-crooked-saint",
+                        "name": "Crooked Saint",
+                        "type": "Hook",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "retrieval",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, slide the saint through a gap within Melee range. Its arm bends around one corner to lift an unattended object small enough to fit in your palm back through the gap. You must see the object or know exactly where it lies. Copies share this limit per crawler.",
+                        "description": "The brass saint has rubbed its elbow bright on a thousand windowsills."
+                    },
+                    {
+                        "id": "breakout-ankle-choir",
+                        "name": "Ankle Choir",
+                        "type": "Consumable",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "stealth",
+                            "jailbreak"
+                        ],
+                        "effect": "Crumble the wafer over one set of restraints in reach. For the scene its links and fastenings make no noise, even when struck. Tools and voices remain audible. Consumed on use.",
+                        "description": "Each crumb squeaks once between the teeth of the chain."
+                    },
+                    {
+                        "id": "breakout-widows-wedge",
+                        "name": "Widow's Wedge",
+                        "type": "Wedge",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "delay",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, slip the wedge beneath an open ordinary door in reach. The next time the door would shut this scene it stops a handspan short. A creature at the door can pull the wedge free. Copies share this limit per crawler.",
+                        "description": "The oak bears the worn outline of a boot heel."
+                    },
+                    {
+                        "id": "breakout-sleeve-splint",
+                        "name": "Sleeve Splint",
+                        "type": "Brace",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "rescue",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, lace your forearm to a willing creature's injured arm in reach. Until either lets go, they can use your grip to hold a rung or rope while climbing beside you. Your linked hand is occupied; climbing rolls still apply. Copies share this limit per crawler.",
+                        "description": "Warm felt lines the two leather cuffs."
+                    },
+                    {
+                        "id": "breakout-gaolers-crumb",
+                        "name": "Gaoler's Crumb",
+                        "type": "Consumable",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "scouting",
+                            "jailbreak"
+                        ],
+                        "effect": "Press this bread pellet into a mundane keyhole in reach and withdraw it. It grows a tiny clay diagram showing which side holds the bolt and whether the bolt is thrown. It cannot operate the lock. Consumed on use.",
+                        "description": "The crust splits with a little coughing sound."
+                    },
+                    {
+                        "id": "breakout-milkglass-arrow",
+                        "name": "Milkglass Arrow",
+                        "type": "Marker",
+                        "rarity": "Common",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "navigation",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, draw a palm-sized arrow on a surface in reach and name one willing creature touching the glass. Only that creature can see the mark until scene end, even in darkness, when the surface is in sight. Copies share this limit per crawler.",
+                        "description": "The point leaves a cold wet line on the writer's thumb."
+                    }
+                ],
+                [
+                    {
+                        "catalog": "adventurerItem",
+                        "ref": "Glider"
+                    },
+                    {
+                        "id": "breakout-jury-of-mice",
+                        "name": "Jury of Mice",
+                        "type": "Buckle",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "alarm",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, clip the buckle to a mundane chain, bell cord or tripwire in reach. Until scene end it nips your wrist when the line first goes taut, provided you are within Far range. It does not prevent the trigger. Copies share this limit per crawler.",
+                        "description": "Seven pewter snouts share a single hinge."
+                    },
+                    {
+                        "id": "breakout-borrowed-knuckle",
+                        "name": "Borrowed Knuckle",
+                        "type": "Ring",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "escape",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, touch a willing captive through an opening. For their next attempt this scene to slip a physical binding, they may use your Finesse modifier in place of their own. They make the roll against the usual Difficulty. Copies share this limit per crawler.",
+                        "description": "The ring takes the whorls of the other person's thumb."
+                    },
+                    {
+                        "id": "breakout-ferry-apron",
+                        "name": "Ferry Apron",
+                        "type": "Sling",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "evacuation",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, unfold the apron beneath one willing or unconscious person in reach. Two carriers can carry them between them for the scene while each keeps one hand free. It cannot lift itself or bypass obstacles. Copies share this limit per crawler.",
+                        "description": "Blue linen stiffens like a boat's keel when the corners are raised."
+                    },
+                    {
+                        "id": "breakout-spilled-sunset",
+                        "name": "Spilled Sunset",
+                        "type": "Consumable",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "concealment",
+                            "jailbreak"
+                        ],
+                        "effect": "Crack the egg against a surface within Melee range. A curtain of opaque amber light as wide and tall as a doorway hangs there until the next GM move ends. It blocks sight in both directions and allows movement. Consumed on use.",
+                        "description": "The last light goes out like a blink."
+                    },
+                    {
+                        "id": "breakout-last-rung",
+                        "name": "Last Rung",
+                        "type": "Spur",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "climbing",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, kick a vertical surface in reach to leave a solid foothold until scene end. It supports one person at a time and can be used by either side. The spur comes away with your boot. Copies share this limit per crawler.",
+                        "description": "A mushroom of hard red clay blooms under the heel."
+                    },
+                    {
+                        "id": "breakout-quiet-hour",
+                        "name": "Quiet Hour",
+                        "type": "Consumable",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "distraction",
+                            "jailbreak"
+                        ],
+                        "effect": "Wind the gut string around a mundane bell in reach. Its next ring this scene is delayed until the end of the following GM move, then sounds at full volume. Pulling it a second time rings it normally. Consumed on use.",
+                        "description": "The string throbs in time with a pulse that is not yours."
+                    },
+                    {
+                        "id": "breakout-latchback-tongs",
+                        "name": "Latchback Tongs",
+                        "type": "Tongs",
+                        "rarity": "Uncommon",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "restraint",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per scene, grip the two halves of a severed physical restraint in reach. They cling together until first tugged or scene end. They look intact at a glance; handling them reveals the break. Copies share this limit per crawler.",
+                        "description": "The tips chatter like teeth eager to tell someone."
+                    }
+                ],
+                [
+                    {
+                        "catalog": "adventurerItem",
+                        "ref": "Elusive Amulet"
+                    },
+                    {
+                        "id": "breakout-hollow-rib",
+                        "name": "Hollow Rib",
+                        "type": "Jack",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "extraction",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, mark 1 Stress and brace the jack inside a physical enclosure holding you. Make a Strength action roll against the enclosure's normal escape Difficulty. On a success, open a gap and let one other willing captive within Melee range escape first, then follow. On a failure you stay inside. Copies share this limit per crawler.",
+                        "description": "The bone grows a new ring for every turn of the handle."
+                    },
+                    {
+                        "id": "breakout-pursuers-psalter",
+                        "name": "Pursuer's Psalter",
+                        "type": "Consumable",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "misdirection",
+                            "jailbreak"
+                        ],
+                        "effect": "Tear out the only leaf and walk up to Close range along solid ground. For the scene, tracks and scent from this movement lead in a different walkable direction of equal length that you choose from the starting point. Witnesses still see your actual route. Consumed on use.",
+                        "description": "Mud peels from the parchment in the shape of heels."
+                    },
+                    {
+                        "id": "breakout-counterweight-nun",
+                        "name": "Counterweight Nun",
+                        "type": "Figurine",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "lifting",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, hook the nun to a rope anchored overhead in reach. For one minute she counterbalances one person on the other end within Close range, allowing a helper holding the rope to raise or lower them with one hand. Cutting the rope ends the effect. Copies share this limit per crawler.",
+                        "description": "The lead veil slowly lifts as the load rises."
+                    },
+                    {
+                        "id": "breakout-blind-corner",
+                        "name": "Blind Corner",
+                        "type": "Mirror",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "surveillance",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, spend 1 Hope and prop the mirror in an opening you can touch. For one minute, a viewer on the far side sees the empty opening as it looked when you placed it. Crossing the opening or touching the reflection ends the image. Sound passes normally. Copies share this limit per crawler.",
+                        "description": "The backing smells of dust baked onto a windowpane."
+                    },
+                    {
+                        "id": "breakout-ransom-stitch",
+                        "name": "Ransom Stitch",
+                        "type": "Sash",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "forced-movement",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, tie matching ends to yourself and a willing companion in reach. Until scene end, the first time an effect would push or pull one of you while you are within Very Close range of each other, the other may mark 1 Stress to anchor both in place. Resolve damage and other effects normally. Copies share this limit per crawler.",
+                        "description": "A row of tight stitches travels from one waist to the other."
+                    },
+                    {
+                        "id": "breakout-lantern-of-the-last-bed",
+                        "name": "Lantern of the Last Bed",
+                        "type": "Lantern",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "triage",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, speak into the cold wick. For one minute it points toward the nearest living unconscious person within Close range, even behind a wall. It shows direction only and follows a nearer patient if one appears. Copies share this limit per crawler.",
+                        "description": "The wick bends like a finger feeling for breath."
+                    },
+                    {
+                        "id": "breakout-ferrule-of-the-third-hand",
+                        "name": "Ferrule of the Third Hand",
+                        "type": "Tool socket",
+                        "rarity": "Rare",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "teamwork",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per short rest, fit the ferrule over a hand tool in reach and give the brass handle to a willing ally within Close range. For one minute the ally may operate the stationary tool remotely using their own relevant trait against the usual Difficulty. Someone must hold the socket in place. It cannot wield a weapon. Copies share this limit per crawler.",
+                        "description": "The detached handle pulls against the palm like a live fish."
+                    }
+                ],
+                [
+                    {
+                        "id": "breakout-sally-port",
+                        "name": "Sally Port",
+                        "type": "Threshold",
+                        "rarity": "Legendary",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "evacuation",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per long rest, spend 2 Hope and touch a mundane wall no thicker than your forearm. A person-sized opening lasts until three people pass through or the scene ends. It admits travel both ways. The lip refuses to close on an occupant and ejects them to the side they entered from. Copies share this limit per crawler.",
+                        "description": "A row of white teeth unbuttons the stone."
+                    },
+                    {
+                        "id": "breakout-cloister-of-one-breath",
+                        "name": "Cloister of One Breath",
+                        "type": "Consumable",
+                        "rarity": "Legendary",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "shelter",
+                            "jailbreak"
+                        ],
+                        "effect": "Break the hollow tile on solid ground in reach. Up to three willing people touching it may shelter beneath the floor for one minute. They can breathe but cannot act on the surface. Anyone inside can leave early at the entry point, ending the refuge for everyone. They emerge in the nearest open spaces. Consumed on use.",
+                        "description": "For a moment the floor sounds hollow under every foot."
+                    },
+                    {
+                        "id": "breakout-martyrs-exchange",
+                        "name": "Martyr's Exchange",
+                        "type": "Clasp",
+                        "rarity": "Legendary",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "rescue",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per long rest, spend 1 Hope and touch a willing creature held by a physical binding or grapple. Trade places inside that same restraint, carrying worn gear with you. The captive emerges in your former space. You inherit the restraint and its normal escape Difficulty. Other conditions stay with their owners. Copies share this limit per crawler.",
+                        "description": "The two halves close with the sound of a verdict."
+                    },
+                    {
+                        "id": "breakout-uncounted-step",
+                        "name": "Uncounted Step",
+                        "type": "Consumable",
+                        "rarity": "Legendary",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "decoy",
+                            "jailbreak"
+                        ],
+                        "effect": "Break the wax heel in reach and choose up to four willing creatures within Very Close range. For one minute their footsteps sound along one walkable route you trace to a visible point within Far range. Their movements make no footfall sounds elsewhere. Speech, tracks and actual bodies stay where they are. Consumed on use.",
+                        "description": "The phantom walker favors its left leg."
+                    },
+                    {
+                        "id": "breakout-widows-rehearsal",
+                        "name": "Widow's Rehearsal",
+                        "type": "Spindle",
+                        "rarity": "Legendary",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "retreat",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per long rest, mark 1 Stress and spool out a visible silver thread as you move along a walkable route up to Close range. Until scene end, spend 1 Hope to draw yourself and one willing person touching you back along it to its start. A severed thread, closed barrier or occupied passage stops you immediately before the obstruction. Copies share this limit per crawler.",
+                        "description": "The reel clicks once for every step you might regret."
+                    },
+                    {
+                        "id": "breakout-the-empty-bench",
+                        "name": "The Empty Bench",
+                        "type": "Bench pin",
+                        "rarity": "Legendary",
+                        "crateSource": "Breakout Crate",
+                        "tags": [
+                            "transport",
+                            "jailbreak"
+                        ],
+                        "effect": "Once per long rest, plant the pin in solid ground and spend 2 Hope. A low wooden litter rises for one scene. It carries up to three willing or unconscious passengers along a continuous walkable route, following a guide on foot within Very Close range at the guide's speed. It stops if the guide leaves range and cannot climb, fight or cross a gap. Copies share this limit per crawler.",
+                        "description": "The wood has three warm hollows worn into it."
+                    }
+                ]
+            ]
+        },
+        {
             "id": "bard",
             "name": "Bard Crate",
             "summary": "Ballads, hecklers and the price of an encore",
